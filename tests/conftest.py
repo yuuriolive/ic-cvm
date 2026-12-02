@@ -5,6 +5,7 @@ import pytest
 
 RAIZ = Path(__file__).resolve().parents[1]
 MIGRACAO_TEMAS = RAIZ / "db" / "migrations" / "001_temas.sql"
+MIGRACAO_BUSCA_HIBRIDA = RAIZ / "db" / "migrations" / "002_busca_hibrida.sql"
 INIT_SQL = RAIZ / "db" / "init.sql"
 
 
