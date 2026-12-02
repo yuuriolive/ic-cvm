@@ -1,0 +1,1822 @@
+{
+  "arquivo_origem": "data_lake/raw/resol030consolid.docx",
+  "hash_sha256": "2843cced8aa14f0a43d9552e747aa6391cfc9216e74fb2dff9ee45527659e88a",
+  "titulo": "Resolução CVM nº 30, de 11 de MAIO de 2021 com as alterações introduzidas pelas resoluções cvm nºs 162/22 e 179/23.",
+  "ementa": "Dispõe sobre o dever de verificação da adequação dos produtos, serviços e operações ao perfil do cliente e revoga a Instrução CVM nº 539, de 13 de novembro de 2013.",
+  "total_trechos": 95,
+  "trechos": [
+    {
+      "ordem": 1,
+      "tipo": "preambulo",
+      "rotulo": null,
+      "hierarquia_normativa": "",
+      "caminho": {
+        "anexo": null,
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM torna público que o Colegiado, em reunião realizada em 11 de maio de 2021, com fundamento no disposto nos arts. 1º, inciso VIII, 8º, incisos I e III, 18, inciso I, alínea \"b\", e 27 da Lei nº 6.385, de 7 de dezembro de 1976, APROVOU a seguinte Resolução:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 2,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo I",
+      "hierarquia_normativa": "Capítulo I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Capítulo I – ÂMBITO E FINALIDADE",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 3,
+      "tipo": "artigo",
+      "rotulo": "Art. 1º",
+      "hierarquia_normativa": "Capítulo I > Art. 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 1º Esta Resolução regulamenta o dever de verificação da adequação dos produtos, serviços e operações ao perfil do cliente.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 4,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo I > Art. 1º > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. As regras previstas na presente Resolução são aplicáveis às recomendações de produtos ou serviços, direcionadas a clientes específicos, realizadas mediante contato pessoal ou com o uso de qualquer meio de comunicação, seja sob forma oral, escrita, eletrônica ou pela rede mundial de computadores, e devem ser adotadas para o cliente titular da aplicação.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 5,
+      "tipo": "artigo",
+      "rotulo": "Art. 2º",
+      "hierarquia_normativa": "Capítulo I > Art. 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 2º As pessoas habilitadas a atuar como integrantes do sistema de distribuição e os consultores de valores mobiliários não podem recomendar produtos, realizar operações ou prestar serviços sem que verifiquem sua adequação ao perfil do cliente.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 6,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo II",
+      "hierarquia_normativa": "Capítulo II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Capítulo II – PERFIL DO CLIENTE",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 7,
+      "tipo": "artigo",
+      "rotulo": "Art. 3º",
+      "hierarquia_normativa": "Capítulo II > Art. 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 3º As pessoas referidas no art. 2º devem verificar se:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 8,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – o produto, serviço ou operação é adequado aos objetivos de investimento do cliente;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 9,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – a situação financeira do cliente é compatível com o produto, serviço ou operação; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 10,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – o cliente possui conhecimento necessário para compreender os riscos relacionados ao produto, serviço ou operação.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 11,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º Para cumprimento do disposto no inciso I do caput, as pessoas referidas no art. 2º devem analisar, no mínimo:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 12,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 1º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – o período em que o cliente deseja manter o investimento;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 13,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 1º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – as preferências declaradas do cliente quanto à assunção de riscos; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 14,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 1º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – as finalidades do investimento.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 15,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º Para cumprimento do disposto no inciso II do caput, as pessoas referidas no art. 2º devem analisar, no mínimo:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 16,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 2º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – o valor das receitas regulares declaradas pelo cliente;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 17,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 2º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – o valor e os ativos que compõem o patrimônio do cliente; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 18,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 2º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – a necessidade futura de recursos declarada pelo cliente.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 19,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º Para cumprimento do disposto no inciso III do caput, as pessoas referidas no art. 2º devem analisar, no mínimo:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 20,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 3º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 3º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – os tipos de produtos, serviços e operações com os quais o cliente tem familiaridade;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 21,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 3º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 3º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – a natureza, o volume e a frequência das operações já realizadas pelo cliente no mercado de valores mobiliários, bem como o período em que tais operações foram realizadas; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 22,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 3º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 3º",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – a formação acadêmica e a experiência profissional do cliente.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 23,
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 4º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 4º O disposto no inciso III do § 3º não se aplica ao cliente pessoa jurídica.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 24,
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "hierarquia_normativa": "Capítulo II > Art. 3º > § 5º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 5º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 5º No cumprimento do dever previsto no caput do art. 3º, as pessoas referidas no art. 2º devem considerar os custos diretos e indiretos associados aos produtos, serviços ou operações, abstendo-se de recomendar aqueles que, isoladamente ou em conjunto, impliquem custos excessivos e inadequados ao perfil do cliente.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 25,
+      "tipo": "artigo",
+      "rotulo": "Art. 4º",
+      "hierarquia_normativa": "Capítulo II > Art. 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 4º Com o objetivo de atender às obrigações contidas no art. 3º, as pessoas referidas no art. 2º devem avaliar e classificar o cliente em categorias de perfil de risco previamente estabelecidas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 26,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo III",
+      "hierarquia_normativa": "Capítulo III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO III – CATEGORIAS DE PRODUTOS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 27,
+      "tipo": "artigo",
+      "rotulo": "Art. 5º",
+      "hierarquia_normativa": "Capítulo III > Art. 5º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 5º Com o objetivo de atender às obrigações contidas no art. 3º, as pessoas referidas no art. 2º devem analisar e classificar as categorias de produtos com que atuem, identificando as características que possam afetar sua adequação ao perfil do cliente.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 28,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo III > Art. 5º > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. Na análise e classificação das categorias de produtos devem ser considerados, no mínimo:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 29,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo III > Art. 5º > Parágrafo único > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – os riscos associados ao produto e seus ativos subjacentes;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 30,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo III > Art. 5º > Parágrafo único > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – o perfil dos emissores e prestadores de serviços associados ao produto;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 31,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo III > Art. 5º > Parágrafo único > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – a existência de garantias; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 32,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo III > Art. 5º > Parágrafo único > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – os prazos de carência.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 33,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo IV",
+      "hierarquia_normativa": "Capítulo IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO IV – VEDAÇÕES E OBRIGAÇÕES",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 34,
+      "tipo": "artigo",
+      "rotulo": "Art. 6º",
+      "hierarquia_normativa": "Capítulo IV > Art. 6º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 6º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 6º É vedado às pessoas referidas no art. 2º recomendar produtos ou serviços ao cliente quando:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 35,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo IV > Art. 6º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 6º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – o produto ou serviço não seja adequado ao perfil do cliente;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 36,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo IV > Art. 6º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 6º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – não sejam obtidas as informações que permitam a identificação do perfil do cliente; ou",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 37,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo IV > Art. 6º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 6º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – as informações relativas ao perfil do cliente não estejam atualizadas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 38,
+      "tipo": "artigo",
+      "rotulo": "Art. 7º",
+      "hierarquia_normativa": "Capítulo IV > Art. 7º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 7º Quando o cliente ordenar a realização de operações nas situações previstas nos incisos I a III do art. 6º, as pessoas referidas no art. 2º devem, antes da primeira operação com a categoria de valor mobiliário:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 39,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo IV > Art. 7º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – alertar o cliente acerca da ausência ou desatualização de perfil ou da sua inadequação, com a indicação das causas da divergência; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 40,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo IV > Art. 7º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – obter declaração expressa do cliente de que está ciente da ausência, desatualização ou inadequação de perfil.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 41,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo IV > Art. 7º > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. As providências exigidas no caput são dispensadas quando o cliente estiver, comprovadamente, implementando recomendações fornecidas por consultor de valores mobiliários autorizado pela CVM.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 42,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo V",
+      "hierarquia_normativa": "Capítulo V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO V – REGRAS, PROCEDIMENTOS E CONTROLES INTERNOS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 43,
+      "tipo": "artigo",
+      "rotulo": "Art. 8º",
+      "hierarquia_normativa": "Capítulo V > Art. 8º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 8º As pessoas mencionadas no art. 2º desta Resolução que se organizarem sob a forma de pessoa jurídica ficam obrigadas a:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 44,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – estabelecer regras e procedimentos escritos, bem como controles internos passíveis de verificação, que permitam o pleno cumprimento do dever de verificação da adequação referido no art. 2º;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 45,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – adotar políticas internas específicas relacionadas à recomendação de produtos complexos, que ressaltem:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 46,
+      "tipo": "alinea",
+      "rotulo": "Alínea a",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso II > Alínea a",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": "Alínea a"
+      },
+      "texto": "a) os riscos da estrutura em comparação com a de produtos tradicionais; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 47,
+      "tipo": "alinea",
+      "rotulo": "Alínea b",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso II > Alínea b",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": "Alínea b"
+      },
+      "texto": "b) a dificuldade em se determinar seu valor, inclusive em razão de sua baixa liquidez; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 48,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – indicar um diretor estatutário responsável pelo cumprimento das normas estabelecidas por esta Resolução.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 49,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º A nomeação ou a substituição do diretor deve ser informada à CVM no prazo de 7 (sete) dias úteis.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 50,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º O diretor a que se refere o inciso III do caput deve encaminhar aos órgãos de administração das pessoas referidas no art. 2º, até o último dia útil do mês de abril, relatório relativo ao ano civil anterior à data de entrega, contendo:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 51,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > § 2º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – uma avaliação do cumprimento pela pessoa jurídica das regras, procedimentos e controles internos referidos no inciso I do caput; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 52,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > § 2º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – as recomendações a respeito de eventuais deficiências, com o estabelecimento de cronogramas de saneamento.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 53,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º Sem prejuízo da responsabilidade do diretor referido no inciso III do caput, cabe aos órgãos de administração das pessoas referidas no art. 2º:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 54,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > § 3º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 3º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – aprovar as regras e procedimentos de que trata o inciso I do caput; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 55,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > § 3º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 3º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – supervisionar o cumprimento e a efetividade dos procedimentos e controles internos.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 56,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VI",
+      "hierarquia_normativa": "Capítulo VI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO VI – ATUALIZAÇÕES",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 57,
+      "tipo": "artigo",
+      "rotulo": "Art. 9º",
+      "hierarquia_normativa": "Capítulo VI > Art. 9º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 9º As pessoas referidas no art. 2º ficam obrigadas a:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 58,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VI > Art. 9º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – diligenciar para manter as informações relativas ao perfil de seus clientes atualizadas, devendo, para tanto, observar os critérios e a periodicidade utilizados para atualização dos cadastros dos clientes ativos, conforme previsto na norma que dispõe sobre prevenção à lavagem de dinheiro e ao financiamento do terrorismo – PLDFT no âmbito do mercado de valores mobiliários, observando-se o intervalo máximo de 5 (cinco) anos; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 59,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VI > Art. 9º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – proceder a nova análise e classificação das categorias de valores mobiliários em intervalos não superiores a 24 (vinte e quatro) meses.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 60,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VII",
+      "hierarquia_normativa": "Capítulo VII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO VII – DISPENSA DO DEVER DE VERIFICAÇÃO DA ADEQUAÇÃO dos produtos, serviços E OPERAÇÕES ao perfil do cliente",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 61,
+      "tipo": "artigo",
+      "rotulo": "Art. 10",
+      "hierarquia_normativa": "Capítulo VII > Art. 10",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 10. A obrigatoriedade de verificação da adequação do produto, serviço ou operação não se aplica quando:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 62,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VII > Art. 10 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – o cliente for investidor qualificado, com exceção das pessoas naturais mencionadas no inciso IV do art. 11 e nos incisos II e III do art. 12;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 63,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VII > Art. 10 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – o cliente for pessoa jurídica de direito público;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 64,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo VII > Art. 10 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – o cliente tiver sua carteira de valores mobiliários administrada discricionariamente por administrador de carteiras de valores mobiliários autorizado pela CVM; ou",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 65,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo VII > Art. 10 > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – o cliente já tiver o seu perfil definido por um consultor de valores mobiliários autorizado pela CVM e esteja implementando a recomendação por ele fornecida.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 66,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo VII > Art. 10 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º Na hipótese do inciso IV, as pessoas habilitadas a atuar como integrantes do sistema de distribuição devem exigir do cliente a avaliação de seu perfil feita pelo consultor de valores mobiliários.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 67,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo VII > Art. 10 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º A dispensa prevista no inciso IV não se estende aos casos em que os produtos, serviços e operações comandados pelo cliente não se relacionem diretamente à implementação de recomendações do consultor por ele contratado.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 68,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VIII",
+      "hierarquia_normativa": "Capítulo VIII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO VIII – CATEGORIAS DE INVESTIDORES",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 69,
+      "tipo": "artigo",
+      "rotulo": "Art. 11",
+      "hierarquia_normativa": "Capítulo VIII > Art. 11",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 11. São considerados investidores profissionais:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 70,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VIII > Art. 11 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 71,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VIII > Art. 11 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – companhias seguradoras e sociedades de capitalização;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 72,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo VIII > Art. 11 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – entidades abertas e fechadas de previdência complementar;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 73,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo VIII > Art. 11 > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – pessoas naturais ou jurídicas que possuam investimentos financeiros em valor superior a R$ 10.000.000,00 (dez milhões de reais) e que, adicionalmente, atestem por escrito sua condição de investidor profissional mediante termo próprio, de acordo com o Anexo A;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 74,
+      "tipo": "inciso",
+      "rotulo": "Inciso V",
+      "hierarquia_normativa": "Capítulo VIII > Art. 11 > Inciso V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso V",
+        "alinea": null
+      },
+      "texto": "V – fundos de investimento;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 75,
+      "tipo": "inciso",
+      "rotulo": "Inciso VI",
+      "hierarquia_normativa": "Capítulo VIII > Art. 11 > Inciso VI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso VI",
+        "alinea": null
+      },
+      "texto": "VI – clubes de investimento, desde que tenham a carteira gerida por administrador de carteira de valores mobiliários autorizado pela CVM;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 76,
+      "tipo": "inciso",
+      "rotulo": "Inciso VII",
+      "hierarquia_normativa": "Capítulo VIII > Art. 11 > Inciso VII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso VII",
+        "alinea": null
+      },
+      "texto": "VII – assessores de investimento, administradores de carteira de valores mobiliários, analistas de valores mobiliários e consultores de valores mobiliários autorizados pela CVM, em relação a seus recursos próprios; e",
+      "notas": [
+        "Inciso VII com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023."
+      ],
+      "revogado": false
+    },
+    {
+      "ordem": 77,
+      "tipo": "inciso",
+      "rotulo": "Inciso VIII",
+      "hierarquia_normativa": "Capítulo VIII > Art. 11 > Inciso VIII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso VIII",
+        "alinea": null
+      },
+      "texto": "VIII – investidores não residentes; e",
+      "notas": [
+        "Inciso VIII com redação dada pela Resolução CVM nº 162, de 13 de julho de 2022."
+      ],
+      "revogado": false
+    },
+    {
+      "ordem": 78,
+      "tipo": "inciso",
+      "rotulo": "Inciso IX",
+      "hierarquia_normativa": "Capítulo VIII > Art. 11 > Inciso IX",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso IX",
+        "alinea": null
+      },
+      "texto": "IX – fundos patrimoniais.",
+      "notas": [
+        "Inciso IX incluído pela Resolução CVM nº 162, de 13 de julho de 2022."
+      ],
+      "revogado": false
+    },
+    {
+      "ordem": 79,
+      "tipo": "artigo",
+      "rotulo": "Art. 12",
+      "hierarquia_normativa": "Capítulo VIII > Art. 12",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 12",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 12. São considerados investidores qualificados:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 80,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VIII > Art. 12 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 12",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – investidores profissionais;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 81,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VIII > Art. 12 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 12",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – pessoas naturais ou jurídicas que possuam investimentos financeiros em valor superior a R$ 1.000.000,00 (um milhão de reais) e que, adicionalmente, atestem por escrito sua condição de investidor qualificado mediante termo próprio, de acordo com o Anexo B;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 82,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo VIII > Art. 12 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 12",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – as pessoas naturais que tenham sido aprovadas em exames de qualificação técnica ou possuam certificações aprovadas pela CVM como requisitos para o registro de assessores de investimento, administradores de carteira de valores mobiliários, analistas de valores mobiliários e consultores de valores mobiliários, em relação a seus recursos próprios; e",
+      "notas": [
+        "Inciso III com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023."
+      ],
+      "revogado": false
+    },
+    {
+      "ordem": 83,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo VIII > Art. 12 > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 12",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – clubes de investimento, desde que tenham a carteira gerida por um ou mais cotistas, que sejam investidores qualificados.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 84,
+      "tipo": "artigo",
+      "rotulo": "Art. 13",
+      "hierarquia_normativa": "Capítulo VIII > Art. 13",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 13. Os regimes próprios de previdência social instituídos pela União, pelos Estados, pelo Distrito Federal ou por Municípios são considerados investidores profissionais ou investidores qualificados apenas se reconhecidos como tais conforme regulamentação específica do órgão de governo competente na esfera federal.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 85,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo IX",
+      "hierarquia_normativa": "Capítulo IX",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IX",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO IX – MANUTENÇÃO DE ARQUIVOS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 86,
+      "tipo": "artigo",
+      "rotulo": "Art. 14",
+      "hierarquia_normativa": "Capítulo IX > Art. 14",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IX",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 14. As pessoas referidas no art. 2º devem manter, pelo prazo mínimo de 5 (cinco) anos contados da última recomendação prestada ao cliente, ou da última operação realizada pelo cliente, conforme o caso, ou por prazo superior por determinação expressa da CVM, em caso de processo administrativo, todos os documentos e declarações exigidos por esta Resolução.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 87,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo IX > Art. 14 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IX",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º As imagens digitalizadas são admitidas em substituição aos documentos originais, desde que o processo seja realizado de acordo com a lei que dispõe sobre elaboração e o arquivamento de documentos públicos e privados em meios eletromagnéticos, e com o decreto que estabelece a técnica e os requisitos para a digitalização desses documentos.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 88,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo IX > Art. 14 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IX",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º O documento de origem pode ser descartado após sua digitalização, exceto se apresentar danos materiais que prejudiquem sua legibilidade.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 89,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo X",
+      "hierarquia_normativa": "Capítulo X",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo X",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO X – DISPOSIÇÕES FINAIS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 90,
+      "tipo": "artigo",
+      "rotulo": "Art. 15",
+      "hierarquia_normativa": "Capítulo X > Art. 15",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo X",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 15. As entidades autorreguladoras podem estabelecer normas e procedimentos operacionais complementares que visem o cumprimento do disposto nesta Resolução pelas pessoas por elas reguladas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 91,
+      "tipo": "artigo",
+      "rotulo": "Art. 16",
+      "hierarquia_normativa": "Capítulo X > Art. 16",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo X",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 16",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 16. Constitui infração grave, para efeito do disposto no art. 11, § 3º, da Lei nº 6.385, de 7 de dezembro de 1976, a inobservância das vedações e deveres estabelecidos nos arts. 6º e 7º.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 92,
+      "tipo": "artigo",
+      "rotulo": "Art. 17",
+      "hierarquia_normativa": "Capítulo X > Art. 17",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo X",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 17",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 17. Fica revogada a Instrução CVM nº 539, de 13 de novembro de 2013.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 93,
+      "tipo": "artigo",
+      "rotulo": "Art. 18",
+      "hierarquia_normativa": "Capítulo X > Art. 18",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo X",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 18",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 18. Esta Resolução entra em vigor em 1º de junho de 2021.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 94,
+      "tipo": "anexo",
+      "rotulo": "Anexo A",
+      "hierarquia_normativa": "Anexo A",
+      "caminho": {
+        "anexo": "Anexo A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Anexo A à Resolução CVM nº 30, de 11 de MAIO de 2021\nDeclaração da condição de Investidor Profissional\nAo assinar este termo, afirmo minha condição de investidor profissional e declaro possuir conhecimento sobre o mercado financeiro suficiente para que não me sejam aplicáveis um conjunto de proteções legais e regulamentares conferidas aos demais investidores.\nComo investidor profissional, atesto ser capaz de entender e ponderar os riscos financeiros relacionados à aplicação de meus recursos em valores mobiliários que só podem ser adquiridos por investidores profissionais.\nDeclaro, sob as penas da lei, que possuo investimentos financeiros em valor superior a R$ 10.000.000,00 (dez milhões de reais).\nData e local,\n_____________________\n[Inserir nome]",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 95,
+      "tipo": "anexo",
+      "rotulo": "Anexo B",
+      "hierarquia_normativa": "Anexo B",
+      "caminho": {
+        "anexo": "Anexo B",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Anexo B à Resolução CVM nº 30, de 11 de MAIO de 2021\nDeclaração da condição de Investidor Qualificado\nAo assinar este termo, afirmo minha condição de investidor qualificado e declaro possuir conhecimento sobre o mercado financeiro suficiente para que não me sejam aplicáveis um conjunto de proteções legais e regulamentares conferidas aos investidores que não sejam qualificados.\nComo investidor qualificado, atesto ser capaz de entender e ponderar os riscos financeiros relacionados à aplicação de meus recursos em valores mobiliários que só podem ser adquiridos por investidores qualificados.\nDeclaro, sob as penas da lei, que possuo investimentos financeiros em valor superior a R$ 1.000.000,00 (um milhão de reais).\nData e local,\n_____________________\n[Inserir nome]",
+      "notas": [],
+      "revogado": false
+    }
+  ]
+}

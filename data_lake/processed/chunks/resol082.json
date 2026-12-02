@@ -1,0 +1,559 @@
+{
+  "documento": {
+    "orgao": "CVM",
+    "norma": "Resolução CVM nº 82/2022",
+    "tipo_norma": "Resolução",
+    "numero_norma": "82",
+    "ano": "2022",
+    "status_vigencia": "VIGENTE",
+    "assuntos": [
+      "Fundos de Investimento"
+    ],
+    "hash_sha256": "42057ba9704abe0880e59cc33e9ac2a28c3ebaf8c66651da550ad6375c3d6ff5",
+    "caminho_arquivo": "data_lake/raw/resol082.docx",
+    "titulo": "Resolução CVM nº 82, DE 29 DE MARÇO DE 2022",
+    "ementa": "Dispõe sobre o Fundo de Investimento do Fundo de Garantia do Tempo de Serviço e revoga a Instrução CVM nº 462, de 26 de novembro de 2007."
+  },
+  "tamanho_maximo": 1500,
+  "total_chunks": 47,
+  "chunks": [
+    {
+      "ordem": 1,
+      "hierarquia_normativa": "Ementa",
+      "num_caracteres": 171,
+      "texto_chunk": "Resolução CVM nº 82/2022 | Ementa\nDispõe sobre o Fundo de Investimento do Fundo de Garantia do Tempo de Serviço e revoga a Instrução CVM nº 462, de 26 de novembro de 2007.",
+      "trechos": [
+        0
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 2,
+      "hierarquia_normativa": "Preâmbulo",
+      "num_caracteres": 414,
+      "texto_chunk": "Resolução CVM nº 82/2022 | Preâmbulo\nO PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM torna público que o Colegiado, em reunião realizada em 23 de março de 2022, de acordo com o disposto no art. 8º, inciso I, da Lei nº 6.385, de 7 de dezembro de 1976,no art. 1º, § 1º, da Lei nº 11.491, de 20 de junho de 2007, e nos arts. 5º e 14 do Decreto nº 10.139, de 28 de novembro de 2019, APROVOU a seguinte Resolução:",
+      "trechos": [
+        1
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 3,
+      "hierarquia_normativa": "Capítulo I > Art. 1º",
+      "num_caracteres": 245,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO I – ÂMBITO E FINALIDADE > Art. 1º\nArt. 1º Esta Resolução dispõe sobre a administração, o funcionamento e a divulgação de informações do Fundo de Investimento do Fundo de Garantia do Tempo de Serviço (FI-FGTS).",
+      "trechos": [
+        3
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 4,
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 2º",
+      "num_caracteres": 383,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO II – CARACTERÍSTICAS > Seção I – Disposições Gerais > Art. 2º\nArt. 2º O FI–FGTS é uma comunhão de recursos, constituída sob a forma de condomínio aberto, destinado ao investimento na construção, reforma, ampliação ou implantação de projetos em infraestrutura nos setores de aeroportos, rodovias, portos, hidrovias, ferrovias, energia e saneamento.",
+      "trechos": [
+        6
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 5,
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 3º",
+      "num_caracteres": 265,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO II – CARACTERÍSTICAS > Seção I – Disposições Gerais > Art. 3º\nArt. 3º O fundo deve adotar a designação “Fundo de Investimento do Fundo de Garantia do Tempo de Serviço”, vedado o acréscimo de quaisquer outros termos ou expressões.",
+      "trechos": [
+        7
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 6,
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º",
+      "num_caracteres": 191,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO II – CARACTERÍSTICAS > Seção I – Disposições Gerais > Art. 4º\nArt. 4º O fundo é regido pelo seu regulamento, ficando dispensado da elaboração de prospecto.",
+      "trechos": [
+        8
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 7,
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 5º",
+      "num_caracteres": 167,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO II – CARACTERÍSTICAS > Seção I – Disposições Gerais > Art. 5º\nArt. 5º O fundo é administrado e gerido pela Caixa Econômica Federal.",
+      "trechos": [
+        9
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 8,
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 6º",
+      "num_caracteres": 287,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO II – CARACTERÍSTICAS > Seção I – Disposições Gerais > Art. 6º\nArt. 6º O fundo pode ter como cotistas apenas o Fundo de Garantia do Tempo de Serviço (FGTS) e, quando autorizado pelo Conselho Curador do FGTS, o Fundo de Investimento em Cotas do FI–FGTS.",
+      "trechos": [
+        10
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 9,
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º",
+      "num_caracteres": 192,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO II – CARACTERÍSTICAS > Seção II – Cotas > Art. 7º\nArt. 7º As cotas do fundo correspondem a frações ideais de seu patrimônio e são escriturais e nominativas.",
+      "trechos": [
+        12
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 10,
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º",
+      "num_caracteres": 193,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO II – CARACTERÍSTICAS > Seção II – Cotas > Art. 8º\nArt. 8º O valor da cota corresponde à divisão do patrimônio líquido do fundo pelo número de cotas emitidas.",
+      "trechos": [
+        13
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 11,
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 9º",
+      "num_caracteres": 260,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO II – CARACTERÍSTICAS > Seção II – Cotas > Art. 9º\nArt. 9º A emissão e o resgate de cotas devem observar o que dispuser a respeito o Conselho Curador do FGTS, devendo constar no regulamento as regras que vierem a ser fixadas.",
+      "trechos": [
+        14
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 12,
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 10",
+      "num_caracteres": 159,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO II – CARACTERÍSTICAS > Seção II – Cotas > Art. 10\nArt. 10. A distribuição de cotas do FI–FGTS independe de registro na CVM.",
+      "trechos": [
+        15
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 13,
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11",
+      "num_caracteres": 1450,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO III – REGULAMENTO > Seção I – Disposições Obrigatórias > Art. 11\nArt. 11. O regulamento deve dispor sobre:\nI – qualificação do administrador;\nII – qualificação do custodiante;\nIII – condições e prazos para aplicação e resgate;\nIV – prazo de duração;\nV – política de investimento, especificando as funções do Conselho Curador do FGTS e do Comitê de Investimentos na análise e seleção dos investimentos do FI–FGTS;\nVI – definição da exposição máxima de risco dos investimentos do fundo e dos métodos utilizados pelo administrador para gerenciá-los;\nVII – existência e condições da garantia de que trata o art. 7º, inciso IX, da Lei nº 8.036, de 11 de maio de 1990;\nVIII – taxa de administração, fixa e expressa em percentual anual do patrimônio líquido (base 252 dias);\nIX – taxa de remuneração baseada em resultado (taxa de performance), se for o caso;\nX – demais despesas do fundo;\nXI – política de divulgação de informações a interessados, inclusive as relativas à composição de carteira, que deve ser idêntica para todos que solicitarem;\nXII – política relativa ao exercício do direito do voto do FI-FGTS, pelo administrador ou por seus representantes legalmente constituídos, em assembleias gerais de sociedades nas quais o fundo tenha participação; e\nXIII – informação sobre a tributação aplicável ao fundo e a seus cotistas.\n§ 1º Na definição da política de investimento devem ser prestadas informações sobre:",
+      "trechos": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 14,
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11",
+      "num_caracteres": 1476,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO III – REGULAMENTO > Seção I – Disposições Obrigatórias > Art. 11\nArt. 11. O regulamento deve dispor sobre:\n(...)\nI – os ativos financeiros e participações passíveis de aquisição pelo fundo e os respectivos percentuais máximos de aplicação;\nII – os percentuais máximos de exposição do fundo em cada um dos setores mencionados no art. 2º;\nIII – os percentuais máximos de aplicação em cada empreendimento;\nIV – os percentuais máximos de aplicação em ativos financeiros de emissão de uma mesma pessoa física ou jurídica; e\nV – os percentuais máximos de aplicação em ativos financeiros de emissão ou titularidade do administrador ou de empresa a ele ligada.\n§ 2º A política de divulgação de informações exigida no inciso XI do caput deve abranger pelo menos o seguinte:\nI – a periodicidade mínima para divulgação da composição da carteira do fundo;\nII – o nível de detalhamento das informações; e\nIII – o local e meio de solicitação e divulgação das informações.\n§ 3º A política de divulgação deve ser idêntica para todos os consultores de investimento, agências classificadoras e demais interessados.\n§ 4º Deve ser sempre conferido tratamento idêntico ao conjunto dos cotistas quanto à divulgação de informações e, se for o caso, aquelas constantes da política de divulgação que a eles se refiram.\n§ 5º Na hipótese de contratação de agência classificadora de risco pelo FI-FGTS, aplica-se a regulamentação específica dos fundos de investimento.",
+      "trechos": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 15,
+      "hierarquia_normativa": "Capítulo III > Seção II > Art. 12",
+      "num_caracteres": 239,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO III – REGULAMENTO > Seção II – Alterações > Art. 12\nArt. 12. O regulamento pode ser alterado por determinação do Conselho Curador do FGTS, que determinará a data a partir da qual a alteração será eficaz.",
+      "trechos": [
+        46
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 16,
+      "hierarquia_normativa": "Capítulo III > Seção II > Art. 13",
+      "num_caracteres": 251,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO III – REGULAMENTO > Seção II – Alterações > Art. 13\nArt. 13. O administrador deve encaminhar à CVM, na data do início da vigência das alterações, o exemplar do novo regulamento, consolidando as alterações efetuadas.",
+      "trechos": [
+        47
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 17,
+      "hierarquia_normativa": "Capítulo III > Seção II > Art. 14",
+      "num_caracteres": 431,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO III – REGULAMENTO > Seção II – Alterações > Art. 14\nArt. 14. O regulamento pode ser alterado, independentemente de determinação do Conselho Curador do FGTS, para atender a exigências expressas da CVM de adequação a normas legais ou regulamentares, ou, ainda, em virtude da atualização dos dados cadastrais do administrador ou do custodiante do fundo, tais como razão social, endereço e telefone.",
+      "trechos": [
+        48
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 18,
+      "hierarquia_normativa": "Capítulo III > Seção II > Art. 15",
+      "num_caracteres": 310,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO III – REGULAMENTO > Seção II – Alterações > Art. 15\nArt. 15. O administrador tem o prazo de 30 (trinta) dias, salvo determinação em contrário, para proceder às alterações determinadas pela CVM, contados do recebimento da correspondência que formular as referidas exigências.",
+      "trechos": [
+        49
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 19,
+      "hierarquia_normativa": "Capítulo IV > Art. 16",
+      "num_caracteres": 396,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO IV – CONSELHO CURADOR DO FGTS > Art. 16\nArt. 16. Sem prejuízo do disposto no art. 5º, inciso XIII, da Lei nº 8.036, de 1990, compete ao Conselho Curador do FGTS deliberar sobreI – as demonstrações contábeis apresentadas pelo administrador;\nII – a definição da taxa de administração;\nIII – alteração da política de investimento; e\nIV – alteração no regulamento.",
+      "trechos": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 20,
+      "hierarquia_normativa": "Capítulo V > Art. 17",
+      "num_caracteres": 430,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO V – COMITÊ DE INVESTIMENTOS > Art. 17\nArt. 17. Compete ao Comitê de Investimentos do FI–FGTS, sem prejuízo de outras atribuições que lhe venham a ser delegadas pelo Conselho Curador do FGTS, e que nessa hipótese devem constar do regulamento:\nI – submeter ao Conselho Curador do FGTS proposta de política de investimento do FI–FGTS; e\nII – aprovar os investimentos e desinvestimentos do FI–FGTS.",
+      "trechos": [
+        56,
+        57,
+        58
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 21,
+      "hierarquia_normativa": "Capítulo V > Art. 18",
+      "num_caracteres": 205,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO V – COMITÊ DE INVESTIMENTOS > Art. 18\nArt. 18. A forma de deliberação, de funcionamento e a composição do Comitê de Investimentos deverão estar previstas no regulamento.",
+      "trechos": [
+        59
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 22,
+      "hierarquia_normativa": "Capítulo V > Art. 19",
+      "num_caracteres": 154,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO V – COMITÊ DE INVESTIMENTOS > Art. 19\nArt. 19. O Comitê de Investimentos não pode ser remunerado às expensas do fundo.",
+      "trechos": [
+        60
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 23,
+      "hierarquia_normativa": "Capítulo V > Art. 20",
+      "num_caracteres": 426,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO V – COMITÊ DE INVESTIMENTOS > Art. 20\nArt. 20. A existência do Comitê de Investimentos não afasta as responsabilidades do administrador pelas operações do fundo.\nParágrafo único. Os membros do Comitê de Investimentos devem informar ao administrador e ao Conselho Curador do FGTS qualquer situação que os coloque, potencial ou efetivamente, em situação de conflito de interesses com o fundo.",
+      "trechos": [
+        61,
+        62
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 24,
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 21",
+      "num_caracteres": 1498,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VI – ADMINISTRAÇÃO > Seção I – Serviços > Art. 21\nArt. 21. A contratação de serviços pelo administrador deve contar com prévia e criteriosa análise e seleção do contratado, devendo o administrador, ainda, figurar no contrato como interveniente-anuente.\n§ 1º O administrador pode contratar, em nome do fundo, com terceiros devidamente habilitados e autorizados, os serviços de consultoria de valores mobiliários e classificação de risco por agência especializada constituída no País.\n§ 2º O administrador deve contratar, em nome do fundo, com terceiros devidamente habilitados e autorizados, o serviço de auditoria independente.\n§ 3º Os contratos celebrados em nome do fundo deverão prever a responsabilidade solidária entre o administrador e os terceiros contratados, por eventuais prejuízos causados aos cotistas em virtude das condutas contrárias à lei, ao regulamento e aos atos normativos expedidos pela CVM.\n§ 4º Independente da responsabilidade solidária a que se refere o § 3º, o administrador responde por prejuízos decorrentes de atos e omissões próprios a que der causa, sempre que agir de forma contrária à lei, ao regulamento e aos atos normativos expedidos pela CVM.\n§ 6º Sem prejuízo do disposto no § 3º, O administrador e cada prestador de serviço contratado respondem perante a CVM, na esfera de suas respectivas competências, por seus próprios atos e omissões contrários à lei, ao regulamento do fundo e às disposições regulamentares aplicáveis.",
+      "trechos": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 25,
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 21 > § 7º",
+      "num_caracteres": 425,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VI – ADMINISTRAÇÃO > Seção I – Serviços > Art. 21\nArt. 21. A contratação de serviços pelo administrador deve contar com prévia e criteriosa análise e seleção do contratado, devendo o administrador, ainda, figurar no contrato como interveniente-anuente.\n(...)\n§ 7º Os contratos a que se refere este artigo devem ser mantidos pelo administrador e respectivos contratados à disposição da CVM.",
+      "trechos": [
+        71
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 26,
+      "hierarquia_normativa": "Capítulo VI > Seção II > Art. 22",
+      "num_caracteres": 710,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VI – ADMINISTRAÇÃO > Seção II – Remuneração > Art. 22\nArt. 22. O regulamento deve dispor sobre a taxa de administração, podendo haver remuneração baseada no resultado do fundo (taxa de performance), sendo vedada a cobrança de taxas de ingresso ou saída.\n§ 1º A taxa de administração prevista no caput não pode ser aumentada sem prévia aprovação do Conselho Curador do FGTS, mas pode ser reduzida unilateralmente pelo administrador, que deve comunicar esse fato, de imediato, à CVM , promovendo a devida alteração no regulamento.\n§ 2º A taxa de administração deve ser provisionada por dia útil, sempre como despesa do fundo, e apropriada conforme estabelecido no regulamento.",
+      "trechos": [
+        73,
+        74,
+        75
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 27,
+      "hierarquia_normativa": "Capítulo VI > Seção III > Art. 23",
+      "num_caracteres": 278,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VI – ADMINISTRAÇÃO > Seção III – Vedações, Obrigações e Normas de Conduta > Art. 23\nArt. 23. Aplicam-se ao administrador do FI-FGTS as vedações, obrigações e normas de conduta previstas na regulamentação específica dos fundos de investimento.",
+      "trechos": [
+        77
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 28,
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 24",
+      "num_caracteres": 745,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VII – DIVULGAÇÃO DE INFORMAÇÕES > Seção I – Informações Periódicas e Eventuais > Art. 24\nArt. 24. O administrador do FI–FGTS deve disponibilizar as informações do fundo de forma equânime entre todos os interessados.\nParágrafo único. Caso o administrador divulgue a terceiros informações referentes à composição da carteira do fundo, essas informações devem ser tornadas públicas na mesma periodicidade, ressalvadas as hipóteses de divulgação de informações aos prestadores de serviços do fundo, necessárias para a execução de suas atividades, bem como aos órgãos reguladores, ao Comitê de Investimentos e ao Conselho Curador do FGTS, devendo neste caso quem for informado manter sigilo sobre tais informações.",
+      "trechos": [
+        80,
+        81
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 29,
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25",
+      "num_caracteres": 1446,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VII – DIVULGAÇÃO DE INFORMAÇÕES > Seção I – Informações Periódicas e Eventuais > Art. 25\nArt. 25. O administrador deve remeter à CVM os seguintes documentos:\nI – trimestralmente, no prazo de 15 (quinze) dias após o encerramento do trimestre civil a que se referirem, as seguintes informações:\na) valor do patrimônio líquido do fundo;\nb) número de cotas emitidas e valor patrimonial da cota;\nc) perfil trimestral; e\nd) a composição da carteira, discriminando quantidade e espécie dos títulos e valores mobiliários que a integram; e\nII – anualmente, no prazo de 150 (cento e cinquenta) dias após o encerramento do exercício social, as seguintes informações:\na) as demonstrações contábeis do exercício, acompanhadas de parecer do auditor independente; e\nb) o valor patrimonial da cota na data do fechamento do balanço e a sua rentabilidade no período.\n§ 1º O prazo de retificação das informações é de 3 (três) dias úteis, contados do fim do prazo estabelecido para a apresentação dos documentos.\n§ 2º Quando o fundo adotar a política de exercício de direito de voto em assembleias gerais de companhias nas quais detenha participação, o perfil trimestral deve incluir:\nI – o resumo do teor dos votos proferidos pelo administrador, ou por seus representantes legalmente constituídos, nas assembleias gerais e especiais das companhias nas quais o fundo detenha participação que tenham sido realizadas no exercício; e",
+      "trechos": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 30,
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25 > § 2º > Inciso II",
+      "num_caracteres": 394,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VII – DIVULGAÇÃO DE INFORMAÇÕES > Seção I – Informações Periódicas e Eventuais > Art. 25\nArt. 25. O administrador deve remeter à CVM os seguintes documentos:\n(...)\nII – justificativa sumária do voto proferido pelo administrador ou por seus representantes legalmente constituídos, ou as razões sumárias para a sua abstenção ou não comparecimento à assembleia.",
+      "trechos": [
+        94
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 31,
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 26",
+      "num_caracteres": 992,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VII – DIVULGAÇÃO DE INFORMAÇÕES > Seção I – Informações Periódicas e Eventuais > Art. 26\nArt. 26. O administrador é obrigado a divulgar imediatamente, através de correspondência aos cotistas e de comunicado através do Sistema de Envio de Documentos disponível na página da CVM, qualquer ato ou fato relevante ocorrido ou relacionado ao funcionamento do fundo ou aos ativos integrantes de sua carteira.\n§ 1º Considera-se relevante qualquer ato ou fato que possa influir de modo ponderável no valor das cotas ou na decisão dos investidores de adquirir, alienar ou manter tais cotas.\n§ 2º Entre as informações referidas no caput, não se incluem informações sigilosas referentes às companhias emissoras de títulos e valores mobiliários integrantes da carteira do fundo, obtidas pelo administrador sob compromisso de confidencialidade ou em razão de suas funções regulares enquanto membro ou participante dos órgãos de administração ou consultivos da companhia.",
+      "trechos": [
+        95,
+        96,
+        97
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 32,
+      "hierarquia_normativa": "Capítulo VII > Seção II > Art. 27",
+      "num_caracteres": 315,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VII – DIVULGAÇÃO DE INFORMAÇÕES > Seção II – Demonstrações Contábeis e Relatórios de Auditoria > Art. 27\nArt. 27. O FI–FGTS deve ter escrituração contábil própria, devendo suas contas e demonstrações contábeis ser segregadas das contas e demonstrações do administrador e do FGTS.",
+      "trechos": [
+        99
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 33,
+      "hierarquia_normativa": "Capítulo VII > Seção II > Art. 28",
+      "num_caracteres": 342,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VII – DIVULGAÇÃO DE INFORMAÇÕES > Seção II – Demonstrações Contábeis e Relatórios de Auditoria > Art. 28\nArt. 28. O exercício do FI–FGTS deve ser encerrado a cada 12 (doze) meses, no dia 31 de dezembro de cada ano, quando devem ser levantadas as demonstrações contábeis do fundo relativas ao período findo.",
+      "trechos": [
+        100
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 34,
+      "hierarquia_normativa": "Capítulo VII > Seção II > Art. 29",
+      "num_caracteres": 343,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VII – DIVULGAÇÃO DE INFORMAÇÕES > Seção II – Demonstrações Contábeis e Relatórios de Auditoria > Art. 29\nArt. 29. As demonstrações contábeis devem ser colocadas à disposição de qualquer interessado que as solicitar ao administrador, no prazo de 150 (cento e cinquenta) dias após o encerramento do exercício.",
+      "trechos": [
+        101
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 35,
+      "hierarquia_normativa": "Capítulo VII > Seção II > Art. 30",
+      "num_caracteres": 245,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VII – DIVULGAÇÃO DE INFORMAÇÕES > Seção II – Demonstrações Contábeis e Relatórios de Auditoria > Art. 30\nArt. 30. A elaboração das demonstrações contábeis deve observar as normas específicas baixadas pela CVM.",
+      "trechos": [
+        102
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 36,
+      "hierarquia_normativa": "Capítulo VII > Seção II > Art. 31",
+      "num_caracteres": 326,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VII – DIVULGAÇÃO DE INFORMAÇÕES > Seção II – Demonstrações Contábeis e Relatórios de Auditoria > Art. 31\nArt. 31. As demonstrações contábeis do fundo devem ser auditadas anualmente por auditor independente registrado na CVM, observadas as normas que disciplinam o exercício dessa atividade.",
+      "trechos": [
+        103
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 37,
+      "hierarquia_normativa": "Capítulo VIII > Art. 32",
+      "num_caracteres": 208,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VIII - CARTEIRA > Art. 32\nArt. 32. O FI-FGTS deverá manter seu patrimônio líquido investido nos ativos financeiros ou participações que dispuser o Conselho Curador do FGTS.",
+      "trechos": [
+        105
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 38,
+      "hierarquia_normativa": "Capítulo VIII > Art. 33",
+      "num_caracteres": 203,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO VIII - CARTEIRA > Art. 33\nArt. 33. O regulamento deverá dispor sobre limites de aplicação por cada classe de ativo financeiro ou participação, por emissor e por setor.",
+      "trechos": [
+        106
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 39,
+      "hierarquia_normativa": "Capítulo X > Art. 34",
+      "num_caracteres": 203,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO X - ENCARGOS > Art. 34\nArt. 34. Aplica-se ao FI-FGTS, no que couber, o disposto na regulamentação específica dos fundos de investimento acerca dos encargos dos fundos.",
+      "trechos": [
+        108
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 40,
+      "hierarquia_normativa": "Capítulo XI > Art. 35",
+      "num_caracteres": 900,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO XI – EXTINÇÃO DO FUNDO > Art. 35\nArt. 35. Na hipótese de extinção do FI-FGTS, o administrador promoverá a divisão de seu patrimônio entre os cotistas, na proporção de suas cotas, no prazo máximo de 30 (trinta) dias, a contar do ato que determinar a liquidação.\n§ 1º O auditor independente deve emitir parecer sobre a demonstração da movimentação do patrimônio líquido, compreendendo o período entre a data das últimas demonstrações contábeis auditadas e a data da efetiva extinção do fundo, manifestando-se sobre as movimentações ocorridas no período.\n§ 2º Deve constar das notas explicativas às demonstrações contábeis do fundo análise quanto a terem os valores dos resgates sido ou não efetuados em condições equitativas e de acordo com a regulamentação pertinente, bem como quanto à existência ou não de débitos, créditos, ativos ou passivos não contabilizados.",
+      "trechos": [
+        110,
+        111,
+        112
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 41,
+      "hierarquia_normativa": "Capítulo XII > Art. 36",
+      "num_caracteres": 1043,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO XII – MANUTENÇÃO DE ARQUIVOS > Art. 36\nArt. 36. O administrador deve manter, pelo prazo mínimo de 5 (cinco) anos, ou por prazo superior por determinação expressa da CVM, todos os documentos e informações exigidos por esta Resolução, bem como toda a correspondência, interna e externa, todos os papéis de trabalho, relatórios e pareceres relacionados com o exercício de suas funções.\n§ 1º O administrador deve manter, por 5 (cinco) anos, arquivo segregado documentando as operações em que tenha sido contraparte do fundo.\n§ 2º As imagens digitalizadas são admitidas em substituição aos documentos originais, desde que o processo seja realizado de acordo com a lei que dispõe sobre elaboração e o arquivamento de documentos públicos e privados em meios eletromagnéticos, e com o decreto que estabelece a técnica e os requisitos para a digitalização desses documentos.\n§ 3º O documento de origem pode ser descartado após sua digitalização, exceto se apresentar danos materiais que prejudiquem sua legibilidade.",
+      "trechos": [
+        114,
+        115,
+        116,
+        117
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 42,
+      "hierarquia_normativa": "Capítulo XIII > Art. 37",
+      "num_caracteres": 845,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO XIII – PENALIDADES > Art. 37\nArt. 37. Considera-se infração grave, para efeito do disposto no art. 11, § 3º, da Lei nº 6.385, de 7 de dezembro de 1976, as seguintes condutas:\nI – distribuição de cotas do FI-FGTS efetuada por pessoa ou instituição não integrante do sistema de distribuição;\nII – não observância à política de investimento do fundo;\nIII – exercício, pelo administrador, de atividade não autorizada, ou contratação de terceiros não habilitados ou autorizados para prestação de serviços ao fundo;\nIV – não publicação de fato relevante;\nV – não observância das regras contábeis aplicáveis ao fundo;\nVI – não observância ao regulamento, inclusive quanto aos limites de concentração por setor, por modalidade de ativo e por emissor;\nVII – não observância dos deveres de conduta referidos no art. 23.",
+      "trechos": [
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 43,
+      "hierarquia_normativa": "Capítulo XIII > Art. 38",
+      "num_caracteres": 309,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO XIII – PENALIDADES > Art. 38\nArt. 38. O administrador fica sujeito à multa diária prevista na norma específica que trata de multas cominatórias em virtude do não atendimento dos prazos previstos nesta Resolução, sem prejuízo do disposto no art. 11 da Lei nº 6.385, de 1976.",
+      "trechos": [
+        127
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 44,
+      "hierarquia_normativa": "Capítulo XIII > Art. 39",
+      "num_caracteres": 257,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO XIII – PENALIDADES > Art. 39\nArt. 39. A CVM pode aplicar penalidades a diretores, empregados e prepostos do administrador, caso fique configurada a sua responsabilidade pelo descumprimento das disposições desta Resolução.",
+      "trechos": [
+        128
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 45,
+      "hierarquia_normativa": "Capítulo XIV > Art. 40",
+      "num_caracteres": 314,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO XIV – DISPOSIÇÕES FINAIS > Art. 40\nArt. 40. A CVM, a qualquer momento, poderá solicitar documentos, informações adicionais ou modificações na documentação apresentada, bem como solicitar a correção de procedimentos que tenham sido adotados em desacordo com a legislação vigente.",
+      "trechos": [
+        130
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 46,
+      "hierarquia_normativa": "Capítulo XIV > Art. 41",
+      "num_caracteres": 362,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO XIV – DISPOSIÇÕES FINAIS > Art. 41\nArt. 41. Ficam revogados:\nI – a Instrução CVM nº 462, de 26 de novembro de 2007;\nII – o art. 13 da Instrução CVM nº 609, de 25 de junho de 2019;\nIII – o art. 9º da Instrução CVM nº 615, de 2 de outubro de 2019; e\nIV – o inciso III do art. 13 da Instrução CVM nº 615, de 2 de outubro de 2019.",
+      "trechos": [
+        131,
+        132,
+        133,
+        134,
+        135
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 47,
+      "hierarquia_normativa": "Capítulo XIV > Art. 42",
+      "num_caracteres": 133,
+      "texto_chunk": "Resolução CVM nº 82/2022 | CAPÍTULO XIV – DISPOSIÇÕES FINAIS > Art. 42\nArt. 42. Esta Resolução entra em vigor em 1º de julho de 2022.",
+      "trechos": [
+        136
+      ],
+      "notas": []
+    }
+  ]
+}

@@ -1,0 +1,1453 @@
+{
+  "arquivo_origem": "data_lake/raw/resol225.docx",
+  "hash_sha256": "bee64e27dad72e739037404139a752eb93793a870f177fc503c8fb31f46eb912",
+  "titulo": "Resolução CVM nº 225, DE 27 DE DEZEMBRO DE 2024",
+  "ementa": "Estabelece, em caráter experimental, o Cadastro de Acesso de investidores.",
+  "total_trechos": 76,
+  "trechos": [
+    {
+      "ordem": 1,
+      "tipo": "preambulo",
+      "rotulo": null,
+      "hierarquia_normativa": "",
+      "caminho": {
+        "anexo": null,
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM torna público que o Colegiado, em reunião realizada em 13 de dezembro de 2024, com fundamento no disposto nas Leis nos 6.385, de 7 de dezembro de 1976, 9.613, de 3 de março de 1998, 13.260, de 16 de março de 2016, e 13.810, de 8 de março de 2019, bem como o Decreto nº 5.640, de 26 de dezembro de 2005, e no art. 26 da Resolução CVM nº 67, de 10 de março de 2022, APROVOU a seguinte Resolução:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 2,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo I",
+      "hierarquia_normativa": "Capítulo I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Capítulo I – Âmbito e finalidade",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 3,
+      "tipo": "artigo",
+      "rotulo": "Art. 1º",
+      "hierarquia_normativa": "Capítulo I > Art. 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 1º Esta Resolução estabelece, em caráter experimental, a possibilidade de utilização do Cadastro de Acesso.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 4,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo I > Art. 1º > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. O Cadastro de Acesso consiste em alternativa ao conteúdo mínimo obrigatório do cadastro de investidores pessoas naturais, previsto no inciso I do art. 1º do Anexo B da Resolução CVM nº 50, de 31 de agosto de 2021.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 5,
+      "tipo": "artigo",
+      "rotulo": "Art. 2º",
+      "hierarquia_normativa": "Capítulo I > Art. 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 2º O Cadastro de Acesso aplica-se, exclusivamente, ao cadastro de novos investidores pessoas naturais, com nacionalidade brasileira e residentes no País, devendo o intermediário observar o portfólio máximo de R$ 30.000,00 (trinta mil reais) por investidor.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 6,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo I > Art. 2º > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º O valor de que se trata o caput refere-se ao total do portfólio do investidor, incluindo a valorização de sua carteira e, ao ser ultrapassado, o intermediário deve complementar o cadastro do investidor, nos termos do inciso I, do art. 1º do Anexo B da Resolução CVM nº 50, de 31 de agosto de 2021.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 7,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo I > Art. 2º > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º O Cadastro de Acesso somente pode ser utilizado para investidores que sejam classificados e mantidos na categoria de menor propensão à assunção de riscos, conforme estabelecida pelas regras e procedimentos internos do intermediário.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 8,
+      "tipo": "artigo",
+      "rotulo": "Art. 3º",
+      "hierarquia_normativa": "Capítulo I > Art. 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 3º Ficam inalteradas as demais obrigações dispostas na Resolução CVM nº 50, de 31 de agosto de 2021.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 9,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo II",
+      "hierarquia_normativa": "Capítulo II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO II – REQUISITOS para UTILIZAÇÃO",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 10,
+      "tipo": "secao",
+      "rotulo": "Seção I",
+      "hierarquia_normativa": "Capítulo II > Seção I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção I – Instituições autorizadas",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 11,
+      "tipo": "artigo",
+      "rotulo": "Art. 4º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 4º Estão autorizadas a utilizar o Cadastro de Acesso as instituições habilitadas a prestarem serviço de intermediação de valores mobiliários junto a entidades administradoras de mercado organizado, observadas as condições estabelecidas neste Capítulo.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 12,
+      "tipo": "artigo",
+      "rotulo": "Art. 5º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 5º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 5º O intermediário interessado em utilizar o Cadastro de Acesso deve assegurar a observância dos seguintes requisitos:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 13,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 5º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – adoção de sistemas e controles internos que garantam a verificação da identidade do investidor, bem como a segurança e a confiabilidade dos dados cadastrais, por meio dos procedimentos descritos nos arts. 17 e 19;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 14,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 5º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – monitoramento e análise de operações suspeitas; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 15,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 5º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – implementação de metodologia específica para a política de PLD/FTP e avaliação interna de risco de LD/FTP, em complemento ao conteúdo previsto no Capítulo II da Resolução CVM nº 50, de 31 de agosto de 2021.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 16,
+      "tipo": "secao",
+      "rotulo": "Seção II",
+      "hierarquia_normativa": "Capítulo II > Seção II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção II – Pedido de habilitação",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 17,
+      "tipo": "artigo",
+      "rotulo": "Art. 6º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 6º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 6º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 6º Para utilizar o Cadastro de Acesso, o intermediário deve enviar pedido de habilitação à entidade administradora de mercado organizado com a qual esteja autorizado a operar e que possua regras e procedimentos para este fim em seu regulamento, conforme estabelecido no art. 9º.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 18,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 6º > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 6º",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º O pedido deve ser deferido mediante comprovação fundamentada da observância dos requisitos previstos no art. 5º.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 19,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 6º > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 6º",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º O indeferimento do pedido de habilitação deve ser fundamentado, devendo a entidade administradora de mercado especificar quais requisitos não foram atendidos pelo intermediário.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 20,
+      "tipo": "artigo",
+      "rotulo": "Art. 7º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 7º A relação atualizada dos intermediários habilitados a utilizar o Cadastro de Acesso deve constar na página da entidade administradora de mercado organizado de rede mundial de computadores responsável por sua habilitação.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 21,
+      "tipo": "secao",
+      "rotulo": "Seção III",
+      "hierarquia_normativa": "Capítulo II > Seção III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção III – Atuação das entidades administradoras de mercado",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 22,
+      "tipo": "artigo",
+      "rotulo": "Art. 8º",
+      "hierarquia_normativa": "Capítulo II > Seção III > Art. 8º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 8º As regras dispostas no regulamento da entidade administradora de mercado organizado a que se referem o art. 6º, devem incluir, no mínimo, as condições e os procedimentos para habilitação e permanência dos intermediários neste ambiente experimental, a que se referem os arts. 5º, 6º e 9º.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 23,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo II > Seção III > Art. 8º > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. As regras e procedimentos deverão ser aprovados previamente pela Superintendência de Relações com o Mercado e Intermediários – SMI.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 24,
+      "tipo": "artigo",
+      "rotulo": "Art. 9º",
+      "hierarquia_normativa": "Capítulo II > Seção III > Art. 9º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 9º Na análise do pedido de habilitação formulado pelo intermediário para utilização do Cadastro de Acesso, a entidade administradora de mercado organizado deve, além de verificar a observância dos requisitos dispostos no art. 5º, avaliar:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 25,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Seção III > Art. 9º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – se o intermediário possui sistemas para a prevenção de fraudes;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 26,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Seção III > Art. 9º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – o histórico de fraudes cadastrais originadas no intermediário e remediações adotadas pelo intermediário;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 27,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo II > Seção III > Art. 9º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – a qualidade e efetividade do monitoramento de operações dos investidores previstas no inciso XI do art. 33, da Resolução CVM n° 35, de 26 de maio de 2021, e inciso III do art. 17 e art. 20, da Resolução CVM 50, de 31 de agosto de 2021; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 28,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo II > Seção III > Art. 9º > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – o histórico dos resultados já obtidos no exercício das atividades de supervisão e de auditoria da autorregulação no intermediário.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 29,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo III",
+      "hierarquia_normativa": "Capítulo III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO III – DEVERES E MONITORAMENTO SUBSEQUENTES À APROVAÇÃO",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 30,
+      "tipo": "artigo",
+      "rotulo": "Art. 10",
+      "hierarquia_normativa": "Capítulo III > Art. 10",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 10. O intermediário habilitado a utilizar o Cadastro de Acesso deve:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 31,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo III > Art. 10 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – atender aos requisitos dispostos nessa Resolução enquanto este ambiente experimental vigorar; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 32,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo III > Art. 10 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – encaminhar à entidade administradora de mercado organizado a que se refere o art. 6º, trimestralmente ou a qualquer tempo, mediante solicitação, as seguintes informações:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 33,
+      "tipo": "alinea",
+      "rotulo": "Alínea a",
+      "hierarquia_normativa": "Capítulo III > Art. 10 > Inciso II > Alínea a",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": "Alínea a"
+      },
+      "texto": "a) a quantidade de novos investidores que concluíram o Cadastro de Acesso;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 34,
+      "tipo": "alinea",
+      "rotulo": "Alínea b",
+      "hierarquia_normativa": "Capítulo III > Art. 10 > Inciso II > Alínea b",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": "Alínea b"
+      },
+      "texto": "b) a quantidade de novos investidores que iniciaram e deixaram de finalizar o Cadastro de Acesso;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 35,
+      "tipo": "alinea",
+      "rotulo": "Alínea c",
+      "hierarquia_normativa": "Capítulo III > Art. 10 > Inciso II > Alínea c",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": "Alínea c"
+      },
+      "texto": "c) a quantidade de novos investidores que, conforme análise do intermediário, foram solicitados a complementar o cadastro nos termos do conteúdo mínimo obrigatório, previsto no inciso I, do art. 1º do Anexo B da Resolução CVM nº 50, de 31 de agosto de 2021, devendo também informar a razão para a complementação;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 36,
+      "tipo": "alinea",
+      "rotulo": "Alínea d",
+      "hierarquia_normativa": "Capítulo III > Art. 10 > Inciso II > Alínea d",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": "Alínea d"
+      },
+      "texto": "d) a identificação de situações potencialmente fraudulentas, de risco de LD/FTP e eventos não usuais, bem como quais medidas adotadas para tratá-las; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 37,
+      "tipo": "alinea",
+      "rotulo": "Alínea e",
+      "hierarquia_normativa": "Capítulo III > Art. 10 > Inciso II > Alínea e",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": "Alínea e"
+      },
+      "texto": "e) qualquer alteração que o intermediário tenha realizado em relação às informações do art. 5º e que instruíram o pedido de habilitação para utilização de Cadastro de Acesso a que se refere o art. 6º.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 38,
+      "tipo": "artigo",
+      "rotulo": "Art. 11",
+      "hierarquia_normativa": "Capítulo III > Art. 11",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 11. Cabe a entidade administradora de mercado organizado a que se refere o art. 6º:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 39,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo III > Art. 11 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – realizar monitoramento constante dos intermediários para garantir o cumprimento dos requisitos do Cadastro de Acesso e a prevenção de fraudes;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 40,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo III > Art. 11 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – reportar à CVM, semestralmente ou a qualquer tempo, mediante solicitação, as informações fornecidas pelos intermediários nos termos do parágrafo único do art. 10;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 41,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo III > Art. 11 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – reportar à CVM, semestralmente ou a qualquer tempo, mediante solicitação, todas as informações consideradas relevantes a respeito de eventos e resultados obtidos com este ambiente experimental; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 42,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo III > Art. 11 > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – comunicar à CVM e à entidade autorreguladora eventuais descumprimentos desta Resolução, nos termos da regulamentação aplicável.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 43,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo IV",
+      "hierarquia_normativa": "Capítulo IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO IV – PROCEDIMENTOS DESTINADOS A CONHECER OS CLIENTES",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 44,
+      "tipo": "artigo",
+      "rotulo": "Art. 12",
+      "hierarquia_normativa": "Capítulo IV > Art. 12",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 12",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 12. O intermediário habilitado a utilizar o Cadastro de Acesso deve implementar procedimentos destinados a conhecer seus clientes, incluindo procedimentos que assegurem a devida diligência na sua identificação, qualificação e classificação.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 45,
+      "tipo": "secao",
+      "rotulo": "Seção I",
+      "hierarquia_normativa": "Capítulo IV > Seção I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção I – Identificação dos clientes",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 46,
+      "tipo": "artigo",
+      "rotulo": "Art. 13",
+      "hierarquia_normativa": "Capítulo IV > Seção I > Art. 13",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 13. O intermediário habilitado a utilizar o Cadastro de Acesso deve adotar procedimentos de identificação que permitam verificar e validar a identidade do cliente.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 47,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo IV > Seção I > Art. 13 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º Os procedimentos referidos no caput devem incluir a obtenção, a verificação e a validação da autenticidade de informações de identificação do cliente, inclusive, se necessário, mediante confrontação dessas informações com as disponíveis em bancos de dados de caráter público e privado.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 48,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo IV > Seção I > Art. 13 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º No processo de identificação do cliente devem ser coletados, no mínimo:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 49,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo IV > Seção I > Art. 13 > § 2º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – nome completo;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 50,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo IV > Seção I > Art. 13 > § 2º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – número de inscrição no Cadastro de Pessoas Físicas - CPF; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 51,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo IV > Seção I > Art. 13 > § 2º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – data de nascimento.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 52,
+      "tipo": "artigo",
+      "rotulo": "Art. 14",
+      "hierarquia_normativa": "Capítulo IV > Seção I > Art. 14",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 14. As informações referidas no art. 13 devem ser mantidas atualizadas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 53,
+      "tipo": "secao",
+      "rotulo": "Seção II",
+      "hierarquia_normativa": "Capítulo IV > Seção II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção II – Qualificação dos clientes",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 54,
+      "tipo": "artigo",
+      "rotulo": "Art. 15",
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 15",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 15. O intermediário habilitado a utilizar o Cadastro de Acesso deve adotar procedimentos que permitam qualificar seus clientes por meio da coleta, verificação e validação de informações obtidas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 55,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 15 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º Os procedimentos de qualificação referidos no caput devem incluir a coleta de informações que permitam:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 56,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 15 > § 1º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – identificar o local de residência;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 57,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 15 > § 1º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – identificar a ocupação profissional;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 58,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 15 > § 1º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – identificar formas de contato (endereço eletrônico e número de telefone); e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 59,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 15 > § 1º > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – avaliar a capacidade financeira do cliente, incluindo a renda.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 60,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 15 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º A necessidade de verificação e de validação das informações referidas no § 1º deve ser avaliada pelo intermediário de acordo com o perfil das operações executadas e com a natureza da relação com o cliente.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 61,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 15 > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º Nos procedimentos de que trata o caput, devem ser coletadas informações adicionais do cliente compatíveis com o risco de utilização de produtos e serviços na prática da LD/FTP.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 62,
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 15 > § 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": "§ 4º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 4º A qualificação do cliente deve ser reavaliada de forma permanente, de acordo com a evolução da relação de negócio e do perfil de risco.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 63,
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 15 > § 5º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": "§ 5º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 5º As informações coletadas na qualificação do cliente devem ser mantidas atualizadas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 64,
+      "tipo": "paragrafo",
+      "rotulo": "§ 6º",
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 15 > § 6º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": "§ 6º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 6º A CVM pode divulgar rol de informações a serem coletadas, verificadas e validadas em procedimentos específicos de qualificação de clientes.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 65,
+      "tipo": "artigo",
+      "rotulo": "Art. 16",
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 16",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 16",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 16. Os procedimentos de qualificação referidos no art. 15 devem incluir a verificação da condição do cliente como pessoa exposta politicamente, nos termos do Anexo A à Resolução CVM nº 50, de 31 de agosto de 2021, bem como a verificação da condição de representante, familiar ou estreito colaborador dessas pessoas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 66,
+      "tipo": "secao",
+      "rotulo": "Seção III",
+      "hierarquia_normativa": "Capítulo IV > Seção III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção III – Normas gerais",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 67,
+      "tipo": "artigo",
+      "rotulo": "Art. 17",
+      "hierarquia_normativa": "Capítulo IV > Seção III > Art. 17",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 17",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 17. O Cadastro de Acesso pode ser utilizado para pessoa incapaz, nos termos da legislação vigente, desde que o intermediário:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 68,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo IV > Seção III > Art. 17 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 17",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – identifique e qualifique o responsável legal, nos termos dos arts. 14 e 16;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 69,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo IV > Seção III > Art. 17 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 17",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – adote procedimentos e controles internos robustos para a verificação e a validação da autenticidade das informações fornecidas, incluindo a coleta de documento que comprove a relação de representação; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 70,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo IV > Seção III > Art. 17 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 17",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – respeite sua política interna e caso considere que o Cadastro de Acesso não seja suficiente para identificar e qualificar o investidor ou o seu responsável legal, o intermediário deve complementar o cadastro conforme o conteúdo mínimo disposto no inciso I, do art. 1º do Anexo B da Resolução CVM nº 50, de 31 de agosto de 2021.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 71,
+      "tipo": "artigo",
+      "rotulo": "Art. 18",
+      "hierarquia_normativa": "Capítulo IV > Seção III > Art. 18",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 18",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 18. No momento da realização do Cadastro de Acesso, o intermediário deve:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 72,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo IV > Seção III > Art. 18 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 18",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – obter declaração de ciência do investidor sobre os critérios de elegibilidade ao Cadastro de Acesso a que se refere ao art. 2º e de que informações cadastrais complementares poderão ser solicitadas ao longo do relacionamento; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 73,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo IV > Seção III > Art. 18 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 18",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – informar os produtos disponíveis no perfil de risco previamente estabelecido.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 74,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo V",
+      "hierarquia_normativa": "Capítulo V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Capítulo V – Disposições Finais",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 75,
+      "tipo": "artigo",
+      "rotulo": "Art. 19",
+      "hierarquia_normativa": "Capítulo V > Art. 19",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 19",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 19. Quaisquer alterações nos critérios de elegibilidade do investidor ao Cadastro de Acesso, obrigam o intermediário a complementar o cadastro conforme o conteúdo mínimo disposto no inciso I, do art. 1º do Anexo B da Resolução CVM nº 50, de 31 de agosto de 2021.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 76,
+      "tipo": "artigo",
+      "rotulo": "Art. 20",
+      "hierarquia_normativa": "Capítulo V > Art. 20",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 20",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 20. Esta Resolução entra em vigor em 3 de março de 2025.",
+      "notas": [],
+      "revogado": false
+    }
+  ]
+}

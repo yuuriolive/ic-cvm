@@ -1,0 +1,285 @@
+{
+  "documento": {
+    "orgao": "CVM",
+    "norma": "Resolução CVM nº 225/2024",
+    "tipo_norma": "Resolução",
+    "numero_norma": "225",
+    "ano": "2024",
+    "status_vigencia": "VIGENTE",
+    "assuntos": [
+      "Cadastro de Investidores e PLD/FTP"
+    ],
+    "hash_sha256": "bee64e27dad72e739037404139a752eb93793a870f177fc503c8fb31f46eb912",
+    "caminho_arquivo": "data_lake/raw/resol225.docx",
+    "titulo": "Resolução CVM nº 225, DE 27 DE DEZEMBRO DE 2024",
+    "ementa": "Estabelece, em caráter experimental, o Cadastro de Acesso de investidores."
+  },
+  "tamanho_maximo": 1500,
+  "total_chunks": 22,
+  "chunks": [
+    {
+      "ordem": 1,
+      "hierarquia_normativa": "Ementa",
+      "num_caracteres": 109,
+      "texto_chunk": "Resolução CVM nº 225/2024 | Ementa\nEstabelece, em caráter experimental, o Cadastro de Acesso de investidores.",
+      "trechos": [
+        0
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 2,
+      "hierarquia_normativa": "Preâmbulo",
+      "num_caracteres": 485,
+      "texto_chunk": "Resolução CVM nº 225/2024 | Preâmbulo\nO PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM torna público que o Colegiado, em reunião realizada em 13 de dezembro de 2024, com fundamento no disposto nas Leis nos 6.385, de 7 de dezembro de 1976, 9.613, de 3 de março de 1998, 13.260, de 16 de março de 2016, e 13.810, de 8 de março de 2019, bem como o Decreto nº 5.640, de 26 de dezembro de 2005, e no art. 26 da Resolução CVM nº 67, de 10 de março de 2022, APROVOU a seguinte Resolução:",
+      "trechos": [
+        1
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 3,
+      "hierarquia_normativa": "Capítulo I > Art. 1º",
+      "num_caracteres": 414,
+      "texto_chunk": "Resolução CVM nº 225/2024 | Capítulo I – Âmbito e finalidade > Art. 1º\nArt. 1º Esta Resolução estabelece, em caráter experimental, a possibilidade de utilização do Cadastro de Acesso.\nParágrafo único. O Cadastro de Acesso consiste em alternativa ao conteúdo mínimo obrigatório do cadastro de investidores pessoas naturais, previsto no inciso I do art. 1º do Anexo B da Resolução CVM nº 50, de 31 de agosto de 2021.",
+      "trechos": [
+        3,
+        4
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 4,
+      "hierarquia_normativa": "Capítulo I > Art. 2º",
+      "num_caracteres": 873,
+      "texto_chunk": "Resolução CVM nº 225/2024 | Capítulo I – Âmbito e finalidade > Art. 2º\nArt. 2º O Cadastro de Acesso aplica-se, exclusivamente, ao cadastro de novos investidores pessoas naturais, com nacionalidade brasileira e residentes no País, devendo o intermediário observar o portfólio máximo de R$ 30.000,00 (trinta mil reais) por investidor.\n§ 1º O valor de que se trata o caput refere-se ao total do portfólio do investidor, incluindo a valorização de sua carteira e, ao ser ultrapassado, o intermediário deve complementar o cadastro do investidor, nos termos do inciso I, do art. 1º do Anexo B da Resolução CVM nº 50, de 31 de agosto de 2021.\n§ 2º O Cadastro de Acesso somente pode ser utilizado para investidores que sejam classificados e mantidos na categoria de menor propensão à assunção de riscos, conforme estabelecida pelas regras e procedimentos internos do intermediário.",
+      "trechos": [
+        5,
+        6,
+        7
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 5,
+      "hierarquia_normativa": "Capítulo I > Art. 3º",
+      "num_caracteres": 176,
+      "texto_chunk": "Resolução CVM nº 225/2024 | Capítulo I – Âmbito e finalidade > Art. 3º\nArt. 3º Ficam inalteradas as demais obrigações dispostas na Resolução CVM nº 50, de 31 de agosto de 2021.",
+      "trechos": [
+        8
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 6,
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º",
+      "num_caracteres": 372,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO II – REQUISITOS para UTILIZAÇÃO > Seção I – Instituições autorizadas > Art. 4º\nArt. 4º Estão autorizadas a utilizar o Cadastro de Acesso as instituições habilitadas a prestarem serviço de intermediação de valores mobiliários junto a entidades administradoras de mercado organizado, observadas as condições estabelecidas neste Capítulo.",
+      "trechos": [
+        11
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 7,
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 5º",
+      "num_caracteres": 725,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO II – REQUISITOS para UTILIZAÇÃO > Seção I – Instituições autorizadas > Art. 5º\nArt. 5º O intermediário interessado em utilizar o Cadastro de Acesso deve assegurar a observância dos seguintes requisitos:\nI – adoção de sistemas e controles internos que garantam a verificação da identidade do investidor, bem como a segurança e a confiabilidade dos dados cadastrais, por meio dos procedimentos descritos nos arts. 17 e 19;\nII – monitoramento e análise de operações suspeitas; e\nIII – implementação de metodologia específica para a política de PLD/FTP e avaliação interna de risco de LD/FTP, em complemento ao conteúdo previsto no Capítulo II da Resolução CVM nº 50, de 31 de agosto de 2021.",
+      "trechos": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 8,
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 6º",
+      "num_caracteres": 698,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO II – REQUISITOS para UTILIZAÇÃO > Seção II – Pedido de habilitação > Art. 6º\nArt. 6º Para utilizar o Cadastro de Acesso, o intermediário deve enviar pedido de habilitação à entidade administradora de mercado organizado com a qual esteja autorizado a operar e que possua regras e procedimentos para este fim em seu regulamento, conforme estabelecido no art. 9º.\n§ 1º O pedido deve ser deferido mediante comprovação fundamentada da observância dos requisitos previstos no art. 5º.\n§ 2º O indeferimento do pedido de habilitação deve ser fundamentado, devendo a entidade administradora de mercado especificar quais requisitos não foram atendidos pelo intermediário.",
+      "trechos": [
+        17,
+        18,
+        19
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 9,
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º",
+      "num_caracteres": 342,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO II – REQUISITOS para UTILIZAÇÃO > Seção II – Pedido de habilitação > Art. 7º\nArt. 7º A relação atualizada dos intermediários habilitados a utilizar o Cadastro de Acesso deve constar na página da entidade administradora de mercado organizado de rede mundial de computadores responsável por sua habilitação.",
+      "trechos": [
+        20
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 10,
+      "hierarquia_normativa": "Capítulo II > Seção III > Art. 8º",
+      "num_caracteres": 586,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO II – REQUISITOS para UTILIZAÇÃO > Seção III – Atuação das entidades administradoras de mercado > Art. 8º\nArt. 8º As regras dispostas no regulamento da entidade administradora de mercado organizado a que se referem o art. 6º, devem incluir, no mínimo, as condições e os procedimentos para habilitação e permanência dos intermediários neste ambiente experimental, a que se referem os arts. 5º, 6º e 9º.\nParágrafo único. As regras e procedimentos deverão ser aprovados previamente pela Superintendência de Relações com o Mercado e Intermediários – SMI.",
+      "trechos": [
+        22,
+        23
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 11,
+      "hierarquia_normativa": "Capítulo II > Seção III > Art. 9º",
+      "num_caracteres": 943,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO II – REQUISITOS para UTILIZAÇÃO > Seção III – Atuação das entidades administradoras de mercado > Art. 9º\nArt. 9º Na análise do pedido de habilitação formulado pelo intermediário para utilização do Cadastro de Acesso, a entidade administradora de mercado organizado deve, além de verificar a observância dos requisitos dispostos no art. 5º, avaliar:\nI – se o intermediário possui sistemas para a prevenção de fraudes;\nII – o histórico de fraudes cadastrais originadas no intermediário e remediações adotadas pelo intermediário;\nIII – a qualidade e efetividade do monitoramento de operações dos investidores previstas no inciso XI do art. 33, da Resolução CVM n° 35, de 26 de maio de 2021, e inciso III do art. 17 e art. 20, da Resolução CVM 50, de 31 de agosto de 2021; e\nIV – o histórico dos resultados já obtidos no exercício das atividades de supervisão e de auditoria da autorregulação no intermediário.",
+      "trechos": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 12,
+      "hierarquia_normativa": "Capítulo III > Art. 10",
+      "num_caracteres": 1290,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO III – DEVERES E MONITORAMENTO SUBSEQUENTES À APROVAÇÃO > Art. 10\nArt. 10. O intermediário habilitado a utilizar o Cadastro de Acesso deve:\nI – atender aos requisitos dispostos nessa Resolução enquanto este ambiente experimental vigorar; e\nII – encaminhar à entidade administradora de mercado organizado a que se refere o art. 6º, trimestralmente ou a qualquer tempo, mediante solicitação, as seguintes informações:\na) a quantidade de novos investidores que concluíram o Cadastro de Acesso;\nb) a quantidade de novos investidores que iniciaram e deixaram de finalizar o Cadastro de Acesso;\nc) a quantidade de novos investidores que, conforme análise do intermediário, foram solicitados a complementar o cadastro nos termos do conteúdo mínimo obrigatório, previsto no inciso I, do art. 1º do Anexo B da Resolução CVM nº 50, de 31 de agosto de 2021, devendo também informar a razão para a complementação;\nd) a identificação de situações potencialmente fraudulentas, de risco de LD/FTP e eventos não usuais, bem como quais medidas adotadas para tratá-las; e\ne) qualquer alteração que o intermediário tenha realizado em relação às informações do art. 5º e que instruíram o pedido de habilitação para utilização de Cadastro de Acesso a que se refere o art. 6º.",
+      "trechos": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 13,
+      "hierarquia_normativa": "Capítulo III > Art. 11",
+      "num_caracteres": 840,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO III – DEVERES E MONITORAMENTO SUBSEQUENTES À APROVAÇÃO > Art. 11\nArt. 11. Cabe a entidade administradora de mercado organizado a que se refere o art. 6º:\nI – realizar monitoramento constante dos intermediários para garantir o cumprimento dos requisitos do Cadastro de Acesso e a prevenção de fraudes;\nII – reportar à CVM, semestralmente ou a qualquer tempo, mediante solicitação, as informações fornecidas pelos intermediários nos termos do parágrafo único do art. 10;\nIII – reportar à CVM, semestralmente ou a qualquer tempo, mediante solicitação, todas as informações consideradas relevantes a respeito de eventos e resultados obtidos com este ambiente experimental; e\nIV – comunicar à CVM e à entidade autorreguladora eventuais descumprimentos desta Resolução, nos termos da regulamentação aplicável.",
+      "trechos": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 14,
+      "hierarquia_normativa": "Capítulo IV > Art. 12",
+      "num_caracteres": 345,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO IV – PROCEDIMENTOS DESTINADOS A CONHECER OS CLIENTES > Art. 12\nArt. 12. O intermediário habilitado a utilizar o Cadastro de Acesso deve implementar procedimentos destinados a conhecer seus clientes, incluindo procedimentos que assegurem a devida diligência na sua identificação, qualificação e classificação.",
+      "trechos": [
+        44
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 15,
+      "hierarquia_normativa": "Capítulo IV > Seção I > Art. 13",
+      "num_caracteres": 785,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO IV – PROCEDIMENTOS DESTINADOS A CONHECER OS CLIENTES > Seção I – Identificação dos clientes > Art. 13\nArt. 13. O intermediário habilitado a utilizar o Cadastro de Acesso deve adotar procedimentos de identificação que permitam verificar e validar a identidade do cliente.\n§ 1º Os procedimentos referidos no caput devem incluir a obtenção, a verificação e a validação da autenticidade de informações de identificação do cliente, inclusive, se necessário, mediante confrontação dessas informações com as disponíveis em bancos de dados de caráter público e privado.\n§ 2º No processo de identificação do cliente devem ser coletados, no mínimo:\nI – nome completo;\nII – número de inscrição no Cadastro de Pessoas Físicas - CPF; e\nIII – data de nascimento.",
+      "trechos": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 16,
+      "hierarquia_normativa": "Capítulo IV > Seção I > Art. 14",
+      "num_caracteres": 215,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO IV – PROCEDIMENTOS DESTINADOS A CONHECER OS CLIENTES > Seção I – Identificação dos clientes > Art. 14\nArt. 14. As informações referidas no art. 13 devem ser mantidas atualizadas.",
+      "trechos": [
+        52
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 17,
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 15",
+      "num_caracteres": 1446,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO IV – PROCEDIMENTOS DESTINADOS A CONHECER OS CLIENTES > Seção II – Qualificação dos clientes > Art. 15\nArt. 15. O intermediário habilitado a utilizar o Cadastro de Acesso deve adotar procedimentos que permitam qualificar seus clientes por meio da coleta, verificação e validação de informações obtidas.\n§ 1º Os procedimentos de qualificação referidos no caput devem incluir a coleta de informações que permitam:\nI – identificar o local de residência;\nII – identificar a ocupação profissional;\nIII – identificar formas de contato (endereço eletrônico e número de telefone); e\nIV – avaliar a capacidade financeira do cliente, incluindo a renda.\n§ 2º A necessidade de verificação e de validação das informações referidas no § 1º deve ser avaliada pelo intermediário de acordo com o perfil das operações executadas e com a natureza da relação com o cliente.\n§ 3º Nos procedimentos de que trata o caput, devem ser coletadas informações adicionais do cliente compatíveis com o risco de utilização de produtos e serviços na prática da LD/FTP.\n§ 4º A qualificação do cliente deve ser reavaliada de forma permanente, de acordo com a evolução da relação de negócio e do perfil de risco.\n§ 5º As informações coletadas na qualificação do cliente devem ser mantidas atualizadas.\n§ 6º A CVM pode divulgar rol de informações a serem coletadas, verificadas e validadas em procedimentos específicos de qualificação de clientes.",
+      "trechos": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 18,
+      "hierarquia_normativa": "Capítulo IV > Seção II > Art. 16",
+      "num_caracteres": 459,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO IV – PROCEDIMENTOS DESTINADOS A CONHECER OS CLIENTES > Seção II – Qualificação dos clientes > Art. 16\nArt. 16. Os procedimentos de qualificação referidos no art. 15 devem incluir a verificação da condição do cliente como pessoa exposta politicamente, nos termos do Anexo A à Resolução CVM nº 50, de 31 de agosto de 2021, bem como a verificação da condição de representante, familiar ou estreito colaborador dessas pessoas.",
+      "trechos": [
+        65
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 19,
+      "hierarquia_normativa": "Capítulo IV > Seção III > Art. 17",
+      "num_caracteres": 880,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO IV – PROCEDIMENTOS DESTINADOS A CONHECER OS CLIENTES > Seção III – Normas gerais > Art. 17\nArt. 17. O Cadastro de Acesso pode ser utilizado para pessoa incapaz, nos termos da legislação vigente, desde que o intermediário:\nI – identifique e qualifique o responsável legal, nos termos dos arts. 14 e 16;\nII – adote procedimentos e controles internos robustos para a verificação e a validação da autenticidade das informações fornecidas, incluindo a coleta de documento que comprove a relação de representação; e\nIII – respeite sua política interna e caso considere que o Cadastro de Acesso não seja suficiente para identificar e qualificar o investidor ou o seu responsável legal, o intermediário deve complementar o cadastro conforme o conteúdo mínimo disposto no inciso I, do art. 1º do Anexo B da Resolução CVM nº 50, de 31 de agosto de 2021.",
+      "trechos": [
+        67,
+        68,
+        69,
+        70
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 20,
+      "hierarquia_normativa": "Capítulo IV > Seção III > Art. 18",
+      "num_caracteres": 521,
+      "texto_chunk": "Resolução CVM nº 225/2024 | CAPÍTULO IV – PROCEDIMENTOS DESTINADOS A CONHECER OS CLIENTES > Seção III – Normas gerais > Art. 18\nArt. 18. No momento da realização do Cadastro de Acesso, o intermediário deve:\nI – obter declaração de ciência do investidor sobre os critérios de elegibilidade ao Cadastro de Acesso a que se refere ao art. 2º e de que informações cadastrais complementares poderão ser solicitadas ao longo do relacionamento; e\nII – informar os produtos disponíveis no perfil de risco previamente estabelecido.",
+      "trechos": [
+        71,
+        72,
+        73
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 21,
+      "hierarquia_normativa": "Capítulo V > Art. 19",
+      "num_caracteres": 337,
+      "texto_chunk": "Resolução CVM nº 225/2024 | Capítulo V – Disposições Finais > Art. 19\nArt. 19. Quaisquer alterações nos critérios de elegibilidade do investidor ao Cadastro de Acesso, obrigam o intermediário a complementar o cadastro conforme o conteúdo mínimo disposto no inciso I, do art. 1º do Anexo B da Resolução CVM nº 50, de 31 de agosto de 2021.",
+      "trechos": [
+        75
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 22,
+      "hierarquia_normativa": "Capítulo V > Art. 20",
+      "num_caracteres": 131,
+      "texto_chunk": "Resolução CVM nº 225/2024 | Capítulo V – Disposições Finais > Art. 20\nArt. 20. Esta Resolução entra em vigor em 3 de março de 2025.",
+      "trechos": [
+        76
+      ],
+      "notas": []
+    }
+  ]
+}

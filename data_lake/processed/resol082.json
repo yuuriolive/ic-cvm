@@ -1,0 +1,2593 @@
+{
+  "arquivo_origem": "data_lake/raw/resol082.docx",
+  "hash_sha256": "42057ba9704abe0880e59cc33e9ac2a28c3ebaf8c66651da550ad6375c3d6ff5",
+  "titulo": "Resolução CVM nº 82, DE 29 DE MARÇO DE 2022",
+  "ementa": "Dispõe sobre o Fundo de Investimento do Fundo de Garantia do Tempo de Serviço e revoga a Instrução CVM nº 462, de 26 de novembro de 2007.",
+  "total_trechos": 136,
+  "trechos": [
+    {
+      "ordem": 1,
+      "tipo": "preambulo",
+      "rotulo": null,
+      "hierarquia_normativa": "",
+      "caminho": {
+        "anexo": null,
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM torna público que o Colegiado, em reunião realizada em 23 de março de 2022, de acordo com o disposto no art. 8º, inciso I, da Lei nº 6.385, de 7 de dezembro de 1976,no art. 1º, § 1º, da Lei nº 11.491, de 20 de junho de 2007, e nos arts. 5º e 14 do Decreto nº 10.139, de 28 de novembro de 2019, APROVOU a seguinte Resolução:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 2,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo I",
+      "hierarquia_normativa": "Capítulo I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO I – ÂMBITO E FINALIDADE",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 3,
+      "tipo": "artigo",
+      "rotulo": "Art. 1º",
+      "hierarquia_normativa": "Capítulo I > Art. 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 1º Esta Resolução dispõe sobre a administração, o funcionamento e a divulgação de informações do Fundo de Investimento do Fundo de Garantia do Tempo de Serviço (FI-FGTS).",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 4,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo II",
+      "hierarquia_normativa": "Capítulo II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO II – CARACTERÍSTICAS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 5,
+      "tipo": "secao",
+      "rotulo": "Seção I",
+      "hierarquia_normativa": "Capítulo II > Seção I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção I – Disposições Gerais",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 6,
+      "tipo": "artigo",
+      "rotulo": "Art. 2º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 2º O FI–FGTS é uma comunhão de recursos, constituída sob a forma de condomínio aberto, destinado ao investimento na construção, reforma, ampliação ou implantação de projetos em infraestrutura nos setores de aeroportos, rodovias, portos, hidrovias, ferrovias, energia e saneamento.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 7,
+      "tipo": "artigo",
+      "rotulo": "Art. 3º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 3º O fundo deve adotar a designação “Fundo de Investimento do Fundo de Garantia do Tempo de Serviço”, vedado o acréscimo de quaisquer outros termos ou expressões.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 8,
+      "tipo": "artigo",
+      "rotulo": "Art. 4º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 4º O fundo é regido pelo seu regulamento, ficando dispensado da elaboração de prospecto.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 9,
+      "tipo": "artigo",
+      "rotulo": "Art. 5º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 5º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 5º O fundo é administrado e gerido pela Caixa Econômica Federal.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 10,
+      "tipo": "artigo",
+      "rotulo": "Art. 6º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 6º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 6º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 6º O fundo pode ter como cotistas apenas o Fundo de Garantia do Tempo de Serviço (FGTS) e, quando autorizado pelo Conselho Curador do FGTS, o Fundo de Investimento em Cotas do FI–FGTS.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 11,
+      "tipo": "secao",
+      "rotulo": "Seção II",
+      "hierarquia_normativa": "Capítulo II > Seção II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção II – Cotas",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 12,
+      "tipo": "artigo",
+      "rotulo": "Art. 7º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 7º As cotas do fundo correspondem a frações ideais de seu patrimônio e são escriturais e nominativas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 13,
+      "tipo": "artigo",
+      "rotulo": "Art. 8º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 8º O valor da cota corresponde à divisão do patrimônio líquido do fundo pelo número de cotas emitidas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 14,
+      "tipo": "artigo",
+      "rotulo": "Art. 9º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 9º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 9º A emissão e o resgate de cotas devem observar o que dispuser a respeito o Conselho Curador do FGTS, devendo constar no regulamento as regras que vierem a ser fixadas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 15,
+      "tipo": "artigo",
+      "rotulo": "Art. 10",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 10",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 10. A distribuição de cotas do FI–FGTS independe de registro na CVM.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 16,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo III",
+      "hierarquia_normativa": "Capítulo III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO III – REGULAMENTO",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 17,
+      "tipo": "secao",
+      "rotulo": "Seção I",
+      "hierarquia_normativa": "Capítulo III > Seção I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção I – Disposições Obrigatórias",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 18,
+      "tipo": "artigo",
+      "rotulo": "Art. 11",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 11. O regulamento deve dispor sobre:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 19,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – qualificação do administrador;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 20,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – qualificação do custodiante;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 21,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – condições e prazos para aplicação e resgate;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 22,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – prazo de duração;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 23,
+      "tipo": "inciso",
+      "rotulo": "Inciso V",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > Inciso V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso V",
+        "alinea": null
+      },
+      "texto": "V – política de investimento, especificando as funções do Conselho Curador do FGTS e do Comitê de Investimentos na análise e seleção dos investimentos do FI–FGTS;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 24,
+      "tipo": "inciso",
+      "rotulo": "Inciso VI",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > Inciso VI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso VI",
+        "alinea": null
+      },
+      "texto": "VI – definição da exposição máxima de risco dos investimentos do fundo e dos métodos utilizados pelo administrador para gerenciá-los;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 25,
+      "tipo": "inciso",
+      "rotulo": "Inciso VII",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > Inciso VII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso VII",
+        "alinea": null
+      },
+      "texto": "VII – existência e condições da garantia de que trata o art. 7º, inciso IX, da Lei nº 8.036, de 11 de maio de 1990;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 26,
+      "tipo": "inciso",
+      "rotulo": "Inciso VIII",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > Inciso VIII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso VIII",
+        "alinea": null
+      },
+      "texto": "VIII – taxa de administração, fixa e expressa em percentual anual do patrimônio líquido (base 252 dias);",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 27,
+      "tipo": "inciso",
+      "rotulo": "Inciso IX",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > Inciso IX",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso IX",
+        "alinea": null
+      },
+      "texto": "IX – taxa de remuneração baseada em resultado (taxa de performance), se for o caso;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 28,
+      "tipo": "inciso",
+      "rotulo": "Inciso X",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > Inciso X",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso X",
+        "alinea": null
+      },
+      "texto": "X – demais despesas do fundo;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 29,
+      "tipo": "inciso",
+      "rotulo": "Inciso XI",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > Inciso XI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso XI",
+        "alinea": null
+      },
+      "texto": "XI – política de divulgação de informações a interessados, inclusive as relativas à composição de carteira, que deve ser idêntica para todos que solicitarem;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 30,
+      "tipo": "inciso",
+      "rotulo": "Inciso XII",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > Inciso XII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso XII",
+        "alinea": null
+      },
+      "texto": "XII – política relativa ao exercício do direito do voto do FI-FGTS, pelo administrador ou por seus representantes legalmente constituídos, em assembleias gerais de sociedades nas quais o fundo tenha participação; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 31,
+      "tipo": "inciso",
+      "rotulo": "Inciso XIII",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > Inciso XIII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso XIII",
+        "alinea": null
+      },
+      "texto": "XIII – informação sobre a tributação aplicável ao fundo e a seus cotistas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 32,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º Na definição da política de investimento devem ser prestadas informações sobre:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 33,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > § 1º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – os ativos financeiros e participações passíveis de aquisição pelo fundo e os respectivos percentuais máximos de aplicação;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 34,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > § 1º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – os percentuais máximos de exposição do fundo em cada um dos setores mencionados no art. 2º;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 35,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > § 1º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – os percentuais máximos de aplicação em cada empreendimento;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 36,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > § 1º > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – os percentuais máximos de aplicação em ativos financeiros de emissão de uma mesma pessoa física ou jurídica; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 37,
+      "tipo": "inciso",
+      "rotulo": "Inciso V",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > § 1º > Inciso V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso V",
+        "alinea": null
+      },
+      "texto": "V – os percentuais máximos de aplicação em ativos financeiros de emissão ou titularidade do administrador ou de empresa a ele ligada.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 38,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º A política de divulgação de informações exigida no inciso XI do caput deve abranger pelo menos o seguinte:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 39,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > § 2º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – a periodicidade mínima para divulgação da composição da carteira do fundo;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 40,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > § 2º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – o nível de detalhamento das informações; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 41,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > § 2º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – o local e meio de solicitação e divulgação das informações.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 42,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º A política de divulgação deve ser idêntica para todos os consultores de investimento, agências classificadoras e demais interessados.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 43,
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > § 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 4º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 4º Deve ser sempre conferido tratamento idêntico ao conjunto dos cotistas quanto à divulgação de informações e, se for o caso, aquelas constantes da política de divulgação que a eles se refiram.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 44,
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 11 > § 5º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 5º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 5º Na hipótese de contratação de agência classificadora de risco pelo FI-FGTS, aplica-se a regulamentação específica dos fundos de investimento.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 45,
+      "tipo": "secao",
+      "rotulo": "Seção II",
+      "hierarquia_normativa": "Capítulo III > Seção II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção II – Alterações",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 46,
+      "tipo": "artigo",
+      "rotulo": "Art. 12",
+      "hierarquia_normativa": "Capítulo III > Seção II > Art. 12",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 12",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 12. O regulamento pode ser alterado por determinação do Conselho Curador do FGTS, que determinará a data a partir da qual a alteração será eficaz.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 47,
+      "tipo": "artigo",
+      "rotulo": "Art. 13",
+      "hierarquia_normativa": "Capítulo III > Seção II > Art. 13",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 13. O administrador deve encaminhar à CVM, na data do início da vigência das alterações, o exemplar do novo regulamento, consolidando as alterações efetuadas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 48,
+      "tipo": "artigo",
+      "rotulo": "Art. 14",
+      "hierarquia_normativa": "Capítulo III > Seção II > Art. 14",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 14. O regulamento pode ser alterado, independentemente de determinação do Conselho Curador do FGTS, para atender a exigências expressas da CVM de adequação a normas legais ou regulamentares, ou, ainda, em virtude da atualização dos dados cadastrais do administrador ou do custodiante do fundo, tais como razão social, endereço e telefone.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 49,
+      "tipo": "artigo",
+      "rotulo": "Art. 15",
+      "hierarquia_normativa": "Capítulo III > Seção II > Art. 15",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 15. O administrador tem o prazo de 30 (trinta) dias, salvo determinação em contrário, para proceder às alterações determinadas pela CVM, contados do recebimento da correspondência que formular as referidas exigências.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 50,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo IV",
+      "hierarquia_normativa": "Capítulo IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO IV – CONSELHO CURADOR DO FGTS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 51,
+      "tipo": "artigo",
+      "rotulo": "Art. 16",
+      "hierarquia_normativa": "Capítulo IV > Art. 16",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 16",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 16. Sem prejuízo do disposto no art. 5º, inciso XIII, da Lei nº 8.036, de 1990, compete ao Conselho Curador do FGTS deliberar sobreI – as demonstrações contábeis apresentadas pelo administrador;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 52,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo IV > Art. 16 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 16",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – a definição da taxa de administração;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 53,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo IV > Art. 16 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 16",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – alteração da política de investimento; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 54,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo IV > Art. 16 > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 16",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – alteração no regulamento.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 55,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo V",
+      "hierarquia_normativa": "Capítulo V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO V – COMITÊ DE INVESTIMENTOS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 56,
+      "tipo": "artigo",
+      "rotulo": "Art. 17",
+      "hierarquia_normativa": "Capítulo V > Art. 17",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 17",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 17. Compete ao Comitê de Investimentos do FI–FGTS, sem prejuízo de outras atribuições que lhe venham a ser delegadas pelo Conselho Curador do FGTS, e que nessa hipótese devem constar do regulamento:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 57,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo V > Art. 17 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 17",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – submeter ao Conselho Curador do FGTS proposta de política de investimento do FI–FGTS; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 58,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo V > Art. 17 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 17",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – aprovar os investimentos e desinvestimentos do FI–FGTS.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 59,
+      "tipo": "artigo",
+      "rotulo": "Art. 18",
+      "hierarquia_normativa": "Capítulo V > Art. 18",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 18",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 18. A forma de deliberação, de funcionamento e a composição do Comitê de Investimentos deverão estar previstas no regulamento.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 60,
+      "tipo": "artigo",
+      "rotulo": "Art. 19",
+      "hierarquia_normativa": "Capítulo V > Art. 19",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 19",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 19. O Comitê de Investimentos não pode ser remunerado às expensas do fundo.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 61,
+      "tipo": "artigo",
+      "rotulo": "Art. 20",
+      "hierarquia_normativa": "Capítulo V > Art. 20",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 20",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 20. A existência do Comitê de Investimentos não afasta as responsabilidades do administrador pelas operações do fundo.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 62,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo V > Art. 20 > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 20",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. Os membros do Comitê de Investimentos devem informar ao administrador e ao Conselho Curador do FGTS qualquer situação que os coloque, potencial ou efetivamente, em situação de conflito de interesses com o fundo.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 63,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VI",
+      "hierarquia_normativa": "Capítulo VI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO VI – ADMINISTRAÇÃO",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 64,
+      "tipo": "secao",
+      "rotulo": "Seção I",
+      "hierarquia_normativa": "Capítulo VI > Seção I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção I – Serviços",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 65,
+      "tipo": "artigo",
+      "rotulo": "Art. 21",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 21",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 21",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 21. A contratação de serviços pelo administrador deve contar com prévia e criteriosa análise e seleção do contratado, devendo o administrador, ainda, figurar no contrato como interveniente-anuente.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 66,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 21 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 21",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º O administrador pode contratar, em nome do fundo, com terceiros devidamente habilitados e autorizados, os serviços de consultoria de valores mobiliários e classificação de risco por agência especializada constituída no País.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 67,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 21 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 21",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º O administrador deve contratar, em nome do fundo, com terceiros devidamente habilitados e autorizados, o serviço de auditoria independente.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 68,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 21 > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 21",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º Os contratos celebrados em nome do fundo deverão prever a responsabilidade solidária entre o administrador e os terceiros contratados, por eventuais prejuízos causados aos cotistas em virtude das condutas contrárias à lei, ao regulamento e aos atos normativos expedidos pela CVM.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 69,
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 21 > § 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 21",
+        "paragrafo": "§ 4º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 4º Independente da responsabilidade solidária a que se refere o § 3º, o administrador responde por prejuízos decorrentes de atos e omissões próprios a que der causa, sempre que agir de forma contrária à lei, ao regulamento e aos atos normativos expedidos pela CVM.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 70,
+      "tipo": "paragrafo",
+      "rotulo": "§ 6º",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 21 > § 6º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 21",
+        "paragrafo": "§ 6º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 6º Sem prejuízo do disposto no § 3º, O administrador e cada prestador de serviço contratado respondem perante a CVM, na esfera de suas respectivas competências, por seus próprios atos e omissões contrários à lei, ao regulamento do fundo e às disposições regulamentares aplicáveis.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 71,
+      "tipo": "paragrafo",
+      "rotulo": "§ 7º",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 21 > § 7º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 21",
+        "paragrafo": "§ 7º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 7º Os contratos a que se refere este artigo devem ser mantidos pelo administrador e respectivos contratados à disposição da CVM.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 72,
+      "tipo": "secao",
+      "rotulo": "Seção II",
+      "hierarquia_normativa": "Capítulo VI > Seção II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção II – Remuneração",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 73,
+      "tipo": "artigo",
+      "rotulo": "Art. 22",
+      "hierarquia_normativa": "Capítulo VI > Seção II > Art. 22",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 22",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 22. O regulamento deve dispor sobre a taxa de administração, podendo haver remuneração baseada no resultado do fundo (taxa de performance), sendo vedada a cobrança de taxas de ingresso ou saída.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 74,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo VI > Seção II > Art. 22 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 22",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º A taxa de administração prevista no caput não pode ser aumentada sem prévia aprovação do Conselho Curador do FGTS, mas pode ser reduzida unilateralmente pelo administrador, que deve comunicar esse fato, de imediato, à CVM , promovendo a devida alteração no regulamento.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 75,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo VI > Seção II > Art. 22 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 22",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º A taxa de administração deve ser provisionada por dia útil, sempre como despesa do fundo, e apropriada conforme estabelecido no regulamento.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 76,
+      "tipo": "secao",
+      "rotulo": "Seção III",
+      "hierarquia_normativa": "Capítulo VI > Seção III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção III – Vedações, Obrigações e Normas de Conduta",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 77,
+      "tipo": "artigo",
+      "rotulo": "Art. 23",
+      "hierarquia_normativa": "Capítulo VI > Seção III > Art. 23",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 23",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 23. Aplicam-se ao administrador do FI-FGTS as vedações, obrigações e normas de conduta previstas na regulamentação específica dos fundos de investimento.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 78,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VII",
+      "hierarquia_normativa": "Capítulo VII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO VII – DIVULGAÇÃO DE INFORMAÇÕES",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 79,
+      "tipo": "secao",
+      "rotulo": "Seção I",
+      "hierarquia_normativa": "Capítulo VII > Seção I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção I – Informações Periódicas e Eventuais",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 80,
+      "tipo": "artigo",
+      "rotulo": "Art. 24",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 24",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 24",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 24. O administrador do FI–FGTS deve disponibilizar as informações do fundo de forma equânime entre todos os interessados.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 81,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 24 > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 24",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. Caso o administrador divulgue a terceiros informações referentes à composição da carteira do fundo, essas informações devem ser tornadas públicas na mesma periodicidade, ressalvadas as hipóteses de divulgação de informações aos prestadores de serviços do fundo, necessárias para a execução de suas atividades, bem como aos órgãos reguladores, ao Comitê de Investimentos e ao Conselho Curador do FGTS, devendo neste caso quem for informado manter sigilo sobre tais informações.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 82,
+      "tipo": "artigo",
+      "rotulo": "Art. 25",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 25",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 25. O administrador deve remeter à CVM os seguintes documentos:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 83,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 25",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – trimestralmente, no prazo de 15 (quinze) dias após o encerramento do trimestre civil a que se referirem, as seguintes informações:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 84,
+      "tipo": "alinea",
+      "rotulo": "Alínea a",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25 > Inciso I > Alínea a",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 25",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": "Alínea a"
+      },
+      "texto": "a) valor do patrimônio líquido do fundo;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 85,
+      "tipo": "alinea",
+      "rotulo": "Alínea b",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25 > Inciso I > Alínea b",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 25",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": "Alínea b"
+      },
+      "texto": "b) número de cotas emitidas e valor patrimonial da cota;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 86,
+      "tipo": "alinea",
+      "rotulo": "Alínea c",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25 > Inciso I > Alínea c",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 25",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": "Alínea c"
+      },
+      "texto": "c) perfil trimestral; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 87,
+      "tipo": "alinea",
+      "rotulo": "Alínea d",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25 > Inciso I > Alínea d",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 25",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": "Alínea d"
+      },
+      "texto": "d) a composição da carteira, discriminando quantidade e espécie dos títulos e valores mobiliários que a integram; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 88,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 25",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – anualmente, no prazo de 150 (cento e cinquenta) dias após o encerramento do exercício social, as seguintes informações:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 89,
+      "tipo": "alinea",
+      "rotulo": "Alínea a",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25 > Inciso II > Alínea a",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 25",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": "Alínea a"
+      },
+      "texto": "a) as demonstrações contábeis do exercício, acompanhadas de parecer do auditor independente; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 90,
+      "tipo": "alinea",
+      "rotulo": "Alínea b",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25 > Inciso II > Alínea b",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 25",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": "Alínea b"
+      },
+      "texto": "b) o valor patrimonial da cota na data do fechamento do balanço e a sua rentabilidade no período.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 91,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 25",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º O prazo de retificação das informações é de 3 (três) dias úteis, contados do fim do prazo estabelecido para a apresentação dos documentos.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 92,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 25",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º Quando o fundo adotar a política de exercício de direito de voto em assembleias gerais de companhias nas quais detenha participação, o perfil trimestral deve incluir:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 93,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25 > § 2º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 25",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – o resumo do teor dos votos proferidos pelo administrador, ou por seus representantes legalmente constituídos, nas assembleias gerais e especiais das companhias nas quais o fundo detenha participação que tenham sido realizadas no exercício; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 94,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 25 > § 2º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 25",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – justificativa sumária do voto proferido pelo administrador ou por seus representantes legalmente constituídos, ou as razões sumárias para a sua abstenção ou não comparecimento à assembleia.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 95,
+      "tipo": "artigo",
+      "rotulo": "Art. 26",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 26",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 26",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 26. O administrador é obrigado a divulgar imediatamente, através de correspondência aos cotistas e de comunicado através do Sistema de Envio de Documentos disponível na página da CVM, qualquer ato ou fato relevante ocorrido ou relacionado ao funcionamento do fundo ou aos ativos integrantes de sua carteira.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 96,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 26 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 26",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º Considera-se relevante qualquer ato ou fato que possa influir de modo ponderável no valor das cotas ou na decisão dos investidores de adquirir, alienar ou manter tais cotas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 97,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 26 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 26",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º Entre as informações referidas no caput, não se incluem informações sigilosas referentes às companhias emissoras de títulos e valores mobiliários integrantes da carteira do fundo, obtidas pelo administrador sob compromisso de confidencialidade ou em razão de suas funções regulares enquanto membro ou participante dos órgãos de administração ou consultivos da companhia.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 98,
+      "tipo": "secao",
+      "rotulo": "Seção II",
+      "hierarquia_normativa": "Capítulo VII > Seção II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção II – Demonstrações Contábeis e Relatórios de Auditoria",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 99,
+      "tipo": "artigo",
+      "rotulo": "Art. 27",
+      "hierarquia_normativa": "Capítulo VII > Seção II > Art. 27",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 27",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 27. O FI–FGTS deve ter escrituração contábil própria, devendo suas contas e demonstrações contábeis ser segregadas das contas e demonstrações do administrador e do FGTS.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 100,
+      "tipo": "artigo",
+      "rotulo": "Art. 28",
+      "hierarquia_normativa": "Capítulo VII > Seção II > Art. 28",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 28",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 28. O exercício do FI–FGTS deve ser encerrado a cada 12 (doze) meses, no dia 31 de dezembro de cada ano, quando devem ser levantadas as demonstrações contábeis do fundo relativas ao período findo.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 101,
+      "tipo": "artigo",
+      "rotulo": "Art. 29",
+      "hierarquia_normativa": "Capítulo VII > Seção II > Art. 29",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 29",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 29. As demonstrações contábeis devem ser colocadas à disposição de qualquer interessado que as solicitar ao administrador, no prazo de 150 (cento e cinquenta) dias após o encerramento do exercício.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 102,
+      "tipo": "artigo",
+      "rotulo": "Art. 30",
+      "hierarquia_normativa": "Capítulo VII > Seção II > Art. 30",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 30",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 30. A elaboração das demonstrações contábeis deve observar as normas específicas baixadas pela CVM.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 103,
+      "tipo": "artigo",
+      "rotulo": "Art. 31",
+      "hierarquia_normativa": "Capítulo VII > Seção II > Art. 31",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 31",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 31. As demonstrações contábeis do fundo devem ser auditadas anualmente por auditor independente registrado na CVM, observadas as normas que disciplinam o exercício dessa atividade.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 104,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VIII",
+      "hierarquia_normativa": "Capítulo VIII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO VIII - CARTEIRA",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 105,
+      "tipo": "artigo",
+      "rotulo": "Art. 32",
+      "hierarquia_normativa": "Capítulo VIII > Art. 32",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 32",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 32. O FI-FGTS deverá manter seu patrimônio líquido investido nos ativos financeiros ou participações que dispuser o Conselho Curador do FGTS.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 106,
+      "tipo": "artigo",
+      "rotulo": "Art. 33",
+      "hierarquia_normativa": "Capítulo VIII > Art. 33",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 33",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 33. O regulamento deverá dispor sobre limites de aplicação por cada classe de ativo financeiro ou participação, por emissor e por setor.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 107,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo X",
+      "hierarquia_normativa": "Capítulo X",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo X",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO X - ENCARGOS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 108,
+      "tipo": "artigo",
+      "rotulo": "Art. 34",
+      "hierarquia_normativa": "Capítulo X > Art. 34",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo X",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 34",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 34. Aplica-se ao FI-FGTS, no que couber, o disposto na regulamentação específica dos fundos de investimento acerca dos encargos dos fundos.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 109,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo XI",
+      "hierarquia_normativa": "Capítulo XI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO XI – EXTINÇÃO DO FUNDO",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 110,
+      "tipo": "artigo",
+      "rotulo": "Art. 35",
+      "hierarquia_normativa": "Capítulo XI > Art. 35",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 35",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 35. Na hipótese de extinção do FI-FGTS, o administrador promoverá a divisão de seu patrimônio entre os cotistas, na proporção de suas cotas, no prazo máximo de 30 (trinta) dias, a contar do ato que determinar a liquidação.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 111,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo XI > Art. 35 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 35",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º O auditor independente deve emitir parecer sobre a demonstração da movimentação do patrimônio líquido, compreendendo o período entre a data das últimas demonstrações contábeis auditadas e a data da efetiva extinção do fundo, manifestando-se sobre as movimentações ocorridas no período.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 112,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo XI > Art. 35 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 35",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º Deve constar das notas explicativas às demonstrações contábeis do fundo análise quanto a terem os valores dos resgates sido ou não efetuados em condições equitativas e de acordo com a regulamentação pertinente, bem como quanto à existência ou não de débitos, créditos, ativos ou passivos não contabilizados.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 113,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo XII",
+      "hierarquia_normativa": "Capítulo XII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO XII – MANUTENÇÃO DE ARQUIVOS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 114,
+      "tipo": "artigo",
+      "rotulo": "Art. 36",
+      "hierarquia_normativa": "Capítulo XII > Art. 36",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 36",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 36. O administrador deve manter, pelo prazo mínimo de 5 (cinco) anos, ou por prazo superior por determinação expressa da CVM, todos os documentos e informações exigidos por esta Resolução, bem como toda a correspondência, interna e externa, todos os papéis de trabalho, relatórios e pareceres relacionados com o exercício de suas funções.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 115,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo XII > Art. 36 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 36",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º O administrador deve manter, por 5 (cinco) anos, arquivo segregado documentando as operações em que tenha sido contraparte do fundo.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 116,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo XII > Art. 36 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 36",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º As imagens digitalizadas são admitidas em substituição aos documentos originais, desde que o processo seja realizado de acordo com a lei que dispõe sobre elaboração e o arquivamento de documentos públicos e privados em meios eletromagnéticos, e com o decreto que estabelece a técnica e os requisitos para a digitalização desses documentos.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 117,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo XII > Art. 36 > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 36",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º O documento de origem pode ser descartado após sua digitalização, exceto se apresentar danos materiais que prejudiquem sua legibilidade.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 118,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo XIII",
+      "hierarquia_normativa": "Capítulo XIII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO XIII – PENALIDADES",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 119,
+      "tipo": "artigo",
+      "rotulo": "Art. 37",
+      "hierarquia_normativa": "Capítulo XIII > Art. 37",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 37",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 37. Considera-se infração grave, para efeito do disposto no art. 11, § 3º, da Lei nº 6.385, de 7 de dezembro de 1976, as seguintes condutas:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 120,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo XIII > Art. 37 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 37",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – distribuição de cotas do FI-FGTS efetuada por pessoa ou instituição não integrante do sistema de distribuição;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 121,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo XIII > Art. 37 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 37",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – não observância à política de investimento do fundo;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 122,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo XIII > Art. 37 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 37",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – exercício, pelo administrador, de atividade não autorizada, ou contratação de terceiros não habilitados ou autorizados para prestação de serviços ao fundo;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 123,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo XIII > Art. 37 > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 37",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – não publicação de fato relevante;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 124,
+      "tipo": "inciso",
+      "rotulo": "Inciso V",
+      "hierarquia_normativa": "Capítulo XIII > Art. 37 > Inciso V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 37",
+        "paragrafo": null,
+        "inciso": "Inciso V",
+        "alinea": null
+      },
+      "texto": "V – não observância das regras contábeis aplicáveis ao fundo;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 125,
+      "tipo": "inciso",
+      "rotulo": "Inciso VI",
+      "hierarquia_normativa": "Capítulo XIII > Art. 37 > Inciso VI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 37",
+        "paragrafo": null,
+        "inciso": "Inciso VI",
+        "alinea": null
+      },
+      "texto": "VI – não observância ao regulamento, inclusive quanto aos limites de concentração por setor, por modalidade de ativo e por emissor;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 126,
+      "tipo": "inciso",
+      "rotulo": "Inciso VII",
+      "hierarquia_normativa": "Capítulo XIII > Art. 37 > Inciso VII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 37",
+        "paragrafo": null,
+        "inciso": "Inciso VII",
+        "alinea": null
+      },
+      "texto": "VII – não observância dos deveres de conduta referidos no art. 23.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 127,
+      "tipo": "artigo",
+      "rotulo": "Art. 38",
+      "hierarquia_normativa": "Capítulo XIII > Art. 38",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 38",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 38. O administrador fica sujeito à multa diária prevista na norma específica que trata de multas cominatórias em virtude do não atendimento dos prazos previstos nesta Resolução, sem prejuízo do disposto no art. 11 da Lei nº 6.385, de 1976.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 128,
+      "tipo": "artigo",
+      "rotulo": "Art. 39",
+      "hierarquia_normativa": "Capítulo XIII > Art. 39",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 39",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 39. A CVM pode aplicar penalidades a diretores, empregados e prepostos do administrador, caso fique configurada a sua responsabilidade pelo descumprimento das disposições desta Resolução.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 129,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo XIV",
+      "hierarquia_normativa": "Capítulo XIV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO XIV – DISPOSIÇÕES FINAIS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 130,
+      "tipo": "artigo",
+      "rotulo": "Art. 40",
+      "hierarquia_normativa": "Capítulo XIV > Art. 40",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 40",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 40. A CVM, a qualquer momento, poderá solicitar documentos, informações adicionais ou modificações na documentação apresentada, bem como solicitar a correção de procedimentos que tenham sido adotados em desacordo com a legislação vigente.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 131,
+      "tipo": "artigo",
+      "rotulo": "Art. 41",
+      "hierarquia_normativa": "Capítulo XIV > Art. 41",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 41",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 41. Ficam revogados:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 132,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo XIV > Art. 41 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 41",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – a Instrução CVM nº 462, de 26 de novembro de 2007;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 133,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo XIV > Art. 41 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 41",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – o art. 13 da Instrução CVM nº 609, de 25 de junho de 2019;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 134,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo XIV > Art. 41 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 41",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – o art. 9º da Instrução CVM nº 615, de 2 de outubro de 2019; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 135,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo XIV > Art. 41 > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 41",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – o inciso III do art. 13 da Instrução CVM nº 615, de 2 de outubro de 2019.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 136,
+      "tipo": "artigo",
+      "rotulo": "Art. 42",
+      "hierarquia_normativa": "Capítulo XIV > Art. 42",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo XIV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 42",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 42. Esta Resolução entra em vigor em 1º de julho de 2022.",
+      "notas": [],
+      "revogado": false
+    }
+  ]
+}
