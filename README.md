@@ -1,0 +1,265 @@
+# IC CVM — Data Lake, Banco Híbrido e Chunking Regulatório
+
+[![CI - Lint e Testes](https://github.com/yuuriolive/ic-cvm/actions/workflows/ci.yml/badge.svg)](https://github.com/yuuriolive/ic-cvm/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-blue)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16%20%2B%20pgvector-336791)
+![Code Style](https://img.shields.io/badge/style-ruff%20%2B%20black-000000)
+![Testes](https://img.shields.io/badge/testes-98%20passando-brightgreen)
+
+Projeto de **Iniciação Científica** sobre recuperação inteligente (**RAG**) no acervo normativo da **CVM (Comissão de Valores Mobiliários)**. Este repositório reúne a **Trilha A — Dados & Banco Vetorial**: coleta das normas, governança do Data Lake com rastreabilidade por SHA-256, estruturação hierárquica dos textos, fatiamento regulatório (*chunking*) e o banco híbrido PostgreSQL + `pgvector` preparado para busca semântica e lexical.
+
+---
+
+## 👥 Equipe e Trilhas de Pesquisa
+
+Por orientação do professor, cada trilha é desenvolvida como um projeto independente, e os dois serão integrados ao final.
+
+| Pesquisador | Trilha | Onde está |
+|---|---|---|
+| **Yuri** | **Trilha A — Dados & Banco Vetorial**: Data Lake, manifesto, quarentena, parser estrutural, chunker e banco híbrido. | Branch `main` (este README) |
+| **Kelvin** | **Trilha B — IA & SLMs**: inferência local via Ollama, extração estruturada com Pydantic e modelo com trava de domínio. | Branch `kelvin`, pasta `SLM-CVM/` |
+
+---
+
+## 🔄 Visão Geral do Pipeline
+
+```text
+Portal da CVM (conteudo.cvm.gov.br)
+        │  PDF + DOCX consolidados
+        ▼
+data_lake/raw/ ──► datalake_manager.py ──► data_lake/manifest.json   (catálogo por SHA-256)
+        │                    └──────────► data_lake/quarantine/      (arquivos inválidos)
+        ▼
+separar_estrutura.py ──► data_lake/processed/<norma>.json            (capítulo > artigo > § > inciso)
+        ▼
+chunker.py ──► data_lake/processed/chunks/<norma>.json               (chunks prontos para o banco)
+        ▼
+PostgreSQL + pgvector ── índice HNSW (vetorial) + índice GIN (lexical)
+```
+
+Tudo isso roda com um comando: `python src/pipeline_lote_piloto.py`.
+
+---
+
+## 📚 Lote Piloto
+
+O corpus segue os **32 assuntos oficiais** do portal da CVM (ver [`docs/topicos.md`](./docs/topicos.md)). O lote piloto cobre os 6 assuntos marcados como núcleo, com **13 resoluções vigentes**, que viram **1.933 chunks**:
+
+| Resolução CVM | Assunto(s) | Tema | Chunks |
+|---|---|---|---:|
+| 175/2022 | Fundos de Investimento | Marco regulatório dos fundos de investimento | 865 |
+| 82/2022 | Fundos de Investimento | FI-FGTS | 47 |
+| 44/2021 | Companhias Abertas | Ato ou fato relevante | 45 |
+| 80/2022 | Companhias Abertas | Registro e informações periódicas dos emissores | 248 |
+| 232/2025 | Companhias Abertas, Ofertas Públicas | Regime FÁCIL | 111 |
+| 160/2022 | Ofertas Públicas | Ofertas públicas de distribuição | 282 |
+| 161/2022 | Ofertas Públicas | Registro de coordenadores de ofertas | 40 |
+| 35/2021 | Intermediários | Intermediação de operações | 119 |
+| 36/2021 | Intermediários | Corretoras de mercadorias | 23 |
+| 37/2021 | Intermediários | Ordens pulverizadas de venda de ações | 16 |
+| 50/2021 | Cadastro de Investidores e PLD/FTP | Prevenção à lavagem de dinheiro | 91 |
+| 225/2024 | Cadastro de Investidores e PLD/FTP | Cadastro de Acesso (experimental) | 22 |
+| 30/2021 | Suitability | Adequação ao perfil do cliente | 24 |
+
+A lista de normas, com URLs de origem e status de vigência, fica em [`data_lake/manifesto.csv`](./data_lake/manifesto.csv).
+
+---
+
+## 📁 Estrutura do Repositório
+
+```text
+ic-cvm/
+├── .github/workflows/
+│   └── ci.yml                    # CI: Ruff + Black + Pytest (Python 3.11 e 3.12)
+├── data_lake/
+│   ├── manifesto.csv             # Lote piloto: normas, assuntos, URLs e vigência
+│   ├── manifest.json             # Catálogo dos arquivos do raw (chave = SHA-256)
+│   ├── raw/                      # Normas originais (PDF + DOCX) e dados cadastrais
+│   ├── processed/                # Normas estruturadas (JSON hierárquico)
+│   │   └── chunks/               # Chunks prontos para embeddings e carga no banco
+│   ├── quarantine/               # Arquivos vazios ou corrompidos
+│   └── silo/                     # Zona reservada (ainda sem uso)
+├── db/
+│   ├── init.sql                  # Schema completo (banco criado do zero)
+│   └── migrations/               # Migrações idempotentes para bancos existentes
+├── docs/
+│   ├── topicos.md                # Taxonomia: os 32 assuntos oficiais da CVM
+│   └── mapeamento_fontes.md      # Fontes oficiais e formatos disponíveis
+├── src/
+│   ├── gerar_hash.py             # SHA-256 dos arquivos do raw
+│   ├── datalake_manager.py       # Manifesto + quarentena
+│   ├── separar_estrutura.py      # Parser hierárquico dos .docx
+│   ├── chunker.py                # Chunking regulatório
+│   └── pipeline_lote_piloto.py   # Orquestra manifesto → parser → chunker
+├── tests/                        # 98 testes automatizados
+├── docker-compose.yml            # PostgreSQL 16 + pgvector e Ollama
+├── pyproject.toml                # Configuração de Ruff, Black e Pytest
+└── requirements-dev.txt          # Dependências de lint e teste
+```
+
+---
+
+## 🚀 Como Executar e Validar
+
+**Pré-requisitos:** Python 3.11+ e Docker Desktop.
+
+### 1. Ambiente Python
+```powershell
+python -m venv .venv
+.venv\Scripts\activate          # Linux/macOS: source .venv/bin/activate
+pip install -r requirements-dev.txt
+```
+
+### 2. Banco de dados (Docker)
+```bash
+docker compose up -d
+```
+Na primeira subida, o Postgres executa o `db/init.sql` e cria tudo. Se o volume do banco já existia de antes, aplique as migrações. Elas podem rodar mais de uma vez sem erro:
+```bash
+docker exec -i postgres_vector psql -U rag_admin -d regulatory_db < db/migrations/001_temas.sql
+docker exec -i postgres_vector psql -U rag_admin -d regulatory_db < db/migrations/002_busca_hibrida.sql
+```
+
+### 3. Pipeline do lote piloto
+```bash
+python src/pipeline_lote_piloto.py
+```
+Ou cada etapa separadamente:
+```bash
+python src/datalake_manager.py                              # manifest.json + quarentena
+python src/separar_estrutura.py data_lake/raw/*.docx        # JSON estruturado
+python src/chunker.py                                       # chunks (padrão: 1500 caracteres)
+python src/chunker.py --tamanho-maximo 1200                 # outro tamanho de chunk
+```
+
+### 4. Qualidade e testes
+```bash
+ruff check .
+black --check .
+pytest
+```
+> Os testes de integração com o banco (`tests/test_banco_integracao.py`) só rodam com o container `postgres_vector` no ar. Sem ele, como no CI, são pulados automaticamente.
+
+---
+
+## 🗄️ Data Lake e Manifesto
+
+O [`datalake_manager.py`](./src/datalake_manager.py) mantém o **`manifest.json`**, o "livro de registro" do lake. Cada arquivo válido é registrado com o seu **SHA-256 como chave**, e os metadados da norma vêm do `manifesto.csv`:
+
+```json
+"b6f0d6b751860e9937870e57173dd663495b15ef50f22f440224f2f2881c2977": {
+  "nome_arquivo": "resol044consolid.pdf",
+  "caminho": "data_lake/raw/resol044consolid.pdf",
+  "formato": "pdf",
+  "tamanho_bytes": 345944,
+  "orgao": "CVM",
+  "tipo_norma": "Resolução",
+  "numero": "44",
+  "ano": "2021",
+  "assuntos": ["Companhias Abertas"],
+  "status_vigencia": "VIGENTE",
+  "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol044.html",
+  "registrado_em": "2026-12-01T21:59:14"
+}
+```
+
+**Regras de quarentena** (o arquivo é movido para `data_lake/quarantine/` e não entra no catálogo):
+
+| Situação | Exemplo |
+|---|---|
+| Arquivo vazio ou com menos de 100 bytes | download interrompido |
+| PDF sem a assinatura `%PDF-` | página de erro HTML salva como `.pdf` |
+| DOCX que não é zip ou não tem `word/document.xml` | arquivo truncado |
+
+O registro é **idempotente**: rodar de novo não duplica entradas nem altera a data de quem já está no catálogo, e cópias idênticas com nomes diferentes são registradas uma única vez.
+
+---
+
+## 🧱 Banco Híbrido (PostgreSQL + pgvector)
+
+| Tabela | Conteúdo |
+|---|---|
+| `documentos_regulatorios` | Uma linha por norma (órgão, tipo, número, vigência, SHA-256, caminho) |
+| `chunks_regulatorios` | Fragmentos com `hierarquia_normativa`, `texto_chunk`, `tsv_lexical` e `embedding vector(1024)` |
+| `temas` / `documento_temas` | Os 32 assuntos oficiais e a relação N:N com as normas |
+
+Dois índices sustentam a **busca híbrida**:
+
+| Índice | Tipo | Para quê |
+|---|---|---|
+| `idx_chunks_embedding_hnsw` | HNSW (`vector_cosine_ops`, `m=16`, `ef_construction=64`) | Busca semântica por similaridade de cosseno (embeddings BAAI/bge-m3, 1024 dimensões) |
+| `idx_chunks_tsv_gin` | GIN sobre `tsv_lexical` | Busca exata por termos, siglas e números de artigo, em português e sem acento |
+
+> [!NOTE]
+> A coluna `tsv_lexical` é gerada com `to_tsvector('portuguese', unaccent_imutavel(texto_chunk))`. O wrapper `unaccent_imutavel` é necessário porque `unaccent()` não é `IMMUTABLE`, e o Postgres recusa funções assim em colunas geradas (`generation expression is not immutable`).
+
+Exemplos de consulta:
+```sql
+-- Lexical: acha "Relações com Investidores" mesmo digitando sem acento
+SELECT hierarquia_normativa FROM chunks_regulatorios
+WHERE tsv_lexical @@ plainto_tsquery('portuguese', unaccent_imutavel('relacoes investidor'));
+
+-- Vetorial: os 5 chunks mais próximos de um embedding de consulta
+SELECT hierarquia_normativa FROM chunks_regulatorios
+ORDER BY embedding <=> '[...]'::vector LIMIT 5;
+```
+
+---
+
+## ✂️ Chunking Regulatório
+
+O [`chunker.py`](./src/chunker.py) parte da estrutura extraída pelo [`separar_estrutura.py`](./src/separar_estrutura.py) e respeita a lógica do texto normativo:
+
+- **A unidade de corte é o artigo**: caput, parágrafos, incisos e alíneas ficam juntos enquanto couberem no limite (1.500 caracteres por padrão).
+- **Todo chunk começa com um cabeçalho** que traz a norma e o caminho hierárquico, com o título do capítulo ou seção.
+- **Artigos longos** são divididos entre dispositivos, nunca no meio de um inciso, e os pedaços seguintes repetem o caput para não perder o contexto.
+- **Trechos gigantes**, como as tabelas dos anexos, são quebrados por linha e, se preciso, por frase.
+- **Redação revogada** (texto tachado no `.docx`) e dispositivos `REVOGADO` são descartados. As notas de alteração vão para o campo `notas`.
+- **A ementa vira um chunk próprio**, o que ajuda em perguntas do tipo "qual norma trata de X?".
+
+Exemplo real (Resolução CVM 44/2021):
+```json
+{
+  "ordem": 3,
+  "hierarquia_normativa": "Capítulo I > Art. 1º",
+  "num_caracteres": 531,
+  "texto_chunk": "Resolução CVM nº 44/2021 | CAPÍTULO I – ÂMBITO E FINALIDADE > Art. 1º\nArt. 1º Esta Resolução dispõe sobre:\nI – a divulgação de informações sobre ato ou fato relevante;\nII – a negociação de valores mobiliários na pendência de ato ou fato relevante não divulgado; e\nIII – a divulgação de informações sobre a negociação de valores mobiliários.\nParágrafo único. Esta Resolução não se aplica às companhias securitizadoras ...",
+  "trechos": [3, 4, 5, 6, 7],
+  "notas": ["Parágrafo único incluído pela Resolução CVM nº 60, de 23 de dezembro de 2021."]
+}
+```
+
+Cada arquivo em `data_lake/processed/chunks/` traz também um bloco `"documento"` com os campos de `documentos_regulatorios` (órgão, tipo, número, vigência, assuntos, SHA-256 e caminho do arquivo), pronto para a carga no banco.
+
+---
+
+## ⚙️ Integração Contínua (CI)
+
+O pipeline do **GitHub Actions** ([`.github/workflows/ci.yml`](./.github/workflows/ci.yml)) roda em todo `push` e `pull_request` para a `main`:
+
+| Job | Ferramentas |
+|---|---|
+| **`lint`** | `ruff check`, `black --check` |
+| **`testes`** | `pytest` em Python 3.11 e 3.12 |
+
+| Arquivo de teste | O que valida |
+|---|---|
+| `test_gerar_hash.py` | Cálculo do SHA-256 |
+| `test_manifesto.py` | Consistência do `manifesto.csv` (assuntos oficiais, arquivos baixados) |
+| `test_datalake_manager.py` | Quarentena, registro por hash, metadados e idempotência |
+| `test_separar_estrutura.py` | Hierarquia, redação revogada, notas, ementa e assinatura |
+| `test_chunker.py` | Regras de corte e cobertura total das 13 normas reais |
+| `test_temas_sql.py` | Seed dos 32 assuntos oficiais |
+| `test_busca_hibrida_sql.py` | Igualdade entre `init.sql` e a migração 002 |
+| `test_banco_integracao.py` | Extensões, índices, busca lexical, busca vetorial e uso dos índices pelo Postgres |
+
+---
+
+## 🗓️ Entregas por Semana (Etapa 1)
+
+| Semana | Entrega |
+|---|---|
+| **Sem01** | Docker com PostgreSQL + `pgvector` e Ollama, primeiras normas no lake e `gerar_hash.py` |
+| **Sem02** | Ruff, Black, Pytest e GitHub Actions; `datalake_manager.py` com `manifest.json` (26 arquivos) e quarentena |
+| **Sem03** | Banco híbrido: coluna `tsv_lexical`, índices HNSW e GIN, migração 002 e testes de integração |
+| **Sem04** | `chunker.py` e `pipeline_lote_piloto.py`: 13 normas viram 1.933 chunks |
