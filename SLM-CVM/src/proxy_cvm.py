@@ -85,7 +85,7 @@ def _proxy_post_passthrough(handler: BaseHTTPRequestHandler, path: str, raw_body
         method="POST",
     )
     try:
-        with urllib.request.urlopen(req, timeout=30) as r:
+        with urllib.request.urlopen(req, timeout=180) as r:
             raw = r.read()
             ctype = r.headers.get("Content-Type", "application/json; charset=utf-8")
             status = r.status

@@ -19,7 +19,7 @@ import urllib.error
 import urllib.request
 
 HOST = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434")
-MODELO_PADRAO = "qwen2.5-coder:7b"
+MODELO_PADRAO = "qwen2.5:3b"
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INDICE_PATH = os.path.join(RAIZ, "data_lake", "processed", "_indice_assuntos.json")
 DATA_LAKE_DIR = os.path.join(RAIZ, "data_lake")

@@ -1,0 +1,116 @@
+{
+  "additionalProperties": false,
+  "description": "Metadados regulatórios específicos da CVM com suporte a participante de mercado.",
+  "properties": {
+    "agency": {
+      "description": "Agência reguladora emissora (ANS, CVM ou ANVISA).",
+      "enum": [
+        "ANS",
+        "CVM",
+        "ANVISA"
+      ],
+      "title": "Agency",
+      "type": "string"
+    },
+    "source_url": {
+      "description": "URL oficial da norma ou do arquivo coletado.",
+      "format": "uri",
+      "maxLength": 2083,
+      "minLength": 1,
+      "title": "Source Url",
+      "type": "string"
+    },
+    "norm_type": {
+      "description": "Espécie normativa literal (ex.: Resolução, Instrução, Deliberação).",
+      "minLength": 2,
+      "title": "Norm Type",
+      "type": "string"
+    },
+    "identifier": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Identificador/número da norma quando explícito na fonte; null se ausente.",
+      "title": "Identifier"
+    },
+    "publication_date": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Data de publicação oficial (YYYY-MM-DD) quando explícita; null se ausente.",
+      "title": "Publication Date"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Título ou epígrafe literal da norma.",
+      "title": "Title"
+    },
+    "subject": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Assunto/ementa literal da norma.",
+      "title": "Subject"
+    },
+    "evidence_excerpt": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Trecho literal da fonte que comprova os campos extraídos.",
+      "title": "Evidence Excerpt"
+    },
+    "market_participant": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Participante regulado citado explicitamente na norma (ex.: Administrador de Carteiras, Companhia Aberta, Agente Fiduciário); null quando não identificado na fonte.",
+      "title": "Market Participant"
+    }
+  },
+  "required": [
+    "agency",
+    "source_url",
+    "norm_type"
+  ],
+  "title": "CVMMetadata",
+  "type": "object"
+}

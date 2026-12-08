@@ -23,7 +23,7 @@ import urllib.request
 
 HOST = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434")
 NOME = "cvm-resolucoes"
-BASE = "qwen2.5-coder:7b"
+BASE = "qwen2.5:3b"
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTE_INDICE = os.path.join(RAIZ, "data_lake", "processed", "_indice_assuntos.json")

@@ -1,0 +1,20 @@
+[
+  {
+    "caso": "agencia_desconhecida",
+    "payload": {
+      "agency": "BACEN",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol021.html",
+      "norm_type": "Resolução",
+      "identifier": "21"
+    }
+  },
+  {
+    "caso": "url_malformada_e_campo_inventado",
+    "payload": {
+      "agency": "CVM",
+      "source_url": "url-invalida",
+      "norm_type": "R",
+      "campo_inventado": "valor_nao_previsto"
+    }
+  }
+]

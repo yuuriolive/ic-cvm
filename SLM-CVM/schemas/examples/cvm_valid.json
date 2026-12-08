@@ -1,0 +1,24 @@
+[
+  {
+    "agency": "CVM",
+    "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol021.html",
+    "norm_type": "Resolução",
+    "identifier": "21",
+    "publication_date": "2021-02-25",
+    "title": "RESOLUÇÃO CVM Nº 21, DE 25 DE FEVEREIRO DE 2021",
+    "subject": "Dispõe sobre o exercício profissional de administração de carteiras de valores mobiliários.",
+    "evidence_excerpt": "Art. 1º Esta Resolução dispõe sobre a administração profissional de carteiras de valores mobiliários.",
+    "market_participant": "Administrador de carteiras de valores mobiliários"
+  },
+  {
+    "agency": "CVM",
+    "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol017.html",
+    "norm_type": "Resolução",
+    "identifier": "17",
+    "publication_date": null,
+    "title": "RESOLUÇÃO CVM Nº 17, DE 9 DE FEVEREIRO DE 2021",
+    "subject": "Dispõe sobre o exercício da função de agente fiduciário.",
+    "evidence_excerpt": "Dispõe sobre o exercício da função de agente fiduciário e revoga a Instrução CVM nº 583.",
+    "market_participant": "Agente fiduciário"
+  }
+]

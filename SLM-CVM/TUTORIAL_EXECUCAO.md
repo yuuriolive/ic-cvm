@@ -13,7 +13,7 @@ cd "c:\Users\aborr\Iniciação Cientifica Kelvin e Yuri\ic-cvm-repo\SLM-CVM"
 ```
 
 * **Python com dependências instaladas:** `C:\Python314\python.exe` (`ollama`, `psycopg2`, `pydantic`, `pytest`)
-* **Modelos no Ollama:** `qwen2.5-coder:7b`, `bge-m3:latest` (1024 dimensões) e `cvm-resolucoes:latest`
+* **Modelos no Ollama (container Docker):** `qwen2.5:3b` (padrão), `cvm-resolucoes:latest` e `bge-m3:latest` (1024 dimensões). O `qwen2.5-coder:7b` é opcional (`--modelo qwen2.5-coder:7b`).
 * **Docker Desktop** (necessário apenas quando quiser usar busca vetorial no `pgvector`; sem ele, o modo Híbrido faz fallback automático para o acervo local).
 
 ---
@@ -102,8 +102,17 @@ ollama run cvm-resolucoes
 # Lint (Ruff)
 ruff check .
 
-# Testes unitários (Sem02, Sem03 e Sem04)
+# Testes unitários (todos: Sem02 a Sem05)
 C:\Python314\python.exe -m pytest -v
+
+# Validar apenas os schemas Pydantic v2 da Semana 05 (CVMMetadata + JSON Schema + exemplos)
+C:\Python314\python.exe -m pytest tests/test_schema_s05.py -v
+
+# Reexportar o JSON Schema oficial da CVM (schemas/json/cvm.schema.json)
+C:\Python314\python.exe -c "from schemas.cvm import exportar_json_schema; print(exportar_json_schema())"
+
+# Testar manualmente exemplos válidos e inválidos da Sem05
+C:\Python314\python.exe -c "import json; from pathlib import Path; from schemas.cvm import CVMMetadata; print([CVMMetadata.model_validate(x).identifier for x in json.loads(Path('schemas/examples/cvm_valid.json').read_text(encoding='utf-8'))])"
 
 # Bateria de 62 casos (roteamento + pgvector, sem chamar LLM)
 C:\Python314\python.exe -m src.avaliar_hibrido

@@ -44,8 +44,8 @@ O projeto é conduzido em conjunto, organizado em duas trilhas complementares:
 ### Componentes Principais
 
 1. **Ollama (Inferência Local e Privada)**:
-   - Roda **nativo** (porta `11434`) ou em Docker (`docker-compose.yml`).
-   - Modelo utilizado: `qwen2.5-coder:7b` — compacto, segue JSON Schema via `format`, sem custo de nuvem. O `qwen2.5:3b` ficou como plano B; o que está instalado e em uso é o 7b.
+   - Roda em **Docker** (`docker-compose.yml`, porta `11434`) ou nativo.
+   - Modelo padrão: `qwen2.5:3b` — leve, rápido no container e segue JSON Schema via `format`. O `qwen2.5-coder:7b` fica disponível como opção via `--modelo` / `--base`.
 2. **Organização do acervo (`src/organizar_resolucoes.py`)**:
    - Remove do `.md` bruto as linhas de fonte/espelho, a seção de anexos (PDF/DOC), as marcações `<sub>Fonte</sub>`, o rodapé de espelho e o bloco de assinatura.
    - Mantém cabeçalho de metadados + **texto normativo puro**, escreve em `data_lake/processed/<subpasta>/` e emite `data_lake/processed/_indice_assuntos.json`.
@@ -59,7 +59,7 @@ O projeto é conduzido em conjunto, organizado em duas trilhas complementares:
 5. **PostgreSQL + pgvector (etapa 02 — RAG)**:
    - Tabela `chunks_regulatorios` com `embedding vector(1024)` (`db/init.sql`), pronta para BGE-M3 e busca semântica.
 6. **Modelo-alias com trava de domínio (`cvm-resolucoes`)**:
-   - Registro no Ollama (via [`src/criar_modelo_trava.py`](./src/criar_modelo_trava.py)) a partir de `qwen2.5-coder:7b` (`num_ctx=16384`, `temperature=0`, `repeat_penalty=1.1`) com system prompt **embutido no modelo**.
+   - Registro no Ollama (via [`src/criar_modelo_trava.py`](./src/criar_modelo_trava.py)) a partir de `qwen2.5:3b` (ou `qwen2.5-coder:7b` opcional via `--base`, `num_ctx=16384`, `temperature=0`, `repeat_penalty=1.1`) com system prompt **embutido no modelo**.
    - **Escopo estrito e triagem temática:** focado **exclusivamente nas Resoluções da CVM** em português (`pt-BR`), sem RAG/pgvector nesta fase. Antes de recusar perguntas de programação ou do dia a dia, verifica se há vínculo com alguma Resolução da biblioteca de 250 normas (23.724 chars / ~8,6K tokens); se houver, responde sob a ótica das Resoluções (sem código); se não houver, devolve exatamente: `Não consta na base de conhecimento da CVM.`
    - **Validação da trava (`src/testar_trava_cvm.py`):** 7/7 testes aprovados (CVM + bloqueio de Python, história, receita e esportes).
    - **Desempenho e Hardware:** consulte **[`DESEMPENHO.md`](./DESEMPENHO.md)** para benchmarks medidos em CPU-only (`num_gpu=0`), modo híbrido de ~4 GB na GPU (`num_gpu=16`) e limite de 4 vs. 2 núcleos (`num_thread`).
@@ -88,6 +88,12 @@ SLM-CVM/
 │       └── _indice_assuntos.json  # índice p/ RAG: norma, data, tag, ementa, caminho
 ├── db/
 │   └── init.sql                   # DDL PostgreSQL (pgvector, documentos_regulatorios, chunks_regulatorios)
+├── schemas/                       # Contratos Pydantic v2 da Etapa 02 (Sem05)
+│   ├── common.py                  # NormativeMetadata compartilhado (extra="forbid")
+│   ├── cvm.py                     # CVMMetadata + exportar_json_schema()
+│   ├── json/cvm.schema.json       # JSON Schema oficial exportado
+│   ├── examples/                  # Exemplos válidos e inválidos
+│   └── README.md                  # Guia: quando usar, como usar e testes reais
 ├── docs/
 │   ├── resolucoes/                # acervo BRUTO da CVM (espelho do site, 253 .md + anexos)
 │   └── (deliberações, pareceres, ofícios, sandbox, ... )
@@ -289,10 +295,12 @@ Comandos dentro do `ollama run` (use `!` para não conflitar com `/bye` do Ollam
 
 *(Sem proxy, para falar direto com o Ollama na porta `11434`: `$env:OLLAMA_HOST="http://127.0.0.1:11434"; ollama run cvm-resolucoes`.)*
 
-#### Passo 4 — Validar Lint, Testes Unitários e Bateria Híbrida
+#### Passo 4 — Validar Lint, Schemas (Sem05), Testes Unitários e Bateria Híbrida
 ```powershell
 ruff check .
 C:\Python314\python.exe -m pytest -v
+C:\Python314\python.exe -m pytest tests/test_schema_s05.py -v
+C:\Python314\python.exe -c "from schemas.cvm import exportar_json_schema; print(exportar_json_schema())"
 C:\Python314\python.exe -m src.avaliar_hibrido          # 62 casos (roteamento + pgvector)
 C:\Python314\python.exe -m src.avaliar_hibrido --online # ponta a ponta com Ollama
 ```
@@ -300,9 +308,8 @@ C:\Python314\python.exe -m src.avaliar_hibrido --online # ponta a ponta com Olla
 > **Requisitos e Desempenho:** consulte **[`DESEMPENHO.md`](./DESEMPENHO.md)** para ver os testes reais de consumo de RAM/VRAM, limite de núcleos (`num_thread`) e simulação em GPU de 4 GB (`num_gpu=16`).
 > **Análise de Alucinações:** consulte **[`Relatorio Tecnicos/ANALISE_ALUCINACOES_SEM_RAG.md`](./Relatorio%20Tecnicos/ANALISE_ALUCINACOES_SEM_RAG.md)** para o comparativo antes/depois do pré-filtro.
 
-> **Backend nativo vs Docker:** os scripts usam `OLLAMA_HOST` (padrão `http://127.0.0.1:11434`).
-> O modelo padrão é `qwen2.5-coder:7b`; troque com `--modelo` (ex.: `--modelo qwen2.5:3b` se
-> rodar o Docker e tiver o 3b puxado). O PostgreSQL só é necessário na etapa 02 (RAG).
+> **Backend Docker vs nativo:** os scripts usam `OLLAMA_HOST` (padrão `http://127.0.0.1:11434`).
+> O modelo padrão é `qwen2.5:3b`; use `--modelo qwen2.5-coder:7b` caso queira rodar a opção 7B. O PostgreSQL só é necessário na etapa de RAG (`pgvector`).
 
 ---
 

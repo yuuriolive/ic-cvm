@@ -30,7 +30,7 @@ tests/compreensao_resolucoes.json   (253 fichas: norma, assunto, se_aplica_a, pr
 |---|---|
 | Python 3.10+ (aqui: 3.11) | `python --version` |
 | Ollama no ar (porta 11434) | `curl http://127.0.0.1:11434/api/version` → `{"version":"..."}` |
-| Modelo SLM instalado | `ollama list` → `qwen2.5-coder:7b` |
+| Modelo SLM instalado | `ollama list` → `qwen2.5:3b` (padrão) ou `qwen2.5-coder:7b` (opcional) |
 | Ollama client + Pydantic | `.venv` com `ollama` e `pydantic` (etapa 2 abaixo) |
 
 > O Ollama pode ser **nativo** (app na bandeja do Windows — é o caso deste ambiente)
@@ -74,8 +74,7 @@ docker compose up -d
 docker exec -it ollama ollama pull qwen2.5:3b
 ```
 
-> Se quiser usar o `qwen2.5:3b` (plano B), puxe-o e chame o script com `--modelo qwen2.5:3b`.
-> O padrão aqui é `qwen2.5-coder:7b` (já instalado).
+> O padrão atual é `qwen2.5:3b` (no container Docker). Se quiser usar o `qwen2.5-coder:7b` (opcional), chame o script com `--modelo qwen2.5-coder:7b`.
 
 ---
 
@@ -196,7 +195,7 @@ prompt"). Qualquer executor, IDE ou chamada nua (`/v1/chat/completions`, `/api/c
 
 ```bash
 .venv\Scripts\python src\criar_modelo_trava.py
-# -> /api/create a partir de qwen2.5-coder:7b + system prompt de domínio CVM
+# -> /api/create a partir de qwen2.5:3b (padrão) + system prompt de domínio CVM
 ```
 
 ### Testar a trava SEM passar system prompt

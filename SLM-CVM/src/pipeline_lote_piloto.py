@@ -104,7 +104,7 @@ def _metadados_fallback_cabecalho(texto: str, caminho_rel: str) -> MetadadosExtr
 
 
 def executar_pipeline_piloto(
-    modelo_slm: str = "qwen2.5-coder:7b",
+    modelo_slm: str = "qwen2.5:3b",
     modelo_embedding: str = MODELO_EMBEDDING_PADRAO,
     limite: int = 5,
     salvar_no_banco: bool = True,
@@ -202,8 +202,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="Pipeline Piloto CVM (Sem04)")
     ap.add_argument(
         "--modelo-slm",
-        default="qwen2.5-coder:7b",
-        help="Modelo Ollama para metadados (padrão: qwen2.5-coder:7b)",
+        default="qwen2.5:3b",
+        help="Modelo Ollama para metadados (padrão: qwen2.5:3b)",
     )
     ap.add_argument(
         "--modelo-embedding",
