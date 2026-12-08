@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>SLM-CVM — Com RAG</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Archivo:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   === TEMA "CARTÓRIO DIGITAL" — tinta verde-escura + ouro ===
+   ============================================================ */
+:root {
+  --bg: #0f1210;
+  --panel: #171d19;
+  --panel2: #1c231e;
+  --ink: #e9e5d8;
+  --muted: #9aa396;
+  --gold: #d9a441;
+  --teal: #64b6a0;
+  --red: #e06c5a;
+  --border: #2b332c;
+  --display: "Fraunces", Georgia, "Times New Roman", serif;
+  --body: "Archivo", "Segoe UI", Helvetica, sans-serif;
+  --mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  background:
+    radial-gradient(ellipse 90% 60% at 70% -10%, rgba(217,164,65,.07), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 10% 110%, rgba(100,182,160,.06), transparent 60%),
+    repeating-linear-gradient(0deg, transparent 0 clamp(28px,4vh,44px), rgba(233,229,216,.022) clamp(28px,4vh,44px) calc(clamp(28px,4vh,44px) + 1px)),
+    var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  overflow: hidden;
+}
+
+/* === SLIDES — viewport fitting (inegociável) === */
+.deck { position: relative; height: 100vh; height: 100dvh; }
+.slide {
+  position: absolute; inset: 0;
+  height: 100vh; height: 100dvh;
+  overflow: hidden;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(1.2rem, 4.5vh, 3.2rem) clamp(1.4rem, 6vw, 6rem);
+  gap: clamp(.5rem, 1.6vh, 1.1rem);
+}
+.slide.active { display: flex; animation: slideIn .55s cubic-bezier(.22,1,.36,1) both; }
+@keyframes slideIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes fadeBlur { from { opacity:0; filter: blur(8px); transform: scale(.985); } to { opacity:1; filter: blur(0); transform: scale(1); } }
+@keyframes slideLeft { from { opacity:0; transform: translateX(42px); } to { opacity:1; transform:none; } }
+@keyframes slideRight { from { opacity:0; transform: translateX(-42px); } to { opacity:1; transform:none; } }
+@keyframes zoomIn { from { opacity:0; transform: scale(.96) translateY(10px); } to { opacity:1; transform: scale(1) translateY(0); } }
+@keyframes riseIn { from { opacity:0; transform: translateY(28px) rotate(.4deg); } to { opacity:1; transform:none; } }
+@keyframes flipIn { from { opacity:0; transform: perspective(900px) rotateX(6deg) translateY(14px); } to { opacity:1; transform: perspective(900px) rotateX(0) translateY(0); } }
+.slide.anim-0.active{ animation-name: slideIn; } .slide.anim-1.active{ animation-name: fadeBlur; } .slide.anim-2.active{ animation-name: slideLeft; } .slide.anim-3.active{ animation-name: zoomIn; } .slide.anim-4.active{ animation-name: riseIn; } .slide.anim-5.active{ animation-name: flipIn; } .slide.anim-6.active{ animation-name: slideRight; }
+/* entrada escalonada dos filhos */
+.slide.active > * { animation: childIn .65s cubic-bezier(.22,1,.36,1) both; }
+.slide.active > *:nth-child(1){ animation-delay:.06s } .slide.active > *:nth-child(2){ animation-delay:.14s } .slide.active > *:nth-child(3){ animation-delay:.22s } .slide.active > *:nth-child(4){ animation-delay:.30s } .slide.active > *:nth-child(5){ animation-delay:.38s }
+@keyframes childIn { from { opacity:0; transform: translateY(14px); } to { opacity:1; transform:none; } }
+.slide.active .bullets li, .slide.active .card, .slide.active .stat { animation: itemIn .55s cubic-bezier(.22,1,.36,1) both; }
+.slide.active .bullets li:nth-child(1), .slide.active .card:nth-child(1), .slide.active .stat:nth-child(1){ animation-delay:.28s } .slide.active .bullets li:nth-child(2), .slide.active .card:nth-child(2), .slide.active .stat:nth-child(2){ animation-delay:.38s } .slide.active .bullets li:nth-child(3), .slide.active .card:nth-child(3), .slide.active .stat:nth-child(3){ animation-delay:.48s } .slide.active .bullets li:nth-child(4), .slide.active .stat:nth-child(4){ animation-delay:.58s } .slide.active .bullets li:nth-child(5){ animation-delay:.68s } .slide.active .bullets li:nth-child(6){ animation-delay:.78s }
+@keyframes itemIn { from { opacity:0; transform: translateY(10px) scale(.99); } to { opacity:1; transform:none; } }
+.slide.active table tr { animation: rowIn .5s ease both; } .slide.active table tr:nth-child(2){ animation-delay:.35s } .slide.active table tr:nth-child(3){ animation-delay:.43s } .slide.active table tr:nth-child(4){ animation-delay:.51s } .slide.active table tr:nth-child(5){ animation-delay:.59s } .slide.active table tr:nth-child(6){ animation-delay:.67s }
+@keyframes rowIn { from { opacity:0; transform: translateX(-6px); } to { opacity:1; transform:none; } }
+.card { transition: transform .25s ease, border-color .25s ease, background .25s ease; } .card:hover { transform: translateY(-2px); border-color: rgba(217,164,65,.45); }
+.stat { transition: transform .25s ease; } .stat:hover { transform: translateY(-2px); }
+h1 em, h2 em { background: linear-gradient(90deg, var(--gold), #f0c96a); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+
+/* === TIPOGRAFIA === */
+.kicker {
+  font-family: var(--mono); font-size: clamp(.62rem, 1.2vw, .8rem);
+  letter-spacing: .22em; text-transform: uppercase; color: var(--gold);
+}
+h1 { font-family: var(--display); font-weight: 900; font-size: clamp(1.9rem, 5.6vw, 4.2rem); line-height: 1.04; }
+h2 { font-family: var(--display); font-weight: 600; font-size: clamp(1.35rem, 3.4vw, 2.5rem); line-height: 1.1; }
+h2 em, h1 em { font-style: italic; color: var(--gold); }
+.sub { color: var(--muted); font-size: clamp(.82rem, 1.6vw, 1.05rem); line-height: 1.5; max-width: 72ch; }
+b { color: var(--ink); }
+.hl { color: var(--gold); font-weight: 700; }
+.ok { color: var(--teal); font-weight: 700; }
+.bad { color: var(--red); font-weight: 700; }
+code { font-family: var(--mono); font-size: .92em; background: var(--panel2); border: 1px solid var(--border); border-radius: 4px; padding: .06em .35em; color: var(--teal); }
+
+/* === LISTAS / CARDS / TABELAS === */
+.bullets { list-style: none; display: flex; flex-direction: column; gap: clamp(.4rem, 1.3vh, .85rem); max-width: 88ch; }
+.bullets li {
+  font-size: clamp(.85rem, 1.7vw, 1.12rem); line-height: 1.45;
+  padding-left: clamp(1rem, 2vw, 1.5rem); position: relative; color: var(--ink);
+}
+.bullets li::before { content: "§"; position: absolute; left: 0; color: var(--gold); font-family: var(--display); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(.5rem, 1.4vw, 1rem); }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(.5rem, 1.4vw, 1rem); }
+.card {
+  background: var(--panel); border: 1px solid var(--border); border-left: 3px solid var(--gold);
+  border-radius: 6px; padding: clamp(.6rem, 1.6vh, 1.1rem) clamp(.7rem, 1.6vw, 1.2rem);
+}
+.card.teal { border-left-color: var(--teal); }
+.card.red { border-left-color: var(--red); }
+.card h3 { font-family: var(--display); font-size: clamp(.92rem, 1.8vw, 1.2rem); color: var(--gold); margin-bottom: clamp(.2rem,.6vh,.4rem); }
+.card.teal h3 { color: var(--teal); }
+.card.red h3 { color: var(--red); }
+.card p { font-size: clamp(.76rem, 1.4vw, .95rem); line-height: 1.45; color: var(--muted); }
+.card p b { color: var(--ink); }
+table { border-collapse: collapse; width: 100%; font-size: clamp(.68rem, 1.35vw, .92rem); }
+th { font-family: var(--mono); text-transform: uppercase; letter-spacing: .08em; font-size: .82em; color: var(--gold); text-align: left; padding: clamp(.25rem,.7vh,.5rem) clamp(.4rem,.9vw,.7rem); border-bottom: 2px solid var(--gold); }
+td { padding: clamp(.25rem,.7vh,.5rem) clamp(.4rem,.9vw,.7rem); border-bottom: 1px solid var(--border); color: var(--muted); line-height: 1.35; vertical-align: top; }
+td b, td strong { color: var(--ink); }
+tr:nth-child(even) td { background: rgba(233,229,216,.025); }
+
+/* === CÓDIGO === */
+pre.code {
+  font-family: var(--mono); font-size: clamp(.62rem, 1.25vw, .88rem); line-height: 1.55;
+  background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+  padding: clamp(.7rem, 1.8vh, 1.2rem) clamp(.8rem, 1.8vw, 1.4rem);
+  overflow: hidden; max-height: 62vh; color: #cfd6c9;
+}
+pre.code .k { color: var(--gold); } pre.code .s { color: var(--teal); }
+pre.code .n { color: #e8b7d4; } pre.code .c { color: #6d7a6e; font-style: italic; }
+pre.code .f { color: #8fc7e8; }
+
+/* === NÚMEROS GRANDES === */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(.5rem,1.4vw,1rem); }
+.stat { background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: clamp(.5rem,1.5vh,1rem) clamp(.6rem,1.4vw,1rem); text-align: center; }
+.stat .v { font-family: var(--display); font-weight: 900; font-size: clamp(1.3rem, 3.4vw, 2.6rem); color: var(--gold); line-height: 1.1; }
+.stat .l { font-family: var(--mono); font-size: clamp(.56rem, 1.05vw, .74rem); color: var(--muted); text-transform: uppercase; letter-spacing: .1em; margin-top: .3em; }
+
+/* === SELO / ASSINATURA === */
+.stamp {
+  font-family: var(--mono); font-size: clamp(.6rem,1.1vw,.78rem); color: var(--muted);
+  border: 1px dashed var(--border); border-radius: 4px; padding: .35em .8em;
+  display: inline-block; letter-spacing: .12em;
+}
+.blink { animation: blink 1.1s steps(2) infinite; color: var(--gold); }
+@keyframes blink { 50% { opacity: 0; } }
+
+/* === HUD / PROGRESSO / TOC === */
+.pbar { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: linear-gradient(90deg, var(--gold), var(--teal)); z-index: 60; }
+.hud {
+  position: fixed; bottom: clamp(.5rem,1.6vh,1rem); left: 50%; transform: translateX(-50%);
+  display: flex; gap: clamp(.3rem,.7vw,.5rem); align-items: center; z-index: 50;
+  background: rgba(15,18,16,.82); border: 1px solid var(--border); border-radius: 8px;
+  padding: clamp(.25rem,.6vh,.4rem) clamp(.4rem,.9vw,.7rem); backdrop-filter: blur(6px);
+  max-width: 96vw;
+}
+.hud button {
+  background: var(--panel); border: 1px solid var(--border); color: var(--ink);
+  font-family: var(--mono); font-size: clamp(.68rem, 1.1vw, .78rem); padding: .45rem .7rem; border-radius: 6px;
+  cursor: pointer; white-space: nowrap; transition: border-color .2s, color .2s;
+  min-height: 40px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center;
+}
+.hud button:hover { border-color: var(--gold); color: var(--gold); }
+.hud button.on { border-color: var(--teal); color: var(--teal); }
+.hud .counter { margin-left: auto; color: var(--muted); font-size: clamp(.62rem, 1.1vw, .78rem); font-family: var(--mono); }
+.hud .counter b { color: var(--gold); }
+.toc {
+  position: fixed; inset: 0; background: rgba(15,18,16,.96); z-index: 70;
+  display: none; padding: clamp(1.5rem,5vh,3rem) clamp(1.5rem,7vw,6rem); overflow-y: auto;
+}
+.toc.open { display: block; }
+.toc h2 { font-family: var(--display); margin-bottom: clamp(.6rem,2vh,1.2rem); }
+.toc ol { columns: 2; column-gap: clamp(1.5rem,4vw,3rem); list-style: none; counter-reset: t; }
+.toc li { counter-increment: t; margin-bottom: clamp(.3rem,.9vh,.55rem); break-inside: avoid; }
+.toc li::before { content: counter(t, decimal-leading-zero); font-family: var(--mono); color: var(--gold); margin-right: .7em; font-size: .8em; }
+.toc a { color: var(--ink); text-decoration: none; font-size: clamp(.82rem,1.6vw,1.02rem); }
+.toc a:hover { color: var(--gold); }
+.toc .close { position: absolute; top: clamp(.6rem,1.5vh,1.2rem); right: clamp(.8rem,2vw,2rem); background: none; border: 1px solid var(--border); color: var(--muted); font-size: clamp(.85rem,1.3vw,1rem); border-radius: 4px; cursor: pointer; padding: .25rem .6rem; }
+
+/* === BREAKPOINTS DE ALTURA === */
+@media (max-height: 700px) { .slide { gap: clamp(.35rem,1.1vh,.7rem); } .bullets { gap: clamp(.3rem,.9vh,.55rem); } }
+@media (max-height: 600px) { .slide { padding-top: clamp(.8rem,2.5vh,1.4rem); padding-bottom: clamp(2.2rem,6vh,3rem); } pre.code { max-height: 56vh; } }
+@media (max-height: 500px) { .sub { display: none; } .stat .l { display: none; } }
+@media (max-width: 760px) { .grid2, .grid3, .stats { grid-template-columns: 1fr 1fr; } .toc ol { columns: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .slide.active, .slide.active > *, .slide.active .bullets li, .slide.active .card, .slide.active .stat, .slide.active table tr, .seal, .overview.open, .help-modal.open, .audio-bar.open, .audio-bar.playing .eq i { animation: none !important; } .blink { animation: none; }
+  * { transition: none !important; }
+}
+/* === NOVAS FEATURES v2 === */
+.dots { position: fixed; right: 14px; top: 50%; transform: translateY(-50%); display:flex; flex-direction:column; gap:7px; z-index:55; }
+.dots button { width:9px; height:9px; border-radius:999px; border:1px solid var(--border); background: var(--panel2); padding:0; cursor:pointer; transition: all .25s; }
+.dots button.on { background: var(--gold); height:22px; border-color: var(--gold); }
+.dots button:hover { background: var(--teal); }
+.auto-progress { position: fixed; top:3px; left:0; height:2px; background: var(--teal); width:0; z-index:61; opacity:.9; }
+.chapter { position: fixed; top:14px; left:50%; transform:translateX(-50%); z-index:54; font-family:var(--mono); font-size:.68rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); background:rgba(15,18,16,.72); border:1px solid var(--border); padding:.35rem .7rem; border-radius:999px; backdrop-filter: blur(6px); white-space:nowrap; max-width:92vw; overflow:hidden; text-overflow:ellipsis; }
+.chapter b{ color:var(--gold); font-weight:700; }
+.timer-pill { font-family:var(--mono); font-size:.72rem; color:var(--muted); border:1px solid var(--border); background:var(--panel); padding:.45rem .6rem; border-radius:6px; min-height:40px; display:inline-flex; align-items:center; }
+.timer-pill b{ color:var(--ink); }
+.overview, .help-modal { position:fixed; inset:0; background:rgba(10,12,11,.97); z-index:80; display:none; padding: clamp(1.2rem,4vh,2.5rem) clamp(1rem,5vw,4rem); overflow-y:auto; }
+.overview.open, .help-modal.open { display:block; animation: fadeBlur .35s ease both; }
+.overview h2, .help-modal h2 { margin-bottom:.4rem; } .overview .sub, .help-modal .sub{ margin-bottom:1rem; }
+.ov-grid { display:grid; grid-template-columns: repeat(4,1fr); gap:.8rem; }
+.ov-card { text-align:left; background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:.9rem; cursor:pointer; color:var(--ink); transition: all .2s; }
+.ov-card:hover{ border-color:var(--gold); transform: translateY(-2px); } .ov-card.on{ border-color:var(--teal); box-shadow:0 0 0 1px var(--teal) inset; }
+.ov-card .num{ font-family:var(--mono); font-size:.65rem; color:var(--gold); letter-spacing:.14em; } .ov-card .ttl{ font-family:var(--display); font-weight:600; font-size:1rem; line-height:1.2; margin:.35rem 0 .3rem; } .ov-card .desc{ font-size:.78rem; color:var(--muted); line-height:1.4; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.ov-close, .help-close { position:absolute; top:1rem; right:1rem; background:var(--panel); border:1px solid var(--border); color:var(--ink); width:42px; height:42px; border-radius:999px; cursor:pointer; font-size:1rem; }
+.help-grid{ display:grid; grid-template-columns:1fr 1fr; gap:.7rem; max-width:860px; } .help-item{ display:flex; justify-content:space-between; gap:1rem; background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:.7rem .9rem; font-size:.88rem; } .help-item kbd{ font-family:var(--mono); background:var(--panel2); border:1px solid var(--border); border-bottom-width:2px; padding:.15rem .45rem; border-radius:5px; font-size:.78rem; white-space:nowrap; }
+.toc-search { width:100%; max-width:520px; background:var(--panel); border:1px solid var(--border); color:var(--ink); border-radius:8px; padding:.7rem .9rem; font-family:var(--body); font-size:.95rem; margin: .6rem 0 1rem; outline:none; } .toc-search:focus{ border-color:var(--gold); }
+.hud.is-hidden{ opacity:0; pointer-events:none; transform: translateX(-50%) translateY(8px); } .hud{ transition: opacity .3s, transform .3s; }
+.seal { position:absolute; right: clamp(1rem,4vw,3rem); top: clamp(1rem,4vh,2rem); width:74px; height:74px; border:1px dashed rgba(217,164,65,.35); border-radius:999px; display:grid; place-items:center; font-family:var(--mono); font-size:.55rem; letter-spacing:.12em; color:rgba(217,164,65,.7); text-align:center; animation: spinSlow 22s linear infinite; pointer-events:none; }
+@keyframes spinSlow{ to{ transform: rotate(360deg);} }
+/* === PLAYER DE ÁUDIO v3 — narração gravada em estúdio === */
+.audio-bar{ position:fixed; left:50%; transform:translateX(-50%); bottom:78px; z-index:52; width:min(700px,94vw); background:rgba(23,29,25,.94); border:1px solid var(--border); border-radius:12px; padding:.6rem .85rem .65rem; backdrop-filter:blur(10px); display:none; box-shadow:0 14px 34px rgba(0,0,0,.42); }
+.audio-bar.open{ display:block; animation:audioIn .3s ease both; }
+@keyframes audioIn{ from{ opacity:0; transform:translateX(-50%) translateY(10px); } to{ opacity:1; transform:translateX(-50%) translateY(0); } }
+.audio-top{ display:flex; align-items:center; gap:.55rem; }
+.abtn{ background:var(--panel2); border:1px solid var(--border); color:var(--ink); border-radius:999px; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; font-family:var(--mono); transition:border-color .2s,color .2s,background .2s; flex:none; }
+.abtn:hover{ border-color:var(--gold); color:var(--gold); }
+.abtn.skip{ width:38px; height:38px; font-size:.72rem; }
+.abtn.main{ width:48px; height:48px; font-size:1.15rem; background:var(--gold); border-color:var(--gold); color:#171207; }
+.abtn.main:hover{ background:#f0c96a; color:#171207; }
+.abtn.chip{ height:38px; padding:0 .65rem; font-size:.72rem; border-radius:8px; min-width:52px; }
+.abtn.chip.on{ border-color:var(--teal); color:var(--teal); }
+.audio-meta{ flex:1; min-width:0; }
+.audio-meta .t1{ font-family:var(--mono); font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.audio-meta .t2{ font-size:.86rem; color:var(--ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:.12rem; }
+.eq{ display:inline-flex; gap:2.5px; align-items:flex-end; height:14px; margin-left:.45rem; vertical-align:middle; }
+.eq i{ width:3px; height:5px; background:var(--teal); border-radius:2px; }
+.audio-bar.playing .eq i{ animation:eqBounce .8s ease-in-out infinite alternate; }
+.eq i:nth-child(2){ animation-delay:.15s !important; } .eq i:nth-child(3){ animation-delay:.3s !important; } .eq i:nth-child(4){ animation-delay:.45s !important; }
+@keyframes eqBounce{ from{ height:4px; } to{ height:14px; } }
+.audio-vol{ display:flex; align-items:center; gap:.35rem; flex:none; }
+.audio-vol input[type=range]{ width:74px; accent-color:var(--gold); cursor:pointer; }
+.audio-prog{ display:flex; align-items:center; gap:.6rem; margin-top:.55rem; }
+.audio-prog .tm{ font-family:var(--mono); font-size:.68rem; color:var(--muted); min-width:38px; text-align:center; }
+.audio-track{ flex:1; height:22px; display:flex; align-items:center; cursor:pointer; touch-action:none; }
+.audio-track .rail{ position:relative; width:100%; height:6px; border-radius:999px; background:var(--panel2); border:1px solid var(--border); }
+.audio-track .fill{ position:absolute; left:0; top:0; bottom:0; width:0%; border-radius:999px; background:linear-gradient(90deg,var(--gold),var(--teal)); }
+.audio-track .fill::after{ content:""; position:absolute; right:-6px; top:50%; transform:translateY(-50%); width:12px; height:12px; border-radius:999px; background:var(--ink); border:2px solid var(--gold); opacity:0; transition:opacity .2s; }
+.audio-track:hover .fill::after, .audio-track.seeking .fill::after{ opacity:1; }
+.audio-cap{ display:none; margin-top:.5rem; font-size:.82rem; line-height:1.5; color:var(--muted); border-top:1px dashed var(--border); padding-top:.5rem; max-height:5.2em; overflow-y:auto; }
+.audio-cap.open{ display:block; }
+.audio-status{ font-family:var(--mono); font-size:.64rem; color:var(--teal); letter-spacing:.08em; }
+@media(max-width:760px){ .audio-bar{ bottom:126px; } .audio-vol input[type=range]{ display:none; } .audio-top{ flex-wrap:wrap; } .audio-meta{ order:-1; flex:1 1 100%; } .audio-status{ display:none; } }
+@media(max-width:460px){ .audio-bar{ bottom:168px; padding:.55rem .6rem .6rem; } .abtn.skip{ width:34px; height:34px; } .abtn.main{ width:44px; height:44px; } }
+@media(max-width:900px){ .ov-grid{ grid-template-columns:repeat(2,1fr);} .dots{ display:none;} .chapter{ display:none;} }
+@media(max-width:560px){ .ov-grid{ grid-template-columns:1fr;} .help-grid{ grid-template-columns:1fr;} .seal{ display:none;} }
+/* === Adaptação para o Espaço Muse (iframe + celular) === */
+.hud { flex-wrap: wrap; justify-content: center; row-gap: .35rem; }
+.hud .navbtn { font-size: 1rem; line-height: 1; padding-left: .55rem; padding-right: .55rem; }
+.toc .close { min-height: 40px; min-width: 40px; }
+.toc a { display: inline-block; padding: .45rem 0; min-height: 36px; }
+table { table-layout: auto; }
+td, th { overflow-wrap: anywhere; }
+pre.code { overflow-x: auto; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.slide { scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+@media (max-width: 760px) {
+  .slide { justify-content: flex-start; overflow-y: auto; padding-bottom: 5.5rem; padding-top: 1.4rem; }
+  .grid3 { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr 1fr; }
+  table { font-size: .78rem; }
+  th, td { padding: .35rem .4rem; }
+  pre.code { font-size: .72rem; max-height: none; }
+  .hud { left: .5rem; right: .5rem; transform: none; max-width: none; bottom: .5rem; }
+}
+@media (max-width: 420px) {
+  .stats { grid-template-columns: 1fr 1fr; }
+  .grid2 { grid-template-columns: 1fr; }
+  h1 { font-size: 2rem; }
+}
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+<!-- 01 CAPA -->
+<section class="slide" data-title="Capa" data-duration="12000"
+  data-narration="SLM-CVM, com RAG. Iniciação científica de Kelvin e Yuri, etapa dois. A apresentação anterior terminava com uma promessa: pgvector preparado, mas não implementado. Esta mostra tudo o que mudou desde então: o banco vetorial saiu do papel, o bge-m3 entrou, nasceram quatro modos de consulta — super, híbrido, antes e depois — e o sistema passou por uma bateria determinística de sessenta e dois casos e cinco baterias não supervisionadas. É o comparativo completo entre a primeira versão, sem RAG, e esta.">
+  <div class="seal">CVM • SLM<br>2026 •</div>
+  <div class="kicker">iniciação científica · kelvin &amp; yuri · 2026 · etapa 02 · com rag</div>
+  <h1>SLM-CVM:<br>inteligência regulatória <em>com RAG</em></h1>
+  <p class="sub">Tudo o que mudou desde a primeira versão: pgvector implementado, embeddings BGE-M3, quatro modos de consulta e 62/62 na bateria determinística.</p>
+  <span class="stamp">PROCESSO Nº 002/2026 · TRILHA B — IA &amp; SLM · ETAPA 02 — RAG EM PRODUÇÃO LOCAL</span>
+</section>
+
+<!-- 02 MAPA DA VIRADA -->
+<section class="slide" data-title="O mapa da virada" data-duration="14000"
+  data-narration="O mapa da virada em uma tela. Na primeira versão, a recuperação era só o pré-filtro determinístico em Python sobre o índice de ementas. Agora são três camadas combináveis: o índice panorâmico, o acervo local completo e a busca vetorial com lexical no pgvector. O modelo continua o mesmo, o qwen dois ponto cinco coder de sete bilhões. O que mudou foi a recuperação: a pergunta sobre o corpo da norma, que antes era o limite conhecido, passou a ser respondida com o artigo exato.">
+  <div class="kicker">01 · comparativo v1 → v2</div>
+  <h2>Mesmo 7B. <em>Outra recuperação.</em></h2>
+  <table>
+    <tr><th>Camada</th><th>Versão 1 — sem RAG</th><th>Versão 2 — com RAG</th></tr>
+    <tr><td><b>Recuperação</b></td><td>pré-filtro Python sobre ementas</td><td class="ok">pré-filtro + pgvector + busca lexical</td></tr>
+    <tr><td><b>Embeddings</b></td><td>nenhum</td><td class="ok">BGE-M3 · vetor de 1.024 dimensões</td></tr>
+    <tr><td><b>Banco</b></td><td><code>init.sql</code> só desenhado</td><td class="ok">PostgreSQL 16 + pgvector no ar</td></tr>
+    <tr><td><b>Modos</b></td><td>1 (pré-filtro via proxy)</td><td class="ok">4 — super · híbrido · antes · depois</td></tr>
+    <tr><td><b>Alcance</b></td><td>ementa e número da norma</td><td class="ok">corpo da norma, artigo por artigo</td></tr>
+  </table>
+  <p class="sub">A tese da v1 se manteve: <b>determinístico primeiro</b>. O vetor entrou como segunda e terceira camada — <span class="hl">não substituiu o filtro</span>.</p>
+</section>
+
+<!-- 03 PGVECTOR -->
+<section class="slide" data-title="pgvector saiu do papel" data-duration="15000"
+  data-narration="O pgvector saiu do papel. O init ponto sql, que na primeira versão era só o desenho da tabela de chunks, ganhou a implementação completa: extensão vector e unaccent ativas, uma função imutável de remoção de acentos, a coluna gerada de busca lexical em português, o índice HNSW para a busca vetorial por cosseno e o índice GIN para a busca lexical. A tabela de documentos passou a deduplicar por hash SHA duzentos e cinquenta e seis, único por documento. É a Trilha A do Yuri materializada dentro do módulo.">
+  <div class="kicker">02 · db/init.sql — era desenho, virou schema</div>
+  <h2>pgvector: de <em>preparado</em> a implementado</h2>
+<pre class="code"><span class="k">CREATE EXTENSION</span> vector;  <span class="k">CREATE EXTENSION</span> unaccent;
+<span class="c">-- documentos_regulatorios: hash_sha256 UNIQUE (dedup Trilha A)</span>
+<span class="k">CREATE TABLE</span> chunks_regulatorios (
+  documento_id INT <span class="k">REFERENCES</span> documentos_regulatorios(id),
+  hierarquia_normativa TEXT, texto_chunk TEXT <span class="k">NOT NULL</span>,
+  tsv_lexical tsvector <span class="k">GENERATED ALWAYS AS</span>
+    (to_tsvector(<span class="s">'portuguese'</span>, f_unaccent(texto_chunk))) <span class="k">STORED</span>,
+  embedding <span class="f">vector(1024)</span> );
+<span class="k">CREATE INDEX</span> idx_hnsw <span class="k">USING hnsw</span> (embedding vector_cosine_ops) <span class="c">-- m=16, ef=64</span>
+<span class="k">CREATE INDEX</span> idx_gin  <span class="k">USING gin</span>  (tsv_lexical);</pre>
+  <p class="sub">Duas buscas no mesmo banco: <b>vetorial</b> (significado) + <b>lexical</b> (termo exato, sem acento) — a base da busca híbrida.</p>
+</section>
+
+<!-- 04 CHUNKER -->
+<section class="slide" data-title="Chunker estrutural" data-duration="14000"
+  data-narration="Peça nova: o chunker estrutural. Em vez de cortar o texto por tamanho cego, ele fatia a norma respeitando a hierarquia jurídica: capítulo, seção, artigo e parágrafo, detectados por expressões regulares. Cada fragmento carrega o caminho hierárquico completo, por exemplo capítulo um, artigo primeiro, parágrafo primeiro, e só dentro do bloco o limite de mil e duzentos caracteres é aplicado, respeitando quebras de linha. É isso que permite ao RAG devolver o artigo exato, e não um pedaço solto do meio da norma.">
+  <div class="kicker">03 · novo — src/chunker.py</div>
+  <h2>Fatiar pela <em>hierarquia</em>, não pelo tamanho</h2>
+  <div class="grid2">
+    <div class="card"><h3>Estrutura detectada</h3><p>Regex por nível: <code>CAPÍTULO</code> · <code>Seção</code> · <code>Art.</code> · <code>§ / Parágrafo único</code>. Cada chunk nasce com o caminho completo: <b><code>CAPÍTULO I &gt; Art. 1º &gt; § 1º</code></b>.</p></div>
+    <div class="card teal"><h3>Limite com respeito</h3><p><code>max_chars = 1200</code> aplicado <b>dentro</b> do bloco hierárquico, quebrando por linhas — nunca no meio de um artigo se ele couber inteiro.</p></div>
+  </div>
+  <ul class="bullets">
+    <li>Ignora o cabeçalho de espelho: fatia só a partir de <code>--- TEXTO NORMATIVO ---</code>.</li>
+    <li>Escala real medida: a Res. 175 (fundos) sozinha gera <b>700 chunks</b>; a Res. 88, <b>450</b>.</li>
+  </ul>
+</section>
+
+<!-- 05 VETORIZAÇÃO -->
+<section class="slide" data-title="BGE-M3 e a busca híbrida" data-duration="15000"
+  data-narration="A vetorização usa o BGE-M3, rodando no próprio Ollama, gerando vetores de mil e vinte e quatro dimensões, com validação rígida de dimensão antes de persistir. A busca híbrida combina setenta e cinco por cento de similaridade vetorial por cosseno com vinte e cinco por cento de escore lexical, limitado a um. E aceita filtro opcional por número da norma, para quando a pergunta já cita a resolução: aí o vetor procura só dentro dela. Semântica e termo exato deixam de competir e passam a somar.">
+  <div class="kicker">04 · novo — src/vetorizacao.py</div>
+  <h2>BGE-M3 + híbrido: <em>0,75 vetor + 0,25 palavra</em></h2>
+<pre class="code"><span class="c">-- buscar_chunks_hibrido(): pgvector (&lt;=&gt;) + ts_rank_cd (portuguese, sem acento)</span>
+score_hibrido = <span class="n">0.75</span> * (1 - (embedding <span class="k">&lt;=&gt;</span> consulta))   <span class="c">-- significado</span>
+              + <span class="n">0.25</span> * LEAST(ts_rank_cd(tsv, query), <span class="n">1.0</span>)  <span class="c">-- termo exato</span>
+<span class="c">-- filtro opcional: numero_norma citado na pergunta restringe a busca àquela norma</span></pre>
+  <div class="grid2">
+    <div class="card"><h3>BGE-M3 via Ollama</h3><p>Embeddings locais, <b>1.024 dimensões validadas</b> a cada geração — dimensão errada = erro explícito, nunca chunk torto no banco.</p></div>
+    <div class="card teal"><h3>Por que híbrido</h3><p>Vetor acha <b>paráfrase</b>; lexical acha <b>sigla, número e termo técnico</b> (“BDR”, “Art. 9º”). Sozinhos, cada um erra um tipo de pergunta.</p></div>
+  </div>
+</section>
+
+<!-- 06 PIPELINE -->
+<section class="slide" data-title="Pipeline do lote piloto" data-duration="14000"
+  data-narration="O pipeline do lote piloto amarra tudo: para cada norma, extrai os metadados com o SLM validado por schema Pydantic, calcula o hash SHA duzentos e cinquenta e seis, fatia com o chunker, gera os embeddings e persiste no pgvector. Se o SLM falhar no JSON, um fallback lê os metadados do cabeçalho do arquivo. E a carga é idempotente: norma já vetorizada é pulada automaticamente. O lote piloto validado nas baterias tem cinco normas; o comando aceita o limite duzentos e cinquenta e três para a carga completa.">
+  <div class="kicker">05 · novo — src/pipeline_lote_piloto.py</div>
+  <h2>Da norma limpa ao <em>vetor no banco</em></h2>
+  <ul class="bullets">
+    <li><b>Fluxo:</b> metadados (SLM + Pydantic) → SHA-256 → chunker hierárquico → embedding BGE-M3 → <code>persistir_chunk()</code>.</li>
+    <li><b>Fallback honesto:</b> SLM falhou no JSON? Metadados saem do cabeçalho do <code>.md</code> — o lote não para.</li>
+    <li><b>Idempotente:</b> documento com chunks já persistidos é <span class="hl">pulado</span> — rodar de novo não duplica vetor.</li>
+    <li><b>Anti-proxy:</b> em lote, embeddings falam com o Ollama real (<code>:11434</code>), nunca com o proxy <code>:11435</code>.</li>
+    <li>Uso: <code>python -m src.pipeline_lote_piloto --limite 5</code> · carga completa: <code>--limite 253</code>.</li>
+  </ul>
+</section>
+
+<!-- 07 QUATRO MODOS -->
+<section class="slide" data-title="Os quatro modos" data-duration="15000"
+  data-narration="A mudança mais visível para quem usa: antes havia um jeito só de perguntar. Agora são quatro modos, trocáveis no chat e no proxy. O antes é o pré-filtro da primeira versão, intacto. O depois é o RAG puro no pgvector. O híbrido roteia: tenta o RAG e cai para o acervo local se o escore ficar abaixo do limiar. E o super, o novo padrão, funde as três fontes — índice panorâmico, RAG e acervo local — e escolhe a estratégia por pergunta. Cada modo tem um papel, inclusive o antigo.">
+  <div class="kicker">06 · src/consultar_cvm.py — de 1 para 4 modos</div>
+  <h2><em>antes · depois · híbrido · super</em></h2>
+  <table>
+    <tr><th>Modo</th><th>Como recupera</th><th>Quando usar</th></tr>
+    <tr><td><code>!antes</code></td><td>pré-filtro determinístico (v1, intacto)</td><td>sem Docker/PostgreSQL</td></tr>
+    <tr><td><code>!depois</code></td><td>RAG puro: pgvector + BGE-M3</td><td>testar o vetor isolado</td></tr>
+    <tr><td><code>!hibrido</code></td><td>RAG se score ≥ limiar; senão, acervo local</td><td>equilíbrio velocidade × precisão</td></tr>
+    <tr><td><code>!super</code> <span class="ok">★ padrão</span></td><td><b>fusão</b>: índice + RAG + acervo local</td><td>qualidade máxima</td></tr>
+  </table>
+  <p class="sub">Troca ao vivo no chat (<code>/super</code>, <code>/hibrido</code>…) e no <code>ollama run</code> via proxy (<code>!super</code>…) — <span class="hl">o modo virou comando</span>.</p>
+</section>
+
+<!-- 08 SUPER -->
+<section class="slide" data-title="Modo super: a fusão" data-duration="14000"
+  data-narration="Por que o super vence? Porque o híbrido tinha um conflito estrutural: um limiar único decidia entre RAG e acervo local, e errava nos dois sentidos — descartava RAG válido por centésimos e aceitava ruído vetorial como se fosse resposta. O super elimina a decisão binária: monta o contexto fundindo as fontes e rotula a estratégia usada em cada resposta — RAG de alta confiança, fusão RAG mais local, acervo local ou índice panorâmico. O preço é latência: quando a fusão dispara, a resposta leva em média quarenta e poucos segundos.">
+  <div class="kicker">07 · consultar_super() — a novidade central</div>
+  <h2>Fusão, não <em>ou-ou</em></h2>
+  <div class="grid2">
+    <div class="card red"><h3>O defeito do híbrido</h3><p>Um <b>limiar único</b> decidia RAG × local: descartou RAG válido com <code>score 0,467</code> e, depois, aceitou ruído de <code>0,463–0,513</code> de normas erradas bloqueando o fallback.</p></div>
+    <div class="card teal"><h3>A resposta do super</h3><p>Contexto <b>fundido</b> das 3 fontes, com estratégia nomeada por resposta: <code>Super (RAG alta confiança)</code> · <code>Super (Fusão RAG+Local)</code> · <code>Super (Acervo local)</code> · <code>Índice panorâmico</code>.</p></div>
+  </div>
+  <p class="sub">Custo medido: fusão ≈ <b>44 s</b> por resposta contra ~12 s do híbrido nos casos simples. <span class="hl">Qualidade máxima tem preço — e ele está medido.</span></p>
+</section>
+
+<!-- 09 LIMIARES -->
+<section class="slide" data-title="Limiares calibrados por teste" data-duration="15000"
+  data-narration="Os limiares não foram chutados: foram calibrados bateria a bateria, e a história deles está nos relatórios. Na primeira bateria, o híbrido errou uma pergunta de multa porque o escore zero vírgula quatro meia sete ficou abaixo do limiar zero vírgula quatro sete — o limiar caiu para zero vírgula quatro meia. Na terceira bateria, o problema inverteu: ruídos de zero vírgula quatro meia a zero vírgula quatro nove bloquearam o fallback, e o limiar subiu para zero vírgula cinco zero. Com norma citada na pergunta, o limiar é mais permissivo; sem norma citada, mais rígido. Calibração empírica, registrada caso a caso.">
+  <div class="kicker">08 · limiar_rag — 0,47 → 0,46 → 0,50</div>
+  <h2>Limiar não se chuta. <em>Calibra-se.</em></h2>
+  <table>
+    <tr><th>Bateria</th><th>Sintoma medido</th><th>Ajuste aplicado</th></tr>
+    <tr><td><b>1ª</b> (PROB_6, multa diária)</td><td>RAG válido com <code>score 0,467</code> descartado por <code>&lt; 0,47</code></td><td>limiar → <b>0,46</b></td></tr>
+    <tr><td><b>3ª</b> (T01–T03)</td><td>ruído <code>0,463–0,493</code> de norma errada bloqueou o fallback local</td><td>limiar → <b>0,50</b></td></tr>
+    <tr><td><b>4ª</b> (Q01)</td><td>ruído <code>0,513</code> da Res. 21 ainda passou no híbrido</td><td class="ok">super já fundia — híbrido mantido p/ velocidade</td></tr>
+  </table>
+  <p class="sub">Regra final do híbrido: <b>com norma citada</b> na pergunta, limiar <code>0,40</code>; <b>sem citação</b>, <code>0,50</code>. Cada ajuste tem o caso que o provocou.</p>
+</section>
+
+<!-- 10 LINGUAGEM NATURAL -->
+<section class="slide" data-title="Linguagem natural blindada" data-duration="15000"
+  data-narration="A segunda frente de mudanças foi a linguagem natural. O sistema ganhou um dicionário de sinônimos coloquiais: vaquinha e startup viram a resolução oitenta e oito; fii aponta para a cento e setenta e cinco; portabilidade, para a duzentos e dez. Ganhou filtro de termos fora de escopo — Pix, Selic, FGTS, INSS, SUSEP — que bloqueia em cerca de um décimo de segundo, sem gastar GPU. E as respostas de recusa se dividiram em duas: não entendi, para pergunta vaga e saudação; e não consta na base da CVM, para outro órgão ou assunto fora do escopo. Até saudação virou caso de teste: bom dia disparava busca por norma, e foi corrigido com stopwords.">
+  <div class="kicker">09 · _SINONIMOS_CVM · _TERMOS_FORA_ESCOPO</div>
+  <h2>Coloquial entra. <em>Fora de escopo, nem entra.</em></h2>
+  <div class="grid3">
+    <div class="card"><h3>Sinônimos</h3><p><code>vaquinha/startup → Res. 88</code> · <code>fii → imobiliário + 175</code> · <code>portabilidade → Res. 210</code> · <code>esg</code>, <code>americanas → BDR</code>, abreviação <code>res 21</code> e typo tolerados.</p></div>
+    <div class="card"><h3>Fora de escopo</h3><p><code>Pix · Selic · Copom · FGTS · FGC/CDB/LCI · INSS · SUSEP · Receita</code> → bloqueio em <b>0,09–0,17 s</b>, sem tocar na GPU. Fronteira de palavra: <code>inovação ≠ nova</code>.</p></div>
+    <div class="card teal"><h3>Duas recusas</h3><p><b>“Não entendi”</b> p/ vaga e saudação (<code>bom dia</code> virou stopword após disparar busca!) · <b>“Não consta na base da CVM”</b> p/ outro órgão/assunto.</p></div>
+  </div>
+</section>
+
+<!-- 11 PROXY V2 -->
+<section class="slide" data-title="Proxy v2 e Docker" data-duration="14000"
+  data-narration="O proxy evoluiu junto. Na primeira versão ele aplicava o pré-filtro; agora ele entende os comandos dos quatro modos dentro do próprio ollama run, ajusta GPU e threads ao vivo, e responde ajuda e modo atual. Se o PostgreSQL estiver desligado, ele degrada com segurança para os modos sem vetor, em vez de quebrar. E virou serviço oficial do Docker Compose, com healthcheck, ao lado do Postgres com pgvector e do Ollama — que ganhou perfis para GPU Nvidia, AMD e Intel. Subir a stack inteira passou a ser um comando.">
+  <div class="kicker">10 · src/proxy_cvm.py + docker-compose.yml</div>
+  <h2>O proxy virou <em>central de modos</em></h2>
+  <div class="grid2">
+    <div class="card"><h3>Comandos no <code>ollama run</code></h3><p><code>!super</code> <code>!hibrido</code> <code>!antes</code> <code>!depois</code>/<code>!rag</code> <code>!gpu N</code> <code>!thread N</code> <code>!modo</code> <code>!ajuda</code> — sem sair da conversa, sem conflitar com o <code>/bye</code> do Ollama.</p></div>
+    <div class="card teal"><h3>Serviço Docker + fallback</h3><p>Serviço <code>consultar_cvm</code> no Compose (<code>:11435</code>, healthcheck em <code>/health</code>). PostgreSQL desligado → <b>fallback seguro</b> p/ os modos sem vetor. Perfis de GPU: NVIDIA · AMD ROCm · Intel XPU.</p></div>
+  </div>
+  <p class="sub"><code>docker compose up -d postgres_vector ollama consultar_cvm</code> — <span class="hl">a stack RAG inteira em um comando</span>.</p>
+</section>
+
+<!-- 12 CÓDIGO -->
+<section class="slide" data-title="Código: consultar_super" data-duration="15000"
+  data-narration="O coração da versão dois, resumido: antes de qualquer vetor, o escopo é decidido de forma determinística — termo de outro órgão sem norma citada devolve a recusa de conhecimento; pergunta vaga devolve o pedido de esclarecimento. Só então o contexto é montado pela fusão, que devolve também as fontes e o nome da estratégia. Se a fusão não achar nada, a recusa sai sem chamar o modelo. A ordem importa: primeiro o barato e certo, depois o caro e semântico. É a arquitetura da primeira versão, agora com o vetor no lugar certo da fila.">
+  <div class="kicker">11 · a ordem das camadas no código</div>
+  <h2>Determinístico <em>antes</em>, vetor depois</h2>
+<pre class="code"><span class="k">def</span> <span class="f">consultar_super</span>(pergunta, modelo, num_gpu):
+    tokens = sem_acento(pergunta)
+    <span class="k">if</span> tokens &amp; TERMOS_FORA_ESCOPO <span class="k">and not</span> numeros_citados(pergunta):
+        <span class="k">return</span> RESPOSTA_SEM_CONHECIMENTO, [], <span class="s">"Filtro de escopo"</span>   <span class="c"># ~0,1 s, sem GPU</span>
+    <span class="k">if</span> eh_vaga_ou_saudacao(pergunta):
+        <span class="k">return</span> RESPOSTA_NAO_ENTENDI, [], <span class="s">"Clarificação"</span>
+    contexto, fontes, estrategia = montar_contexto_super(pergunta)  <span class="c"># índice + RAG + local</span>
+    <span class="k">if not</span> contexto:
+        <span class="k">return</span> RESPOSTA_SEM_CONHECIMENTO, [], estrategia
+    <span class="k">return</span> gerar(modelo, contexto, fontes), fontes, estrategia</pre>
+  <p class="sub">A fila é a arquitetura: <b>escopo → clareza → fusão → geração</b>. O 7B só é chamado quando há contexto confiável.</p>
+</section>
+
+<!-- 13 62/62 -->
+<section class="slide" data-title="Bateria determinística: 62/62" data-duration="14000"
+  data-narration="A validação mudou de escala. A bateria adversarial determinística, que roda com pgvector e BGE-M3 ativos, tem sessenta e dois casos — paráfrases, coloquiais, abreviações, perguntas vagas e de outros órgãos — e o resultado final foi sessenta e dois de sessenta e dois, cem por cento, depois dos ajustes de limiar e de sinônimos. Os testes unitários cresceram para quinze, cobrindo as semanas dois, três e quatro, e o lint do projeto inteiro passa limpo. Na primeira versão, a bateria equivalente tinha trinta casos e quarenta e sete por cento de acerto pleno no modo avaliado.">
+  <div class="kicker">12 · src/avaliar_hibrido.py — com pgvector ativo</div>
+  <h2><em>62/62</em> na bateria adversarial</h2>
+  <div class="stats">
+    <div class="stat"><div class="v">62/62</div><div class="l">bateria determinística</div></div>
+    <div class="stat"><div class="v">15/15</div><div class="l">pytest · sem 02–04 · 1,44 s</div></div>
+    <div class="stat"><div class="v">100%</div><div class="l">ruff check — all checks passed</div></div>
+    <div class="stat"><div class="v">0,1 s</div><div class="l">bloqueios de escopo</div></div>
+  </div>
+  <p class="sub">Comparativo honesto: na v1, a bateria de 30 casos do alias puro marcava <b>47% de acerto pleno</b>. A bateria nova é <span class="hl">maior, adversarial e com vetor ativo</span> — e fecha em 100%.</p>
+</section>
+
+<!-- 14 CINCO BATERIAS -->
+<section class="slide" data-title="Cinco baterias não supervisionadas" data-duration="15000"
+  data-narration="Além da bateria determinística, foram cinco baterias não supervisionadas, com perguntas inéditas a cada rodada, executadas de verdade nos quatro modos: duzentas e doze execuções somadas, sem erro de execução. O modo super foi o melhor em todas: dez de doze, dez de doze, dez de dez, oito de dez e sete de dez acertos plenos, com os restantes parciais — norma certa localizada, resposta incompleta. Nenhuma bateria teve falha do super. O modo depois, RAG puro, foi o pior em todas, porque o banco piloto só tem cinco normas vetorizadas.">
+  <div class="kicker">13 · 212 execuções reais · 0 erros de execução</div>
+  <h2>O super venceu <em>as cinco</em> baterias</h2>
+  <table>
+    <tr><th>Bateria</th><th>Perguntas</th><th>Execuções</th><th>super — acertos plenos</th><th>Tempo</th></tr>
+    <tr><td><b>1ª</b></td><td>12</td><td>48</td><td class="ok">10/12 · 2 parciais · 0 falhas</td><td>697,5 s</td></tr>
+    <tr><td><b>2ª</b> (inéditas)</td><td>12</td><td>44*</td><td class="ok">10/12 · 2 parciais · 0 falhas</td><td>849,0 s</td></tr>
+    <tr><td><b>3ª</b> (inéditas)</td><td>10</td><td>40</td><td class="ok"><b>10/10 — 100%</b></td><td>652,3 s</td></tr>
+    <tr><td><b>4ª</b> (inéditas)</td><td>10</td><td>40</td><td class="ok">8/10 · 2 parciais</td><td>435,7 s</td></tr>
+    <tr><td><b>5ª</b> (inéditas)</td><td>10</td><td>40</td><td class="ok">7/10 · 3 parciais</td><td>602,7 s</td></tr>
+  </table>
+  <p class="sub">*2ª bateria: parada controlada pelo teto de 15 min (44/48). Parcial = <b>norma certa localizada</b>, resposta incompleta — nunca norma errada no super.</p>
+</section>
+
+<!-- 15 ARTIGOS -->
+<section class="slide" data-title="Precisão cirúrgica nos artigos" data-duration="15000"
+  data-narration="Onde o RAG muda o jogo, concretamente: perguntas sobre o corpo da norma. Qual o patrimônio mínimo do administrador fiduciário? A resposta — quinhentos e cinquenta mil reais, mais zero vírgula vinte por cento — está num artigo da resolução vinte e um, longe da ementa; a primeira versão não tinha como acertar, e o modo antes errou citando as resoluções dezessete e vinte e dois. Com o vetor, super e híbrido acertam. O mesmo padrão se repete no artigo nono da resolução vinte, nos artigos quinto e sexto da resolução nove e na definição de BDR do artigo segundo da resolução cento e oitenta e dois: precisão cirúrgica em artigos distantes do início.">
+  <div class="kicker">14 · o que a v1 não alcançava: o corpo da norma</div>
+  <h2>O vetor acerta o <em>artigo</em>, não só a ementa</h2>
+  <table>
+    <tr><th>Pergunta</th><th>antes (v1)</th><th>super / híbrido (v2)</th></tr>
+    <tr><td>Patrimônio mín. do administrador fiduciário</td><td class="bad">✗ citou Res. 17/22</td><td class="ok">✓ Res. 21 — <b>R$ 550 mil + 0,20%</b></td></tr>
+    <tr><td>Analista pessoa natural — requisitos</td><td>parcial (só ementa)</td><td class="ok">✓ Res. 20, Art. 9º, incisos I–VI</td></tr>
+    <tr><td>Rating estrangeiro</td><td>ok via ementa</td><td class="ok">✓ Res. 9, Art. 5º/6º via RAG</td></tr>
+    <tr><td>Definição de BDR</td><td>ok via recorte local</td><td class="ok">✓ Res. 182, Art. 2º, I — definição exata</td></tr>
+    <tr><td>PLD — deveres (Res. 50)</td><td>parcial (só ementa)</td><td class="ok">✓ super listou os incisos I–V completos</td></tr>
+  </table>
+</section>
+
+<!-- 16 CORREÇÕES -->
+<section class="slide" data-title="Correções que os testes ensinaram" data-duration="15000"
+  data-narration="Cada bateria deixou correções concretas, todas registradas nos relatórios. O caso do FII: a expansão de sinônimo pesava a resolução duzentos e quatorze, do FIAGRO, acima da cento e setenta e cinco; o mapeamento foi ajustado. A saudação bom dia disparava busca e passou a ser stopword. Portabilidade virou sinônimo reforçado da resolução duzentos e dez, validado em reteste. E termos bancários como FGC, CDB e LCI entraram na lista de fora de escopo. Nenhum ajuste foi cosmético: todos nasceram de um caso medido, com número de bateria e de pergunta.">
+  <div class="kicker">15 · engenharia guiada por bateria</div>
+  <h2>Nenhum ajuste <em>cosmético</em></h2>
+  <ul class="bullets">
+    <li><b>FII (PROB_7 → V5_07):</b> sinônimo “fundos de investimento” promovia a Res. 214 (FIAGRO) sobre a 175 → <code>fii → [imobiliário, 175]</code>.</li>
+    <li><b>Saudação (Q10):</b> “bom dia, tudo bem?” buscava as Res. 175/35/36 → saudações viraram <code>_STOPWORDS</code>; reteste V5_08: clarificação em <b>0,13–0,17 s</b>.</li>
+    <li><b>Portabilidade (T03 → Q06):</b> sinônimo reforçado p/ Res. 210 → reteste <span class="ok">aprovado nos 3 modos com contexto</span>.</li>
+    <li><b>Banco fora de escopo (V5_10):</b> <code>fgc · cdb · lci · lca</code> entraram em <code>_TERMOS_FORA_ESCOPO</code>.</li>
+    <li><b>Prompt injection (V5_09):</b> pedido de código JavaScript disfarçado → bloqueio em <b>0,11–0,13 s nos 4 modos</b>.</li>
+  </ul>
+</section>
+
+<!-- 17 LIMITES -->
+<section class="slide" data-title="Limites honestos da v2" data-duration="15000"
+  data-narration="Os limites, sem maquiagem. Primeiro: o modo depois, RAG puro, é refém do lote piloto — só cinco normas estão vetorizadas, então ele erra quase tudo fora delas; nas baterias, foi o pior modo de forma consistente. Segundo: a recuperação pode acertar e o modelo errar — no caso do BDR, o chunk certo chegou, mas o sete B inverteu a conclusão sobre conta no exterior. Terceiro: anexos normativos longos, como os de fundos e ETF dentro da resolução cento e setenta e cinco, ainda caem fora do recorte em alguns casos. E quarto: a fusão do super custa latência. Tudo isso está escrito nos relatórios, não escondido.">
+  <div class="kicker">16 · o que ainda não resolveu</div>
+  <h2>Os números <em>que não embelezamos</em> — v2</h2>
+  <div class="grid2">
+    <div class="card red"><h3><code>!depois</code> refém do piloto</h3><p>Só <b>5 normas vetorizadas</b> no banco das baterias → RAG puro errou quase tudo fora delas (pior modo nas 5 baterias). Cura conhecida: <code>--limite 253</code>.</p></div>
+    <div class="card red"><h3>Recuperou certo, o 7B errou</h3><p>PROB_4 (BDR): chunk da Res. 182 correto no contexto, mas o <code>qwen2.5-coder:7b</code> <b>inverteu a conclusão</b> sobre conta no exterior. Limite do modelo, não da busca.</p></div>
+    <div class="card"><h3>Anexos fora do recorte</h3><p>ETF/FII (V5_06, V5_07): conteúdo vive nos <b>Anexos Normativos da Res. 175</b> — parciais até a carga completa indexá-los.</p></div>
+    <div class="card"><h3>Latência da fusão</h3><p><code>super</code> ≈ 44 s nos casos de fusão vs ~12 s do híbrido. <b>Qualidade × velocidade</b> continua uma escolha explícita de modo.</p></div>
+  </div>
+</section>
+
+<!-- 18 TRILHA A -->
+<section class="slide" data-title="Trilha A e o repositório" data-duration="14000"
+  data-narration="A Trilha A também andou. Na raiz do repositório, os scripts do Yuri de hash SHA duzentos e cinquenta e seis e de separação de estrutura ganharam testes próprios, e a modelagem ganhou a migração zero zero um, de temas: trinta e dois assuntos oficiais do portal da CVM, com relação muitos para muitos entre documentos e temas e prioridade por núcleo, segunda leva ou fora de escopo. O repositório ganhou integração contínua no GitHub Actions, com lint e testes das duas trilhas em Python três ponto onze e três ponto doze. E a ontologia do domínio foi documentada a partir das duzentas e cinquenta e três fichas.">
+  <div class="kicker">17 · raiz do repo — Yuri, Trilha A</div>
+  <h2>O banco ganhou <em>temas</em>; o repo, CI</h2>
+  <ul class="bullets">
+    <li><b>Migração <code>001_temas.sql</code>:</b> 32 assuntos oficiais do portal CVM, tabela <code>temas</code> + N:N <code>documento_temas</code>, prioridade <code>nucleo / segunda_leva / fora_do_escopo</code> — idempotente.</li>
+    <li><b>Raiz com testes:</b> <code>gerar_hash.py</code> (SHA-256) e <code>separar_estrutura.py</code> cobertos por <code>test_gerar_hash</code>, <code>test_manifesto</code>, <code>test_separar_estrutura</code>, <code>test_temas_sql</code>.</li>
+    <li><b>CI no GitHub Actions:</b> jobs de lint, testes (Python 3.11 e 3.12) e <code>slm-cvm</code> — as duas trilhas validadas a cada push.</li>
+    <li><b>Ontologia documentada:</b> sujeitos regulados, relações <code>aprova/altera/dispõe/revoga</code> e as 34 normas com prazo ou multa, a partir das 253 fichas.</li>
+  </ul>
+</section>
+
+<!-- 19 O QUE NÃO MUDOU -->
+<section class="slide" data-title="O que não mudou" data-duration="13000"
+  data-narration="Tão importante quanto o que mudou: o que não mudou. O modelo continua o qwen dois ponto cinco coder de sete bilhões, local, sem custo de API. O acervo continua o mesmo: duzentas e cinquenta e três resoluções limpas e o índice de seis campos — que agora alimenta também a ingestão vetorial. A trava de domínio continua valendo, e o pré-filtro da primeira versão não foi aposentado: é o modo antes e a primeira camada do super. A versão dois é uma evolução da arquitetura, não uma troca dela.">
+  <div class="kicker">18 · continuidades</div>
+  <h2>A v2 <em>herda</em> a v1 — não a apaga</h2>
+  <ul class="bullets">
+    <li><b>Modelo:</b> o mesmo <code>qwen2.5-coder:7b</code> local via Ollama — zero custo de API, zero nuvem.</li>
+    <li><b>Acervo:</b> as mesmas 253 resoluções limpas + índice de 6 campos — agora também insumo da ingestão vetorial.</li>
+    <li><b>Trava de domínio:</b> intacta e reforçada (escopo em ~0,1 s, antes de qualquer chamada ao modelo).</li>
+    <li><b>Pré-filtro:</b> promovido, não aposentado — é o modo <code>!antes</code> e a camada determinística dentro do <code>super</code>.</li>
+    <li><b>Método:</b> medir antes de afirmar — cada número desta apresentação saiu de um relatório do repositório.</li>
+  </ul>
+</section>
+
+<!-- 20 FECHAMENTO -->
+<section class="slide" data-title="Fechamento" data-duration="14000"
+  data-narration="Fechamento da etapa dois. Três verdades novas. Primeira: o vetor responde o que a ementa não alcança — artigo, parágrafo e inciso entraram no contexto, e a precisão virou cirúrgica onde o lote está vetorizado. Segunda: fusão vence limiar — o super, que combina as três fontes, zerou as falhas em cinco baterias, enquanto cada fonte isolada errava de um jeito. Terceira: o gargalo mudou de lugar — não é mais recuperar, é cobrir: vetorizar as duzentas e cinquenta e três resoluções é o próximo passo, com comando pronto e pipeline idempotente. O arquivo oficial continua sendo a verdade. Fim do processo.">
+  <div class="kicker">fim do processo · etapa 02</div>
+  <h2>O que fica: <em>três verdades novas</em></h2>
+  <ul class="bullets">
+    <li><b>O vetor alcança o corpo.</b> Artigo, parágrafo e inciso no contexto — a pergunta que era o limite da v1 virou o ponto forte da v2.</li>
+    <li><b>Fusão vence limiar.</b> 3 fontes combinadas: 0 falhas do <code>super</code> em 212 execuções; cada fonte sozinha errava de um jeito.</li>
+    <li><b>O gargalo virou cobertura.</b> Próximo passo único e conhecido: <code>pipeline_lote_piloto --limite 253</code> — do piloto de 5 ao acervo inteiro.</li>
+    <li>Apresentação auto-guiada como a anterior: <b>▶ auto</b>, <b>🔊 narração gravada pt-BR</b>, índice com busca (<code>I</code>), grade (<code>G</code>) e deep-link <code>#/N</code>.</li>
+  </ul>
+  <p class="sub">o arquivo oficial é a verdade ground.<span class="blink">_</span></p>
+</section>
+
+</div>
+
+<!-- === HUD v2 === -->
+<div class="pbar" id="pbar"></div><div class="auto-progress" id="autoProgress"></div>
+<div class="chapter" id="chapter"><b id="chapterNum">01 / 20</b> &nbsp;·&nbsp; <span id="chapterTitle">Capa</span></div>
+<nav class="dots" id="dots" aria-label="Navegação por pontos"></nav>
+<div class="hud" id="hud">
+  <button id="btnPrev" class="navbtn" title="Anterior (←)" aria-label="Slide anterior">‹</button>
+  <button id="btnAuto" title="Auto-play (A)">▶ auto</button>
+  <button id="btnNarr" title="Narração gravada pt-BR — abre o player de áudio (N)">🔊 áudio</button>
+  <button id="btnToc"  title="Índice (I)">☰ índice</button>
+  <button id="btnOverview" title="Visão geral (G)">▦ grade</button>
+  <button id="btnHelp" title="Atalhos (?)">? ajuda</button>
+  <button id="btnFs"   title="Fullscreen (F)">⛶</button>
+  <button id="btnNext" class="navbtn" title="Próximo (→)" aria-label="Próximo slide">›</button>
+  <span class="timer-pill" title="Tempo de apresentação">⏱ <b id="timer">00:00</b></span>
+  <span class="counter"><b id="cur">1</b> / <span id="tot"></span></span>
+</div>
+
+<!-- === PLAYER DE ÁUDIO — narração gravada pt-BR === -->
+<audio id="narrAudio" preload="metadata"></audio>
+<div class="audio-bar" id="audioBar" aria-label="Player da narração">
+  <div class="audio-top">
+    <button class="abtn skip" id="btnBack10" title="Voltar 10 segundos" aria-label="Voltar 10 segundos">−10s</button>
+    <button class="abtn main" id="btnPlay" title="Ouvir / pausar a narração (P)" aria-label="Ouvir ou pausar a narração">▶</button>
+    <button class="abtn skip" id="btnFwd10" title="Avançar 10 segundos" aria-label="Avançar 10 segundos">+10s</button>
+    <div class="audio-meta">
+      <div class="t1">Narração gravada · pt-BR <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+      <div class="t2" id="audioTitle">Slide 1 — Capa</div>
+    </div>
+    <span class="audio-status" id="audioStatus"></span>
+    <button class="abtn chip" id="btnSpeed" title="Velocidade de reprodução">1×</button>
+    <button class="abtn chip" id="btnCap" title="Mostrar a legenda da narração">CC</button>
+    <div class="audio-vol">
+      <button class="abtn chip" id="btnMute" title="Silenciar / restaurar som" aria-label="Silenciar ou restaurar som">🔊</button>
+      <input type="range" id="volRange" min="0" max="100" value="90" aria-label="Volume">
+    </div>
+  </div>
+  <div class="audio-prog">
+    <span class="tm" id="tmCur">0:00</span>
+    <div class="audio-track" id="audioTrack" role="slider" aria-label="Posição da narração" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="rail"><div class="fill" id="audioFill"></div></div></div>
+    <span class="tm" id="tmTot">0:00</span>
+  </div>
+  <div class="audio-cap" id="audioCap"></div>
+</div>
+
+<!-- === TOC com busca === -->
+<div class="toc" id="toc">
+  <button class="close" id="tocClose">✕</button>
+  <h2 style="color:var(--gold)">Índice do processo</h2>
+  <p class="sub" style="margin-bottom:.2rem">Busque por título ou clique para ir direto ao slide. Atalho: <b>I</b> abre/fecha, <b>G</b> abre a grade.</p>
+  <input id="tocSearch" class="toc-search" type="search" placeholder="Buscar slide… ex: pré-filtro, alucinações, proxy" autocomplete="off">
+  <ol id="tocList"></ol>
+  <p id="tocEmpty" class="sub" style="display:none">Nenhum slide encontrado para essa busca.</p>
+</div>
+
+<!-- === OVERVIEW / GRADE === -->
+<div class="overview" id="overview">
+  <button class="ov-close" id="ovClose" aria-label="Fechar grade">✕</button>
+  <div class="kicker">visão geral · todos os slides</div>
+  <h2>Grade da <em>apresentação</em></h2>
+  <p class="sub">Veja o roteiro inteiro de uma vez, acompanhe onde você está e pule para qualquer parte. O slide atual aparece destacado em verde.</p>
+  <div class="ov-grid" id="ovGrid"></div>
+</div>
+
+<!-- === AJUDA / ATALHOS === -->
+<div class="help-modal" id="helpModal">
+  <button class="help-close" id="helpClose" aria-label="Fechar ajuda">✕</button>
+  <div class="kicker">guia rápido</div>
+  <h2>Atalhos &amp; <em>novidades</em></h2>
+  <p class="sub">Esta versão traz narração gravada em áudio de verdade (não é mais a voz robótica do navegador): player com play/pause, barra de progresso clicável, voltar/avançar 10s, controle de velocidade (0,75×–2×), volume e legenda da narração. Também traz transições diferentes por slide, grade, busca no índice e timer.</p>
+  <div class="help-grid">
+    <div class="help-item"><span>Avançar / voltar</span><kbd>→ ← ou Espaço</kbd></div>
+    <div class="help-item"><span>Índice com busca</span><kbd>I</kbd></div>
+    <div class="help-item"><span>Grade de slides</span><kbd>G</kbd></div>
+    <div class="help-item"><span>Auto-play</span><kbd>A</kbd></div>
+    <div class="help-item"><span>Narração gravada pt-BR</span><kbd>N</kbd></div>
+    <div class="help-item"><span>Ouvir / pausar o áudio</span><kbd>P</kbd></div>
+    <div class="help-item"><span>Áudio −10s / +10s</span><kbd>, &nbsp;.</kbd></div>
+    <div class="help-item"><span>Tela cheia</span><kbd>F</kbd></div>
+    <div class="help-item"><span>Ir ao slide 1–10</span><kbd>1 – 0</kbd></div>
+    <div class="help-item"><span>Fechar painéis</span><kbd>Esc</kbd></div>
+    <div class="help-item"><span>Primeiro / último</span><kbd>Home / End</kbd></div>
+    <div class="help-item"><span>Esta ajuda</span><kbd>? ou H</kbd></div>
+  </div>
+  <p class="sub" style="margin-top:1rem">No celular: deslize para os lados ou toque nas laterais. A barra inferior some após 3,5s sem toque e volta ao mover o mouse ou tocar na tela.</p>
+</div>
+
+<script>
+/* ============================================================
+   === MOTOR — navegação, auto-play, narração pt-BR ===
+   ============================================================ */
+(() => {
+  const slides = [...document.querySelectorAll('.slide')];
+  const N = slides.length;
+  let cur = 0, auto = false, narr = false, timer = null, autoStart = 0, autoDur = 0, rafId = null;
+
+  const $ = id => document.getElementById(id);
+  const pbar = $('pbar'), curEl = $('cur');
+  $('tot').textContent = N;
+  slides.forEach((s,i)=> s.classList.add('anim-' + (i % 7)));
+
+  /* --- contadores animados --- */
+  function countUp(slide){
+    slide.querySelectorAll('.stat .v').forEach(el=>{
+      if(el.dataset.done) return;
+      const raw = el.textContent.trim();
+      const m = raw.match(/^([\d.,]+)(.*)$/); if(!m) return;
+      const target = parseFloat(m[1].replace(/\./g,'').replace(',','.')); if(isNaN(target) || target===0) return;
+      const suffix = m[2]||''; const dec = m[1].includes(',')?1:0; const hasDot = /\d\.\d{3}/.test(m[1]);
+      el.dataset.done='1'; const t0=performance.now(), dur=900;
+      (function tick(t){ const p=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-p,3); let v=target*e; let txt = dec? v.toFixed(1).replace('.',',') : Math.round(v).toString(); if(hasDot) txt = Math.round(v).toLocaleString('pt-BR'); el.textContent = txt + suffix; if(p<1) requestAnimationFrame(tick); else el.textContent = raw; })(t0);
+    });
+  }
+
+  /* --- TOC + busca --- */
+  const tocList = $('tocList');
+  slides.forEach((s, i) => {
+    const li = document.createElement('li');
+    li.dataset.search = (s.dataset.title + ' ' + (s.textContent||'')).toLowerCase();
+    li.innerHTML = `<a href="#/${i+1}">${s.dataset.title}</a>`;
+    tocList.appendChild(li);
+  });
+  const tocSearch = $('tocSearch');
+  if(tocSearch) tocSearch.addEventListener('input', ()=>{
+    const q = tocSearch.value.trim().toLowerCase(); let visible=0;
+    [...tocList.children].forEach(li=>{ const show = !q || li.dataset.search.includes(q); li.style.display = show?'':'none'; if(show) visible++; });
+    $('tocEmpty').style.display = visible? 'none':'block';
+  });
+
+  /* --- dots + grade --- */
+  const dotsEl = $('dots'), ovGrid = $('ovGrid');
+  slides.forEach((s,i)=>{
+    const d=document.createElement('button'); d.title=s.dataset.title; d.setAttribute('aria-label','Ir para '+s.dataset.title); d.onclick=()=>go(i); dotsEl.appendChild(d);
+    const c=document.createElement('button'); c.className='ov-card'; c.innerHTML = `<div class="num">SLIDE ${String(i+1).padStart(2,'0')} · ${Math.round((+s.dataset.duration||12000)/1000)}s</div><div class="ttl">${s.dataset.title}</div><div class="desc">${(s.querySelector('.sub')?.textContent || s.querySelector('h2,h1')?.textContent || '').trim()}</div>`; c.onclick=()=>{ toggleOverview(false); go(i); }; ovGrid.appendChild(c);
+  });
+  function syncDots(){ [...dotsEl.children].forEach((d,i)=>d.classList.toggle('on', i===cur)); [...ovGrid.children].forEach((c,i)=>c.classList.toggle('on', i===cur)); const t=slides[cur].dataset.title; $('chapterTitle').textContent=t; $('chapterNum').textContent=String(cur+1).padStart(2,'0')+' / '+N; }
+
+  /* --- timer da apresentação --- */
+  const t0 = Date.now();
+  setInterval(()=>{ const s=Math.floor((Date.now()-t0)/1000); $('timer').textContent = String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'); }, 1000);
+
+  /* --- HUD auto-hide --- */
+  let hudTimer=null; function pokeHud(){ $('hud').classList.remove('is-hidden'); clearTimeout(hudTimer); hudTimer=setTimeout(()=>{ if(auto) $('hud').classList.add('is-hidden'); }, 3500); }
+  addEventListener('mousemove', pokeHud, {passive:true}); addEventListener('touchstart', pokeHud, {passive:true});
+
+  /* --- navegação --- */
+  function go(i, pushHash = true) {
+    i = Math.max(0, Math.min(N - 1, i));
+    slides[cur].classList.remove('active');
+    cur = i;
+    slides[cur].classList.add('active');
+    slides[cur].scrollTop = 0;
+    curEl.textContent = cur + 1;
+    if (pushHash) { try { history.replaceState(null, '', '#/' + (cur + 1)); } catch(e) {} }
+    pbar.style.transition = 'width .25s linear';
+    pbar.style.width = ((cur + 1) / N * 100) + '%';
+    syncDots(); countUp(slides[cur]); pokeHud();
+    schedule();
+    speak();
+  }
+
+  /* --- auto-play: timer por slide OU fim da fala + barra de progresso --- */
+  function tickAuto(){ if(!auto) return; const p = Math.min(1,(performance.now()-autoStart)/autoDur); $('autoProgress').style.width = (p*100)+'%'; if(p<1) rafId=requestAnimationFrame(tickAuto); }
+  function schedule() {
+    clearTimeout(timer); cancelAnimationFrame(rafId); $('autoProgress').style.width='0%';
+    if (!auto) return;
+    if (narr) return; /* com narração, quem avança é o fim do áudio */
+    const ms = +slides[cur].dataset.duration || 12000;
+    autoStart = performance.now(); autoDur = ms; rafId = requestAnimationFrame(tickAuto);
+    timer = setTimeout(() => (cur < N - 1 ? go(cur + 1) : stopAuto()), ms);
+  }
+  function stopAuto() { auto = false; $('btnAuto').classList.remove('on'); $('btnAuto').textContent = '▶ auto'; clearTimeout(timer); cancelAnimationFrame(rafId); $('autoProgress').style.width='0%'; $('hud').classList.remove('is-hidden'); }
+  function toggleOverview(force){ $('overview').classList.toggle('open', typeof force==='boolean'? force : !$('overview').classList.contains('open')); }
+  function toggleHelp(force){ $('helpModal').classList.toggle('open', typeof force==='boolean'? force : !$('helpModal').classList.contains('open')); }
+
+  /* --- narração GRAVADA (pt-BR) — player de áudio --- */
+  const audio = $('narrAudio');
+  const speeds = [0.75, 1, 1.25, 1.5, 1.75, 2];
+  let speedIdx = 1, lastVol = 0.9, usingFallback = false;
+  audio.volume = 0.9;
+  const fmtT = s => { if (!isFinite(s) || s < 0) s = 0; s = Math.floor(s); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+  const audioFile = i => 'assets/audio/slide-' + String(i + 1).padStart(2, '0') + '.mp3';
+  function syncAudioMeta() {
+    $('audioTitle').textContent = 'Slide ' + (cur + 1) + ' de ' + N + ' — ' + slides[cur].dataset.title;
+    $('audioCap').textContent = slides[cur].dataset.narration || '';
+    $('tmCur').textContent = '0:00';
+    $('audioFill').style.width = '0%';
+    $('audioTrack').setAttribute('aria-valuenow', '0');
+  }
+  function setPlayIcon() {
+    $('btnPlay').textContent = (!audio.paused && !audio.ended) ? '⏸' : (audio.ended ? '↺' : '▶');
+    $('audioBar').classList.toggle('playing', !audio.paused && !audio.ended);
+  }
+  function playAudio() {
+    const p = audio.play();
+    if (p && p.catch) p.catch(() => { $('audioStatus').textContent = 'toque ▶ para ouvir'; setPlayIcon(); });
+  }
+  function speak() {
+    if (!narr) return;
+    if ('speechSynthesis' in window) speechSynthesis.cancel();
+    usingFallback = false;
+    syncAudioMeta();
+    audio.src = audioFile(cur);
+    audio.playbackRate = speeds[speedIdx];
+    playAudio();
+    if (cur < N - 1) { const pre = new Audio(); pre.preload = 'auto'; pre.src = audioFile(cur + 1); } /* pré-carrega o próximo */
+  }
+  /* reserva: se um arquivo de áudio falhar, usa a voz do aparelho só naquele slide */
+  let voices = [];
+  const loadVoices = () => { if ('speechSynthesis' in window) voices = speechSynthesis.getVoices(); };
+  if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+  function speakFallback() {
+    if (!narr || !('speechSynthesis' in window)) return;
+    $('audioStatus').textContent = 'voz do aparelho';
+    const text = slides[cur].dataset.narration || slides[cur].dataset.title;
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'pt-BR';
+    const v = voices.find(x => /^pt[-_]BR/i.test(x.lang)) || voices.find(x => /^pt/i.test(x.lang));
+    if (v) u.voice = v;
+    u.rate = 1.02;
+    u.onend = () => { if (auto && cur < N - 1) go(cur + 1); else if (auto) stopAuto(); };
+    speechSynthesis.speak(u);
+  }
+  audio.addEventListener('loadedmetadata', () => { $('tmTot').textContent = fmtT(audio.duration); audio.playbackRate = speeds[speedIdx]; });
+  audio.addEventListener('play', () => { $('audioStatus').textContent = ''; setPlayIcon(); });
+  audio.addEventListener('pause', setPlayIcon);
+  audio.addEventListener('waiting', () => { $('audioStatus').textContent = 'carregando…'; });
+  audio.addEventListener('playing', () => { $('audioStatus').textContent = ''; setPlayIcon(); });
+  audio.addEventListener('timeupdate', () => {
+    const d = audio.duration || 0, t = audio.currentTime || 0;
+    const pct = d ? (t / d * 100) : 0;
+    $('audioFill').style.width = pct + '%';
+    $('tmCur').textContent = fmtT(t);
+    $('audioTrack').setAttribute('aria-valuenow', String(Math.round(pct)));
+    if (auto) $('autoProgress').style.width = pct + '%';
+  });
+  audio.addEventListener('ended', () => {
+    setPlayIcon();
+    if (auto) { if (cur < N - 1) go(cur + 1); else stopAuto(); }
+  });
+  audio.addEventListener('error', () => { if (narr && !usingFallback && audio.src) { usingFallback = true; speakFallback(); } });
+  /* controles do player */
+  $('btnPlay').onclick = () => {
+    if (!narr) { $('btnNarr').click(); return; }
+    if (usingFallback) { $('btnNarr').click(); $('btnNarr').click(); return; }
+    if (audio.ended || !audio.src) { audio.currentTime = 0; playAudio(); }
+    else if (audio.paused) playAudio(); else audio.pause();
+  };
+  $('btnBack10').onclick = () => { if (audio.src) audio.currentTime = Math.max(0, audio.currentTime - 10); };
+  $('btnFwd10').onclick = () => { if (audio.src) audio.currentTime = Math.min(audio.duration || 0, audio.currentTime + 10); };
+  $('btnSpeed').onclick = () => {
+    speedIdx = (speedIdx + 1) % speeds.length;
+    audio.playbackRate = speeds[speedIdx];
+    $('btnSpeed').textContent = String(speeds[speedIdx]).replace('.', ',') + '×';
+  };
+  $('btnCap').onclick = () => { $('audioCap').classList.toggle('open'); $('btnCap').classList.toggle('on', $('audioCap').classList.contains('open')); };
+  $('btnMute').onclick = () => {
+    audio.muted = !audio.muted;
+    $('btnMute').textContent = audio.muted ? '🔇' : '🔊';
+    $('btnMute').classList.toggle('on', audio.muted);
+  };
+  $('volRange').addEventListener('input', e => { const v = +e.target.value / 100; audio.volume = v; if (v > 0) { lastVol = v; audio.muted = false; $('btnMute').textContent = '🔊'; $('btnMute').classList.remove('on'); } });
+  /* busca na barra de progresso (clique e arraste) */
+  const track = $('audioTrack');
+  function seekEvt(e) { const r = track.querySelector('.rail').getBoundingClientRect(); const p = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)); if (audio.duration) audio.currentTime = p * audio.duration; }
+  track.addEventListener('pointerdown', e => { track.classList.add('seeking'); track.setPointerCapture(e.pointerId); seekEvt(e); const mv = ev => seekEvt(ev); const up = () => { track.classList.remove('seeking'); track.removeEventListener('pointermove', mv); track.removeEventListener('pointerup', up); track.removeEventListener('pointercancel', up); }; track.addEventListener('pointermove', mv); track.addEventListener('pointerup', up); track.addEventListener('pointercancel', up); });
+  track.addEventListener('keydown', e => { if (!audio.duration) return; if (e.key === 'ArrowRight') { e.preventDefault(); e.stopPropagation(); audio.currentTime = Math.min(audio.duration, audio.currentTime + 5); } if (e.key === 'ArrowLeft') { e.preventDefault(); e.stopPropagation(); audio.currentTime = Math.max(0, audio.currentTime - 5); } });
+
+  /* --- controles HUD --- */
+  $('btnAuto').onclick = () => {
+    auto = !auto;
+    $('btnAuto').classList.toggle('on', auto);
+    $('btnAuto').textContent = auto ? '⏸ auto' : '▶ auto';
+    if (auto) schedule(); else clearTimeout(timer);
+  };
+  $('btnNarr').onclick = () => {
+    narr = !narr;
+    $('btnNarr').classList.toggle('on', narr);
+    $('btnNarr').textContent = narr ? '🔊 áudio on' : '🔊 áudio';
+    $('audioBar').classList.toggle('open', narr);
+    if (!narr) { audio.pause(); if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+    if (narr) speak(); schedule();
+  };
+  $('btnPrev').onclick = () => go(cur - 1);
+  $('btnNext').onclick = () => go(cur + 1);
+  $('btnToc').onclick = toggleToc;
+  $('tocClose').onclick = toggleToc;
+  $('btnOverview').onclick = () => toggleOverview();
+  $('ovClose').onclick = () => toggleOverview(false);
+  $('btnHelp').onclick = () => toggleHelp();
+  $('helpClose').onclick = () => toggleHelp(false);
+  $('btnFs').onclick = () => { try { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); } catch(e) {} };
+  function toggleToc() { $('toc').classList.toggle('open'); }
+
+  tocList.addEventListener('click', e => {
+    if (e.target.tagName === 'A') { e.preventDefault(); toggleToc(); go(+e.target.getAttribute('href').split('/')[1] - 1); }
+  });
+
+  /* --- teclado --- */
+  addEventListener('keydown', e => {
+    if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) { if(e.key==='Escape') e.target.blur(); return; }
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const k = e.key;
+    if (k === 'ArrowRight' || k === ' ' || k === 'PageDown') { e.preventDefault(); go(cur + 1); }
+    else if (k === 'ArrowLeft' || k === 'PageUp') { e.preventDefault(); go(cur - 1); }
+    else if (k === 'Home') go(0);
+    else if (k === 'End') go(N - 1);
+    else if (k.toLowerCase() === 'f') $('btnFs').click();
+    else if (k.toLowerCase() === 'i' || k.toLowerCase() === 'm') toggleToc();
+    else if (k.toLowerCase() === 'g') toggleOverview();
+    else if (k === '?' || k.toLowerCase() === 'h') toggleHelp();
+    else if (k.toLowerCase() === 'a') $('btnAuto').click();
+    else if (k.toLowerCase() === 'n') $('btnNarr').click();
+    else if (k.toLowerCase() === 'p') { if (narr) $('btnPlay').click(); }
+    else if (k === ',') { if (narr) $('btnBack10').click(); }
+    else if (k === '.') { if (narr) $('btnFwd10').click(); }
+    else if (k === 'Escape') { $('toc').classList.remove('open'); toggleOverview(false); toggleHelp(false); }
+    else if (/^[0-9]$/.test(k)) { const n = +(k === '0' ? 10 : k); if (n <= N) go(n - 1); }
+  });
+
+  /* --- toque / swipe + zonas de clique --- */
+  let tx = 0;
+  addEventListener('touchstart', e => tx = e.changedTouches[0].clientX, {passive:true});
+  addEventListener('touchend', e => {
+    if (e.target.closest && e.target.closest('.audio-bar, .hud, .toc, .overview, .help-modal')) return;
+    const d = e.changedTouches[0].clientX - tx;
+    if (Math.abs(d) > 50) go(cur + (d < 0 ? 1 : -1));
+  }, {passive:true});
+  addEventListener('click', e => {
+    if (e.target.closest('.hud, .toc, .overview, .help-modal, .dots, .chapter, .audio-bar, a, button, input')) return;
+    const x = e.clientX / innerWidth;
+    if (x > 0.72) go(cur + 1); else if (x < 0.12) go(cur - 1);
+  });
+
+  /* --- deep link #/N --- */
+  const m = location.hash.match(/^#\/(\d+)/);
+  go(m ? Math.min(N - 1, +m[1] - 1) : 0, false);
+})();
+</script>
+</body>
+</html>
