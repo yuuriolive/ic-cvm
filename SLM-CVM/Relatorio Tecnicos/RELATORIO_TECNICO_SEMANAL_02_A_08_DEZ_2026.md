@@ -42,7 +42,7 @@ No período analisado, o projeto avançou da entrega do pipeline vetorial da Eta
 ## 3. Validação e Resultados Quantitativos
 
 * **Lint (`ruff check .`):** ✅ `All checks passed!`
-* **Testes Unitários (`pytest -v`):** ✅ **15/15 aprovados** ([`tests/test_semana02.py`](../tests/test_semana02.py), [`tests/test_semana03.py`](../tests/test_semana03.py), [`tests/test_semana04.py`](../tests/test_semana04.py)).
+* **Testes Unitários (`pytest -v`):** ✅ **20/20 aprovados** ([`tests/test_semana02.py`](../tests/test_semana02.py), [`tests/test_semana03.py`](../tests/test_semana03.py), [`tests/test_semana04.py`](../tests/test_semana04.py), [`tests/test_schema_s05.py`](../tests/test_schema_s05.py)).
 * **Bateria Adversarial Determinística (`src/avaliar_hibrido.py` com `pgvector` ativo):** ✅ **62/62 casos aprovados (100%)**.
 * **Baterias Não Supervisionadas (5 rodadas + execução unificada):**
   * Relatórios detalhados em [`RELATORIO_COMPARATIVO_MODOS.md`](../RELATORIO_COMPARATIVO_MODOS.md) e [`RELATORIO_CONSOLIDADO_TESTES.md`](../RELATORIO_CONSOLIDADO_TESTES.md).
@@ -52,12 +52,12 @@ No período analisado, o projeto avançou da entrega do pipeline vetorial da Eta
 
 ## 4. Auditoria da Planilha e Planejamento da Etapa 02 (`UC02` — Semanas 05 a 08)
 
-* **Planilha Atualizada:** Aba `Plano - Kelvin (CVM - IA & RAG)` em [`Plano de Trabalho e Acompanhamento`](../Plano%20de%20Trabalho%20e%20Acompanhamento%20-%20Arquitetura%20RAG%20Regulat%C3%B3rio%20(CVM%2C%20ANVISA%2C%20ANS).xlsx) revisada de `S01` a `S28`:
-  * **14 Concluído** (`S01`–`S04`, `S10`, `S12`, `S13`, `S15`, `S17`, `S19`, `S23`, `S24`, `S27`, `S28`)
-  * **9 Em Andamento** (`S05`–`S09`, `S11`, `S14`, `S20`, `S21`)
+* **Planilha Atualizada:** Aba `Plano - Kelvin (CVM - IA & RAG)` em [`Plano de Trabalho e Acompanhamento`](../Plano%20de%20Trabalho%20e%20Acompanhamento%20-%20Arquitetura%20RAG%20Regulat%C3%B3rio%20(CVM%2C%20ANVISA%2C%20ANS).xlsx) revisada de `S01` a `S28` (com fechamento da `S05`):
+  * **15 Concluído** (`S01`–`S05`, `S10`, `S12`, `S13`, `S15`, `S17`, `S19`, `S23`, `S24`, `S27`, `S28`)
+  * **8 Em Andamento** (`S06`–`S09`, `S11`, `S14`, `S20`, `S21`)
   * **5 Pendente** (`S16`, `S18`, `S22`, `S25`, `S26`)
 * **Backlog e Roteiros das Semanas `UC02`:**
-  * [`tasks/pendencias/README.md`](../tasks/pendencias/README.md): consolidação de todas as tarefas em andamento e pendentes.
+  * [`tasks/pendencias/README.md`](../tasks/pendencias/README.md): consolidação de todas as tarefas em andamento e pendentes, incluindo o registro na **`S21`** da arquitetura híbrida **norma + dado vivo** para a Etapa 6 (RAG `pgvector` para regras normativas, como a Resolução CVM nº 175, + MCP [`Mcp-Brasil/mcp-brasil`](https://github.com/Mcp-Brasil/mcp-brasil) consultando dados cadastrais/numéricos atuais no DuckDB sobre `dados.cvm.gov.br`).
   * [`tasks/sem05/README.md`](../tasks/sem05/README.md): evolução para `schemas/cvm.py` + JSON Schema + exemplos válidos/inválidos + `tests/test_schema_s05.py`.
   * [`tasks/sem06/README.md`](../tasks/sem06/README.md): criação de `prompts/cvm/s06_fewshot.txt` + validação `null` via `model_validate_json`.
   * [`tasks/sem07/README.md`](../tasks/sem07/README.md): criação de `workers/core.py` (`asyncio.Queue`) + `workers/cvm_worker.py` + `tests/test_s07_worker.py`.
@@ -71,6 +71,7 @@ No período analisado, o projeto avançou da entrega do pipeline vetorial da Eta
 * **Contratos criados:** [`schemas/common.py`](../schemas/common.py) (`NormativeMetadata` com `extra="forbid"`) e [`schemas/cvm.py`](../schemas/cvm.py) (`CVMMetadata` + `exportar_json_schema()`).
 * **Artefatos exportados:** [`schemas/json/cvm.schema.json`](../schemas/json/cvm.schema.json), [`schemas/examples/cvm_valid.json`](../schemas/examples/cvm_valid.json), [`schemas/examples/cvm_invalid.json`](../schemas/examples/cvm_invalid.json) e [`schemas/README.md`](../schemas/README.md).
 * **Testes unitários (`tests/test_schema_s05.py`):** **5/5 aprovados** (suíte completa: **20/20 aprovados**; `ruff check .` sem erros).
-* **Bateria com modelo real (`qwen2.5:3b` na porta `11434`, zero-shot com `format=CVMMetadata.model_json_schema()`):**
-  * **4/4 respostas válidas** no `CVMMetadata.model_validate_json` (0 erros de schema, 0 campos extras, `null` preservado quando ausente).
-  * **Diagnóstico empírico:** sem exemplos *few-shot*, o modelo `3b` deixou `identifier`, `market_participant` e `evidence_excerpt` como `None` e inverteu datas (`2502-02-20`, `2710-10-20`), demonstrando que JSON Schema válido não substitui *few-shot* (próximo passo da **Semana 06** em `prompts/cvm/s06_fewshot.txt`).
+* **Padronização do Modelo:** confirmação de **`qwen2.5:3b`** como modelo padrão do projeto (`qwen2.5-coder:7b` mantido como opcional) e atualização das documentações correlatas.
+* **Bateria com modelo real (`qwen2.5:3b` em `http://127.0.0.1:11434`, zero-shot com `format=CVMMetadata.model_json_schema()`):**
+  * **5/5 respostas válidas** no `CVMMetadata.model_validate_json` (0 erros de schema, 0 campos extras, `null` preservado quando ausente).
+  * **Diagnóstico empírico:** sem exemplos *few-shot*, o modelo `3b` ainda omite/deixa `null` alguns campos específicos e pode inverter datas, demonstrando que JSON Schema válido não substitui *few-shot* (próximo passo da **Semana 06** em `prompts/cvm/s06_fewshot.txt`).
