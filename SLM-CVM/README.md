@@ -1,322 +1,242 @@
-# SLM-CVM: Extração e Inteligência Regulatória com Small Language Models
+# SLM-CVM — Inteligência Regulatória e RAG com Small Language Models
 
-Projeto de Iniciação Científica focado no processamento, extração estruturada e recuperação inteligente (RAG) de normas da **CVM (Comissão de Valores Mobiliários)** utilizando modelos de linguagem de pequeno porte (**SLMs — Small Language Models**) em ambiente local e seguro, aliado a um banco de dados relacional e vetorial.
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-v2-E92063?logo=pydantic&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-qwen2.5%3A3b-000000?logo=ollama&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL%2016-pgvector-4169E1?logo=postgresql&logoColor=white)
+![Ruff](https://img.shields.io/badge/Lint-Ruff-D7FF64?logo=ruff&logoColor=black)
+![Pytest](https://img.shields.io/badge/Tests-20%2F20%20passed-2EA44F?logo=pytest&logoColor=white)
+
+Projeto de Iniciação Científica dedicado ao processamento, à extração estruturada de metadados e à recuperação aumentada por geração (**RAG**) sobre normas da **Comissão de Valores Mobiliários (CVM)**, executando **Small Language Models (SLMs)** localmente com privacidade, controle de escopo e validação estrita de contratos.
 
 ---
 
-## 👥 Dupla e Trilhas de Pesquisa
+## 1. Equipe e Trilhas de Pesquisa
 
-O projeto é conduzido em conjunto, organizado em duas trilhas complementares:
-
-| Pesquisador | Trilha | Foco Principal |
+| Pesquisador | Trilha | Responsabilidades Principais |
 |---|---|---|
-| **Kelvin** | **Trilha B: IA & SLM** | Infraestrutura de inferência local (Ollama nativo ou Docker), seleção de modelos SLM (`qwen2.5-coder:7b`), organização do acervo (`organizar_resolucoes.py`), compreensão do assunto por prompt trava (`compreender_resolucoes.py`), validação estruturada com Pydantic e geração de embeddings. |
-| **Yuri** | **Trilha A: Dados & Banco** | Modelagem relacional/vetorial (`pgvector`), governança do Data Lake, ingestão documental, deduplicação por hash (SHA-256) e catalogação do acervo da CVM. |
+| **Kelvin** | **Trilha B — IA, SLM & RAG** | Infraestrutura de inferência local (Ollama nativo/Docker), padronização SLM (`qwen2.5:3b`), limpeza normativa, contratos Pydantic v2, geração de embeddings (`bge-m3`), busca híbrida, orquestração (`!super`) e avaliação quantitativa. |
+| **Yuri** | **Trilha A — Dados & Banco** | Modelagem relacional/vetorial (`PostgreSQL 16 + pgvector`), governança do Data Lake, ingestão documental, deduplicação por hash (`SHA-256`) e catalogação do acervo regulatório da CVM. |
 
 ---
 
-## 🏗️ Arquitetura da Solução
+## 2. Arquitetura da Solução
 
-```
-[Acervo Normativo CVM (docs/resolucoes/**/*.md)]
+```text
+[Acervo Normativo CVM (docs/resolucoes/**/*.md — 253 resoluções)]
                  │
                  ▼
-       ┌──────────────────────────┐
-       │ 1. organizar_resolucoes  │  limpa ruído (fonte/mirror/PDF/rodapé)
-       │    (src/)                 │  → data_lake/processed/ + _indice_assuntos.json
-       └──────────────────────────┘
+      ┌────────────────────────────────────────┐
+      │ 1. Limpeza e Organização               │  src/organizar_resolucoes.py
+      │    Remove ruído de espelho/anexos/rodapé│  -> data_lake/processed/ + _indice_assuntos.json
+      └────────────────────────────────────────┘
                  │
-                 ▼
-       ┌──────────────────────────┐
-       │ 2. compreender_slm       │  SLM explica APENAS o assunto
-       │    (compreender_...)     │  PT-BR · sem código · sem história
-       └──────────────────────────┘
-            │               │
-     (Ollama local) (JSON Schema Pydantic)
-            │               │
-            ▼               ▼
-   Ollama (qwen2.5-coder:7b) ──► [fichas de assunto JSON]
-            │
-            ▼
-   [PostgreSQL 16 + pgvector (BGE-M3)]  ← etapa 02 (RAG)
+                 ├──────────────────────────────────────────┐
+                 ▼                                          ▼
+┌────────────────────────────────────┐    ┌────────────────────────────────────────┐
+│ 2. Extração Estruturada (Pydantic) │    │ 3. Chunking & Vetorização (RAG)        │
+│    schemas/cvm.py (CVMMetadata)    │    │    src/chunker.py + src/vetorizacao.py │
+│    Ollama (qwen2.5:3b) + JSON Schema│   │    Embeddings BGE-M3 (1024 dims)       │
+└────────────────────────────────────┘    └────────────────────────────────────────┘
+                                                            │
+                                                            ▼
+                                          ┌────────────────────────────────────────┐
+                                          │ 4. PostgreSQL 16 + pgvector            │
+                                          │    Busca Híbrida (Vetorial + Lexical)  │
+                                          └────────────────────────────────────────┘
+                                                            │
+                                                            ▼
+                                          ┌────────────────────────────────────────┐
+                                          │ 5. Orquestrador & Proxy Ollama         │
+                                          │    src/consultar_cvm.py (!super)       │
+                                          │    src/proxy_cvm.py (:11435 -> :11434) │
+                                          └────────────────────────────────────────┘
 ```
 
 ### Componentes Principais
 
-1. **Ollama (Inferência Local e Privada)**:
-   - Roda em **Docker** (`docker-compose.yml`, porta `11434`) ou nativo.
-   - Modelo padrão: `qwen2.5:3b` — leve, rápido no container e segue JSON Schema via `format`. O `qwen2.5-coder:7b` fica disponível como opção via `--modelo` / `--base`.
-2. **Organização do acervo (`src/organizar_resolucoes.py`)**:
-   - Remove do `.md` bruto as linhas de fonte/espelho, a seção de anexos (PDF/DOC), as marcações `<sub>Fonte</sub>`, o rodapé de espelho e o bloco de assinatura.
-   - Mantém cabeçalho de metadados + **texto normativo puro**, escreve em `data_lake/processed/<subpasta>/` e emite `data_lake/processed/_indice_assuntos.json`.
-   - 253 resoluções organizadas, com colisão à prova de path (2 normas multi-tag com mesmo número saíram em pastas distintas).
-3. **Compreensão do assunto (`src/compreender_resolucoes.py`)**:
-   - System-prompt trava: **pt-BR, apenas o objeto da norma, sem código, sem história, só CVM/resoluções**.
-   - Saída forçada ao schema `CompreensaoAssunto` (`norma`, `assunto`, `se_aplica_a`, `tem_prazo_ou_multa`) via JSON Schema.
-   - Execução: 253 fichas em ~19 min, 0 erro → `tests/compreensao_resolucoes.json`.
-4. **Extração de metadados (`src/teste_extracao_slm.py`)**:
-   - A "ficha normativa" rígida `FichaNormativa` via Pydantic (`orgao`, `numero_norma`, `assunto_principal`, `possui_prazo_ou_multa`). Aceita `--texto-arquivo` e `--modelo`.
-5. **PostgreSQL + pgvector (etapa 02 — RAG)**:
-   - Tabela `chunks_regulatorios` com `embedding vector(1024)` (`db/init.sql`), pronta para BGE-M3 e busca semântica.
-6. **Modelo-alias com trava de domínio (`cvm-resolucoes`)**:
-   - Registro no Ollama (via [`src/criar_modelo_trava.py`](./src/criar_modelo_trava.py)) a partir de `qwen2.5:3b` (ou `qwen2.5-coder:7b` opcional via `--base`, `num_ctx=16384`, `temperature=0`, `repeat_penalty=1.1`) com system prompt **embutido no modelo**.
-   - **Escopo estrito e triagem temática:** focado **exclusivamente nas Resoluções da CVM** em português (`pt-BR`), sem RAG/pgvector nesta fase. Antes de recusar perguntas de programação ou do dia a dia, verifica se há vínculo com alguma Resolução da biblioteca de 250 normas (23.724 chars / ~8,6K tokens); se houver, responde sob a ótica das Resoluções (sem código); se não houver, devolve exatamente: `Não consta na base de conhecimento da CVM.`
-   - **Validação da trava (`src/testar_trava_cvm.py`):** 7/7 testes aprovados (CVM + bloqueio de Python, história, receita e esportes).
-   - **Desempenho e Hardware:** consulte **[`DESEMPENHO.md`](./DESEMPENHO.md)** para benchmarks medidos em CPU-only (`num_gpu=0`), modo híbrido de ~4 GB na GPU (`num_gpu=16`) e limite de 4 vs. 2 núcleos (`num_thread`).
-   - Uso: `ollama run cvm-resolucoes`, `POST /api/chat` ou a rota OpenAI-compatible `POST /v1/chat/completions` (`http://127.0.0.1:11434/v1`) — é essa última que os plugins de IDE consomem.
-   - **Hermes Desktop:** rejeita modelos com janela < 64K no init (o 7b tem 32K).
-     Se a máquina aguentar o 30b, dá pra usar via `--base qwen3-coder:30b` — ver
-     seção 8.1 de [`instrucao.md`](./instrucao.md).
-   - **Outros apps/IDEs (VS Code/Cline, OpenCode, Cursor, Aider, Python-SDK, curl):**
-     seção **8** de [`instrucao.md`](./instrucao.md) traz a receita única `base_url
-     http://127.0.0.1:11434/v1` + `model cvm-resolucoes` — a trava vem queimada no
-     modelo, o app só nomeia ele.
-   - **Avaliação quantitativa:** `src/avalia_bateria_cvm.py` (bateria automática
-     30/250 normas, sem RAG) → `tests/avaliacao_cvm.json`. Evidências em
-     `tests/bateria_cvm_v1.json`, `bateria_cvm_v2.json`, `avaliacao_v5_cvm.json`.
+- **Inferência Local (`Ollama`):** Execução via Docker (`docker-compose.yml`) ou instalação nativa na porta `11434`. O modelo padrão do projeto é **`qwen2.5:3b`**, com suporte opcional a **`qwen2.5-coder:7b`** via `--modelo` ou `--base`.
+- **Organização do Acervo (`src/organizar_resolucoes.py`):** Higieniza 253 resoluções da CVM removendo ruídos de espelho, links de anexos e blocos de assinatura, mantendo cabeçalho e texto normativo puro em `data_lake/processed/` e gerando `_indice_assuntos.json`.
+- **Contratos de Dados (`schemas/`):** Schemas **Pydantic v2** com `extra="forbid"` (`NormativeMetadata` em `schemas/common.py` e `CVMMetadata` em `schemas/cvm.py`), exportação oficial de JSON Schema (`schemas/json/cvm.schema.json`) e exemplos de validação.
+- **Chunking e Vetorização (`src/chunker.py`, `src/vetorizacao.py`, `src/pipeline_lote_piloto.py`):** Fatiamento hierárquico respeitando `CAPÍTULO`, `Seção`, `Art.`, `§` e `Parágrafo único`, com embeddings `bge-m3` (`1024` dimensões) e busca híbrida (cosseno `pgvector` + busca lexical `tsv_lexical` com `f_unaccent`).
+- **Orquestrador `!super` e Proxy (`src/consultar_cvm.py`, `src/proxy_cvm.py`):**
+  - **`!super` (padrão):** Combina trava determinística de escopo/clarificação, índice panorâmico para normas recentes, RAG `pgvector + lexical` para alta confiança (`>= 0.52`), fusão RAG + acervo local na faixa intermediária (`0.45`–`0.51`) e fallback local.
+  - **Proxy compatível com Ollama (porta `11435`):** Suporta `ollama run cvm-resolucoes` e clientes OpenAI-compatible (`/v1/chat/completions`), com comandos `!super`, `!hibrido`, `!antes`, `!depois`, `!rag`, `!gpu <N>`, `!thread <N>`, `!modo` e `!ajuda`, além de *pass-through* automático para chamadas estruturadas (`format`).
+- **Modelo-Alias com Trava (`cvm-resolucoes`):** Registrado via `src/criar_modelo_trava.py` (`num_ctx=16384`, `temperature=0`, `repeat_penalty=1.1`), restringindo respostas exclusivamente às Resoluções da CVM em `pt-BR`.
 
 ---
 
-## 📁 Estrutura do Repositório
+## 3. Estrutura do Repositório
 
 ```text
 SLM-CVM/
-├── data_lake/                     # Zonas do Data Lake (raw / processed / quarantine / silo)
-│   └── processed/                 # Resoluções LIMPAS (metadados + texto normativo)
-│       ├── <subpasta_cvm>/        # ex.: Normas_Contabeis, Ofertas_Publicas, ...
-│       │   └── resolNNN.md
-│       └── _indice_assuntos.json  # índice p/ RAG: norma, data, tag, ementa, caminho
+├── data_lake/
+│   └── processed/                  # Resoluções higienizadas + _indice_assuntos.json
 ├── db/
-│   └── init.sql                   # DDL PostgreSQL (pgvector, documentos_regulatorios, chunks_regulatorios)
-├── schemas/                       # Contratos Pydantic v2 da Etapa 02 (Sem05)
-│   ├── common.py                  # NormativeMetadata compartilhado (extra="forbid")
-│   ├── cvm.py                     # CVMMetadata + exportar_json_schema()
-│   ├── json/cvm.schema.json       # JSON Schema oficial exportado
-│   ├── examples/                  # Exemplos válidos e inválidos
-│   └── README.md                  # Guia: quando usar, como usar e testes reais
+│   └── init.sql                    # DDL PostgreSQL (pgvector, documentos_regulatorios, chunks_regulatorios)
 ├── docs/
-│   ├── resolucoes/                # acervo BRUTO da CVM (espelho do site, 253 .md + anexos)
-│   └── (deliberações, pareceres, ofícios, sandbox, ... )
+│   └── resolucoes/                 # Acervo bruto espelhado da CVM (253 normas .md + anexos)
+├── schemas/                        # Contratos Pydantic v2 (Sem05)
+│   ├── common.py                   # NormativeMetadata (extra="forbid")
+│   ├── cvm.py                      # CVMMetadata + exportar_json_schema()
+│   ├── json/cvm.schema.json        # JSON Schema oficial exportado
+│   ├── examples/                   # cvm_valid.json e cvm_invalid.json
+│   └── README.md                   # Guia de uso e diagnóstico com SLM real
 ├── src/
-│   ├── criar_modelo_trava.py      # Cria/atualiza o modelo cvm-resolucoes no Ollama
-│   ├── testar_trava_cvm.py        # Bateria rápida de validação da trava (7 testes)
-│   ├── organizar_resolucoes.py    # Etapa 1: limpa docs/resolucoes → data_lake/processed
-│   ├── compreender_resolucoes.py  # Etapa 2: SLM explica o assunto (PT-BR, trava de schema)
-│   ├── treino_resolucoes.py       # Batch de extração FichaNormativa sobre docs/resolucoes
-│   └── teste_extracao_slm.py      # Extração de metadados (ficha rígida) p/ um trecho
+│   ├── organizar_resolucoes.py     # Limpeza e catalogação do acervo
+│   ├── compreender_resolucoes.py   # Extração de fichas de assunto (253 normas)
+│   ├── teste_extracao_slm.py       # Extração pontual via FichaNormativa
+│   ├── criar_modelo_trava.py       # Criação/atualização do alias cvm-resolucoes
+│   ├── testar_trava_cvm.py         # Validação rápida da trava de domínio
+│   ├── chunker.py                  # Fatiamento normativo hierárquico
+│   ├── vetorizacao.py              # Embeddings BGE-M3 + busca híbrida pgvector
+│   ├── pipeline_lote_piloto.py     # Carga idempotente no PostgreSQL + pgvector
+│   ├── consultar_cvm.py            # Orquestrador (!super, !hibrido, !antes, !depois)
+│   ├── proxy_cvm.py                # Proxy Ollama na porta 11435
+│   └── avaliar_hibrido.py          # Bateria determinística e online (62 casos)
+├── tasks/
+│   ├── pendencias/README.md        # Backlog consolidado (S06 a S26)
+│   └── sem01/ ... sem08/           # Roteiros semanais das entregas
 ├── tests/
-│   ├── evidencia_extracao.json         # saída de teste_extracao_slm.py
-│   ├── treino_resolucoes_evidencia.json
-│   └── compreensao_resolucoes.json     # 253 fichas de assunto (etapa 2)
-├── docker-compose.yml             # pgvector + ollama
-├── requirements.txt               # ollama + pydantic
-├── DESEMPENHO.md                  # Especificações de hardware e benchmarks reais
-├── instrucao.md                   # runbook passo a passo
-├── .gitignore
+│   ├── test_semana02.py            # Testes unitários da Semana 02
+│   ├── test_semana03.py            # Testes unitários da Semana 03
+│   ├── test_semana04.py            # Testes unitários da Semana 04
+│   └── test_schema_s05.py          # Testes do contrato Pydantic v2 (Sem05)
+├── Relatorio Tecnicos/             # Relatórios técnicos semanais e análises
+├── docker-compose.yml              # Serviços PostgreSQL (pgvector) e Ollama
+├── requirements.txt                # Dependências Python
+├── cvm-chat.cmd                    # Atalho para o chat interativo em Python
+├── DESEMPENHO.md                   # Benchmarks de hardware (CPU vs. GPU)
+├── TUTORIAL_EXECUCAO.md            # Guia detalhado de operação e diagnóstico
+├── GABARITO_AVALIACAO.md           # Base de referência para avaliação
+├── RELATORIO_CONSOLIDADO_TESTES.md # Resultados consolidados das baterias ao vivo
+├── instrucao.md                    # Runbook operacional e integração com IDEs
 └── README.md
 ```
 
 ---
 
-## 📌 Status Atual do Projeto (UC01 — Sem01)
+## 4. Guia Rápido de Execução
 
-- [x] **Infraestrutura de inferência local**: Ollama disponível (nativo na porta `11434` ou via `docker-compose.yml`). Modelo em uso: `qwen2.5-coder:7b`.
-- [x] **Modelagem de Dados (`db/init.sql`)**: extensão `vector` (pgvector), `documentos_regulatorios` (dedup por `hash_sha256`), `chunks_regulatorios` com `embedding vector(1024)` — pronta para a etapa de RAG.
-- [x] **Acervo CVM espelhado**: `docs/resolucoes/` com 253 resoluções em `.md` (+ anexos PDF/DOCX/DOC).
-- [x] **Organização do acervo (`src/organizar_resolucoes.py`)**: 253 normas limpas em `data_lake/processed/` + `_indice_assuntos.json` (cabeçalho de metadados + texto normativo puro; colisão à prova de path).
-- [x] **Compreensão do assunto (`src/compreender_resolucoes.py`)**: 253 fichas de assunto (PT-BR, sem código, sem história, só CVM) em `tests/compreensao_resolucoes.json` — 0 erro, ~19 min.
-- [x] **Script de Extração de Metadados (`src/teste_extracao_slm.py`)**: ficha `FichaNormativa` via Pydantic, saída em `tests/evidencia_extracao.json`.
+### Pré-requisitos
 
-### Exemplo de Ficha de Assunto Gerada (etapa 2)
-
-Para a **Resolução CVM nº 21** (dados organizados em `data_lake/processed/`):
-
-```json
-{
-  "norma": "Resolução CVM nº 21",
-  "assunto": "Exercício profissional de administração de carteiras de valores mobiliários",
-  "se_aplica_a": "Administradores de carteiras de valores mobiliários",
-  "tem_prazo_ou_multa": false
-}
-```
-
----
-
-## 🚀 Como Executar o Projeto
-
-> **Atalho:** para o fluxo completo passo a passo (comandos prontos, verificações e o que
-> cada etapa entrega), use **[`instrucao.md`](./instrucao.md)**. Resumo abaixo.
-
-### 1. Pré-requisitos
-- [Python 3.10+](https://python.org/) (este projeto usa 3.11).
-- Ollama **nativo** (recomendado aqui) — verifique: `ollama list` mostra `qwen2.5-coder:7b`
-  e a porta `11434` responde. Alternativa: Docker (`docker-compose.yml`).
-- Git (com suporte a caminhos longos habilitado no Windows).
+- **Python 3.10+**
+- **Docker** (para PostgreSQL + `pgvector` e/ou Ollama em container) ou **Ollama nativo**
+- **Git** com suporte a caminhos longos no Windows:
 
 > [!IMPORTANT]
-> **Aviso Crítico para Clonagem no Windows (`Filename too long`):**  
-> O acervo normativo em `docs/oficios-circulares/` contém diretórios com títulos regulatórios descritivos extensos que excedem o limite histórico de 260 caracteres do Windows (`MAX_PATH`).  
-> **Sempre clone ou configure o Git no Windows com:**
+> **Clonagem no Windows (`Filename too long`):**
+> O acervo em `docs/oficios-circulares/` possui caminhos que excedem o limite legado de 260 caracteres do Windows. Clone ou configure o Git com:
 > ```powershell
 > git clone -c core.longpaths=true <URL-DO-REPOSITORIO>
-> # ou habilite globalmente no seu sistema:
+> # ou habilite globalmente:
 > git config --global core.longpaths true
 > ```
 
-### 2. Subir o Ollama
+### 4.1. Subir Infraestrutura e Modelos
 
-**Nativo (como está neste ambiente):** o Ollama já roda como app da bandeja do Windows. Confirme:
-
-```bash
-curl http://127.0.0.1:11434/api/version
-ollama list
-```
-
-**Docker (alternativa — Postgres + Ollama em container):**
-
-```bash
+```powershell
+# Subir PostgreSQL (pgvector, porta 5432) e Ollama (porta 11434)
 docker compose up -d
-docker exec -it ollama ollama pull qwen2.5:3b
+
+# Garantir os modelos padrão no Ollama
+ollama pull qwen2.5:3b
+ollama pull bge-m3
+
+# Criar o modelo-alias com trava de domínio
+python src/criar_modelo_trava.py
 ```
 
-### 3. Configurar o Ambiente Python
+*(Caso utilize o Ollama dentro do container `ollama`, execute `docker exec -it ollama ollama pull qwen2.5:3b` e `docker exec -it ollama ollama pull bge-m3`.)*
 
-Crie e ative um ambiente virtual:
+### 4.2. Configurar Ambiente Python
 
-```bash
+```powershell
 # Windows (PowerShell)
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-
-# Linux / macOS
-python -m venv .venv
-source .venv/bin/activate
-```
-
-Instale as dependências:
-
-```bash
 pip install -r requirements.txt
 ```
 
-### 4. Etapa 1 — Organizar o acervo (dado limpo para o modelo)
-
 ```bash
-.venv/Scripts/python src/organizar_resolucoes.py
-# -> data_lake/processed/<subpasta>/resolNNN.md   (texto normativo puro)
-# -> data_lake/processed/_indice_assuntos.json
+# Linux / macOS
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-### 5. Etapa 2 — Compreender o assunto (SLM, PT-BR, trava de schema)
-
-```bash
-.venv/Scripts/python src/compreender_resolucoes.py               # todos (253)
-.venv/Scripts/python src/compreender_resolucoes.py --limite 5    # amostra
-.venv/Scripts/python src/compreender_resolucoes.py --limitar "Companhia"
-# -> tests/compreensao_resolucoes.json
-```
-
-### 6. Extração de metadados (ficha rígida p/ um trecho)
-
-```bash
-.venv/Scripts/python src/teste_extracao_slm.py
-.venv/Scripts/python src/teste_extracao_slm.py --texto-arquivo docs/resolucoes/Atos expedidos pela CVM/resol001.md
-# -> tests/evidencia_extracao.json
-```
-
-### 7. Criar e rodar o `cvm-resolucoes` (nesta ou em outra máquina)
-
-Para replicar o modelo focado em Resoluções da CVM em outra máquina:
+### 4.3. Executar Pipeline de Dados e Carga Vetorial
 
 ```powershell
-# 1. Clonar no Windows habilitando caminhos longos (necessário para docs/oficios-circulares)
-git clone -c core.longpaths=true <URL-DO-REPOSITORIO>
-cd SLM-CVM
+# 1. Higienizar o acervo de resoluções (docs/resolucoes -> data_lake/processed)
+python src/organizar_resolucoes.py
 
-# 2. Baixar o modelo base no Ollama e gerar o cvm-resolucoes
-ollama pull qwen2.5-coder:7b
-python src/criar_modelo_trava.py
-
-# 3. Validar a trava de domínio e conversar
-python src/testar_trava_cvm.py
-ollama run cvm-resolucoes
+# 2. Carregar lote piloto (5 normas) ou acervo completo (253 resoluções) no pgvector
+python -m src.pipeline_lote_piloto --limite 5
+python -m src.pipeline_lote_piloto --limite 253
 ```
 
-### 8. Tutorial Prático de Execução (Modos `!super`, `!hibrido`, `!antes`, `!depois` e RAG `pgvector`)
+### 4.4. Consultar o Agente (Chat Python ou Proxy Ollama)
 
-> **Guias completos:** [`TUTORIAL_EXECUCAO.md`](./TUTORIAL_EXECUCAO.md) · **Gabarito:** [`GABARITO_AVALIACAO.md`](./GABARITO_AVALIACAO.md) · **Relatório de Testes:** [`RELATORIO_CONSOLIDADO_TESTES.md`](./RELATORIO_CONSOLIDADO_TESTES.md)
-
-#### Passo 1 — Subir o PostgreSQL (`pgvector`) e carregar as normas (Sem04)
-```powershell
-# 1. Subir o container PostgreSQL + pgvector (porta 5432)
-docker compose up -d postgres_vector
-
-# 2. Garantir modelo de embeddings (1024 dimensões)
-ollama pull bge-m3
-
-# 3. Carregar lote piloto (5 normas) ou acervo completo (253 resoluções)
-#    (pula automaticamente normas já vetorizadas em execuções anteriores)
-C:\Python314\python.exe -m src.pipeline_lote_piloto --limite 5
-# ou todas as 253:
-C:\Python314\python.exe -m src.pipeline_lote_piloto --limite 253
-```
-
-#### Passo 2 — Rodar no Chat Python (`cvm-chat.cmd`)
-Abre no modo **`super`** (fusão inteligente entre Índice panorâmico + RAG `pgvector` + Acervo local) e sobe o `ollama serve` automaticamente se estiver fechado:
+**Opção A — Chat Python (`cvm-chat.cmd` ou CLI):**
 
 ```powershell
 .\cvm-chat.cmd
+# ou consulta direta:
+python src/consultar_cvm.py -p "O que dispõe a Resolução CVM nº 17?"
 ```
-Comandos dentro do chat: `/super`, `/hibrido`, `/antes`, `/depois` (ou `/rag`), `/gpu <N>`, `/sair`.
 
-Consultas diretas por linha de comando:
+**Opção B — Proxy Ollama (`11435`) + `ollama run cvm-resolucoes`:**
+
 ```powershell
-C:\Python314\python.exe src\consultar_cvm.py -p "Qual é o valor mínimo de patrimônio líquido exigido para pessoa jurídica atuar como administrador fiduciário?"
-C:\Python314\python.exe src\consultar_cvm.py --rag -p "O que dispõe a Resolução CVM nº 17?"
-C:\Python314\python.exe src\consultar_cvm.py --antes -p "Quais as principais e mais recentes normas da CVM?"
+# Terminal 1: iniciar o proxy (parâmetros configuráveis: !gpu, !thread, !modo)
+python src/proxy_cvm.py
+
+# Terminal 2: conectar o cliente Ollama ao proxy
+$env:OLLAMA_HOST="http://127.0.0.1:11435"
+ollama run cvm-resolucoes
 ```
 
-#### Passo 3 — Rodar diretamente pelo Ollama (`ollama run cvm-resolucoes` ou App)
-1. Em um terminal, inicie o proxy na porta `11435` (com `num_gpu=16` e `num_thread=4`):
-   ```powershell
-   C:\Python314\python.exe src\proxy_cvm.py
-   ```
-   *(Se a porta `11435` acusar `WinError 10013`, encerre o processo antigo antes: `netstat -ano | findstr 11435` → `Stop-Process -Id <PID> -Force`.)*
-2. Em outro terminal (com `OLLAMA_HOST=http://127.0.0.1:11435`), rode:
-   ```powershell
-   ollama run cvm-resolucoes
-   ```
-Comandos dentro do `ollama run` (use `!` para não conflitar com `/bye` do Ollama):
-* `!super` — orquestrador padrão (Fusão Índice + RAG `pgvector` + Acervo local)
-* `!hibrido` — roteamento automático (`limiar_rag=0.50` + fallback local)
-* `!antes` — pré-filtro determinístico Python
-* `!depois` (ou `!rag`) — RAG `pgvector` + `bge-m3`
-* `!gpu <N>` / `!thread <N>` / `!modo` / `!ajuda`
-
-*(Sem proxy, para falar direto com o Ollama na porta `11434`: `$env:OLLAMA_HOST="http://127.0.0.1:11434"; ollama run cvm-resolucoes`.)*
-
-#### Passo 4 — Validar Lint, Schemas (Sem05), Testes Unitários e Bateria Híbrida
-```powershell
-ruff check .
-C:\Python314\python.exe -m pytest -v
-C:\Python314\python.exe -m pytest tests/test_schema_s05.py -v
-C:\Python314\python.exe -c "from schemas.cvm import exportar_json_schema; print(exportar_json_schema())"
-C:\Python314\python.exe -m src.avaliar_hibrido          # 62 casos (roteamento + pgvector)
-C:\Python314\python.exe -m src.avaliar_hibrido --online # ponta a ponta com Ollama
-```
-
-> **Requisitos e Desempenho:** consulte **[`DESEMPENHO.md`](./DESEMPENHO.md)** para ver os testes reais de consumo de RAM/VRAM, limite de núcleos (`num_thread`) e simulação em GPU de 4 GB (`num_gpu=16`).
-> **Análise de Alucinações:** consulte **[`Relatorio Tecnicos/ANALISE_ALUCINACOES_SEM_RAG.md`](./Relatorio%20Tecnicos/ANALISE_ALUCINACOES_SEM_RAG.md)** para o comparativo antes/depois do pré-filtro.
-
-> **Backend Docker vs nativo:** os scripts usam `OLLAMA_HOST` (padrão `http://127.0.0.1:11434`).
-> O modelo padrão é `qwen2.5:3b`; use `--modelo qwen2.5-coder:7b` caso queira rodar a opção 7B. O PostgreSQL só é necessário na etapa de RAG (`pgvector`).
+Comandos disponíveis no chat via proxy: `!super`, `!hibrido`, `!antes`, `!depois` (ou `!rag`), `!gpu <N>`, `!thread <N>`, `!modo`, `!ajuda`.
 
 ---
 
-## 🔮 Próximos Passos (Roadmap)
+## 5. Qualidade, Testes e Validação
 
-- **Semana 02**:
-  - Ingestão contínua de normas e cálculo de hash SHA-256 no banco relacional.
-  - Pipeline de chunking com respeito à hierarquia da norma (Artigos, Parágrafos, Incisos).
-  - Geração de embeddings com modelo BGE-M3 (vetores de 1024 dimensões) persistidos em `chunks_regulatorios`.
-  - Construção de mecanismo de busca semântica e avaliação de respostas do SLM contra o texto regulatório oficial.
+| Verificação | Comando | Resultado Atual |
+|---|---|---|
+| **Lint** | `ruff check .` | `All checks passed!` |
+| **Testes Unitários** | `python -m pytest -v` | **20/20 aprovados** |
+| **Bateria Híbrida (`pgvector`)** | `python -m src.avaliar_hibrido` | **62/62 aprovados** |
+| **Extração Estruturada (`qwen2.5:3b`)** | Bateria real com `CVMMetadata` | **5/5 JSONs válidos** |
+
+Para exportar novamente o JSON Schema oficial:
+
+```powershell
+python -c "from schemas.cvm import exportar_json_schema; print(exportar_json_schema())"
+```
+
+---
+
+## 6. Status do Projeto e Próximos Passos
+
+- **Etapa 01 (`UC01` — Semanas 01 a 04): Concluída**
+  - Infraestrutura Docker (`pgvector` + `Ollama`), limpeza de 253 resoluções, chunker hierárquico, embeddings `bge-m3`, carga piloto no `pgvector`, orquestrador `!super` e bateria de 62 casos.
+- **Etapa 02 (`UC02` — Semana 05): Concluída**
+  - Contratos Pydantic v2 (`schemas/common.py`, `schemas/cvm.py`), JSON Schema exportado, exemplos, documentação (`schemas/README.md`), `tests/test_schema_s05.py` e validação real com `qwen2.5:3b`.
+- **Próximas Entregas (`S06` a `S26`):** Acompanhe o backlog completo em [`tasks/pendencias/README.md`](./tasks/pendencias/README.md), incluindo:
+  - **S06:** Templates *few-shot* (`prompts/cvm/s06_fewshot.txt`).
+  - **S07–S08:** Worker assíncrono (`asyncio.Queue`) e avaliação formal em 50 documentos CVM.
+  - **S16–S18:** Benchmark HNSW (`pgvector`) e integração de *reranker* (`bge-reranker-v2-m3`).
+  - **S21:** Migração do roteamento para **LangGraph** com arquitetura híbrida **norma + dado vivo** (`pgvector` para regras normativas + MCP [`Mcp-Brasil/mcp-brasil`](https://github.com/Mcp-Brasil/mcp-brasil) via DuckDB/`dados.cvm.gov.br` para dados cadastrais e numéricos atuais).
+  - **S22, S25 e S26:** LLM de produção, exposição via FastAPI (`POST /cvm/chat`) e avaliação automatizada com **Ragas**.
+
+---
+
+## 7. Documentação Complementar
+
+- [`instrucao.md`](./instrucao.md) — Runbook operacional e configuração de IDEs/clientes OpenAI-compatible.
+- [`TUTORIAL_EXECUCAO.md`](./TUTORIAL_EXECUCAO.md) — Guia passo a passo de execução e diagnóstico (`WinError 10013`, GPU/threads).
+- [`DESEMPENHO.md`](./DESEMPENHO.md) — Benchmarks de hardware (CPU-only vs. GPU híbrida).
+- [`RELATORIO_CONSOLIDADO_TESTES.md`](./RELATORIO_CONSOLIDADO_TESTES.md) — Consolidação das baterias de testes ao vivo.
+- [`Relatorio Tecnicos/RELATORIO_TECNICO_SEMANAL_02_A_08_DEZ_2026.md`](./Relatorio%20Tecnicos/RELATORIO_TECNICO_SEMANAL_02_A_08_DEZ_2026.md) — Relatório técnico semanal mais recente.
