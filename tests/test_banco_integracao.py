@@ -59,6 +59,12 @@ FROM documentos_regulatorios WHERE hash_sha256 = repeat('a', 64);
 """
 
 
+# O banco pode já ter as normas reais carregadas: as buscas olham só o documento de teste.
+SO_DOCUMENTO_DE_TESTE = (
+    "documento_id = (SELECT id FROM documentos_regulatorios WHERE hash_sha256 = repeat('a', 64))"
+)
+
+
 def test_extensoes_instaladas():
     extensoes = sql("SELECT extname FROM pg_extension ORDER BY extname;")
 
@@ -89,7 +95,8 @@ def test_indices_hnsw_e_gin_existem():
 def test_busca_lexical_ignora_acento_e_flexao():
     linhas = sql(
         DOCUMENTO_DE_TESTE + "SELECT hierarquia_normativa FROM chunks_regulatorios "
-        "WHERE tsv_lexical @@ plainto_tsquery('portuguese', unaccent_imutavel('relacoes investidor'));"
+        f"WHERE {SO_DOCUMENTO_DE_TESTE} AND "
+        "tsv_lexical @@ plainto_tsquery('portuguese', unaccent_imutavel('relacoes investidor'));"
     )
 
     assert linhas == ["Capítulo II > Art. 3º"]
@@ -98,7 +105,7 @@ def test_busca_lexical_ignora_acento_e_flexao():
 def test_busca_vetorial_ordena_por_cosseno():
     linhas = sql(
         DOCUMENTO_DE_TESTE + "SELECT hierarquia_normativa FROM chunks_regulatorios "
-        "ORDER BY embedding <=> array_fill(0.2, ARRAY[1024])::vector LIMIT 1;"
+        f"WHERE {SO_DOCUMENTO_DE_TESTE} ORDER BY embedding <=> array_fill(0.2, ARRAY[1024])::vector LIMIT 1;"
     )
 
     assert linhas == ["Capítulo II > Art. 3º"]

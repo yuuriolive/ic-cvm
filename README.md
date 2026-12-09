@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-blue)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16%20%2B%20pgvector-336791)
 ![Code Style](https://img.shields.io/badge/style-ruff%20%2B%20black-000000)
-![Testes](https://img.shields.io/badge/testes-98%20passando-brightgreen)
+![Testes](https://img.shields.io/badge/testes-111%20passando-brightgreen)
 
 Projeto de **Iniciação Científica** sobre recuperação inteligente (**RAG**) no acervo normativo da **CVM (Comissão de Valores Mobiliários)**. Este repositório reúne a **Trilha A — Dados & Banco Vetorial**: coleta das normas, governança do Data Lake com rastreabilidade por SHA-256, estruturação hierárquica dos textos, fatiamento regulatório (*chunking*) e o banco híbrido PostgreSQL + `pgvector` preparado para busca semântica e lexical.
 
@@ -32,7 +32,9 @@ data_lake/raw/ ──► datalake_manager.py ──► data_lake/manifest.json  
         ▼
 separar_estrutura.py ──► data_lake/processed/<norma>.json            (capítulo > artigo > § > inciso)
         ▼
-chunker.py ──► data_lake/processed/chunks/<norma>.json               (chunks prontos para o banco)
+chunker.py ──► data_lake/processed/chunks/<norma>.json               (chunks com cabeçalho da norma)
+        ▼
+carregar_banco.py ──► Ollama (BAAI/bge-m3) ──► embedding de 1024 números por chunk
         ▼
 PostgreSQL + pgvector ── índice HNSW (vetorial) + índice GIN (lexical)
 ```
@@ -76,7 +78,7 @@ ic-cvm/
 │   ├── manifest.json             # Catálogo dos arquivos do raw (chave = SHA-256)
 │   ├── raw/                      # Normas originais (PDF + DOCX) e dados cadastrais
 │   ├── processed/                # Normas estruturadas (JSON hierárquico)
-│   │   └── chunks/               # Chunks prontos para embeddings e carga no banco
+│   │   └── chunks/               # Chunks que o carregar_banco.py grava no PostgreSQL
 │   ├── quarantine/               # Arquivos vazios ou corrompidos
 │   └── silo/                     # Zona reservada (ainda sem uso)
 ├── db/
@@ -90,11 +92,13 @@ ic-cvm/
 │   ├── datalake_manager.py       # Manifesto + quarentena
 │   ├── separar_estrutura.py      # Parser hierárquico dos .docx
 │   ├── chunker.py                # Chunking regulatório
-│   └── pipeline_lote_piloto.py   # Orquestra manifesto → parser → chunker
-├── tests/                        # 98 testes automatizados
+│   ├── carregar_banco.py         # Embeddings bge-m3 (Ollama) + carga no PostgreSQL
+│   └── pipeline_lote_piloto.py   # Orquestra manifesto → parser → chunker → carga
+├── tests/                        # 111 testes automatizados
 ├── docker-compose.yml            # PostgreSQL 16 + pgvector e Ollama
 ├── pyproject.toml                # Configuração de Ruff, Black e Pytest
-└── requirements-dev.txt          # Dependências de lint e teste
+├── requirements.txt              # Dependências do projeto (psycopg)
+└── requirements-dev.txt          # requirements.txt + lint e teste
 ```
 
 ---
@@ -119,10 +123,15 @@ Na primeira subida, o Postgres executa o `db/init.sql` e cria tudo. Se o volume 
 docker exec -i postgres_vector psql -U rag_admin -d regulatory_db < db/migrations/001_temas.sql
 docker exec -i postgres_vector psql -U rag_admin -d regulatory_db < db/migrations/002_busca_hibrida.sql
 ```
+Baixe também o modelo de embeddings no Ollama (uma vez só, cerca de 1,2 GB):
+```bash
+docker exec ollama ollama pull bge-m3
+```
 
 ### 3. Pipeline do lote piloto
 ```bash
-python src/pipeline_lote_piloto.py
+python src/pipeline_lote_piloto.py              # etapas 1 a 4, terminando com tudo no banco
+python src/pipeline_lote_piloto.py --sem-banco  # para no chunking (sem Docker)
 ```
 Ou cada etapa separadamente:
 ```bash
@@ -130,6 +139,8 @@ python src/datalake_manager.py                              # manifest.json + qu
 python src/separar_estrutura.py data_lake/raw/*.docx        # JSON estruturado
 python src/chunker.py                                       # chunks (padrão: 1500 caracteres)
 python src/chunker.py --tamanho-maximo 1200                 # outro tamanho de chunk
+python src/carregar_banco.py                                # embeddings + carga no PostgreSQL
+python src/carregar_banco.py --forcar                       # recalcula todos os embeddings
 ```
 
 ### 4. Qualidade e testes
@@ -138,7 +149,7 @@ ruff check .
 black --check .
 pytest
 ```
-> Os testes de integração com o banco (`tests/test_banco_integracao.py`) só rodam com o container `postgres_vector` no ar. Sem ele, como no CI, são pulados automaticamente.
+> Os testes de integração com o banco (`tests/test_banco_integracao.py` e parte de `tests/test_carregar_banco.py`) só rodam com o container `postgres_vector` no ar, e o teste do bge-m3 só roda com o Ollama no ar e o modelo baixado. Sem eles, como no CI, são pulados automaticamente. Esses testes não alteram o banco: tudo roda numa transação desfeita no final.
 
 ---
 
@@ -229,7 +240,28 @@ Exemplo real (Resolução CVM 44/2021):
 }
 ```
 
-Cada arquivo em `data_lake/processed/chunks/` traz também um bloco `"documento"` com os campos de `documentos_regulatorios` (órgão, tipo, número, vigência, assuntos, SHA-256 e caminho do arquivo), pronto para a carga no banco.
+Cada arquivo em `data_lake/processed/chunks/` traz também um bloco `"documento"` com os campos de `documentos_regulatorios` (órgão, tipo, número, vigência, assuntos, SHA-256 e caminho do arquivo), que o `carregar_banco.py` usa na carga.
+
+---
+
+## 🧮 Embeddings e Carga no Banco
+
+O [`carregar_banco.py`](./src/carregar_banco.py) é a última etapa do pipeline. Para cada norma em `data_lake/processed/chunks/`:
+
+1. grava a norma em `documentos_regulatorios`, usando o SHA-256 como chave;
+2. gera o **embedding** de cada chunk com o **BAAI/bge-m3** no Ollama. O embedding é uma lista de 1.024 números que representa o sentido do texto, e textos de sentido parecido ficam com números parecidos;
+3. grava os chunks e os vetores em `chunks_regulatorios`. A coluna `tsv_lexical` é preenchida pelo próprio Postgres;
+4. liga a norma aos seus assuntos em `documento_temas`.
+
+A carga é **idempotente**. Se os chunks no banco já são iguais aos do arquivo, nada é recalculado: a primeira carga das 13 normas leva cerca de 10 minutos em CPU, e as seguintes levam cerca de 1 segundo. Se o chunking mudar, os chunks antigos da norma são trocados pelos novos. Cada norma é gravada numa transação própria.
+
+Resultado do lote piloto: **13 normas, 1.933 chunks, 1.933 com embedding.** Teste rápido de busca semântica, com perguntas que não usam as palavras da norma:
+
+| Pergunta | 1º resultado |
+|---|---|
+| Quando a empresa tem que avisar o mercado sobre um acontecimento importante? | Res. CVM 44 › Capítulo III › Art. 5º (fato relevante) |
+| Quais cuidados a corretora deve ter para saber se o investimento combina com o perfil do cliente? | Res. CVM 30 › Capítulo II › Art. 3º (suitability) |
+| O que fazer para prevenir lavagem de dinheiro? | Res. CVM 50 › Capítulo I › Art. 1º (PLD/FTP) |
 
 ---
 
@@ -252,6 +284,7 @@ O pipeline do **GitHub Actions** ([`.github/workflows/ci.yml`](./.github/workflo
 | `test_temas_sql.py` | Seed dos 32 assuntos oficiais |
 | `test_busca_hibrida_sql.py` | Igualdade entre `init.sql` e a migração 002 |
 | `test_banco_integracao.py` | Extensões, índices, busca lexical, busca vetorial e uso dos índices pelo Postgres |
+| `test_carregar_banco.py` | Chamada ao Ollama, carga de uma norma real, temas, idempotência, recarga após novo chunking e proximidade semântica do bge-m3 |
 
 ---
 
@@ -262,4 +295,4 @@ O pipeline do **GitHub Actions** ([`.github/workflows/ci.yml`](./.github/workflo
 | **Sem01** | Docker com PostgreSQL + `pgvector` e Ollama, primeiras normas no lake e `gerar_hash.py` |
 | **Sem02** | Ruff, Black, Pytest e GitHub Actions; `datalake_manager.py` com `manifest.json` (26 arquivos) e quarentena |
 | **Sem03** | Banco híbrido: coluna `tsv_lexical`, índices HNSW e GIN, migração 002 e testes de integração |
-| **Sem04** | `chunker.py` e `pipeline_lote_piloto.py`: 13 normas viram 1.933 chunks |
+| **Sem04** | `chunker.py`, `carregar_banco.py` e `pipeline_lote_piloto.py`: 13 normas viram 1.933 chunks, com embeddings bge-m3, carregados no PostgreSQL + pgvector |
