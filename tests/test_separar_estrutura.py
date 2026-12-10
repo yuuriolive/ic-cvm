@@ -181,6 +181,38 @@ def test_titulo_ementa_preambulo_e_assinatura(tmp_path):
     assert "FULANO" not in trechos[-1]["texto"]
 
 
+def test_ementa_sem_estilo_e_o_paragrafo_apos_o_titulo(tmp_path):
+    documento = processar_docx(
+        criar_docx(
+            tmp_path,
+            [
+                ("TtulodaResoluo", "Resolução CVM nº 30"),
+                "Dispõe sobre o dever de verificação da adequação.",
+                "O PRESIDENTE DA CVM torna público:",
+                "Art. 1º  Esta Resolução regulamenta.",
+            ],
+        )
+    )
+
+    assert documento["ementa"] == "Dispõe sobre o dever de verificação da adequação."
+    assert documento["trechos"][0]["texto"] == "O PRESIDENTE DA CVM torna público:"
+
+
+def test_texto_dispoe_depois_do_preambulo_nao_vira_ementa(tmp_path):
+    documento = processar_docx(
+        criar_docx(
+            tmp_path,
+            [
+                ("TtulodaResoluo", "Resolução CVM nº 1"),
+                "O PRESIDENTE DA CVM torna público:",
+                "Dispõe o art. 2º que...",
+            ],
+        )
+    )
+
+    assert documento["ementa"] is None
+
+
 def test_salvar_json(tmp_path):
     documento = processar_docx(criar_docx(tmp_path, ["Art. 1º  Ação e informação."]))
 

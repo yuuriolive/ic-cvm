@@ -28,12 +28,58 @@ Projeto de **Iniciação Científica** voltado ao processamento, saneamento, ext
 
 ## 👥 Equipe e Trilhas de Pesquisa
 
-O projeto é conduzido em conjunto, dividido em duas trilhas complementares:
+Por orientação do professor, cada trilha é desenvolvida como um projeto independente, e os dois serão integrados ao final.
 
-| Pesquisador | Trilha | Responsabilidades Principais |
+| Pesquisador | Trilha | Onde está |
 |---|---|---|
-| **Yuri** | **Trilha A — Dados & Banco Vetorial** | Governança do Data Lake, deduplicação por hash SHA-256 (`gerar_hash.py`), estruturação do acervo (`separar_estrutura.py`), modelagem PostgreSQL + `pgvector` e pipeline de qualidade na raiz do projeto. |
-| **Kelvin** | **Trilha B — IA & SLMs** | Inferência local via Ollama (`qwen2.5-coder:7b`), saneamento de resoluções (`organizar_resolucoes.py`), extração estruturada com Pydantic, compreensão temática e modelo com trava de domínio (`cvm-resolucoes`) em [`SLM-CVM/`](./SLM-CVM/README.md). |
+| **Yuri** | **Trilha A — Dados & Banco Vetorial**: Data Lake, manifesto, quarentena, parser estrutural, chunker e banco híbrido. | Branch `main` (este README) |
+| **Kelvin** | **Trilha B — IA & SLMs**: inferência local via Ollama, extração estruturada com Pydantic e modelo com trava de domínio. | Branch `kelvin`, pasta `SLM-CVM/` |
+
+---
+
+## 🔄 Visão Geral do Pipeline
+
+```text
+Portal da CVM (conteudo.cvm.gov.br)
+        │  PDF + DOCX consolidados
+        ▼
+data_lake/raw/ ──► datalake_manager.py ──► data_lake/manifest.json   (catálogo por SHA-256)
+        │                    └──────────► data_lake/quarantine/      (arquivos inválidos)
+        ▼
+separar_estrutura.py ──► data_lake/processed/<norma>.json            (capítulo > artigo > § > inciso)
+        ▼
+chunker.py ──► data_lake/processed/chunks/<norma>.json               (chunks com cabeçalho da norma)
+        ▼
+carregar_banco.py ──► Ollama (BAAI/bge-m3) ──► embedding de 1024 números por chunk
+        ▼
+PostgreSQL + pgvector ── índice HNSW (vetorial) + índice GIN (lexical)
+```
+
+Tudo isso roda com um comando: `python src/pipeline_lote_piloto.py`.
+
+---
+
+## 📚 Lote Piloto
+
+O corpus segue os **32 assuntos oficiais** do portal da CVM (ver [`docs/topicos.md`](./docs/topicos.md)). O lote piloto cobre os 6 assuntos marcados como núcleo, com **13 resoluções vigentes**, que viram **1.933 chunks**:
+
+| Resolução CVM | Assunto(s) | Tema | Chunks |
+|---|---|---|---:|
+| 175/2022 | Fundos de Investimento | Marco regulatório dos fundos de investimento | 865 |
+| 82/2022 | Fundos de Investimento | FI-FGTS | 47 |
+| 44/2021 | Companhias Abertas | Ato ou fato relevante | 45 |
+| 80/2022 | Companhias Abertas | Registro e informações periódicas dos emissores | 248 |
+| 232/2025 | Companhias Abertas, Ofertas Públicas | Regime FÁCIL | 111 |
+| 160/2022 | Ofertas Públicas | Ofertas públicas de distribuição | 282 |
+| 161/2022 | Ofertas Públicas | Registro de coordenadores de ofertas | 40 |
+| 35/2021 | Intermediários | Intermediação de operações | 119 |
+| 36/2021 | Intermediários | Corretoras de mercadorias | 23 |
+| 37/2021 | Intermediários | Ordens pulverizadas de venda de ações | 16 |
+| 50/2021 | Cadastro de Investidores e PLD/FTP | Prevenção à lavagem de dinheiro | 91 |
+| 225/2024 | Cadastro de Investidores e PLD/FTP | Cadastro de Acesso (experimental) | 22 |
+| 30/2021 | Suitability | Adequação ao perfil do cliente | 24 |
+
+A lista de normas, com URLs de origem e status de vigência, fica em [`data_lake/manifesto.csv`](./data_lake/manifesto.csv).
 
 ---
 
@@ -42,62 +88,227 @@ O projeto é conduzido em conjunto, dividido em duas trilhas complementares:
 ```text
 ic-cvm/
 ├── .github/workflows/
-│   └── ci.yml                  # Pipeline unificado de CI (Trilha A + Trilha B)
-├── data_lake/                  # Zonas do Data Lake (raw, processed, quarantine, silo)
-├── db/                         # Scripts SQL e modelagem relacional/vetorial
-├── docs/                       # Documentação e normas da CVM
-├── src/                        # Scripts da Trilha A (hash, estruturação)
-├── tests/                      # Testes automatizados da Trilha A
-├── SLM-CVM/                    # Módulo completo da Trilha B (IA & SLM)
-│   ├── src/                    # Pipelines de limpeza, extração e trava de domínio
-│   ├── tests/                  # Testes unitários e baterias de avaliação do SLM
-│   ├── docs/                   # Acervo normativo (resoluções, ofícios circulares, etc.)
-│   ├── README.md               # Documentação detalhada do módulo SLM-CVM
-│   └── requirements.txt        # Dependências do módulo SLM-CVM
-├── docker-compose.yml          # Serviços PostgreSQL (pgvector) e Ollama
-├── pyproject.toml              # Configuração de Ruff, Black e Pytest (raiz)
-└── requirements-dev.txt        # Dependências de lint e teste (raiz)
+│   └── ci.yml                    # CI: Ruff + Black + Pytest (Python 3.11 e 3.12)
+├── data_lake/
+│   ├── manifesto.csv             # Lote piloto: normas, assuntos, URLs e vigência
+│   ├── manifest.json             # Catálogo dos arquivos do raw (chave = SHA-256)
+│   ├── raw/                      # Normas originais (PDF + DOCX) e dados cadastrais
+│   ├── processed/                # Normas estruturadas (JSON hierárquico)
+│   │   └── chunks/               # Chunks que o carregar_banco.py grava no PostgreSQL
+│   ├── quarantine/               # Arquivos vazios ou corrompidos
+│   └── silo/                     # Zona reservada (ainda sem uso)
+├── db/
+│   ├── init.sql                  # Schema completo (banco criado do zero)
+│   └── migrations/               # Migrações idempotentes para bancos existentes
+├── docs/
+│   ├── topicos.md                # Taxonomia: os 32 assuntos oficiais da CVM
+│   └── mapeamento_fontes.md      # Fontes oficiais e formatos disponíveis
+├── src/
+│   ├── gerar_hash.py             # SHA-256 dos arquivos do raw
+│   ├── datalake_manager.py       # Manifesto + quarentena
+│   ├── separar_estrutura.py      # Parser hierárquico dos .docx
+│   ├── chunker.py                # Chunking regulatório
+│   ├── carregar_banco.py         # Embeddings bge-m3 (Ollama) + carga no PostgreSQL
+│   └── pipeline_lote_piloto.py   # Orquestra manifesto → parser → chunker → carga
+├── tests/                        # 111 testes automatizados
+├── docker-compose.yml            # PostgreSQL 16 + pgvector e Ollama
+├── pyproject.toml                # Configuração de Ruff, Black e Pytest
+├── requirements.txt              # Dependências do projeto (psycopg)
+└── requirements-dev.txt          # requirements.txt + lint e teste
 ```
 
 ---
 
 ## 🚀 Como Executar e Validar
 
-### 1. Infraestrutura Base (Docker)
-Suba os containers do PostgreSQL com `pgvector` e Ollama:
+**Pré-requisitos:** Python 3.11+ e Docker Desktop.
+
+### 1. Ambiente Python
+```powershell
+python -m venv .venv
+.venv\Scripts\activate          # Linux/macOS: source .venv/bin/activate
+pip install -r requirements-dev.txt
+```
+
+### 2. Banco de dados (Docker)
 ```bash
 docker compose up -d
 ```
-
-### 2. Trilha A — Pipeline de Dados e Testes (Raiz)
+Na primeira subida, o Postgres executa o `db/init.sql` e cria tudo. Se o volume do banco já existia de antes, aplique as migrações. Elas podem rodar mais de uma vez sem erro:
 ```bash
-pip install -r requirements-dev.txt
+docker exec -i postgres_vector psql -U rag_admin -d regulatory_db < db/migrations/001_temas.sql
+docker exec -i postgres_vector psql -U rag_admin -d regulatory_db < db/migrations/002_busca_hibrida.sql
+```
+Baixe também o modelo de embeddings no Ollama (uma vez só, cerca de 1,2 GB):
+```bash
+docker exec ollama ollama pull bge-m3
+```
 
-# Verificação de qualidade e testes
-ruff check src tests
-black --check src tests
+### 3. Pipeline do lote piloto
+```bash
+python src/pipeline_lote_piloto.py              # etapas 1 a 4, terminando com tudo no banco
+python src/pipeline_lote_piloto.py --sem-banco  # para no chunking (sem Docker)
+```
+Ou cada etapa separadamente:
+```bash
+python src/datalake_manager.py                              # manifest.json + quarentena
+python src/separar_estrutura.py data_lake/raw/*.docx        # JSON estruturado
+python src/chunker.py                                       # chunks (padrão: 1500 caracteres)
+python src/chunker.py --tamanho-maximo 1200                 # outro tamanho de chunk
+python src/carregar_banco.py                                # embeddings + carga no PostgreSQL
+python src/carregar_banco.py --forcar                       # recalcula todos os embeddings
+```
+
+### 4. Qualidade e testes
+```bash
+ruff check .
+black --check .
 pytest
 ```
+> Os testes de integração com o banco (`tests/test_banco_integracao.py` e parte de `tests/test_carregar_banco.py`) só rodam com o container `postgres_vector` no ar, e o teste do bge-m3 só roda com o Ollama no ar e o modelo baixado. Sem eles, como no CI, são pulados automaticamente. Esses testes não alteram o banco: tudo roda numa transação desfeita no final.
 
-### 3. Trilha B — Módulo SLM-CVM
-```bash
-cd SLM-CVM
-pip install -r requirements.txt
+---
 
-# Verificação de qualidade e testes do módulo
-ruff check .
-pytest -v
+## 🗄️ Data Lake e Manifesto
+
+O [`datalake_manager.py`](./src/datalake_manager.py) mantém o **`manifest.json`**, o "livro de registro" do lake. Cada arquivo válido é registrado com o seu **SHA-256 como chave**, e os metadados da norma vêm do `manifesto.csv`:
+
+```json
+"b6f0d6b751860e9937870e57173dd663495b15ef50f22f440224f2f2881c2977": {
+  "nome_arquivo": "resol044consolid.pdf",
+  "caminho": "data_lake/raw/resol044consolid.pdf",
+  "formato": "pdf",
+  "tamanho_bytes": 345944,
+  "orgao": "CVM",
+  "tipo_norma": "Resolução",
+  "numero": "44",
+  "ano": "2021",
+  "assuntos": ["Companhias Abertas"],
+  "status_vigencia": "VIGENTE",
+  "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol044.html",
+  "registrado_em": "2026-12-01T21:59:14"
+}
 ```
-> Para o guia completo de execução do Ollama, geração do modelo `cvm-resolucoes`, benchmarks de hardware e scripts de extração, consulte **[`SLM-CVM/README.md`](./SLM-CVM/README.md)**.
+
+**Regras de quarentena** (o arquivo é movido para `data_lake/quarantine/` e não entra no catálogo):
+
+| Situação | Exemplo |
+|---|---|
+| Arquivo vazio ou com menos de 100 bytes | download interrompido |
+| PDF sem a assinatura `%PDF-` | página de erro HTML salva como `.pdf` |
+| DOCX que não é zip ou não tem `word/document.xml` | arquivo truncado |
+
+O registro é **idempotente**: rodar de novo não duplica entradas nem altera a data de quem já está no catálogo, e cópias idênticas com nomes diferentes são registradas uma única vez.
+
+---
+
+## 🧱 Banco Híbrido (PostgreSQL + pgvector)
+
+| Tabela | Conteúdo |
+|---|---|
+| `documentos_regulatorios` | Uma linha por norma (órgão, tipo, número, vigência, SHA-256, caminho) |
+| `chunks_regulatorios` | Fragmentos com `hierarquia_normativa`, `texto_chunk`, `tsv_lexical` e `embedding vector(1024)` |
+| `temas` / `documento_temas` | Os 32 assuntos oficiais e a relação N:N com as normas |
+
+Dois índices sustentam a **busca híbrida**:
+
+| Índice | Tipo | Para quê |
+|---|---|---|
+| `idx_chunks_embedding_hnsw` | HNSW (`vector_cosine_ops`, `m=16`, `ef_construction=64`) | Busca semântica por similaridade de cosseno (embeddings BAAI/bge-m3, 1024 dimensões) |
+| `idx_chunks_tsv_gin` | GIN sobre `tsv_lexical` | Busca exata por termos, siglas e números de artigo, em português e sem acento |
+
+> [!NOTE]
+> A coluna `tsv_lexical` é gerada com `to_tsvector('portuguese', unaccent_imutavel(texto_chunk))`. O wrapper `unaccent_imutavel` é necessário porque `unaccent()` não é `IMMUTABLE`, e o Postgres recusa funções assim em colunas geradas (`generation expression is not immutable`).
+
+Exemplos de consulta:
+```sql
+-- Lexical: acha "Relações com Investidores" mesmo digitando sem acento
+SELECT hierarquia_normativa FROM chunks_regulatorios
+WHERE tsv_lexical @@ plainto_tsquery('portuguese', unaccent_imutavel('relacoes investidor'));
+
+-- Vetorial: os 5 chunks mais próximos de um embedding de consulta
+SELECT hierarquia_normativa FROM chunks_regulatorios
+ORDER BY embedding <=> '[...]'::vector LIMIT 5;
+```
+
+---
+
+## ✂️ Chunking Regulatório
+
+O [`chunker.py`](./src/chunker.py) parte da estrutura extraída pelo [`separar_estrutura.py`](./src/separar_estrutura.py) e respeita a lógica do texto normativo:
+
+- **A unidade de corte é o artigo**: caput, parágrafos, incisos e alíneas ficam juntos enquanto couberem no limite (1.500 caracteres por padrão).
+- **Todo chunk começa com um cabeçalho** que traz a norma e o caminho hierárquico, com o título do capítulo ou seção.
+- **Artigos longos** são divididos entre dispositivos, nunca no meio de um inciso, e os pedaços seguintes repetem o caput para não perder o contexto.
+- **Trechos gigantes**, como as tabelas dos anexos, são quebrados por linha e, se preciso, por frase.
+- **Redação revogada** (texto tachado no `.docx`) e dispositivos `REVOGADO` são descartados. As notas de alteração vão para o campo `notas`.
+- **A ementa vira um chunk próprio**, o que ajuda em perguntas do tipo "qual norma trata de X?".
+
+Exemplo real (Resolução CVM 44/2021):
+```json
+{
+  "ordem": 3,
+  "hierarquia_normativa": "Capítulo I > Art. 1º",
+  "num_caracteres": 531,
+  "texto_chunk": "Resolução CVM nº 44/2021 | CAPÍTULO I – ÂMBITO E FINALIDADE > Art. 1º\nArt. 1º Esta Resolução dispõe sobre:\nI – a divulgação de informações sobre ato ou fato relevante;\nII – a negociação de valores mobiliários na pendência de ato ou fato relevante não divulgado; e\nIII – a divulgação de informações sobre a negociação de valores mobiliários.\nParágrafo único. Esta Resolução não se aplica às companhias securitizadoras ...",
+  "trechos": [3, 4, 5, 6, 7],
+  "notas": ["Parágrafo único incluído pela Resolução CVM nº 60, de 23 de dezembro de 2021."]
+}
+```
+
+Cada arquivo em `data_lake/processed/chunks/` traz também um bloco `"documento"` com os campos de `documentos_regulatorios` (órgão, tipo, número, vigência, assuntos, SHA-256 e caminho do arquivo), que o `carregar_banco.py` usa na carga.
+
+---
+
+## 🧮 Embeddings e Carga no Banco
+
+O [`carregar_banco.py`](./src/carregar_banco.py) é a última etapa do pipeline. Para cada norma em `data_lake/processed/chunks/`:
+
+1. grava a norma em `documentos_regulatorios`, usando o SHA-256 como chave;
+2. gera o **embedding** de cada chunk com o **BAAI/bge-m3** no Ollama. O embedding é uma lista de 1.024 números que representa o sentido do texto, e textos de sentido parecido ficam com números parecidos;
+3. grava os chunks e os vetores em `chunks_regulatorios`. A coluna `tsv_lexical` é preenchida pelo próprio Postgres;
+4. liga a norma aos seus assuntos em `documento_temas`.
+
+A carga é **idempotente**. Se os chunks no banco já são iguais aos do arquivo, nada é recalculado: a primeira carga das 13 normas leva cerca de 10 minutos em CPU, e as seguintes levam cerca de 1 segundo. Se o chunking mudar, os chunks antigos da norma são trocados pelos novos. Cada norma é gravada numa transação própria.
+
+Resultado do lote piloto: **13 normas, 1.933 chunks, 1.933 com embedding.** Teste rápido de busca semântica, com perguntas que não usam as palavras da norma:
+
+| Pergunta | 1º resultado |
+|---|---|
+| Quando a empresa tem que avisar o mercado sobre um acontecimento importante? | Res. CVM 44 › Capítulo III › Art. 5º (fato relevante) |
+| Quais cuidados a corretora deve ter para saber se o investimento combina com o perfil do cliente? | Res. CVM 30 › Capítulo II › Art. 3º (suitability) |
+| O que fazer para prevenir lavagem de dinheiro? | Res. CVM 50 › Capítulo I › Art. 1º (PLD/FTP) |
 
 ---
 
 ## ⚙️ Integração Contínua (CI)
 
-O repositório conta com pipeline automatizado no **GitHub Actions** ([`.github/workflows/ci.yml`](./.github/workflows/ci.yml)), executado automaticamente em `push` para as branches `main` e `kelvin` e em `pull_request` para a `main`:
+O pipeline do **GitHub Actions** ([`.github/workflows/ci.yml`](./.github/workflows/ci.yml)) roda em todo `push` e `pull_request` para a `main`:
 
-| Job | Escopo | Ferramentas |
-|---|---|---|
-| **`lint`** | Trilha A (`src/` e `tests/`) | `ruff check`, `black --check` |
-| **`testes`** | Trilha A (Python 3.11 e 3.12) | `pytest` |
-| **`slm-cvm`** | Trilha B (`SLM-CVM/`) | `ruff check`, `pytest -v` |
+| Job | Ferramentas |
+|---|---|
+| **`lint`** | `ruff check`, `black --check` |
+| **`testes`** | `pytest` em Python 3.11 e 3.12 |
+
+| Arquivo de teste | O que valida |
+|---|---|
+| `test_gerar_hash.py` | Cálculo do SHA-256 |
+| `test_manifesto.py` | Consistência do `manifesto.csv` (assuntos oficiais, arquivos baixados) |
+| `test_datalake_manager.py` | Quarentena, registro por hash, metadados e idempotência |
+| `test_separar_estrutura.py` | Hierarquia, redação revogada, notas, ementa e assinatura |
+| `test_chunker.py` | Regras de corte e cobertura total das 13 normas reais |
+| `test_temas_sql.py` | Seed dos 32 assuntos oficiais |
+| `test_busca_hibrida_sql.py` | Igualdade entre `init.sql` e a migração 002 |
+| `test_banco_integracao.py` | Extensões, índices, busca lexical, busca vetorial e uso dos índices pelo Postgres |
+| `test_carregar_banco.py` | Chamada ao Ollama, carga de uma norma real, temas, idempotência, recarga após novo chunking e proximidade semântica do bge-m3 |
+
+---
+
+## 🗓️ Entregas por Semana (Etapa 1)
+
+| Semana | Entrega |
+|---|---|
+| **Sem01** | Docker com PostgreSQL + `pgvector` e Ollama, primeiras normas no lake e `gerar_hash.py` |
+| **Sem02** | Ruff, Black, Pytest e GitHub Actions; `datalake_manager.py` com `manifest.json` (26 arquivos) e quarentena |
+| **Sem03** | Banco híbrido: coluna `tsv_lexical`, índices HNSW e GIN, migração 002 e testes de integração |
+| **Sem04** | `chunker.py`, `carregar_banco.py` e `pipeline_lote_piloto.py`: 13 normas viram 1.933 chunks, com embeddings bge-m3, carregados no PostgreSQL + pgvector |

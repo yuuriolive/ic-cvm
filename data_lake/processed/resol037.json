@@ -1,0 +1,1073 @@
+{
+  "arquivo_origem": "data_lake/raw/resol037.docx",
+  "hash_sha256": "3b33856a2227187af294e9cd4a9263d345aaebdd59cfb02ef6e58c38da4791d6",
+  "titulo": "Resolução CVM nº 37, de 26 de MAIO de 2021",
+  "ementa": "Dispõe sobre a atividade de captação de ordens pulverizadas de venda de ações e revoga a Instrução CVM nº 454, de 30 de abril de 2007.",
+  "total_trechos": 56,
+  "trechos": [
+    {
+      "ordem": 1,
+      "tipo": "preambulo",
+      "rotulo": null,
+      "hierarquia_normativa": "",
+      "caminho": {
+        "anexo": null,
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM torna público que o Colegiado, em reunião realizada em reunião realizada em 25 de maio de 2021, com fundamento no disposto nos arts. 8º, I e 18, II, alínea “a”, da Lei nº 6.385, de 7 de dezembro de 1976, no art. 3º da Resolução CMN nº 3.261, de 28 de janeiro de 2005, bem como nos art. 5º a 9º do Decreto 10.139, de 28 de novembro de 2019, APROVOU a seguinte Resolução:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 2,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo I",
+      "hierarquia_normativa": "Capítulo I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Capítulo I – ÂMBITO E FINALIDADE",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 3,
+      "tipo": "artigo",
+      "rotulo": "Art. 1º",
+      "hierarquia_normativa": "Capítulo I > Art. 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 1º Esta Resolução disciplina a atividade de captação de ordens pulverizadas de venda de ações por entidades não integrantes do sistema de distribuição.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 4,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo II",
+      "hierarquia_normativa": "Capítulo II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Capítulo II – DEFINIÇÕES",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 5,
+      "tipo": "artigo",
+      "rotulo": "Art. 2º",
+      "hierarquia_normativa": "Capítulo II > Art. 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 2º Para os efeitos desta Resolução, considera-se:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 6,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Art. 2º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – ordem pulverizada de venda de ações: a ordem de venda, em ambiente de mercado organizado de valores mobiliários, que envolva a totalidade das ações de mesma espécie e classe, de emissão de uma mesma companhia aberta, de propriedade de um mesmo investidor, que não estejam depositadas em depósito centralizado de valores mobiliários, cujo valor não exceda a R$ 5.000,00 (cinco mil reais), calculados pela cotação de fechamento do dia anterior à solicitação de venda;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 7,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Art. 2º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – entidade autorizada a operar: o intermediário autorizado a operar diretamente por conta e ordem de terceiros no mercado organizado em que negociadas as ações objeto da ordem pulverizada;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 8,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo II > Art. 2º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – agente de captação: o banco comercial, o banco múltiplo sem carteira de investimento e a Caixa Econômica Federal; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 9,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo II > Art. 2º > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – convênio: documento firmado entre o agente de captação, a entidade autorizada a operar, a companhia aberta e, se for o caso, o agente escriturador de ações, para disciplinar os direitos e obrigações recíprocos relacionados ao exercício da atividade de captação de ordens pulverizadas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 10,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo III",
+      "hierarquia_normativa": "Capítulo III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Capítulo III – CAPTAÇÃO DE ORDENS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 11,
+      "tipo": "artigo",
+      "rotulo": "Art. 3º",
+      "hierarquia_normativa": "Capítulo III > Art. 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 3º Os agentes de captação, desde que cadastrados na forma da norma que trata do cadastramento na CVM de bancos comerciais, bancos múltiplos sem carteira de investimento, da Caixa Econômica Federal e das cooperativas de crédito ficam autorizados ao exercício da atividade de captação de ordens pulverizadas, na forma desta Resolução.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 12,
+      "tipo": "artigo",
+      "rotulo": "Art. 4º",
+      "hierarquia_normativa": "Capítulo III > Art. 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 4º Para o exercício da atividade de que trata esta Resolução, os agentes de captação devem celebrar convênio com:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 13,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo III > Art. 4º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – uma pessoa autorizada a operar; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 14,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo III > Art. 4º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – a companhia emissora das ações objeto de ordens pulverizadas de venda de ações, ou escriturador de valores mobiliários designado no estatuto da companhia, na forma do art. 34 da Lei nº 6.404, de 15 de dezembro de 1976, se for o caso.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 15,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo III > Art. 4º > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º O convênio referido no caput deve conter, no mínimo:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 16,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo III > Art. 4º > § 1º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – a identificação das ações que podem ser negociadas;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 17,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo III > Art. 4º > § 1º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – seu prazo de vigência; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 18,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo III > Art. 4º > § 1º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – as condições em que se dá a venda de ações, com o estabelecimento das responsabilidades de cada conveniado.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 19,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo III > Art. 4º > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º O cancelamento do convênio deve ser comunicado de imediato à CVM, pela instituição que houver requerido autorização para o exercício da atividade.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 20,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo IV",
+      "hierarquia_normativa": "Capítulo IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Capítulo IV – AUTORIZAÇÃO PELA CVM",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 21,
+      "tipo": "artigo",
+      "rotulo": "Art. 5º",
+      "hierarquia_normativa": "Capítulo IV > Art. 5º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 5º A captação de ordens pulverizadas pelos agentes de captação depende de prévia autorização da CVM.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 22,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo IV > Art. 5º > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º O pedido de autorização para captação de ordens pulverizadas deve ser submetido à CVM pelas instituições referidas no art. 3º e deve ser instruído com:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 23,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo IV > Art. 5º > § 1º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – cópia do convênio a que se refere o art. 4º;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 24,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo IV > Art. 5º > § 1º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – modelo do termo de transferência de ações de que trata o art. 8º;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 25,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo IV > Art. 5º > § 1º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – indicação do diretor do agente de captação responsável pela atividade de captação de ordens pulverizadas; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 26,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo IV > Art. 5º > § 1º > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – indicação do diretor da entidade autorizada a operar conveniada, responsável por essas operações.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 27,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo IV > Art. 5º > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º O pedido referido no § 1º deste artigo deve ser encaminhado à Superintendência de Relações com o Mercado e Intermediários – SMI, a quem cabe a concessão de autorização, ou o indeferimento do pedido, na forma prevista no § 3º deste artigo.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 28,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo IV > Art. 5º > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º A autorização para a captação de ordens pulverizadas é automaticamente concedida e produz efeitos após decorridos 5 (cinco) dias da data do protocolo na CVM dos documentos de que trata o § 1º.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 29,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo V",
+      "hierarquia_normativa": "Capítulo V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Capítulo V – CANCELAMENTO DA AUTORIZAÇÃO",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 30,
+      "tipo": "artigo",
+      "rotulo": "Art. 6º",
+      "hierarquia_normativa": "Capítulo V > Art. 6º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 6º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 6º A autorização para a captação de ordens pulverizadas pode ser cancelada se:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 31,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo V > Art. 6º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 6º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – comprovada a falsidade de documento ou de declaração apresentada pelos interessados para obter a autorização; ou",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 32,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo V > Art. 6º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 6º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – em razão de fato superveniente devidamente comprovado, as instituições conveniadas não mais atenderem a quaisquer dos requisitos e condições estabelecidos nesta Resolução, ou no convênio.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 33,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VI",
+      "hierarquia_normativa": "Capítulo VI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Capítulo VI – PROCESSAMENTO DE ORDENS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 34,
+      "tipo": "artigo",
+      "rotulo": "Art. 7º",
+      "hierarquia_normativa": "Capítulo VI > Art. 7º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 7º Cumpre ao agente de captação a identificação dos clientes, na forma da norma que trata da prevenção à lavagem de dinheiro e ao financiamento do terrorismo – PLDFT no âmbito do mercado de valores mobiliários, devendo realizar diligências de modo a assegurar-se de que a pessoa que houver transmitido a ordem é o efetivo titular das ações.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 35,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo VI > Art. 7º > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. No caso de representação do acionista por procurador, o agente de captação deve diligenciar no sentido de verificar a autenticidade do instrumento de procuração.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 36,
+      "tipo": "artigo",
+      "rotulo": "Art. 8º",
+      "hierarquia_normativa": "Capítulo VI > Art. 8º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 8º Antes da transmissão de ordem pulverizada de venda de ações, deve ser exigida a assinatura de termo de transferência de ações, em formulário padronizado, e que deve ser arquivado junto aos dados cadastrais do investidor.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 37,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo VI > Art. 8º > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. O formulário referido no caput deve conter:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 38,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VI > Art. 8º > Parágrafo único > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – indicação do prazo máximo para a execução das ordens;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 39,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VI > Art. 8º > Parágrafo único > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – informação sobre os custos totais da operação;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 40,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo VI > Art. 8º > Parágrafo único > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – identificação das ações e quantidades a serem vendidas; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 41,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo VI > Art. 8º > Parágrafo único > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – o prazo máximo para o pagamento ao vendedor e para a transferência das ações ao comprador, que não deve ser superior a 5 (cinco) dias úteis após a realização da operação.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 42,
+      "tipo": "artigo",
+      "rotulo": "Art. 9º",
+      "hierarquia_normativa": "Capítulo VI > Art. 9º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 9º As ordens pulverizadas captadas pelos agentes de captação devem ser repassadas diretamente à pessoa autorizada a operar conveniada.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 43,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo VI > Art. 9º > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. A critério da pessoa autorizada a operar, fica permitido o grupamento de ordens pulverizadas para execução conjunta.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 44,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VII",
+      "hierarquia_normativa": "Capítulo VII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Capítulo VII – LIQUIDAÇÃO DAS ORDENS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 45,
+      "tipo": "artigo",
+      "rotulo": "Art. 10",
+      "hierarquia_normativa": "Capítulo VII > Art. 10",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 10. As operações referidas nesta Resolução devem ser liquidadas na câmara ou prestador de serviços de compensação e liquidação, em conta especial em nome da pessoa autorizada a operar, dispensado o cadastramento dos investidores nos sistemas das câmaras ou prestadores de serviços de compensação e liquidação.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 46,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo VII > Art. 10 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§1º A liquidação financeira das operações deve ser feita pela pessoa autorizada a operar que executar as ordens, diretamente com o agente de captação, cabendo a este transferir os valores devidos aos investidores titulares das ações.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 47,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo VII > Art. 10 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º O agente de captação e a pessoa autorizada a operar conveniada devem manter, pelo prazo mínimo de 5 (cinco) anos, ou por prazo superior por determinação expressa da CVM, as informações cadastrais dos investidores.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 48,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo VII > Art. 10 > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º As imagens digitalizadas são admitidas em substituição aos documentos originais, desde que o processo seja realizado de acordo com a lei que dispõe sobre elaboração e o arquivamento de documentos públicos e privados em meios eletromagnéticos, e com o decreto que estabelece a técnica e os requisitos para a digitalização desses documentos.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 49,
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "hierarquia_normativa": "Capítulo VII > Art. 10 > § 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": "§ 4º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 4º O documento de origem pode ser descartado após sua digitalização, exceto se apresentar danos materiais que prejudiquem sua legibilidade.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 50,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VIII",
+      "hierarquia_normativa": "Capítulo VIII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Capítulo VIII – CAPTAÇÃO DE ORDENS POR PESSOAS AUTORIZADAS A OPERAR",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 51,
+      "tipo": "artigo",
+      "rotulo": "Art. 11",
+      "hierarquia_normativa": "Capítulo VIII > Art. 11",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 11. As pessoas autorizadas a operar podem captar diretamente ordens pulverizadas utilizando-se das faculdades do parágrafo único do art. 9º e do art. 10 desta Resolução, desde que tenham celebrado o convênio de que trata o art. 4º, não se aplicando o requisito do inciso I do art. 4º.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 52,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo VIII > Art. 11 > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. No caso do caput, é também obrigatória a autorização de que trata o art. 5º.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 53,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo IX",
+      "hierarquia_normativa": "Capítulo IX",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IX",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Capítulo IX – DISPOSIÇÕES FINAIS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 54,
+      "tipo": "artigo",
+      "rotulo": "Art. 12",
+      "hierarquia_normativa": "Capítulo IX > Art. 12",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IX",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 12",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 12. Considera-se infração grave, para efeito do disposto no art. 11, § 3º, da Lei nº 6.385, de 7 dezembro de 1976, o descumprimento do disposto nos arts. 5º, 8º, 9º e 10 desta Resolução.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 55,
+      "tipo": "artigo",
+      "rotulo": "Art. 13",
+      "hierarquia_normativa": "Capítulo IX > Art. 13",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IX",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 13. Fica revogada a Instrução CVM nº 454, de 30 de abril de 2007.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 56,
+      "tipo": "artigo",
+      "rotulo": "Art. 14",
+      "hierarquia_normativa": "Capítulo IX > Art. 14",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IX",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 14. Esta Resolução entra em vigor em 1º de julho de 2021.",
+      "notas": [],
+      "revogado": false
+    }
+  ]
+}

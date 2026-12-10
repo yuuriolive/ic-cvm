@@ -1,0 +1,1795 @@
+{
+  "arquivo_origem": "data_lake/raw/resol036.docx",
+  "hash_sha256": "c3b305c78feb205f83f270e9e127dc7c9e3c483f5e13dcab1b6bbccbf0cb27ac",
+  "titulo": "Resolução CVM nº 36, de 26 de MAIO de 2021",
+  "ementa": "Estabelece normas e procedimentos para a organização e o funcionamento das corretoras de mercadorias e revoga a Instrução CVM nº 402, de 27 de janeiro de 2004.",
+  "total_trechos": 94,
+  "trechos": [
+    {
+      "ordem": 1,
+      "tipo": "preambulo",
+      "rotulo": null,
+      "hierarquia_normativa": "",
+      "caminho": {
+        "anexo": null,
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM torna público que o Colegiado, em reunião realizada em 25 de maio de 2021, com fundamento no disposto nos arts. 8º, I, 15, VI, e 16 da Lei nº 6.385, de 7 de dezembro de 1976, bem como nos arts. 5º e 14 do Decreto nº 10.139, de 28 de novembro de 2019, APROVOU a seguinte Resolução:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 2,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo I",
+      "hierarquia_normativa": "Capítulo I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CaPÍTULO I – ÂMBITO E FINALIDADE",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 3,
+      "tipo": "artigo",
+      "rotulo": "Art. 1º",
+      "hierarquia_normativa": "Capítulo I > Art. 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 1º Esta Resolução estabelece normas e procedimentos para a organização e o funcionamento de corretoras de mercadorias que negociem ou registrem operações com valores mobiliários em bolsa de mercadorias e futuros.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 4,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo I > Art. 1º > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. Para efeitos desta Resolução, considera-se corretora de mercadorias a sociedade habilitada a negociar ou registrar operações com valores mobiliários em bolsa de mercadorias e futuros.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 5,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo II",
+      "hierarquia_normativa": "Capítulo II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CaPÍTULO II – ATIVIDADE",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 6,
+      "tipo": "artigo",
+      "rotulo": "Art. 2º",
+      "hierarquia_normativa": "Capítulo II > Art. 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 2º A corretora de mercadorias, para funcionar, depende de prévio registro na CVM, nos termos do art. 11 desta Resolução.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 7,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo II > Art. 2º > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. Para obter o registro a que se refere este artigo, a corretora deve:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 8,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Art. 2º > Parágrafo único > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – ser constituída sob a forma de sociedade anônima ou sociedade limitada;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 9,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Art. 2º > Parágrafo único > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – indicar à CVM um diretor estatutário ou sócio-administrador tecnicamente qualificado, de acordo com o disposto no art. 8º que fica responsável pelo cumprimento do disposto nesta Resolução; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 10,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo II > Art. 2º > Parágrafo único > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – adotar, em sua denominação, a expressão “corretora de mercadorias”.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 11,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo III",
+      "hierarquia_normativa": "Capítulo III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CaPÍTULO III – TÍTULO PATRIMONIAL OU AÇÕES",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 12,
+      "tipo": "artigo",
+      "rotulo": "Art. 3º",
+      "hierarquia_normativa": "Capítulo III > Art. 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 3º Considera-se sócio da bolsa de mercadorias e futuros, para os efeitos desta Resolução, o associado ou acionista, conforme a forma jurídica de organização.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 13,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo III > Art. 3º > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. A qualidade de sócio pode constituir condição para a autorização para operar, conforme dispuser o estatuto da bolsa de mercadorias e futuros.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 14,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo IV",
+      "hierarquia_normativa": "Capítulo IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CaPÍTULO IV – NORMAS OPERACIONAIS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 15,
+      "tipo": "artigo",
+      "rotulo": "Art. 4º",
+      "hierarquia_normativa": "Capítulo IV > Art. 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 4º A corretora de mercadorias é responsável, nas operações realizadas em bolsas de mercadorias e futuros, para com seus comitentes, para com outros intermediários para os quais tenha operado ou esteja operando e para com a própria bolsa:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 16,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo IV > Art. 4º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – por sua boa e efetiva liquidação;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 17,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo IV > Art. 4º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – pela legitimidade dos valores mobiliários entregues a qualquer título, assim como pelos seus regulares recebimento e entrega, endosso ou transferência;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 18,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo IV > Art. 4º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – pela efetivação dos registros, em nome dos comitentes a ela vinculados e atendendo às ordens emanadas destes;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 19,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo IV > Art. 4º > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – pela legitimidade da procuração e dos demais documentos necessários para a transferência de valores mobiliários; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 20,
+      "tipo": "inciso",
+      "rotulo": "Inciso V",
+      "hierarquia_normativa": "Capítulo IV > Art. 4º > Inciso V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso V",
+        "alinea": null
+      },
+      "texto": "V – pelo cumprimento e adoção de elevados padrões de idoneidade e ética.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 21,
+      "tipo": "artigo",
+      "rotulo": "Art. 5º",
+      "hierarquia_normativa": "Capítulo IV > Art. 5º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 5º A corretora de mercadorias está obrigada a manter sigilo das operações e serviços prestados, inclusive dos nomes dos seus comitentes, somente os revelando mediante autorização dada por estes ou nos termos da legislação e regulamentação em vigor.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 22,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo IV > Art. 5º > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º A corretora de mercadorias deve, no caso de inadimplência ou infringência às normas legais ou regulamentares por um comitente, e independentemente das medidas judiciais ou extrajudiciais cabíveis, efetuar a comunicação dos fatos à bolsa de mercadorias e futuros, solicitando, se for o caso, a adoção dos correspondentes procedimentos de execução de garantias do comitente inadimplente e, inclusive, de divulgação ao mercado.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 23,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo IV > Art. 5º > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º Caso as garantias que venham a ser executadas nos termos do § 1º sejam de titularidade de terceiros ou tenham sido prestadas por terceiros, a qualquer título, é obrigatória a realização, pela bolsa de mercadorias e futuros, da correspondente divulgação ao mercado.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 24,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo IV > Art. 5º > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º Em caso de inadimplência de um comitente, a corretora de mercadorias deve, em qualquer hipótese, identificar para a bolsa de mercadorias e futuros as operações que ensejaram a inadimplência, comprovando a sua regularidade, bem como as diligências efetuadas para a cobrança do comitente.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 25,
+      "tipo": "artigo",
+      "rotulo": "Art. 6º",
+      "hierarquia_normativa": "Capítulo IV > Art. 6º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 6º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 6º A corretora de mercadorias deve apresentar requisitos patrimoniais e financeiros, conforme critérios estabelecidos pela bolsa de mercadorias e futuros.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 26,
+      "tipo": "artigo",
+      "rotulo": "Art. 7º",
+      "hierarquia_normativa": "Capítulo IV > Art. 7º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 7º É vedado à corretora de mercadorias, no exercício específico de suas funções:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 27,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo IV > Art. 7º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – realizar operações que caracterizem, sob qualquer forma, a concessão de financiamentos, empréstimos ou adiantamentos a seus clientes;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 28,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo IV > Art. 7º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – adquirir bens não destinados ao uso próprio, salvo os recebidos em liquidação de dívidas de difícil ou duvidosa solução, caso em que deve vendê-los dentro do prazo de um ano, a contar do recebimento, prorrogável por até 2 (duas) vezes, a critério da CVM;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 29,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo IV > Art. 7º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – obter empréstimos ou financiamentos junto a instituições financeiras, ressalvados aqueles vinculados à aquisição de bens para uso próprio e à execução de atividades previstas no respectivo objeto social, de acordo com a legislação em vigor; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 30,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo IV > Art. 7º > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – realizar operações envolvendo comitente final que não tenha identificação cadastral na bolsa de mercadorias e futuros, nos termos da legislação em vigor.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 31,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo V",
+      "hierarquia_normativa": "Capítulo V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CaPÍTULO V – ADMINISTRAÇÃO",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 32,
+      "tipo": "artigo",
+      "rotulo": "Art. 8º",
+      "hierarquia_normativa": "Capítulo V > Art. 8º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 8º Somente podem ser administradores de corretora de mercadorias pessoas naturais, residentes no Brasil, que apresentem os seguintes documentos:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 33,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – requerimento da corretora que contenha a indicação do sócio-administrador ou diretor estatutário a que se refere o inciso III do parágrafo único do art. 2º desta Resolução;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 34,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – currículo sucinto, contendo informações pessoais (nome completo, nacionalidade, endereço residencial, eletrônico e para correspondência, telefones para contato, números de CPF e identidade), formação acadêmica e dados profissionais que evidenciem sua experiência no mercado de valores mobiliários, mercadorias e futuros;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 35,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – declarações informando sob as penas da Lei:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 36,
+      "tipo": "alinea",
+      "rotulo": "Alínea a",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso III > Alínea a",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": "Alínea a"
+      },
+      "texto": "a) que não está inabilitado para o exercício de cargo em instituições financeiras e demais entidades cujo funcionamento dependa da autorização da CVM ou do Banco Central do Brasil, Superintendência de Seguros Privados e Superintendência Nacional de Previdência Complementar;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 37,
+      "tipo": "alinea",
+      "rotulo": "Alínea b",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso III > Alínea b",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": "Alínea b"
+      },
+      "texto": "b) que não foi condenado criminalmente, por decisão transitada em julgado, ressalvada a hipótese de reabilitação;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 38,
+      "tipo": "alinea",
+      "rotulo": "Alínea c",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso III > Alínea c",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": "Alínea c"
+      },
+      "texto": "c) que não está incluído no Cadastro de Emitentes de Cheques sem Fundos do Banco Central do Brasil;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 39,
+      "tipo": "alinea",
+      "rotulo": "Alínea d",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso III > Alínea d",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": "Alínea d"
+      },
+      "texto": "d) que não foi, nos últimos 5 (cinco) anos, administrador de entidade sujeita ao controle e fiscalização da CVM, do Banco Central do Brasil, da Superintendência de Seguros Privados ou da Superintendência Nacional de Previdência Complementar, que tenha tido, nesse período, sua autorização cassada ou a que tenha sido aplicado regime de falência, concordata, intervenção, liquidação extrajudicial ou submetida a regime de administração especial temporária;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 40,
+      "tipo": "alinea",
+      "rotulo": "Alínea e",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso III > Alínea e",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": "Alínea e"
+      },
+      "texto": "e) se foi condenado, nos últimos 5 (cinco) anos, por infração à legislação da CVM, Banco Central do Brasil, Superintendência Nacional de Previdência Complementar e Superintendência de Seguros Privados, explicitando a respectiva natureza; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 41,
+      "tipo": "alinea",
+      "rotulo": "Alínea f",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Inciso III > Alínea f",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": "Alínea f"
+      },
+      "texto": "f) que se compromete a notificar a CVM no caso de alteração de seus dados cadastrais.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 42,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo V > Art. 8º > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. A CVM pode, a seu critério, exigir documentos e informações adicionais julgados necessários para a autorização para o exercício do cargo de administrador de corretora de mercadorias e a comprovação da sua idoneidade e capacidade técnica.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 43,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VI",
+      "hierarquia_normativa": "Capítulo VI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CaPÍTULO VI – DEMONSTRAÇÕES FINANCEIRAS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 44,
+      "tipo": "artigo",
+      "rotulo": "Art. 9º",
+      "hierarquia_normativa": "Capítulo VI > Art. 9º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 9º A corretora de mercadorias deve elaborar balancetes mensais e, no último dia dos meses de junho e dezembro de cada ano, demonstrações financeiras que devem ser auditadas por auditor independente registrado na CVM.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 45,
+      "tipo": "artigo",
+      "rotulo": "Art. 10",
+      "hierarquia_normativa": "Capítulo VI > Art. 10",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 10. A corretora de mercadorias está sujeita às normas sobre a elaboração e divulgação das demonstrações financeiras aplicáveis às sociedades corretoras de valores mobiliários.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 46,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo VI > Art. 10 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º Os seguintes documentos relativos à atividade da corretora de mercadorias devem estar à disposição da CVM e ser enviados à bolsa de mercadorias e futuros:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 47,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VI > Art. 10 > § 1º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – balancetes mensais, no prazo de 15 (quinze) dias após o encerramento de cada mês; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 48,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VI > Art. 10 > § 1º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – demonstrações financeiras, bem como pareceres e relatórios dos auditores independentes a que se refere o art. 9º desta Resolução, no prazo de 90 (noventa) dias do encerramento de cada período.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 49,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo VI > Art. 10 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º A corretora de mercadorias deve divulgar os balancetes, as demonstrações financeiras e os respectivos pareceres de auditorias nos mesmos prazos referidos no § 1º na sua página na rede mundial de computadores, se houver, e na página da bolsa de mercadorias e futuros à qual esteja vinculada.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 50,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VII",
+      "hierarquia_normativa": "Capítulo VII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CaPÍTULO VII – REGISTRO DA CORRETORA DE MERCADORIAS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 51,
+      "tipo": "secao",
+      "rotulo": "Seção I",
+      "hierarquia_normativa": "Capítulo VII > Seção I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção I – Pedido de Registro",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 52,
+      "tipo": "artigo",
+      "rotulo": "Art. 11",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 11",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 11. O registro de corretora de mercadorias deve ser expedido pela Superintendência de Relações com o Mercado e Intermediários – SMI no prazo de 30 (trinta) dias, contado da data do recebimento na CVM do pedido de registro para seu funcionamento.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 53,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 11 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º O pedido deve ser instruído com as informações constantes do Anexo A a esta Resolução.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 54,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 11 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º Esgotado o prazo previsto neste artigo, caso não haja manifestação da SMI em contrário, e desde que tenham sido cumpridas todas as formalidades previstas nesta Resolução, presume-se aprovado o pedido de registro.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 55,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 11 > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º O prazo de 30 (trinta) dias pode ser interrompido, uma única vez, se a SMI solicitar ao interessado informações adicionais, passando a fluir novo prazo de 30 (trinta) dias contado da data de cumprimento das exigências.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 56,
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "hierarquia_normativa": "Capítulo VII > Seção I > Art. 11 > § 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "§ 4º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 4º O atendimento das exigências, deve ocorrer em prazo não superior a 60 (sessenta) dias, contados do recebimento da correspondência respectiva, sob pena de indeferimento do pedido.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 57,
+      "tipo": "secao",
+      "rotulo": "Seção II",
+      "hierarquia_normativa": "Capítulo VII > Seção II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção II – Indeferimento do Pedido",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 58,
+      "tipo": "artigo",
+      "rotulo": "Art. 12",
+      "hierarquia_normativa": "Capítulo VII > Seção II > Art. 12",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 12",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 12. O indeferimento do pedido de registro de corretora de mercadorias deve ser comunicado por escrito ao interessado.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 59,
+      "tipo": "secao",
+      "rotulo": "Seção III",
+      "hierarquia_normativa": "Capítulo VII > Seção III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção III – Cancelamento de Registro",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 60,
+      "tipo": "artigo",
+      "rotulo": "Art. 13",
+      "hierarquia_normativa": "Capítulo VII > Seção III > Art. 13",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 13. A SMI pode cancelar o registro para funcionamento da corretora de mercadorias, se:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 61,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VII > Seção III > Art. 13 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – a corretora de mercadorias não for admitida como membro ou participante de bolsa de mercadorias e futuros e iniciar suas atividades no prazo de 180 (cento e oitenta) dias contados da data do registro;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 62,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VII > Seção III > Art. 13 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – a corretora de mercadorias solicitar o cancelamento;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 63,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo VII > Seção III > Art. 13 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – for constatada a falsidade de qualquer uma das informações ou dos documentos apresentados para obter o registro;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 64,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo VII > Seção III > Art. 13 > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – em razão de fato superveniente devidamente comprovado, ficar evidenciado que a corretora de mercadorias registrada não mais atende a qualquer um dos requisitos ou condições, previstos nesta Resolução, estabelecidos para a concessão do registro; ou",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 65,
+      "tipo": "inciso",
+      "rotulo": "Inciso V",
+      "hierarquia_normativa": "Capítulo VII > Seção III > Art. 13 > Inciso V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": "Inciso V",
+        "alinea": null
+      },
+      "texto": "V – a corretora de mercadorias, no exercício de suas atividades, deixar de cumprir quaisquer das obrigações previstas nesta Resolução.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 66,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo VII > Seção III > Art. 13 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º O registro para funcionamento da corretora de mercadorias deve ser cancelado, ainda, em caso de alienação do título patrimonial ou das ações de emissão de bolsa de mercadorias e futuros, caso a qualidade de sócio constitua condição para o acesso à bolsa de mercadorias e futuros como membro ou participante.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 67,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo VII > Seção III > Art. 13 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": "Seção III",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º Em qualquer hipótese, o cancelamento do registro para funcionamento de corretora de mercadorias deve ser efetivado sem prejuízo de exigibilidade de todas as obrigações da corretora.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 68,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VIII",
+      "hierarquia_normativa": "Capítulo VIII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CaPÍTULO VIII – DISPOSIÇÕES GERAIS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 69,
+      "tipo": "artigo",
+      "rotulo": "Art. 14",
+      "hierarquia_normativa": "Capítulo VIII > Art. 14",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 14. Os seguintes atos relativos à corretora de mercadorias dependem de prévia aprovação da CVM, que sobre eles deve se manifestar no prazo de até 30 (trinta) dias a contar da data do requerimento:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 70,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VIII > Art. 14 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – transformação, fusão, incorporação e cisão;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 71,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VIII > Art. 14 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – investidura de administradores;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 72,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo VIII > Art. 14 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – investidura de conselheiros fiscais e membros de outros órgãos estatutários;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 73,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo VIII > Art. 14 > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – alienação do controle societário; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 74,
+      "tipo": "inciso",
+      "rotulo": "Inciso V",
+      "hierarquia_normativa": "Capítulo VIII > Art. 14 > Inciso V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": null,
+        "inciso": "Inciso V",
+        "alinea": null
+      },
+      "texto": "V – a liquidação da sociedade por deliberação dos sócios.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 75,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo VIII > Art. 14 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º As corretoras de mercadorias devem, ao efetuar a solicitação a que faz referência o caput deste artigo, dar, simultaneamente, ciência à bolsa de mercadorias e futuros.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 76,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo VIII > Art. 14 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º A CVM deve consultar a bolsa de mercadorias e futuros, que tem o prazo máximo de 15 (quinze) dias para sua manifestação.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 77,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo VIII > Art. 14 > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º Esgotado o prazo previsto no caput deste artigo, caso não haja manifestação da CVM em contrário, presume-se aprovado o pedido de realização do ato em questão.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 78,
+      "tipo": "artigo",
+      "rotulo": "Art. 15",
+      "hierarquia_normativa": "Capítulo VIII > Art. 15",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 15. Os seguintes atos relativos à corretora de mercadorias devem ser comunicados, em 5 (cinco) dias úteis, contados a partir da data da sua deliberação à CVM e à bolsa de mercadorias e futuros:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 79,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VIII > Art. 15 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – transferência da sede;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 80,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VIII > Art. 15 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – criação e encerramento das atividades de escritórios ou filiais;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 81,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo VIII > Art. 15 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – alteração do valor do capital social;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 82,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo VIII > Art. 15 > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – alienação do título patrimonial ou das ações de emissão de bolsa de mercadorias e futuros, caso a qualidade de sócio constitua condição para o acesso à bolsa de mercadorias e futuros como membro ou participante; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 83,
+      "tipo": "inciso",
+      "rotulo": "Inciso V",
+      "hierarquia_normativa": "Capítulo VIII > Art. 15 > Inciso V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": null,
+        "inciso": "Inciso V",
+        "alinea": null
+      },
+      "texto": "V – qualquer alteração do estatuto ou contrato social.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 84,
+      "tipo": "artigo",
+      "rotulo": "Art. 16",
+      "hierarquia_normativa": "Capítulo VIII > Art. 16",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 16",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 16. Considera-se infração grave, para efeito do disposto no art. 11, § 3º, da Lei nº 6.385, de 1976, a infração ao disposto nos arts. 2º, 4º, 5º, 6º, 7º, 9º, 14 e 15 desta Resolução.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 85,
+      "tipo": "artigo",
+      "rotulo": "Art. 17",
+      "hierarquia_normativa": "Capítulo VIII > Art. 17",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 17",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 17. Não se aplica o disposto nos arts. 2º, 8º, 9º, 10, 11, 12, 13 e 14 desta Resolução às corretoras de mercadorias constituídas sob a forma de sociedade corretora ou distribuidora de valores mobiliários, banco de investimento e banco múltiplo com carteira de investimento.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 86,
+      "tipo": "artigo",
+      "rotulo": "Art. 18",
+      "hierarquia_normativa": "Capítulo VIII > Art. 18",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 18",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 18. Fica revogada a Instrução CVM nº 402, de 27 de janeiro de 2004.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 87,
+      "tipo": "artigo",
+      "rotulo": "Art. 19",
+      "hierarquia_normativa": "Capítulo VIII > Art. 19",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 19",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 19. Esta Resolução entra em vigor em 1º de julho de 2021.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 88,
+      "tipo": "anexo",
+      "rotulo": "Anexo A",
+      "hierarquia_normativa": "Anexo A",
+      "caminho": {
+        "anexo": "Anexo A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Anexo A à Resolução CVM nº 36, de 26 de MAIO de 2021\nDocumentos a serem apresentados para o cadastro das corretoras de mercadorias\n1. Apresentação da corretora, contendo, no mínimo, as seguintes informações:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 89,
+      "tipo": "alinea",
+      "rotulo": "Alínea a",
+      "hierarquia_normativa": "Anexo A > Alínea a",
+      "caminho": {
+        "anexo": "Anexo A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": "Alínea a"
+      },
+      "texto": "a) razão social da corretora de mercadorias;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 90,
+      "tipo": "alinea",
+      "rotulo": "Alínea b",
+      "hierarquia_normativa": "Anexo A > Alínea b",
+      "caminho": {
+        "anexo": "Anexo A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": "Alínea b"
+      },
+      "texto": "b) denominação comercial;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 91,
+      "tipo": "alinea",
+      "rotulo": "Alínea c",
+      "hierarquia_normativa": "Anexo A > Alínea c",
+      "caminho": {
+        "anexo": "Anexo A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": "Alínea c"
+      },
+      "texto": "c) número de registro no CNPJ;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 92,
+      "tipo": "alinea",
+      "rotulo": "Alínea d",
+      "hierarquia_normativa": "Anexo A > Alínea d",
+      "caminho": {
+        "anexo": "Anexo A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": "Alínea d"
+      },
+      "texto": "d) endereço completo da sede e filiais;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 93,
+      "tipo": "alinea",
+      "rotulo": "Alínea e",
+      "hierarquia_normativa": "Anexo A > Alínea e",
+      "caminho": {
+        "anexo": "Anexo A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": "Alínea e"
+      },
+      "texto": "e) números de telefone para contato; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 94,
+      "tipo": "alinea",
+      "rotulo": "Alínea f",
+      "hierarquia_normativa": "Anexo A > Alínea f",
+      "caminho": {
+        "anexo": "Anexo A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": "Alínea f"
+      },
+      "texto": "f) endereço eletrônico para contato.\n2. Cópia autenticada dos atos constitutivos da corretora de mercadorias, devidamente consolidados, bem como comprovante de inscrição e de situação cadastral da empresa, emitido pela Secretaria da Receita Federal;\n3. Apresentação dos controladores: se pessoas naturais, informações pessoais (nome completo, nacionalidade, endereço residencial, eletrônico e para correspondência, telefones para contato, números de CPF e identidade), formação acadêmica e dados profissionais; no caso de controlador pessoa jurídica, fornecer as informações solicitadas no item 1;\n4. Declaração do diretor estatutário ou sócio-administrador responsável de que se compromete a notificar à CVM em caso de alteração de qualquer informação relativa ao cadastro da corretora de mercadorias na autarquia; e\n5. Demonstrações financeiras auditadas, por auditor registrado na CVM, da corretora de mercadorias, referente ao exercício imediatamente anterior, bem como os balancetes levantados até a data.",
+      "notas": [],
+      "revogado": false
+    }
+  ]
+}

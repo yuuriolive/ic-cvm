@@ -1,0 +1,2808 @@
+{
+  "arquivo_origem": "data_lake/raw/resol161consolid.docx",
+  "hash_sha256": "0212bdd32aeba5438a30257e478a55b20dcfb0541845cc10b0b51f6bcf25bb08",
+  "titulo": "RESOLUÇÃO CVM Nº 161, DE 13 DE julho DE 2022 COM AS ALTERAÇÕES INTRODUZIDAS PELAs RESOLUÇões cvm Nº 173/22, 207/24 E 222/24.",
+  "ementa": "Dispõe sobre o registro de coordenadores de ofertas públicas de distribuição de valores mobiliários e sobre as regras, procedimentos e controles internos a serem observados na intermediação de tais ofertas.",
+  "total_trechos": 147,
+  "trechos": [
+    {
+      "ordem": 1,
+      "tipo": "preambulo",
+      "rotulo": null,
+      "hierarquia_normativa": "",
+      "caminho": {
+        "anexo": null,
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM torna público que o Colegiado, em reunião realizada em 7 de julho de 2022, com fundamento no disposto nos arts. 15, § 1º, inciso I, 16, incisos I e II, 18, inciso I, “a”, e 19, § 5º, inciso II, da Lei nº 6.385, de 7 de dezembro de 1976, APROVOU a seguinte Resolução:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 2,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo I",
+      "hierarquia_normativa": "Capítulo I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO I – ÂMBITO E FINALIDADE",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 3,
+      "tipo": "artigo",
+      "rotulo": "Art. 1º",
+      "hierarquia_normativa": "Capítulo I > Art. 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 1º Esta Resolução dispõe sobre o procedimento e os requisitos necessários para o registro de coordenadores de ofertas públicas de distribuição de valores mobiliários (“coordenadores”).",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 4,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo I > Art. 1º > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. O disposto nesta Resolução não alcança:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 5,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo I > Art. 1º > Parágrafo único > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – a intermediação de operações cursadas em mercados organizados de valores mobiliários;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 6,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo I > Art. 1º > Parágrafo único > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – a atividade da instituição intermediária integrante do consórcio de distribuição que não atue como coordenadora;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 7,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo I > Art. 1º > Parágrafo único > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – a atividade de plataforma eletrônica de investimento participativo;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 8,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo I > Art. 1º > Parágrafo único > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – a autorização para a distribuição, nos termos definidos em regulamentações específicas, conferida a:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 9,
+      "tipo": "alinea",
+      "rotulo": "Alínea a",
+      "hierarquia_normativa": "Capítulo I > Art. 1º > Parágrafo único > Inciso IV > Alínea a",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso IV",
+        "alinea": "Alínea a"
+      },
+      "texto": "a) companhias securitizadoras, no caso de valores mobiliários de sua emissão;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 10,
+      "tipo": "alinea",
+      "rotulo": "Alínea b",
+      "hierarquia_normativa": "Capítulo I > Art. 1º > Parágrafo único > Inciso IV > Alínea b",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso IV",
+        "alinea": "Alínea b"
+      },
+      "texto": "b) administradores de carteiras de valores mobiliários, no caso de cotas de fundos de investimento de que seja administrador ou gestor; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 11,
+      "tipo": "alinea",
+      "rotulo": "Alínea c",
+      "hierarquia_normativa": "Capítulo I > Art. 1º > Parágrafo único > Inciso IV > Alínea c",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso IV",
+        "alinea": "Alínea c"
+      },
+      "texto": "c) emissores com grande exposição ao mercado, em relação às notas promissórias de sua emissão.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 12,
+      "tipo": "artigo",
+      "rotulo": "Art. 2º",
+      "hierarquia_normativa": "Capítulo I > Art. 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo I",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 2º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 2º Somente podem atuar como coordenadores de uma oferta pública as instituições registradas junto à CVM nos termos desta Resolução e que sejam signatárias, na qualidade de coordenadores, de contrato de distribuição de valores mobiliários objeto da oferta pública.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 13,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo II",
+      "hierarquia_normativa": "Capítulo II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO II – REGISTRO de coordenador de ofertas públicas",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 14,
+      "tipo": "secao",
+      "rotulo": "Seção I",
+      "hierarquia_normativa": "Capítulo II > Seção I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção I – Requisitos para o Registro",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 15,
+      "tipo": "artigo",
+      "rotulo": "Art. 3º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 3º Podem ser registrados como coordenadores:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 16,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 3º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – as instituições financeiras; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 17,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 3º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – demais sociedades que atuem na distribuição de valores mobiliários como agentes da companhia emissora.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 18,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 3º > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º As pessoas jurídicas de que trata o inciso II do caput somente podem atuar como coordenadores em ofertas públicas sujeitas ao rito de registro automático se estiverem sujeitas a supervisão de entidade autorreguladora que celebre com a CVM acordo de cooperação técnica específico.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 19,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 3º > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º O acordo de que trata o § 1º deve dispor sobre:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 20,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 3º > § 2º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – participantes do mercado alcançados pela supervisão;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 21,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 3º > § 2º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – coordenação de esforços de supervisão e intercâmbio de informações entre a CVM e a entidade autorreguladora;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 22,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 3º > § 2º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – aproveitamento da atividade de autorregulação no que tange à aplicação de penalidades e celebração de termos de compromisso; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 23,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 3º > § 2º > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 3º",
+        "paragrafo": "§ 2º",
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – fiscalização, pela CVM sobre a entidade autorreguladora, quanto ao cumprimento do acordo.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 24,
+      "tipo": "artigo",
+      "rotulo": "Art. 4º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 4º Para fins de obtenção e manutenção do registro pela CVM, o coordenador deve atender aos seguintes requisitos:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 25,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – estar constituído como pessoa jurídica no Brasil e estar regularmente registrado no Cadastro Nacional de Pessoas Jurídicas – CNPJ;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 26,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – no caso das sociedades previstas no inciso II do caput do art. 3º, ter em seu objeto social o exercício de intermediação de valores mobiliários;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 27,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – constituir e manter recursos humanos e tecnológicos adequados ao seu porte e área de atuação;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 28,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – atribuir a responsabilidade pela atividade de intermediação de ofertas públicas de distribuição de valores mobiliários a um diretor estatutário;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 29,
+      "tipo": "inciso",
+      "rotulo": "Inciso V",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > Inciso V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso V",
+        "alinea": null
+      },
+      "texto": "V – atribuir a responsabilidade pelo cumprimento de regras, políticas, procedimentos e controles internos previstos nesta Resolução a um diretor estatutário, que não pode ser a mesma pessoa de que trata o inciso IV; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 30,
+      "tipo": "inciso",
+      "rotulo": "Inciso VI",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > Inciso VI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso VI",
+        "alinea": null
+      },
+      "texto": "VI – seus sócios controladores diretos ou indiretos, administradores e diretores estatutários devem atender aos seguintes requisitos:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 31,
+      "tipo": "alinea",
+      "rotulo": "Alínea a",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > Inciso VI > Alínea a",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso VI",
+        "alinea": "Alínea a"
+      },
+      "texto": "a) ter reputação ilibada;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 32,
+      "tipo": "alinea",
+      "rotulo": "Alínea b",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > Inciso VI > Alínea b",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso VI",
+        "alinea": "Alínea b"
+      },
+      "texto": "b) não estar inabilitado ou suspenso para o exercício de cargo em instituições financeiras e demais entidades autorizadas a funcionar pela CVM, pelo Banco Central do Brasil, pela Superintendência de Seguros Privados – SUSEP ou pela Superintendência Nacional de Previdência Complementar – PREVIC; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 33,
+      "tipo": "alinea",
+      "rotulo": "Alínea c",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > Inciso VI > Alínea c",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": null,
+        "inciso": "Inciso VI",
+        "alinea": "Alínea c"
+      },
+      "texto": "c) não haver sido condenado por crime falimentar, prevaricação, suborno, concussão, peculato, “lavagem” de dinheiro ou ocultação de bens, direitos e valores, contra a economia popular, a ordem econômica, as relações de consumo, a fé pública ou a propriedade pública, o sistema financeiro nacional, ou a pena criminal que vede, ainda que temporariamente, o acesso a cargos públicos, por decisão transitada em julgado, ressalvada a hipótese de reabilitação.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 34,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º Os diretores responsáveis pela atividade de intermediação de ofertas públicas e pelo cumprimento de regras, políticas, procedimentos e controles internos referidos nesta Resolução:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 35,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > § 1º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – devem exercer suas funções com independência; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 36,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > § 1º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – não podem atuar em funções relacionadas à administração de carteiras de valores mobiliários, à consultoria de valores mobiliários, à atividade de agente fiduciário ou em qualquer atividade que limite a sua independência, na instituição ou fora dela.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 37,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º As atribuições de responsabilidade previstas nos incisos IV e V do caput devem ser consignadas no contrato ou no estatuto social da pessoa jurídica ou em ata de reunião do seu conselho de administração.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 38,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º Os recursos tecnológicos previstos no inciso III do caput devem:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 39,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > § 3º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": "§ 3º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – ser protegidos contra adulterações; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 40,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 4º > § 3º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 4º",
+        "paragrafo": "§ 3º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – manter registros que permitam a realização de auditorias e inspeções.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 41,
+      "tipo": "artigo",
+      "rotulo": "Art. 5º",
+      "hierarquia_normativa": "Capítulo II > Seção I > Art. 5º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 5º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 5º Na hipótese de impedimento de qualquer dos diretores responsáveis mencionados nos incisos IV e V do art. 4º por prazo superior a 30 (trinta) dias, deve ser procedida a sua substituição, devendo a CVM ser comunicada de tal fato, por escrito, no prazo de 7 (sete) dias úteis a contar da data da substituição.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 42,
+      "tipo": "secao",
+      "rotulo": "Seção II",
+      "hierarquia_normativa": "Capítulo II > Seção II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção II – Procedimentos para Obtenção do Registro de Coordenador",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 43,
+      "tipo": "artigo",
+      "rotulo": "Art. 6º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 6º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 6º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 6º O requerimento de registro de coordenador deve ser encaminhado à Superintendência de Registro de Valores Mobiliários – SRE e instruído com os documentos indicados no Anexo A.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 44,
+      "tipo": "artigo",
+      "rotulo": "Art. 7º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 7º A SRE tem um prazo total de 60 (sessenta) dias para analisar o requerimento de registro, contado da data do protocolo do último documento que complete a instrução do requerimento, observado que serão desconsideradas minutas e quaisquer outros documentos que contenham lacunas cujo preenchimento, a critério da SRE, seja relevante para a análise do requerimento.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 45,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º O prazo de que trata o caput pode ser suspenso uma única vez, caso a SRE solicite ao requerente informações ou documentos adicionais.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 46,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º O requerente tem 20 (vinte) dias para cumprir as exigências formuladas pela SRE.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 47,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º O prazo para o cumprimento das exigências previsto no § 2º pode ser prorrogado, uma única vez, por 10 (dez) dias, mediante requerimento prévio e fundamentado formulado pelo requerente à SRE, hipótese na qual o prazo de que trata o caput permanece suspenso.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 48,
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º > § 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": "§ 4º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 4º A SRE deve se manifestar a respeito do atendimento das exigências e do deferimento do requerimento de registro no prazo remanescente para o término da análise, conforme previsto no caput.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 49,
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º > § 5º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": "§ 5º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 5º A SRE pode reiterar exigências não cumpridas, assim como realizar novas solicitações em função dos documentos e informações recebidos em cumprimento das exigências, estabelecendo prazos compatíveis para o seu cumprimento, sem acarretar a suspensão do prazo de que trata o caput.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 50,
+      "tipo": "paragrafo",
+      "rotulo": "§ 6º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º > § 6º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": "§ 6º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 6º Caso, além das informações e documentos apresentados em cumprimento das exigências, tenham sido realizadas alterações relevantes em documentos ou informações que não decorram do cumprimento de exigências, a SRE pode apontar a ocorrência de fato novo.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 51,
+      "tipo": "paragrafo",
+      "rotulo": "§ 7º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º > § 7º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": "§ 7º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 7º A ocorrência de fato novo deve ser comunicada ao requerente e acarreta nova suspensão do prazo de que trata o caput, pelo prazo máximo determinado pela SRE para a entrega das informações e documentos adicionais solicitados, se for o caso.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 52,
+      "tipo": "paragrafo",
+      "rotulo": "§ 8º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º > § 8º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": "§ 8º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 8º Após o recebimento das informações e documentos a que se refere o § 7º, a SRE deve se manifestar sobre o requerimento de registro no prazo remanescente para o término da análise, conforme previsto no caput.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 53,
+      "tipo": "paragrafo",
+      "rotulo": "§ 9º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º > § 9º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": "§ 9º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 9º O descumprimento dos prazos mencionados nos §§ 2º, 3º e 7º acarreta indeferimento automático do requerimento de registro.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 54,
+      "tipo": "paragrafo",
+      "rotulo": "§ 10",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 7º > § 10",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 7º",
+        "paragrafo": "§ 10",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 10. A ausência de manifestação da SRE no prazo estabelecido no caput acarreta deferimento automático do requerimento de registro.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 55,
+      "tipo": "artigo",
+      "rotulo": "Art. 8º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 8º A CVM pode celebrar acordo de cooperação técnica para análise prévia dos requerimentos de registro de que trata o art. 6º com entidades que, a juízo da Autarquia, comprovem ter estrutura adequada e capacidade técnica para atendimento ao disposto nesta Resolução.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 56,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º Os acordos de que trata o caput devem estabelecer regras que tratem, no mínimo, sobre:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 57,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º > § 1º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – os prazos e procedimentos que devem ser observados pela entidade participante do acordo na condução das análises prévias dos requerimentos de registro a que se refere o art. 6º;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 58,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º > § 1º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – a possibilidade de o requerente do requerimento de registro enviar as informações e documentos nos termos do art. 6º diretamente à entidade participante do acordo;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 59,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º > § 1º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – o conteúdo mínimo do relatório técnico a ser encaminhado à CVM indicando os resultados da análise prévia realizada pela entidade participante do acordo sobre o atendimento do disposto no art. 6º;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 60,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º > § 1º > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – as obrigações da entidade participante do acordo, inclusive em relação:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 61,
+      "tipo": "alinea",
+      "rotulo": "Alínea a",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º > § 1º > Inciso IV > Alínea a",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso IV",
+        "alinea": "Alínea a"
+      },
+      "texto": "a) aos critérios a serem aplicados na análise prévia do atendimento ao disposto no art. 6º pelo requerente; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 62,
+      "tipo": "alinea",
+      "rotulo": "Alínea b",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º > § 1º > Inciso IV > Alínea b",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso IV",
+        "alinea": "Alínea b"
+      },
+      "texto": "b) à produção de relatórios periódicos sobre as suas atividades de análise de requerimentos de registro;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 63,
+      "tipo": "inciso",
+      "rotulo": "Inciso V",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º > § 1º > Inciso V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso V",
+        "alinea": null
+      },
+      "texto": "V – a sujeição à fiscalização, pela CVM, da atuação da entidade e de seus colaboradores no cumprimento do disposto no acordo e nesta Resolução; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 64,
+      "tipo": "inciso",
+      "rotulo": "Inciso VI",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º > § 1º > Inciso VI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 1º",
+        "inciso": "Inciso VI",
+        "alinea": null
+      },
+      "texto": "VI – as consequências do descumprimento do acordo pela entidade.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 65,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º Na condução da análise prévia do requerimento de registro, a entidade participante do acordo pode solicitar ao requerente informações ou documentos adicionais que se mostrem necessários para a verificação do atendimento ao disposto no art. 4º.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 66,
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º > § 3º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 3º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 3º Os procedimentos previstos nos §§ 1º a 10 do art. 7º desta Resolução aplicam-se à análise prévia do requerimento de registro, devendo os respectivos prazos para a prática dos atos que caibam à entidade participante do acordo ser fixados em patamares que viabilizem a observância do disposto no caput do art. 7º, considerando, inclusive, o disposto no § 5º deste artigo.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 67,
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º > § 4º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 4º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 4º A manifestação emitida pela entidade participante do acordo no relatório técnico sobre o atendimento do art. 6º não substitui e nem vincula a decisão da SRE quanto ao deferimento ou indeferimento do requerimento de registro.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 68,
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "hierarquia_normativa": "Capítulo II > Seção II > Art. 8º > § 5º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo II",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 8º",
+        "paragrafo": "§ 5º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 5º Após o recebimento da manifestação emitida pela entidade participante do acordo sobre o atendimento do art. 4º, a SRE deve se manifestar sobre o requerimento de registro em até 10 (dez) dias.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 69,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo III",
+      "hierarquia_normativa": "Capítulo III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO III – CANCELAMENTO DO REGISTRO DE COORDENADOR",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 70,
+      "tipo": "secao",
+      "rotulo": "Seção I",
+      "hierarquia_normativa": "Capítulo III > Seção I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção I – Cancelamento do Registro",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 71,
+      "tipo": "artigo",
+      "rotulo": "Art. 9º",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 9º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 9º A SRE deve cancelar o registro do coordenador nas seguintes hipóteses:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 72,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 9º > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – a requerimento do próprio coordenador;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 73,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 9º > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – quando for constatado que o registro foi obtido por meio de declarações falsas ou outros meios ilícitos;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 74,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 9º > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – quando for constatado que o coordenador não atende aos requisitos e condições estabelecidos nesta Resolução;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 75,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 9º > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – quando for constatado que o coordenador atuou com falta de diligência, omissão ou dolo em oferta pública de distribuição havida por ilegal ou fraudulenta;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 76,
+      "tipo": "inciso",
+      "rotulo": "Inciso V",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 9º > Inciso V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": "Inciso V",
+        "alinea": null
+      },
+      "texto": "V – decretação de falência, liquidação judicial ou extrajudicial ou dissolução do coordenador; ou",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 77,
+      "tipo": "inciso",
+      "rotulo": "Inciso VI",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 9º > Inciso VI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": null,
+        "inciso": "Inciso VI",
+        "alinea": null
+      },
+      "texto": "VI – suspensão do registro do coordenador por período superior a 12 (doze) meses.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 78,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 9º > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º A SRE deve comunicar previamente ao coordenador a abertura de procedimento de cancelamento de seu registro, nos termos dos incisos II, III, IV e VI do caput, concedendo-lhe o prazo de 10 (dez) dias úteis, contado da data de recebimento da comunicação, prorrogável por igual período, para apresentar suas razões de defesa ou regularizar seu registro.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 79,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo III > Seção I > Art. 9º > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 9º",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º Da decisão de cancelamento do registro segundo o disposto nos incisos II, III, IV e VI do caput, cabe recurso à CVM, com efeito suspensivo, de acordo com as normas vigentes.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 80,
+      "tipo": "secao",
+      "rotulo": "Seção II",
+      "hierarquia_normativa": "Capítulo III > Seção II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção II – Suspensão do Registro",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 81,
+      "tipo": "artigo",
+      "rotulo": "Art. 10",
+      "hierarquia_normativa": "Capítulo III > Seção II > Art. 10",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 10. A SRE deve suspender o registro do coordenador caso sejam descumpridas, por período superior a 12 (doze) meses, as obrigações previstas nos arts. 11 e 12 desta Resolução.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 82,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo III > Seção II > Art. 10 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º A suspensão a que refere o caput pode ser revertida mediante comprovação de cumprimento das obrigações periódicas em atraso.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 83,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo III > Seção II > Art. 10 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo III",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 10",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º A SRE deve informar ao coordenador a suspensão de seu registro por meio de ofício encaminhado ao endereço eletrônico constante de seu cadastro, e por meio de comunicado na página da CVM na rede mundial de computadores.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 84,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo IV",
+      "hierarquia_normativa": "Capítulo IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO IV – PRESTAÇÃO DE INFORMAÇÕES",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 85,
+      "tipo": "artigo",
+      "rotulo": "Art. 11",
+      "hierarquia_normativa": "Capítulo IV > Art. 11",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 11. O coordenador deve manter página na rede mundial de computadores com as seguintes informações atualizadas:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 86,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo IV > Art. 11 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – código de ética, de modo a concretizar os deveres do coordenador previstos no Capítulo V desta Resolução;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 87,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo IV > Art. 11 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – regras, procedimentos e descrição dos controles internos, elaborados para o cumprimento desta Resolução; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 88,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo IV > Art. 11 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – política de subscrição e de negociação de valores mobiliários por administradores, empregados, colaboradores e pelo próprio coordenador.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 89,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo IV > Art. 11 > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 11",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. Admite-se, no caso de instituições integrantes de um mesmo grupo econômico, que os documentos de que trata este artigo abranjam múltiplas instituições, desde que as instituições formalizem essa opção nos códigos, regras, procedimentos, controles ou políticas próprias ou, na ausência de tais documentos, em ata de reunião de seu conselho de administração ou de sua diretoria.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 90,
+      "tipo": "artigo",
+      "rotulo": "Art. 12",
+      "hierarquia_normativa": "Capítulo IV > Art. 12",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IV",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 12",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 12. Até 31 de março de cada ano, o coordenador deve encaminhar à CVM, por meio de sistema eletrônico disponível na página da CVM na rede mundial de computadores, formulário de referência, cujo conteúdo deve refletir o Anexo B.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 91,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo V",
+      "hierarquia_normativa": "Capítulo V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO V – REGRAS DE CONDUTA",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 92,
+      "tipo": "secao",
+      "rotulo": "Seção I",
+      "hierarquia_normativa": "Capítulo V > Seção I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção I – Regras Gerais",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 93,
+      "tipo": "artigo",
+      "rotulo": "Art. 13",
+      "hierarquia_normativa": "Capítulo V > Seção I > Art. 13",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 13. São deveres do coordenador:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 94,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo V > Seção I > Art. 13 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – tomar todas as cautelas e agir com elevados padrões de diligência, respondendo pela falta de diligência ou omissão, para assegurar que as informações prestadas sejam verdadeiras, consistentes, corretas e suficientes, permitindo aos investidores uma tomada de decisão fundamentada a respeito da oferta, observadas as regras previstas na norma que dispõe sobre ofertas públicas de distribuição de valores mobiliários;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 95,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo V > Seção I > Art. 13 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – divulgar publicamente as ofertas nos termos estabelecidos na norma que dispõe sobre a oferta pública de distribuição primária ou secundária de valores mobiliários ofertados nos mercados regulamentados;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 96,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo V > Seção I > Art. 13 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – divulgar eventuais conflitos de interesse aos investidores;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 97,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo V > Seção I > Art. 13 > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – certificar-se de que o investimento é adequado ao nível de sofisticação e ao perfil de risco dos investidores, nos termos da regulamentação específica da CVM sobre o tema;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 98,
+      "tipo": "inciso",
+      "rotulo": "Inciso V",
+      "hierarquia_normativa": "Capítulo V > Seção I > Art. 13 > Inciso V",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": "Inciso V",
+        "alinea": null
+      },
+      "texto": "V – zelar para que as formas de comunicação, publicidade e a linguagem utilizada na sua interlocução com os investidores sejam adequadas com a complexidade da oferta e com o nível de sofisticação dos investidores;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 99,
+      "tipo": "inciso",
+      "rotulo": "Inciso VI",
+      "hierarquia_normativa": "Capítulo V > Seção I > Art. 13 > Inciso VI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": "Inciso VI",
+        "alinea": null
+      },
+      "texto": "VI – manter atualizada, em perfeita ordem, na forma e prazos estabelecidos em suas regras internas e na regulação, toda a documentação relativa às operações de intermediação de ofertas públicas de valores mobiliários; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 100,
+      "tipo": "inciso",
+      "rotulo": "Inciso VII",
+      "hierarquia_normativa": "Capítulo V > Seção I > Art. 13 > Inciso VII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 13",
+        "paragrafo": null,
+        "inciso": "Inciso VII",
+        "alinea": null
+      },
+      "texto": "VII – zelar para que as informações divulgadas e a alocação da oferta não privilegiem pessoas vinculadas, em detrimento de pessoas não vinculadas.",
+      "notas": [
+        "Inciso VII com redação dada pela Resolução CVM nº 173, de 29 de novembro de 2022."
+      ],
+      "revogado": false
+    },
+    {
+      "ordem": 101,
+      "tipo": "secao",
+      "rotulo": "Seção II",
+      "hierarquia_normativa": "Capítulo V > Seção II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção II – Vedações",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 102,
+      "tipo": "artigo",
+      "rotulo": "Art. 14",
+      "hierarquia_normativa": "Capítulo V > Seção II > Art. 14",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 14. É vedado ao coordenador:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 103,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo V > Seção II > Art. 14 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – assegurar ou sugerir a existência de garantia de resultados futuros ou a isenção de risco para o investidor; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 104,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo V > Seção II > Art. 14 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo V",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 14",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – fazer projeções de rentabilidade em desacordo com os documentos da oferta.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 105,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VI",
+      "hierarquia_normativa": "Capítulo VI",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO VI – REGRAS, PROCEDIMENTOS E CONTROLES INTERNOS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 106,
+      "tipo": "secao",
+      "rotulo": "Seção I",
+      "hierarquia_normativa": "Capítulo VI > Seção I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção I – Regras Gerais",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 107,
+      "tipo": "artigo",
+      "rotulo": "Art. 15",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 15",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 15",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 15. O coordenador deve garantir, por meio de controles internos adequados, o permanente atendimento às normas, políticas e regulamentações vigentes, referentes aos diferentes ritos de registro de oferta pública, à própria atividade de intermediação de ofertas públicas de distribuição de valores mobiliários e aos padrões ético e profissional.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 108,
+      "tipo": "artigo",
+      "rotulo": "Art. 16",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 16",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 16",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 16. O coordenador deve exercer suas atividades de forma a:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 109,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 16 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 16",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – assegurar que todos os profissionais que desempenhem funções ligadas à intermediação de ofertas públicas de distribuição de valores mobiliários conheçam o código de ética e as normas aplicáveis, bem como as políticas e manuais previstos por esta Resolução e as disposições relativas a controles internos; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 110,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 16 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 16",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – identificar, administrar e mitigar ou, quando possível, eliminar eventuais conflitos de interesses que possam afetar a sua atuação e cumprimento das obrigações por parte das pessoas que desempenhem funções ligadas à oferta pública de valores mobiliários.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 111,
+      "tipo": "artigo",
+      "rotulo": "Art. 17",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 17",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 17",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 17. O coordenador deve estabelecer mecanismos para:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 112,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 17 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 17",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – assegurar o controle de informações relevantes e não públicas a que tenham acesso seus administradores, empregados e colaboradores;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 113,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 17 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 17",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – assegurar a existência de testes periódicos de segurança para os sistemas de informações, em especial para os mantidos em meio eletrônico; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 114,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 17 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 17",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – implantar e manter programa de treinamento de administradores, empregados e colaboradores que tenham acesso a informações relevantes e não públicas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 115,
+      "tipo": "artigo",
+      "rotulo": "Art. 18",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 18",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 18",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 18. O diretor responsável pelo cumprimento de regras, políticas, procedimentos e controles internos previstos nesta Resolução deve encaminhar aos órgãos de administração do coordenador, até o último dia útil do mês de abril de cada ano, relatório relativo ao ano civil imediatamente anterior à data de entrega, contendo:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 116,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 18 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 18",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – as conclusões dos exames efetuados;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 117,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 18 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 18",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – as recomendações a respeito de eventuais deficiências, com o estabelecimento de cronogramas de saneamento, quando for o caso; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 118,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 18 > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 18",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – a manifestação do diretor responsável a respeito das deficiências encontradas em verificações anteriores e das medidas planejadas, de acordo com cronograma específico, ou efetivamente adotadas para saná-las.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 119,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 18 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 18",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º O relatório deve ser enviado à SRE no prazo de 5 (cinco) dias úteis após seu encaminhamento aos órgãos de administração, nos termos do caput.",
+      "notas": [
+        "§ 1º com redação dada pela Resolução CVM nº 222, de 10 de dezembro de 2024."
+      ],
+      "revogado": false
+    },
+    {
+      "ordem": 120,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo VI > Seção I > Art. 18 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção I",
+        "subsecao": null,
+        "artigo": "Art. 18",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º O relatório de que trata o caput pode ser único ou compor relatório abrangente de supervisão de regras, procedimentos e controles internos de implementação e cumprimento de políticas exigido pela regulamentação da CVM, observada a compatibilidade dos prazos de entrega, conforme aplicável, sem prejuízo do disposto no § 1º.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 121,
+      "tipo": "secao",
+      "rotulo": "Seção II",
+      "hierarquia_normativa": "Capítulo VI > Seção II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Seção II – Segregação de Atividades",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 122,
+      "tipo": "artigo",
+      "rotulo": "Art. 19",
+      "hierarquia_normativa": "Capítulo VI > Seção II > Art. 19",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 19",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 19. O exercício da intermediação de ofertas públicas de distribuição de valores mobiliários deve ser segregado das demais atividades exercidas pelo próprio coordenador ou por outras pessoas jurídicas de seu grupo econômico com as quais haja potencial conflito de interesses.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 123,
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "hierarquia_normativa": "Capítulo VI > Seção II > Art. 19 > Parágrafo único",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 19",
+        "paragrafo": "Parágrafo único",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Parágrafo único. O disposto no caput deve ser alcançado por meio da adoção de procedimentos operacionais que tenham por objetivo:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 124,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VI > Seção II > Art. 19 > Parágrafo único > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 19",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – garantir a segregação física de instalações entre a área responsável pela intermediação e distribuição de valores mobiliários das demais áreas de atuação do coordenador com as quais haja potencial conflito de interesses;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 125,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VI > Seção II > Art. 19 > Parágrafo único > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 19",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – assegurar o bom uso de instalações, equipamentos e informações comuns a mais de um setor da instituição;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 126,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "Capítulo VI > Seção II > Art. 19 > Parágrafo único > Inciso III",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 19",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – preservar informações relevantes e não públicas e permitir a identificação das pessoas que tenham acesso a elas; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 127,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "Capítulo VI > Seção II > Art. 19 > Parágrafo único > Inciso IV",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 19",
+        "paragrafo": "Parágrafo único",
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – restringir o acesso a arquivos e permitir a identificação das pessoas que tenham acesso a informações relevantes e não públicas.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 128,
+      "tipo": "artigo",
+      "rotulo": "Art. 20",
+      "hierarquia_normativa": "Capítulo VI > Seção II > Art. 20",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 20",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 20. Para o cumprimento do disposto no art. 19, o coordenador deve manter manuais escritos, que detalhem as regras e os procedimentos adotados relativos à:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 129,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "Capítulo VI > Seção II > Art. 20 > Inciso I",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 20",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – segregação das atividades com as quais haja potencial conflito de interesses, com o objetivo de demonstrar a total separação das áreas ou apresentar as regras de segregação adotadas, com discriminação, no mínimo, daquelas relativas às instalações, equipamentos e informações referidas no inciso II do art. 19; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 130,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "Capítulo VI > Seção II > Art. 20 > Inciso II",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VI",
+        "secao": "Seção II",
+        "subsecao": null,
+        "artigo": "Art. 20",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – confidencialidade, definindo as regras de sigilo e conduta adotadas, com detalhamento das exigências cabíveis, no mínimo, para os seus sócios, administradores, colaboradores e empregados.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 131,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VII",
+      "hierarquia_normativa": "Capítulo VII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO VII – MANUTENÇÃO DE ARQUIVOS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 132,
+      "tipo": "artigo",
+      "rotulo": "Art. 21",
+      "hierarquia_normativa": "Capítulo VII > Art. 21",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 21",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 21. O coordenador deve manter, pelo prazo mínimo de 5 (cinco) anos, ou por prazo superior por determinação expressa da CVM, todos os documentos e informações exigidos por esta Resolução, bem como toda a correspondência, interna e externa, relatórios e pareceres relacionados com o exercício de suas funções.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 133,
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "hierarquia_normativa": "Capítulo VII > Art. 21 > § 1º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 21",
+        "paragrafo": "§ 1º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 1º As imagens digitalizadas são admitidas em substituição aos documentos originais, desde que o processo seja realizado de acordo com a lei que dispõe sobre elaboração e arquivamento de documentos públicos e privados em meios eletromagnéticos, e com o decreto que estabelece a técnica e os requisitos para a digitalização desses documentos.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 134,
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "hierarquia_normativa": "Capítulo VII > Art. 21 > § 2º",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 21",
+        "paragrafo": "§ 2º",
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "§ 2º O documento de origem pode ser descartado após sua digitalização, exceto se apresentar danos materiais que prejudiquem sua legibilidade.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 135,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo VIII",
+      "hierarquia_normativa": "Capítulo VIII",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO VIII – PENALIDADES E MULTA COMINATÓRIA",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 136,
+      "tipo": "artigo",
+      "rotulo": "Art. 22",
+      "hierarquia_normativa": "Capítulo VIII > Art. 22",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 22",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 22. Considera-se infração grave, para efeito do disposto no art. 11, § 3º, da Lei nº 6.385, de 7 de dezembro de 1976, o exercício das atividades reguladas por esta Resolução por pessoa não autorizada ou autorizada com base em declaração ou documentos falsos, bem como a infração ao disposto nos arts. 13, 14, 17, incisos I e II, 19 e 21 desta Resolução.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 137,
+      "tipo": "artigo",
+      "rotulo": "Art. 22-A",
+      "hierarquia_normativa": "Capítulo VIII > Art. 22-A",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo VIII",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 22-A",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 22-A. Os coordenadores estão sujeitos à multa diária prevista na norma específica que trata de multas cominatórias em virtude do descumprimento dos prazos previstos nesta Resolução para entrega de informações periódicas e eventuais, sem prejuízo do disposto no art. 11 da Lei nº 6.385, de 1976.",
+      "notas": [
+        "Art. 22-A incluído pela Resolução CVM nº 207, de 13 de agosto de 2024."
+      ],
+      "revogado": false
+    },
+    {
+      "ordem": 138,
+      "tipo": "capitulo",
+      "rotulo": "Capítulo IX",
+      "hierarquia_normativa": "Capítulo IX",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IX",
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "CAPÍTULO IX – DISPOSIÇÕES FINAIS E TRANSITÓRIAS",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 139,
+      "tipo": "artigo",
+      "rotulo": "Art. 23",
+      "hierarquia_normativa": "Capítulo IX > Art. 23",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IX",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 23",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 23. Os coordenadores que já tenham realizado ao menos uma oferta pública de distribuição de valores mobiliários, dentro dos 24 (vinte e quatro) meses anteriores à data da publicação desta Resolução ficam autorizados a conduzir novas ofertas públicas de distribuição de valores mobiliários nos termos da regulamentação específica até completarem o processo de obtenção de registro, desde que o protocolo do requerimento de registro de coordenador se realize em até 180 (cento e oitenta) dias após a entrada em vigor desta Resolução.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 140,
+      "tipo": "artigo",
+      "rotulo": "Art. 24",
+      "hierarquia_normativa": "Capítulo IX > Art. 24",
+      "caminho": {
+        "anexo": null,
+        "capitulo": "Capítulo IX",
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 24",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 24. Esta Resolução entra em vigor em 2 de janeiro de 2023.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 141,
+      "tipo": "anexo",
+      "rotulo": "ANEXO A",
+      "hierarquia_normativa": "ANEXO A",
+      "caminho": {
+        "anexo": "ANEXO A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "ANEXO A À RESOLUÇÃO CVM Nº 161, DE 13 DE JULHO DE 2022\nDocumentos para fins de registro – art. 6º",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 142,
+      "tipo": "artigo",
+      "rotulo": "Art. 1º",
+      "hierarquia_normativa": "ANEXO A > Art. 1º",
+      "caminho": {
+        "anexo": "ANEXO A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "Art. 1º O requerimento de registro de coordenador deve ser instruído com os seguintes documentos:",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 143,
+      "tipo": "inciso",
+      "rotulo": "Inciso I",
+      "hierarquia_normativa": "ANEXO A > Art. 1º > Inciso I",
+      "caminho": {
+        "anexo": "ANEXO A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": null,
+        "inciso": "Inciso I",
+        "alinea": null
+      },
+      "texto": "I – requerimento assinado pelo representante legal;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 144,
+      "tipo": "inciso",
+      "rotulo": "Inciso II",
+      "hierarquia_normativa": "ANEXO A > Art. 1º > Inciso II",
+      "caminho": {
+        "anexo": "ANEXO A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": null,
+        "inciso": "Inciso II",
+        "alinea": null
+      },
+      "texto": "II – cópia simples dos atos constitutivos em sua versão vigente e atualizada, devidamente registrada no cartório competente, que deve conter previsão para o exercício da atividade e a indicação do responsável perante a CVM;",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 145,
+      "tipo": "inciso",
+      "rotulo": "Inciso III",
+      "hierarquia_normativa": "ANEXO A > Art. 1º > Inciso III",
+      "caminho": {
+        "anexo": "ANEXO A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": null,
+        "inciso": "Inciso III",
+        "alinea": null
+      },
+      "texto": "III – itens 1, 2, 4 e 5 do formulário de referência constante do Anexo B desta Resolução devidamente preenchido e atualizado até o último dia útil do mês anterior ao do protocolo do requerimento de registro; e",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 146,
+      "tipo": "inciso",
+      "rotulo": "Inciso IV",
+      "hierarquia_normativa": "ANEXO A > Art. 1º > Inciso IV",
+      "caminho": {
+        "anexo": "ANEXO A",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": "Art. 1º",
+        "paragrafo": null,
+        "inciso": "Inciso IV",
+        "alinea": null
+      },
+      "texto": "IV – item 3 do formulário de referência constante do Anexo B desta Resolução devidamente preenchido e atualizado até o último dia útil do mês anterior ao do protocolo do requerimento de registro, com as informações referentes às pretensões do requerente sobre tais tópicos.",
+      "notas": [],
+      "revogado": false
+    },
+    {
+      "ordem": 147,
+      "tipo": "anexo",
+      "rotulo": "ANEXO B",
+      "hierarquia_normativa": "ANEXO B",
+      "caminho": {
+        "anexo": "ANEXO B",
+        "capitulo": null,
+        "secao": null,
+        "subsecao": null,
+        "artigo": null,
+        "paragrafo": null,
+        "inciso": null,
+        "alinea": null
+      },
+      "texto": "ANEXO B À RESOLUÇÃO CVM Nº 161, DE 13 DE JULHO DE 2022\nFORMULÁRIO DE REFERÊNCIA\nEstabelece o conteúdo do Formulário de Referência dos Coordenadores de Ofertas Públicas\n(informações prestadas com base nas posições de 31 de dezembro)\nCOORDENADORES DE OFERTAS PÚBLICAS\nIdentificação das pessoas responsáveis pelo conteúdo do formulário\nDeclarações do diretor responsável pela intermediação de ofertas públicas de distribuição de valores mobiliários e pelo cumprimento de regras, procedimentos e controles internos previstos na Resolução, atestando que:\nreviram o formulário de referência\no conjunto de informações nele contido é um retrato verdadeiro, preciso e completo da estrutura, dos negócios, das políticas e das práticas adotadas pela empresa\nResiliência financeira\nCom base nas demonstrações financeiras, ateste:\nse o patrimônio líquido da instituição representa mais do que R$ 1.000.000,00 (um milhão de reais).\nse há recursos suficientes para cobrir os custos e os investimentos da sociedade com a atividade de intermediação de ofertas públicas de distribuição de valores mobiliários\nEscopo de outras atividades\nDescrever resumidamente outras atividades desenvolvidas pela empresa que não sejam de intermediação de ofertas públicas de valores mobiliários, destacando:\nos potenciais conflitos de interesses existentes entre tais atividades; e\ninformações sobre as atividades exercidas por sociedades controladoras, controladas, coligadas e sob controle comum ao administrador e os potenciais conflitos de interesses existentes entre tais atividades.\nGrupo econômico\nDescrever o grupo econômico em que se insere a instituição, indicando:\ncontroladores diretos e indiretos\ncontroladas e coligadas\nparticipações da instituição em sociedades do grupo\nparticipações de sociedades do grupo na instituição\nsociedades sob controle comum\nCaso a instituição deseje, inserir organograma do grupo econômico em que se insere a sociedade, desde que compatível com as informações apresentadas no item 4.1.\nRegras, procedimentos e controles internos\nDescrever as regras para o tratamento de soft dollar, tais como recebimento de presentes, cursos, viagens etc.\nDescrever os planos de contingência, continuidade de negócios e recuperação de desastres adotados\nEndereço da página do coordenador na rede mundial de computadores na qual podem ser encontrados os documentos exigidos pelo art. 11 da Resolução\nEm relação aos diretores responsáveis pela intermediação de ofertas públicas de distribuição de valores mobiliários, fornecer:\ncurrículo, contendo as seguintes informações:\ncursos concluídos;\naprovação em exame de certificação profissional\nprincipais experiências profissionais durante os últimos 5 (cinco) anos, indicando:\nnome da instituição\ncargo e funções inerentes ao cargo\natividade principal da instituição na qual tais experiências ocorreram\ndatas de entrada e saída do cargo\nEm relação ao diretor responsável pelo cumprimento de regras, políticas, procedimentos e controles internos previstos na Resolução, fornecer:\na. currículo, contendo as seguintes informações:\ncursos concluídos;\naprovação em exame de certificação profissional (opcional)\nprincipais experiências profissionais durante os últimos 5 (cinco) anos, indicando:\nnome da instituição\ncargo e funções inerentes ao cargo\natividade principal da instituição na qual tais experiências ocorreram\ndatas de entrada e saída do cargo\nFornecer informações sobre a estrutura mantida para intermediação de ofertas públicas de distribuição de valores mobiliários, incluindo:\nquantidade de profissionais envolvidos na atividade de intermediação, discriminando os números de (i) sócios, (ii) empregados e colaboradores e (iii) terceirizados\nprincipais sistemas de informação, rotinas e procedimentos envolvidos\nEstatísticas sobre ofertas realizadas no ano calendário anterior na qualidade de coordenador\nNúmero de ofertas destinadas ao público em geral, discriminando o nome e o CNPJ dos emissores, bem como o tipo de valor mobiliário emitido e montante da oferta, em reais\nNúmero de ofertas destinadas a investidores qualificados, exceto profissionais, discriminando o nome e o CNPJ dos emissores, bem como o tipo de valor mobiliário emitido e montante da oferta, em reais\nNúmero de ofertas destinadas a investidores profissionais, discriminando o nome e o CNPJ dos emissores, bem como o tipo de valor mobiliário emitido e montante da oferta, em reais",
+      "notas": [],
+      "revogado": false
+    }
+  ]
+}

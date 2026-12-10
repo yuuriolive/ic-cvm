@@ -70,7 +70,13 @@ def test_baixados_existem_no_data_lake():
             assert linha["caminho_local"] == ""
 
 
-def test_baixados_sao_44_80_175():
-    baixados = {linha["numero"] for linha in ler_manifesto() if linha["baixado"] == "s"}
+def test_todas_as_normas_do_lote_foram_baixadas():
+    assert all(linha["baixado"] == "s" for linha in ler_manifesto())
 
-    assert baixados == {"44", "80", "175"}
+
+def test_cada_norma_tem_pdf_e_docx():
+    for linha in ler_manifesto():
+        extensoes = sorted(
+            caminho.rsplit(".", 1)[1] for caminho in linha["caminho_local"].split("|")
+        )
+        assert extensoes == ["docx", "pdf"], linha["numero"]

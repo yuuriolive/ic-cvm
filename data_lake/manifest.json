@@ -1,0 +1,420 @@
+{
+  "2843cced8aa14f0a43d9552e747aa6391cfc9216e74fb2dff9ee45527659e88a": {
+    "nome_arquivo": "resol030consolid.docx",
+    "caminho": "data_lake/raw/resol030consolid.docx",
+    "formato": "docx",
+    "tamanho_bytes": 87678,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "30",
+    "ano": "2021",
+    "assuntos": [
+      "Suitability"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol030.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "354452b6662b1a2e5408085a27ada235ee638738315d581d2cbe09f4d5437091": {
+    "nome_arquivo": "resol030consolid.pdf",
+    "caminho": "data_lake/raw/resol030consolid.pdf",
+    "formato": "pdf",
+    "tamanho_bytes": 777036,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "30",
+    "ano": "2021",
+    "assuntos": [
+      "Suitability"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol030.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "4a40b9c31e966f6b627737dd1865256b1499035e042229237afd1cd07a50c9d1": {
+    "nome_arquivo": "resol035consolid.docx",
+    "caminho": "data_lake/raw/resol035consolid.docx",
+    "formato": "docx",
+    "tamanho_bytes": 127158,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "35",
+    "ano": "2021",
+    "assuntos": [
+      "Intermediários"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol035.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "c574bf5fb779a80821884b53a10430ac39db89c6fa11a272e34405efe5f831de": {
+    "nome_arquivo": "resol035consolid.pdf",
+    "caminho": "data_lake/raw/resol035consolid.pdf",
+    "formato": "pdf",
+    "tamanho_bytes": 531440,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "35",
+    "ano": "2021",
+    "assuntos": [
+      "Intermediários"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol035.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "c3b305c78feb205f83f270e9e127dc7c9e3c483f5e13dcab1b6bbccbf0cb27ac": {
+    "nome_arquivo": "resol036.docx",
+    "caminho": "data_lake/raw/resol036.docx",
+    "formato": "docx",
+    "tamanho_bytes": 77928,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "36",
+    "ano": "2021",
+    "assuntos": [
+      "Intermediários"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol036.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "4fddeeca094d5cb91d0f9f045ea5f90b09e9072cfaae1fecce455be0d5f0824c": {
+    "nome_arquivo": "resol036.pdf",
+    "caminho": "data_lake/raw/resol036.pdf",
+    "formato": "pdf",
+    "tamanho_bytes": 221293,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "36",
+    "ano": "2021",
+    "assuntos": [
+      "Intermediários"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol036.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "3b33856a2227187af294e9cd4a9263d345aaebdd59cfb02ef6e58c38da4791d6": {
+    "nome_arquivo": "resol037.docx",
+    "caminho": "data_lake/raw/resol037.docx",
+    "formato": "docx",
+    "tamanho_bytes": 81349,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "37",
+    "ano": "2021",
+    "assuntos": [
+      "Intermediários"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol037.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "7786c990eef44c8af09256f0b603b93edc36c8180a0d8d21adc978c494a64c5c": {
+    "nome_arquivo": "resol037.pdf",
+    "caminho": "data_lake/raw/resol037.pdf",
+    "formato": "pdf",
+    "tamanho_bytes": 267564,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "37",
+    "ano": "2021",
+    "assuntos": [
+      "Intermediários"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol037.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "946d5e0f70f92ae95a69eadf1cb8506100bf173b8f76ea4c970fe8f3d17c6903": {
+    "nome_arquivo": "resol044consolid.docx",
+    "caminho": "data_lake/raw/resol044consolid.docx",
+    "formato": "docx",
+    "tamanho_bytes": 95654,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "44",
+    "ano": "2021",
+    "assuntos": [
+      "Companhias Abertas"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol044.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "b6f0d6b751860e9937870e57173dd663495b15ef50f22f440224f2f2881c2977": {
+    "nome_arquivo": "resol044consolid.pdf",
+    "caminho": "data_lake/raw/resol044consolid.pdf",
+    "formato": "pdf",
+    "tamanho_bytes": 345944,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "44",
+    "ano": "2021",
+    "assuntos": [
+      "Companhias Abertas"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol044.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "271f7dcf624e4cdf5c1cadf1dc4da1b2483efd2d5cef366006ea91b0e96f148c": {
+    "nome_arquivo": "resol050consolid.docx",
+    "caminho": "data_lake/raw/resol050consolid.docx",
+    "formato": "docx",
+    "tamanho_bytes": 163595,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "50",
+    "ano": "2021",
+    "assuntos": [
+      "Cadastro de Investidores e PLD/FTP"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol050.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "c69a26c3fa568b12c2c2445c42f17f28d873483f4292b9f95be15e562953f3eb": {
+    "nome_arquivo": "resol050consolid.pdf",
+    "caminho": "data_lake/raw/resol050consolid.pdf",
+    "formato": "pdf",
+    "tamanho_bytes": 706891,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "50",
+    "ano": "2021",
+    "assuntos": [
+      "Cadastro de Investidores e PLD/FTP"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol050.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "fe12399cd1b8cdc667c87a9a65b2f319b714d87178b1170ca3acf1f5fad76824": {
+    "nome_arquivo": "resol080consolid.docx",
+    "caminho": "data_lake/raw/resol080consolid.docx",
+    "formato": "docx",
+    "tamanho_bytes": 306577,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "80",
+    "ano": "2022",
+    "assuntos": [
+      "Companhias Abertas"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol080.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "5a0f0078c65b815f48e0c4c9d46847f27e4ac7d370ef3389826fef68581ff7de": {
+    "nome_arquivo": "resol080consolid.pdf",
+    "caminho": "data_lake/raw/resol080consolid.pdf",
+    "formato": "pdf",
+    "tamanho_bytes": 1972516,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "80",
+    "ano": "2022",
+    "assuntos": [
+      "Companhias Abertas"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol080.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "42057ba9704abe0880e59cc33e9ac2a28c3ebaf8c66651da550ad6375c3d6ff5": {
+    "nome_arquivo": "resol082.docx",
+    "caminho": "data_lake/raw/resol082.docx",
+    "formato": "docx",
+    "tamanho_bytes": 95161,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "82",
+    "ano": "2022",
+    "assuntos": [
+      "Fundos de Investimento"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol082.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "de5d3f947a98689fdf273a6c0e213cd3fdcd7d78f473865a0014646fd18bb3e2": {
+    "nome_arquivo": "resol082.pdf",
+    "caminho": "data_lake/raw/resol082.pdf",
+    "formato": "pdf",
+    "tamanho_bytes": 910480,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "82",
+    "ano": "2022",
+    "assuntos": [
+      "Fundos de Investimento"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol082.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "abdacb19193642be33de9dc59212a2f8036e8c42d7e8b78acda9b1373ff22b57": {
+    "nome_arquivo": "resol160consolid.docx",
+    "caminho": "data_lake/raw/resol160consolid.docx",
+    "formato": "docx",
+    "tamanho_bytes": 451392,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "160",
+    "ano": "2022",
+    "assuntos": [
+      "Ofertas Públicas"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol160.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "8811ac86329e53d6f53c77554cfe072acd9141319b732c5ba410aed30182fb39": {
+    "nome_arquivo": "resol160consolid.pdf",
+    "caminho": "data_lake/raw/resol160consolid.pdf",
+    "formato": "pdf",
+    "tamanho_bytes": 1404244,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "160",
+    "ano": "2022",
+    "assuntos": [
+      "Ofertas Públicas"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol160.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "0212bdd32aeba5438a30257e478a55b20dcfb0541845cc10b0b51f6bcf25bb08": {
+    "nome_arquivo": "resol161consolid.docx",
+    "caminho": "data_lake/raw/resol161consolid.docx",
+    "formato": "docx",
+    "tamanho_bytes": 123892,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "161",
+    "ano": "2022",
+    "assuntos": [
+      "Ofertas Públicas"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol161.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "e5b7418bb7551a5640fa64371f973f0b1555d18195bc527e56526757ca367aa6": {
+    "nome_arquivo": "resol161consolid.pdf",
+    "caminho": "data_lake/raw/resol161consolid.pdf",
+    "formato": "pdf",
+    "tamanho_bytes": 380145,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "161",
+    "ano": "2022",
+    "assuntos": [
+      "Ofertas Públicas"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol161.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "c1bc7c2bf6fa1a245c3340aaf42fb87422f76f27f08a13387e8971c712986824": {
+    "nome_arquivo": "resol175consolid.docx",
+    "caminho": "data_lake/raw/resol175consolid.docx",
+    "formato": "docx",
+    "tamanho_bytes": 761488,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "175",
+    "ano": "2022",
+    "assuntos": [
+      "Fundos de Investimento"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol175.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "8921f2352cd918c7640463bebe94a87cbe474774e7ba5bd7a3d1155d1b3d3db8": {
+    "nome_arquivo": "resol175consolid.pdf",
+    "caminho": "data_lake/raw/resol175consolid.pdf",
+    "formato": "pdf",
+    "tamanho_bytes": 3259373,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "175",
+    "ano": "2022",
+    "assuntos": [
+      "Fundos de Investimento"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol175.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "bee64e27dad72e739037404139a752eb93793a870f177fc503c8fb31f46eb912": {
+    "nome_arquivo": "resol225.docx",
+    "caminho": "data_lake/raw/resol225.docx",
+    "formato": "docx",
+    "tamanho_bytes": 89874,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "225",
+    "ano": "2024",
+    "assuntos": [
+      "Cadastro de Investidores e PLD/FTP"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol225.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "9a1463feb3229962bbba9094476e425f9d5516a0b7770666bc05e148ea19f5ca": {
+    "nome_arquivo": "resol225.pdf",
+    "caminho": "data_lake/raw/resol225.pdf",
+    "formato": "pdf",
+    "tamanho_bytes": 183183,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "225",
+    "ano": "2024",
+    "assuntos": [
+      "Cadastro de Investidores e PLD/FTP"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol225.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "f8c90cb58b5d11dc2845aca38fae8505c952f9e19d47a7f4fa20b60e54ecca46": {
+    "nome_arquivo": "resol232consolid.docx",
+    "caminho": "data_lake/raw/resol232consolid.docx",
+    "formato": "docx",
+    "tamanho_bytes": 142399,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "232",
+    "ano": "2025",
+    "assuntos": [
+      "Companhias Abertas",
+      "Ofertas Públicas"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol232.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  },
+  "e9f15d81e3081f29e4bb8c30105595d0c81181ca6df7b3d6dad98a4d0585639a": {
+    "nome_arquivo": "resol232consolid.pdf",
+    "caminho": "data_lake/raw/resol232consolid.pdf",
+    "formato": "pdf",
+    "tamanho_bytes": 478095,
+    "orgao": "CVM",
+    "tipo_norma": "Resolução",
+    "numero": "232",
+    "ano": "2025",
+    "assuntos": [
+      "Companhias Abertas",
+      "Ofertas Públicas"
+    ],
+    "status_vigencia": "VIGENTE",
+    "url_origem": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol232.html",
+    "registrado_em": "2026-12-01T21:59:14"
+  }
+}

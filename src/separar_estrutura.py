@@ -75,6 +75,10 @@ PADRAO_NOTA = re.compile(
     r".{0,80}(Resolu[çc][ãa]o|Instru[çc][ãa]o|Delibera[çc][ãa]o)",
     re.I,
 )
+PADRAO_EMENTA = re.compile(
+    r"^(Disp[õo]e|Altera|Estabelece|Regulamenta|Revoga|Institui|Aprova)\b(?!.*torna p[úu]blico)",
+    re.I,
+)
 PADRAO_REVOGADO = re.compile(r"^\W*revogad[oa]\W*$", re.I)
 PADRAO_ASSINATURA = re.compile(r"^Assinado eletronicamente", re.I)
 TAMANHO_MAXIMO_NOTA = 400
@@ -237,7 +241,11 @@ def separar_estrutura(paragrafos: list[Paragrafo]) -> dict:
         if titulo is None and paragrafo.estilo == ESTILO_TITULO:
             titulo = texto
             continue
-        if ementa is None and paragrafo.estilo == ESTILO_EMENTA:
+        if ementa is None and (
+            paragrafo.estilo == ESTILO_EMENTA
+            # Sem o estilo (ex.: Resolução 30), a ementa é o 1º parágrafo após o título.
+            or (titulo is not None and not trechos and PADRAO_EMENTA.match(texto))
+        ):
             ementa = texto
             continue
 

@@ -1,0 +1,329 @@
+{
+  "documento": {
+    "orgao": "CVM",
+    "norma": "Resolução CVM nº 30/2021",
+    "tipo_norma": "Resolução",
+    "numero_norma": "30",
+    "ano": "2021",
+    "status_vigencia": "VIGENTE",
+    "assuntos": [
+      "Suitability"
+    ],
+    "hash_sha256": "2843cced8aa14f0a43d9552e747aa6391cfc9216e74fb2dff9ee45527659e88a",
+    "caminho_arquivo": "data_lake/raw/resol030consolid.docx",
+    "titulo": "Resolução CVM nº 30, de 11 de MAIO de 2021 com as alterações introduzidas pelas resoluções cvm nºs 162/22 e 179/23.",
+    "ementa": "Dispõe sobre o dever de verificação da adequação dos produtos, serviços e operações ao perfil do cliente e revoga a Instrução CVM nº 539, de 13 de novembro de 2013."
+  },
+  "tamanho_maximo": 1500,
+  "total_chunks": 24,
+  "chunks": [
+    {
+      "ordem": 1,
+      "hierarquia_normativa": "Ementa",
+      "num_caracteres": 198,
+      "texto_chunk": "Resolução CVM nº 30/2021 | Ementa\nDispõe sobre o dever de verificação da adequação dos produtos, serviços e operações ao perfil do cliente e revoga a Instrução CVM nº 539, de 13 de novembro de 2013.",
+      "trechos": [
+        0
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 2,
+      "hierarquia_normativa": "Preâmbulo",
+      "num_caracteres": 344,
+      "texto_chunk": "Resolução CVM nº 30/2021 | Preâmbulo\nO PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM torna público que o Colegiado, em reunião realizada em 11 de maio de 2021, com fundamento no disposto nos arts. 1º, inciso VIII, 8º, incisos I e III, 18, inciso I, alínea \"b\", e 27 da Lei nº 6.385, de 7 de dezembro de 1976, APROVOU a seguinte Resolução:",
+      "trechos": [
+        1
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 3,
+      "hierarquia_normativa": "Capítulo I > Art. 1º",
+      "num_caracteres": 569,
+      "texto_chunk": "Resolução CVM nº 30/2021 | Capítulo I – ÂMBITO E FINALIDADE > Art. 1º\nArt. 1º Esta Resolução regulamenta o dever de verificação da adequação dos produtos, serviços e operações ao perfil do cliente.\nParágrafo único. As regras previstas na presente Resolução são aplicáveis às recomendações de produtos ou serviços, direcionadas a clientes específicos, realizadas mediante contato pessoal ou com o uso de qualquer meio de comunicação, seja sob forma oral, escrita, eletrônica ou pela rede mundial de computadores, e devem ser adotadas para o cliente titular da aplicação.",
+      "trechos": [
+        3,
+        4
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 4,
+      "hierarquia_normativa": "Capítulo I > Art. 2º",
+      "num_caracteres": 317,
+      "texto_chunk": "Resolução CVM nº 30/2021 | Capítulo I – ÂMBITO E FINALIDADE > Art. 2º\nArt. 2º As pessoas habilitadas a atuar como integrantes do sistema de distribuição e os consultores de valores mobiliários não podem recomendar produtos, realizar operações ou prestar serviços sem que verifiquem sua adequação ao perfil do cliente.",
+      "trechos": [
+        5
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 5,
+      "hierarquia_normativa": "Capítulo II > Art. 3º",
+      "num_caracteres": 1468,
+      "texto_chunk": "Resolução CVM nº 30/2021 | Capítulo II – PERFIL DO CLIENTE > Art. 3º\nArt. 3º As pessoas referidas no art. 2º devem verificar se:\nI – o produto, serviço ou operação é adequado aos objetivos de investimento do cliente;\nII – a situação financeira do cliente é compatível com o produto, serviço ou operação; e\nIII – o cliente possui conhecimento necessário para compreender os riscos relacionados ao produto, serviço ou operação.\n§ 1º Para cumprimento do disposto no inciso I do caput, as pessoas referidas no art. 2º devem analisar, no mínimo:\nI – o período em que o cliente deseja manter o investimento;\nII – as preferências declaradas do cliente quanto à assunção de riscos; e\nIII – as finalidades do investimento.\n§ 2º Para cumprimento do disposto no inciso II do caput, as pessoas referidas no art. 2º devem analisar, no mínimo:\nI – o valor das receitas regulares declaradas pelo cliente;\nII – o valor e os ativos que compõem o patrimônio do cliente; e\nIII – a necessidade futura de recursos declarada pelo cliente.\n§ 3º Para cumprimento do disposto no inciso III do caput, as pessoas referidas no art. 2º devem analisar, no mínimo:\nI – os tipos de produtos, serviços e operações com os quais o cliente tem familiaridade;\nII – a natureza, o volume e a frequência das operações já realizadas pelo cliente no mercado de valores mobiliários, bem como o período em que tais operações foram realizadas; e\nIII – a formação acadêmica e a experiência profissional do cliente.",
+      "trechos": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 6,
+      "hierarquia_normativa": "Capítulo II > Art. 3º",
+      "num_caracteres": 532,
+      "texto_chunk": "Resolução CVM nº 30/2021 | Capítulo II – PERFIL DO CLIENTE > Art. 3º\nArt. 3º As pessoas referidas no art. 2º devem verificar se:\n(...)\n§ 4º O disposto no inciso III do § 3º não se aplica ao cliente pessoa jurídica.\n§ 5º No cumprimento do dever previsto no caput do art. 3º, as pessoas referidas no art. 2º devem considerar os custos diretos e indiretos associados aos produtos, serviços ou operações, abstendo-se de recomendar aqueles que, isoladamente ou em conjunto, impliquem custos excessivos e inadequados ao perfil do cliente.",
+      "trechos": [
+        23,
+        24
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 7,
+      "hierarquia_normativa": "Capítulo II > Art. 4º",
+      "num_caracteres": 267,
+      "texto_chunk": "Resolução CVM nº 30/2021 | Capítulo II – PERFIL DO CLIENTE > Art. 4º\nArt. 4º Com o objetivo de atender às obrigações contidas no art. 3º, as pessoas referidas no art. 2º devem avaliar e classificar o cliente em categorias de perfil de risco previamente estabelecidas.",
+      "trechos": [
+        25
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 8,
+      "hierarquia_normativa": "Capítulo III > Art. 5º",
+      "num_caracteres": 641,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO III – CATEGORIAS DE PRODUTOS > Art. 5º\nArt. 5º Com o objetivo de atender às obrigações contidas no art. 3º, as pessoas referidas no art. 2º devem analisar e classificar as categorias de produtos com que atuem, identificando as características que possam afetar sua adequação ao perfil do cliente.\nParágrafo único. Na análise e classificação das categorias de produtos devem ser considerados, no mínimo:\nI – os riscos associados ao produto e seus ativos subjacentes;\nII – o perfil dos emissores e prestadores de serviços associados ao produto;\nIII – a existência de garantias; e\nIV – os prazos de carência.",
+      "trechos": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 9,
+      "hierarquia_normativa": "Capítulo IV > Art. 6º",
+      "num_caracteres": 406,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO IV – VEDAÇÕES E OBRIGAÇÕES > Art. 6º\nArt. 6º É vedado às pessoas referidas no art. 2º recomendar produtos ou serviços ao cliente quando:\nI – o produto ou serviço não seja adequado ao perfil do cliente;\nII – não sejam obtidas as informações que permitam a identificação do perfil do cliente; ou\nIII – as informações relativas ao perfil do cliente não estejam atualizadas.",
+      "trechos": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 10,
+      "hierarquia_normativa": "Capítulo IV > Art. 7º",
+      "num_caracteres": 749,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO IV – VEDAÇÕES E OBRIGAÇÕES > Art. 7º\nArt. 7º Quando o cliente ordenar a realização de operações nas situações previstas nos incisos I a III do art. 6º, as pessoas referidas no art. 2º devem, antes da primeira operação com a categoria de valor mobiliário:\nI – alertar o cliente acerca da ausência ou desatualização de perfil ou da sua inadequação, com a indicação das causas da divergência; e\nII – obter declaração expressa do cliente de que está ciente da ausência, desatualização ou inadequação de perfil.\nParágrafo único. As providências exigidas no caput são dispensadas quando o cliente estiver, comprovadamente, implementando recomendações fornecidas por consultor de valores mobiliários autorizado pela CVM.",
+      "trechos": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 11,
+      "hierarquia_normativa": "Capítulo V > Art. 8º",
+      "num_caracteres": 1386,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO V – REGRAS, PROCEDIMENTOS E CONTROLES INTERNOS > Art. 8º\nArt. 8º As pessoas mencionadas no art. 2º desta Resolução que se organizarem sob a forma de pessoa jurídica ficam obrigadas a:\nI – estabelecer regras e procedimentos escritos, bem como controles internos passíveis de verificação, que permitam o pleno cumprimento do dever de verificação da adequação referido no art. 2º;\nII – adotar políticas internas específicas relacionadas à recomendação de produtos complexos, que ressaltem:\na) os riscos da estrutura em comparação com a de produtos tradicionais; e\nb) a dificuldade em se determinar seu valor, inclusive em razão de sua baixa liquidez; e\nIII – indicar um diretor estatutário responsável pelo cumprimento das normas estabelecidas por esta Resolução.\n§ 1º A nomeação ou a substituição do diretor deve ser informada à CVM no prazo de 7 (sete) dias úteis.\n§ 2º O diretor a que se refere o inciso III do caput deve encaminhar aos órgãos de administração das pessoas referidas no art. 2º, até o último dia útil do mês de abril, relatório relativo ao ano civil anterior à data de entrega, contendo:\nI – uma avaliação do cumprimento pela pessoa jurídica das regras, procedimentos e controles internos referidos no inciso I do caput; e\nII – as recomendações a respeito de eventuais deficiências, com o estabelecimento de cronogramas de saneamento.",
+      "trechos": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 12,
+      "hierarquia_normativa": "Capítulo V > Art. 8º > § 3º",
+      "num_caracteres": 537,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO V – REGRAS, PROCEDIMENTOS E CONTROLES INTERNOS > Art. 8º\nArt. 8º As pessoas mencionadas no art. 2º desta Resolução que se organizarem sob a forma de pessoa jurídica ficam obrigadas a:\n(...)\n§ 3º Sem prejuízo da responsabilidade do diretor referido no inciso III do caput, cabe aos órgãos de administração das pessoas referidas no art. 2º:\nI – aprovar as regras e procedimentos de que trata o inciso I do caput; e\nII – supervisionar o cumprimento e a efetividade dos procedimentos e controles internos.",
+      "trechos": [
+        53,
+        54,
+        55
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 13,
+      "hierarquia_normativa": "Capítulo VI > Art. 9º",
+      "num_caracteres": 696,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO VI – ATUALIZAÇÕES > Art. 9º\nArt. 9º As pessoas referidas no art. 2º ficam obrigadas a:\nI – diligenciar para manter as informações relativas ao perfil de seus clientes atualizadas, devendo, para tanto, observar os critérios e a periodicidade utilizados para atualização dos cadastros dos clientes ativos, conforme previsto na norma que dispõe sobre prevenção à lavagem de dinheiro e ao financiamento do terrorismo – PLDFT no âmbito do mercado de valores mobiliários, observando-se o intervalo máximo de 5 (cinco) anos; e\nII – proceder a nova análise e classificação das categorias de valores mobiliários em intervalos não superiores a 24 (vinte e quatro) meses.",
+      "trechos": [
+        57,
+        58,
+        59
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 14,
+      "hierarquia_normativa": "Capítulo VII > Art. 10",
+      "num_caracteres": 1220,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO VII – DISPENSA DO DEVER DE VERIFICAÇÃO DA ADEQUAÇÃO dos produtos, serviços E OPERAÇÕES ao perfil do cliente > Art. 10\nArt. 10. A obrigatoriedade de verificação da adequação do produto, serviço ou operação não se aplica quando:\nI – o cliente for investidor qualificado, com exceção das pessoas naturais mencionadas no inciso IV do art. 11 e nos incisos II e III do art. 12;\nII – o cliente for pessoa jurídica de direito público;\nIII – o cliente tiver sua carteira de valores mobiliários administrada discricionariamente por administrador de carteiras de valores mobiliários autorizado pela CVM; ou\nIV – o cliente já tiver o seu perfil definido por um consultor de valores mobiliários autorizado pela CVM e esteja implementando a recomendação por ele fornecida.\n§ 1º Na hipótese do inciso IV, as pessoas habilitadas a atuar como integrantes do sistema de distribuição devem exigir do cliente a avaliação de seu perfil feita pelo consultor de valores mobiliários.\n§ 2º A dispensa prevista no inciso IV não se estende aos casos em que os produtos, serviços e operações comandados pelo cliente não se relacionem diretamente à implementação de recomendações do consultor por ele contratado.",
+      "trechos": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 15,
+      "hierarquia_normativa": "Capítulo VIII > Art. 11",
+      "num_caracteres": 1073,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO VIII – CATEGORIAS DE INVESTIDORES > Art. 11\nArt. 11. São considerados investidores profissionais:\nI – instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil;\nII – companhias seguradoras e sociedades de capitalização;\nIII – entidades abertas e fechadas de previdência complementar;\nIV – pessoas naturais ou jurídicas que possuam investimentos financeiros em valor superior a R$ 10.000.000,00 (dez milhões de reais) e que, adicionalmente, atestem por escrito sua condição de investidor profissional mediante termo próprio, de acordo com o Anexo A;\nV – fundos de investimento;\nVI – clubes de investimento, desde que tenham a carteira gerida por administrador de carteira de valores mobiliários autorizado pela CVM;\nVII – assessores de investimento, administradores de carteira de valores mobiliários, analistas de valores mobiliários e consultores de valores mobiliários autorizados pela CVM, em relação a seus recursos próprios; e\nVIII – investidores não residentes; e\nIX – fundos patrimoniais.",
+      "trechos": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "notas": [
+        "Inciso VII com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023.",
+        "Inciso VIII com redação dada pela Resolução CVM nº 162, de 13 de julho de 2022.",
+        "Inciso IX incluído pela Resolução CVM nº 162, de 13 de julho de 2022."
+      ]
+    },
+    {
+      "ordem": 16,
+      "hierarquia_normativa": "Capítulo VIII > Art. 12",
+      "num_caracteres": 906,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO VIII – CATEGORIAS DE INVESTIDORES > Art. 12\nArt. 12. São considerados investidores qualificados:\nI – investidores profissionais;\nII – pessoas naturais ou jurídicas que possuam investimentos financeiros em valor superior a R$ 1.000.000,00 (um milhão de reais) e que, adicionalmente, atestem por escrito sua condição de investidor qualificado mediante termo próprio, de acordo com o Anexo B;\nIII – as pessoas naturais que tenham sido aprovadas em exames de qualificação técnica ou possuam certificações aprovadas pela CVM como requisitos para o registro de assessores de investimento, administradores de carteira de valores mobiliários, analistas de valores mobiliários e consultores de valores mobiliários, em relação a seus recursos próprios; e\nIV – clubes de investimento, desde que tenham a carteira gerida por um ou mais cotistas, que sejam investidores qualificados.",
+      "trechos": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "notas": [
+        "Inciso III com redação dada pela Resolução CVM nº 179, de 14 de fevereiro de 2023."
+      ]
+    },
+    {
+      "ordem": 17,
+      "hierarquia_normativa": "Capítulo VIII > Art. 13",
+      "num_caracteres": 400,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO VIII – CATEGORIAS DE INVESTIDORES > Art. 13\nArt. 13. Os regimes próprios de previdência social instituídos pela União, pelos Estados, pelo Distrito Federal ou por Municípios são considerados investidores profissionais ou investidores qualificados apenas se reconhecidos como tais conforme regulamentação específica do órgão de governo competente na esfera federal.",
+      "trechos": [
+        84
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 18,
+      "hierarquia_normativa": "Capítulo IX > Art. 14",
+      "num_caracteres": 922,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO IX – MANUTENÇÃO DE ARQUIVOS > Art. 14\nArt. 14. As pessoas referidas no art. 2º devem manter, pelo prazo mínimo de 5 (cinco) anos contados da última recomendação prestada ao cliente, ou da última operação realizada pelo cliente, conforme o caso, ou por prazo superior por determinação expressa da CVM, em caso de processo administrativo, todos os documentos e declarações exigidos por esta Resolução.\n§ 1º As imagens digitalizadas são admitidas em substituição aos documentos originais, desde que o processo seja realizado de acordo com a lei que dispõe sobre elaboração e o arquivamento de documentos públicos e privados em meios eletromagnéticos, e com o decreto que estabelece a técnica e os requisitos para a digitalização desses documentos.\n§ 2º O documento de origem pode ser descartado após sua digitalização, exceto se apresentar danos materiais que prejudiquem sua legibilidade.",
+      "trechos": [
+        86,
+        87,
+        88
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 19,
+      "hierarquia_normativa": "Capítulo X > Art. 15",
+      "num_caracteres": 262,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO X – DISPOSIÇÕES FINAIS > Art. 15\nArt. 15. As entidades autorreguladoras podem estabelecer normas e procedimentos operacionais complementares que visem o cumprimento do disposto nesta Resolução pelas pessoas por elas reguladas.",
+      "trechos": [
+        90
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 20,
+      "hierarquia_normativa": "Capítulo X > Art. 16",
+      "num_caracteres": 260,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO X – DISPOSIÇÕES FINAIS > Art. 16\nArt. 16. Constitui infração grave, para efeito do disposto no art. 11, § 3º, da Lei nº 6.385, de 7 de dezembro de 1976, a inobservância das vedações e deveres estabelecidos nos arts. 6º e 7º.",
+      "trechos": [
+        91
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 21,
+      "hierarquia_normativa": "Capítulo X > Art. 17",
+      "num_caracteres": 142,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO X – DISPOSIÇÕES FINAIS > Art. 17\nArt. 17. Fica revogada a Instrução CVM nº 539, de 13 de novembro de 2013.",
+      "trechos": [
+        92
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 22,
+      "hierarquia_normativa": "Capítulo X > Art. 18",
+      "num_caracteres": 131,
+      "texto_chunk": "Resolução CVM nº 30/2021 | CAPÍTULO X – DISPOSIÇÕES FINAIS > Art. 18\nArt. 18. Esta Resolução entra em vigor em 1º de junho de 2021.",
+      "trechos": [
+        93
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 23,
+      "hierarquia_normativa": "Anexo A",
+      "num_caracteres": 837,
+      "texto_chunk": "Resolução CVM nº 30/2021 | Anexo A à Resolução CVM nº 30, de 11 de MAIO de 2021\nAnexo A à Resolução CVM nº 30, de 11 de MAIO de 2021\nDeclaração da condição de Investidor Profissional\nAo assinar este termo, afirmo minha condição de investidor profissional e declaro possuir conhecimento sobre o mercado financeiro suficiente para que não me sejam aplicáveis um conjunto de proteções legais e regulamentares conferidas aos demais investidores.\nComo investidor profissional, atesto ser capaz de entender e ponderar os riscos financeiros relacionados à aplicação de meus recursos em valores mobiliários que só podem ser adquiridos por investidores profissionais.\nDeclaro, sob as penas da lei, que possuo investimentos financeiros em valor superior a R$ 10.000.000,00 (dez milhões de reais).\nData e local,\n_____________________\n[Inserir nome]",
+      "trechos": [
+        94
+      ],
+      "notas": []
+    },
+    {
+      "ordem": 24,
+      "hierarquia_normativa": "Anexo B",
+      "num_caracteres": 850,
+      "texto_chunk": "Resolução CVM nº 30/2021 | Anexo B à Resolução CVM nº 30, de 11 de MAIO de 2021\nAnexo B à Resolução CVM nº 30, de 11 de MAIO de 2021\nDeclaração da condição de Investidor Qualificado\nAo assinar este termo, afirmo minha condição de investidor qualificado e declaro possuir conhecimento sobre o mercado financeiro suficiente para que não me sejam aplicáveis um conjunto de proteções legais e regulamentares conferidas aos investidores que não sejam qualificados.\nComo investidor qualificado, atesto ser capaz de entender e ponderar os riscos financeiros relacionados à aplicação de meus recursos em valores mobiliários que só podem ser adquiridos por investidores qualificados.\nDeclaro, sob as penas da lei, que possuo investimentos financeiros em valor superior a R$ 1.000.000,00 (um milhão de reais).\nData e local,\n_____________________\n[Inserir nome]",
+      "trechos": [
+        95
+      ],
+      "notas": []
+    }
+  ]
+}
