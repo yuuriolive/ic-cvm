@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-blue)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16%20%2B%20pgvector-336791)
 ![Code Style](https://img.shields.io/badge/style-ruff%20%2B%20black-000000)
-![Testes](https://img.shields.io/badge/testes-111%20passando-brightgreen)
+![Testes](https://img.shields.io/badge/testes-132%20passando-brightgreen)
 
 Projeto de **Iniciação Científica** sobre recuperação inteligente (**RAG**) no acervo normativo da **CVM (Comissão de Valores Mobiliários)**. Este repositório reúne a **Trilha A — Dados & Banco Vetorial**: coleta das normas, governança do Data Lake com rastreabilidade por SHA-256, estruturação hierárquica dos textos, fatiamento regulatório (*chunking*) e o banco híbrido PostgreSQL + `pgvector` preparado para busca semântica e lexical.
 
@@ -37,6 +37,8 @@ chunker.py ──► data_lake/processed/chunks/<norma>.json               (chun
 carregar_banco.py ──► Ollama (BAAI/bge-m3) ──► embedding de 1024 números por chunk
         ▼
 PostgreSQL + pgvector ── índice HNSW (vetorial) + índice GIN (lexical)
+        ▼
+buscar.py ──► pergunta em linguagem comum ──► trechos de norma mais relevantes
 ```
 
 Tudo isso roda com um comando: `python src/pipeline_lote_piloto.py`.
@@ -93,8 +95,9 @@ ic-cvm/
 │   ├── separar_estrutura.py      # Parser hierárquico dos .docx
 │   ├── chunker.py                # Chunking regulatório
 │   ├── carregar_banco.py         # Embeddings bge-m3 (Ollama) + carga no PostgreSQL
+│   ├── buscar.py                 # Busca híbrida: vetorial + lexical, fundidas por RRF
 │   └── pipeline_lote_piloto.py   # Orquestra manifesto → parser → chunker → carga
-├── tests/                        # 111 testes automatizados
+├── tests/                        # 132 testes automatizados
 ├── docker-compose.yml            # PostgreSQL 16 + pgvector e Ollama
 ├── pyproject.toml                # Configuração de Ruff, Black e Pytest
 ├── requirements.txt              # Dependências do projeto (psycopg)
@@ -143,13 +146,20 @@ python src/carregar_banco.py                                # embeddings + carga
 python src/carregar_banco.py --forcar                       # recalcula todos os embeddings
 ```
 
-### 4. Qualidade e testes
+### 4. Buscar nas normas
+```bash
+python src/buscar.py "Quando a companhia deve divulgar fato relevante?"
+python src/buscar.py "FI-FGTS" --modo lexical --k 3
+python src/buscar.py "perfil do investidor" --assunto Suitability
+```
+
+### 5. Qualidade e testes
 ```bash
 ruff check .
 black --check .
 pytest
 ```
-> Os testes de integração com o banco (`tests/test_banco_integracao.py` e parte de `tests/test_carregar_banco.py`) só rodam com o container `postgres_vector` no ar, e o teste do bge-m3 só roda com o Ollama no ar e o modelo baixado. Sem eles, como no CI, são pulados automaticamente. Esses testes não alteram o banco: tudo roda numa transação desfeita no final.
+> Os testes de integração com o banco (`tests/test_banco_integracao.py` e partes de `tests/test_carregar_banco.py` e `tests/test_buscar.py`) só rodam com o container `postgres_vector` no ar, e os testes com o bge-m3 só rodam com o Ollama no ar e o modelo baixado. Sem eles, como no CI, são pulados automaticamente. Esses testes não alteram o banco: tudo roda numa transação desfeita no final.
 
 ---
 
@@ -265,6 +275,31 @@ Resultado do lote piloto: **13 normas, 1.933 chunks, 1.933 com embedding.** Test
 
 ---
 
+## 🔎 Busca Híbrida
+
+O [`buscar.py`](./src/buscar.py) recebe uma pergunta e devolve os `k` trechos mais relevantes, com a norma, o caminho hierárquico, os assuntos e de qual busca cada trecho veio.
+
+| Modo | Como funciona | Bom para |
+|---|---|---|
+| `vetorial` | Embedding da pergunta (bge-m3) comparado com o dos chunks por cosseno, via índice HNSW | Perguntas em linguagem comum, com palavras diferentes das da norma |
+| `lexical` | Palavras da pergunta, sem acento e reduzidas ao radical, procuradas no `tsv_lexical` via índice GIN, ordenadas por `ts_rank_cd` | Termos exatos, siglas e nomes técnicos ("FI-FGTS", "formulário de referência") |
+| `hibrida` (padrão) | As duas listas juntadas pela **Reciprocal Rank Fusion**: cada trecho soma `peso / (60 + posição)` em cada lista | Uso geral |
+
+Filtros: `--assunto` restringe a busca a um ou mais assuntos (tabela `temas`), e por padrão só entram normas vigentes (`--incluir-revogadas` muda isso).
+
+Na fusão, a busca lexical entra com **peso 0,5**. Num teste com 23 perguntas sobre o lote piloto (15 em linguagem comum e 8 com termos exatos), medindo se a norma certa vem em 1º lugar:
+
+| Busca | Acertos em 1º lugar | Norma certa entre os 3 primeiros |
+|---|---|---|
+| Só vetorial | 22/23 | 23/23 |
+| Só lexical | 15/23 | 19/23 |
+| Híbrida, pesos iguais | 20/23 | 23/23 |
+| **Híbrida, lexical com peso 0,5** | **22/23** | **23/23** |
+
+Com pesos iguais, trechos longos que repetem palavras comuns da pergunta ("mercado", "empresa") passam na frente. O bge-m3 já acerta bem sozinho neste lote, e a parte lexical fica como reforço para termos exatos. Esse teste mede só a norma. O conjunto de avaliação formal, com o artigo esperado de cada pergunta, é o próximo passo.
+
+---
+
 ## ⚙️ Integração Contínua (CI)
 
 O pipeline do **GitHub Actions** ([`.github/workflows/ci.yml`](./.github/workflows/ci.yml)) roda em todo `push` e `pull_request` para a `main`:
@@ -285,6 +320,7 @@ O pipeline do **GitHub Actions** ([`.github/workflows/ci.yml`](./.github/workflo
 | `test_busca_hibrida_sql.py` | Igualdade entre `init.sql` e a migração 002 |
 | `test_banco_integracao.py` | Extensões, índices, busca lexical, busca vetorial e uso dos índices pelo Postgres |
 | `test_carregar_banco.py` | Chamada ao Ollama, carga de uma norma real, temas, idempotência, recarga após novo chunking e proximidade semântica do bge-m3 |
+| `test_buscar.py` | Fusão RRF com pesos, busca vetorial, lexical (acento e siglas), filtro por assunto, modo híbrido e perguntas reais com o bge-m3 |
 
 ---
 
@@ -296,3 +332,5 @@ O pipeline do **GitHub Actions** ([`.github/workflows/ci.yml`](./.github/workflo
 | **Sem02** | Ruff, Black, Pytest e GitHub Actions; `datalake_manager.py` com `manifest.json` (26 arquivos) e quarentena |
 | **Sem03** | Banco híbrido: coluna `tsv_lexical`, índices HNSW e GIN, migração 002 e testes de integração |
 | **Sem04** | `chunker.py`, `carregar_banco.py` e `pipeline_lote_piloto.py`: 13 normas viram 1.933 chunks, com embeddings bge-m3, carregados no PostgreSQL + pgvector |
+
+**Etapa 2 (em andamento):** `buscar.py` com a busca híbrida. Próximos passos: interface para fazer perguntas e conjunto de avaliação com o artigo esperado de cada pergunta.
