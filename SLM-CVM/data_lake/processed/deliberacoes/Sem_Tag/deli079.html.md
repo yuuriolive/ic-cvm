@@ -1,0 +1,27 @@
+# Deliberação CVM nº 79 — (Sem Tag)
+- Órgão: CVM
+- Norma: Deliberação CVM nº 79
+- Data: 2/06/1989
+- Categoria (tag): (Sem Tag)
+- Assunto (ementa): (ementa não localizada; ver texto)
+
+--- TEXTO NORMATIVO ---
+
+DELIBERAÇÃO CVM No 79, DE 2 DE JUNHO DE 1989. 
+Dispõe sobre o Registro de que trata a Instrução 
+CVM n° 92, de 08 de dezembro de 1988, das 
+Sociedades não enquadradas no parágrafo único do 
+Artigo 26 da citada Instrução. 
+O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS  torna público que o 
+Colegiado, em reunião realizada nesta data, e tendo em vista o disposto nos artigos 1º, inciso I, e 2°, 
+inciso I, do Decreto-lei n° 2.298, de 21 de novembro de 1986, deliberou prorrogar para 02 de setembro de 
+1989 o prazo estabelecido no item I da Deliberação CVM n° 73, de 02 de fevereiro de 1989. 
+ 
+Original assinado por 
+MARTIN WIMMER 
+Presidente
+
+## Referencias / Situacao normativa
+
+- (Publicada no DOU de 30.06.89)
+- REVOGADA pela Resolução 2/20 .

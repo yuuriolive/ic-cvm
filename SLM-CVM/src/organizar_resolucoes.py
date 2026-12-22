@@ -26,7 +26,8 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ACERVO = ROOT / "docs" / "resolucoes"
+DOCS_RAIZ = ROOT / "docs"
+ACERVO = DOCS_RAIZ / "resolucoes"
 SAIDA = ROOT / "data_lake" / "processed"
 
 # regexes para puxar os campos do cabeçalho "## Metadados"
@@ -66,8 +67,12 @@ def _data_norma(texto: str) -> str:
 
 
 def _numerar_norma(titulo: str) -> str:
-    """'Resolução CVM 12' -> 'Resolução CVM nº 12'."""
-    m = re.search(r"(Resolução|Instrução|Deliberação|Portaria|Parecer)\s+CVM\s+(\d+)", titulo)
+    """Normaliza 'Resolução CVM 12' / 'Instrução CVM 165' -> '<Espécie> CVM nº <N>'."""
+    m = re.search(
+        r"(Resolu[çc][ãa]o|Instru[çc][ãa]o|Delibera[çc][ãa]o|Portaria|Parecer(?:\s+de\s+Orienta[çc][ãa]o)?|Of[íi]cio(?:\s+Circular)?|Nota\s+Explicativa|Audi[êe]ncia\s+P[úu]blica)\s+(?:CVM\s+)?(?:n[º°o.]*\s*)?(\d+(?:/\d{2,4})?)",
+        titulo,
+        re.IGNORECASE,
+    )
     if m:
         return f"{m.group(1)} CVM nº {m.group(2)}"
     return titulo
@@ -109,11 +114,25 @@ def limpar_arquivo(src: Path) -> dict | None:
     # normas com tags múltiplas que compartilham número, ex. resol202 em duas pastas).
     # A tag (pode ser múltipla, separada por vírgula) fica só no cabeçalho.
     folder = re.sub(r"\s+", "_", src.parent.name).replace("(", "").replace(")", "").strip() or "sem_tag"
-    reg_out = SAIDA / folder / f"{src.stem}.md"
+    especie = "resolucoes"
+    try:
+        rel_parts = src.relative_to(DOCS_RAIZ).parts
+        if rel_parts:
+            especie = rel_parts[0]
+    except ValueError:
+        pass
+
+    if especie == "resolucoes":
+        reg_out = SAIDA / folder / f"{src.stem}.md"
+        arquivo_limpo = f"processed/{folder}/{src.stem}.md"
+    else:
+        reg_out = SAIDA / especie / folder / f"{src.stem}.md"
+        arquivo_limpo = f"processed/{especie}/{folder}/{src.stem}.md"
     reg_out.parent.mkdir(parents=True, exist_ok=True)
 
     reg = {
         "orgao": "CVM",
+        "especie": especie,
         "norma": _numerar_norma(titulo),
         "data": _data_norma(texto),
         "tag": tag,
@@ -131,18 +150,22 @@ def limpar_arquivo(src: Path) -> dict | None:
     )
 
     reg_out.write_text(doc, encoding="utf-8")
-    reg["arquivo_limpo"] = f"processed/{folder}/{src.stem}.md"
+    reg["arquivo_limpo"] = arquivo_limpo
     return reg
 
 
 def main() -> int:
-    if not ACERVO.exists():
-        print(f"[erro] acervo não encontrado: {ACERVO}")
+    if not DOCS_RAIZ.exists():
+        print(f"[erro] acervo não encontrado: {DOCS_RAIZ}")
         return 2
 
-    arquivos = sorted(ACERVO.rglob("resol*.md"))
-    arquivos = [a for a in arquivos if "anexos" not in a.parts and a.name != "_indice.md"]
-    print(f"[organizar] {len(arquivos)} norma(s) sob {ACERVO.relative_to(ROOT)}/")
+    ignorados = {"README.md", "RELATORIO.md", "_indice.md"}
+    arquivos = sorted(DOCS_RAIZ.rglob("*.md"))
+    arquivos = [
+        a for a in arquivos
+        if "anexos" not in a.parts and a.name not in ignorados
+    ]
+    print(f"[organizar] {len(arquivos)} norma(s) sob {DOCS_RAIZ.relative_to(ROOT)}/")
 
     indice, erros = [], []
     for f in arquivos:
@@ -150,7 +173,7 @@ def main() -> int:
         if reg:
             indice.append(reg)
         else:
-            erros.append(str(f.relative_to(ACERVO)))
+            erros.append(str(f.relative_to(DOCS_RAIZ)))
     indice.sort(key=lambda r: (r["norma"], r["tag"]))
 
     (SAIDA / "_indice_assuntos.json").write_text(

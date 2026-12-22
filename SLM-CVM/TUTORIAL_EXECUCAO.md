@@ -12,7 +12,7 @@ Execute todos os comandos dentro da pasta `SLM-CVM`:
 cd "c:\Users\aborr\Iniciação Cientifica Kelvin e Yuri\ic-cvm-repo\SLM-CVM"
 ```
 
-* **Python com dependências instaladas:** `C:\Python314\python.exe` (`ollama`, `psycopg2`, `pydantic`, `pytest`)
+* **Python 3.10+ (ambiente virtual `.venv` ativo ou Python global):** dependências `ollama`, `psycopg2`, `pydantic`, `pytest` (`pip install -r requirements.txt`).
 * **Modelos no Ollama (container Docker):** `qwen2.5:3b` (padrão), `cvm-resolucoes:latest` e `bge-m3:latest` (1024 dimensões). O `qwen2.5-coder:7b` é opcional (`--modelo qwen2.5-coder:7b`).
 * **Docker Desktop** (necessário apenas quando quiser usar busca vetorial no `pgvector`; sem ele, o modo Híbrido faz fallback automático para o acervo local).
 
@@ -27,20 +27,24 @@ cd "c:\Users\aborr\Iniciação Cientifica Kelvin e Yuri\ic-cvm-repo\SLM-CVM"
 2. Carregue o lote piloto de **5 resoluções** (ou todas as **253** resoluções) no `pgvector`:
    ```powershell
    # Lote piloto (5 normas)
-   C:\Python314\python.exe -m src.pipeline_lote_piloto --limite 5
+   python -m src.pipeline_lote_piloto --limite 5
 
    # Opcional: acervo completo (253 resoluções)
-   C:\Python314\python.exe -m src.pipeline_lote_piloto --limite 253
+   python -m src.pipeline_lote_piloto --limite 253
    ```
 
 ---
 
-## 3. Executar pelo Chat Python (`cvm-chat.cmd`)
+## 3. Executar pelo Chat Python (`cvm-chat.cmd` / `cvm-chat.sh`)
 
-Inicia no modo **HÍBRIDO automático** (sobe o `ollama serve` automaticamente se não estiver rodando):
+Inicia no modo **SUPER** (sobe o `ollama serve` automaticamente se não estiver rodando):
 
 ```powershell
+# Windows
 .\cvm-chat.cmd
+
+# Linux / macOS
+./cvm-chat.sh
 ```
 
 ### Comandos dentro do chat

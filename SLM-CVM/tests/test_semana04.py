@@ -7,7 +7,12 @@ import pytest
 from src.chunker import fatiar_texto_normativo
 from src.consultar_cvm import buscar_normas, consultar_hibrido, consultar_rag, consultar_super
 from src.pipeline_lote_piloto import executar_pipeline_piloto
-from src.proxy_cvm import CVMProxyHandler, _preparar_payload_ollama, _tratar_comando_chat
+from src.proxy_cvm import (
+    CVMProxyHandler,
+    _eh_modelo_interceptado,
+    _preparar_payload_ollama,
+    _tratar_comando_chat,
+)
 from src.vetorizacao import (
     DIMENSAO_ESPERADA,
     buscar_chunks_hibrido,
@@ -232,3 +237,49 @@ def test_consultar_super_fusao_e_travas():
     assert est_ok == "Super (Fusão RAG+Local)"
     assert any("Resolução CVM nº 21" in f for f in fontes_ok)
     assert "550.000,00" in resp_ok
+
+
+def test_proxy_cvm_passthrough_outros_modelos():
+    alvos = {"cvm-resolucoes"}
+    assert _eh_modelo_interceptado("cvm-resolucoes", alvos) is True
+    assert _eh_modelo_interceptado("cvm-resolucoes:latest", alvos) is True
+    assert _eh_modelo_interceptado("qwen2.5:3b", alvos) is False
+    assert _eh_modelo_interceptado("qwen2.5-coder:7b", alvos) is False
+    assert _eh_modelo_interceptado("llama3.2:latest", alvos) is False
+
+
+def test_buscar_normas_respeita_especie_e_nao_retorna_numeros_errados():
+    from src.consultar_cvm import _montar_contexto_super, buscar_normas
+
+    indice_fake = [
+        {"norma": "Resolução CVM nº 160", "tag": "Ofertas", "assunto": "Ofertas públicas"},
+        {"norma": "Resolução CVM nº 70", "tag": "Companhia", "assunto": "Percentual mínimo necessário"},
+        {"norma": "Instrução CVM nº 165", "tag": "Companhia", "assunto": "Cancelamento de registro"},
+    ]
+    # Quando pede Instrução 165, retorna Instrução 165 (não Resolução 160)
+    res_inst = buscar_normas("poderia me passar a instrução numero 165", indice_fake)
+    assert [r["norma"] for r in res_inst] == ["Instrução CVM nº 165"]
+
+    # Quando pede números inexistentes (282, 324), retorna vazio em vez de aproximação errada
+    res_miss = buscar_normas("poderia me passar as instruções numero 282, 324", indice_fake)
+    assert res_miss == []
+
+    # Pergunta vaga sem termo regulatório cai em Clarificação
+    with patch("src.consultar_cvm.garantir_ollama"):
+        _ctx, _fontes, est = _montar_contexto_super("qual necessidade da cvm")
+    assert est == "Clarificação"
+
+
+def test_bloqueio_outros_idiomas():
+    from src.consultar_cvm import RESPOSTA_APENAS_PORTUGUES, _eh_outro_idioma, consultar_super
+
+    assert _eh_outro_idioma("What is CVM Resolution 175?") is True
+    assert _eh_outro_idioma("¿Cómo funciona la CVM?") is True
+    assert _eh_outro_idioma("Bonjour, comment ça va?") is True
+    assert _eh_outro_idioma("Quais regras de crowdfunding e suitability na CVM?") is False
+
+    with patch("src.consultar_cvm.garantir_ollama"):
+        resp, fontes, est = consultar_super("What is CVM Resolution 175 about?")
+    assert est == "Idioma não suportado"
+    assert fontes == []
+    assert resp == RESPOSTA_APENAS_PORTUGUES

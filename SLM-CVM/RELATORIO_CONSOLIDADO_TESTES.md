@@ -1,6 +1,6 @@
 # Relatório Consolidado de Testes — SLM-CVM
 
-Documento mestre consolidando todas as baterias de testes automatizadas e não supervisionadas executadas sobre o sistema **SLM-CVM** (`qwen2.5-coder:7b` + `bge-m3` + `PostgreSQL/pgvector` + acervo de 253 Resoluções da CVM).
+Documento mestre consolidando as baterias de testes automatizadas e não supervisionadas executadas sobre o sistema **SLM-CVM** (Ollama `qwen2.5:3b` padrão / `qwen2.5-coder:7b` opcional + `bge-m3` + `PostgreSQL/pgvector` + acervo de 253 Resoluções da CVM).
 
 ---
 
@@ -44,9 +44,11 @@ Execução única encadeando lint, testes unitários, bateria determinística + 
    * **Travas instantâneas (`0,11s`–`0,16s`):** `P4`, `P5`, `PROB_1`, `PROB_5`, `N10`, `N11`, `N12`, `T09`, `T10`.
    * **Rotas de conteúdo (`Super (RAG alta confiança)`, `Super (Fusão RAG+Local)`, `Super (Acervo local)` e `Índice panorâmico`):** Todas executaram sem falhas e com recuperação consistente.
 
-### ✅Próximo Passo Recomendado
+### Próximo Passo Recomendado
 Para eliminar a latência do fallback e garantir recuperação vetorial profunda em artigos distantes de todas as resoluções (não apenas nas 5 piloto), execute a carga completa do acervo no `pgvector`:
 
 ```powershell
-C:\Python314\python.exe -m src.pipeline_lote_piloto --limite 253
+python -m src.pipeline_lote_piloto --limite 253
 ```
+
+> **Atualização contínua (Etapa 02 — S05 a S07):** a suíte unitária evoluiu de 15 para **33/33 testes aprovados** no `pytest`, cobrindo contratos Pydantic v2 (`schemas/cvm.py`), *few-shot* (`prompts/cvm/s06_fewshot.txt`), fila assíncrona (`workers/core.py`) e sincronizador incremental (`src/sincronizar_resolucoes.py`).

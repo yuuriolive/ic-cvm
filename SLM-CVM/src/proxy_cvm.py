@@ -45,6 +45,11 @@ except ImportError:
 OLLAMA_REAL_HOST = os.environ.get("OLLAMA_REAL_HOST", "http://127.0.0.1:11434").rstrip("/")
 consultar_cvm.HOST = OLLAMA_REAL_HOST
 
+MODELOS_INTERCEPTADOS_PADRAO = {
+    m.strip().lower()
+    for m in os.environ.get("CVM_PROXY_MODELS", "cvm-resolucoes").split(",")
+    if m.strip()
+}
 NUM_GPU_PADRAO = 16
 NUM_THREAD_PADRAO = 4
 MODOS_VALIDOS = {
@@ -74,6 +79,53 @@ def _proxy_get(handler: BaseHTTPRequestHandler, path: str) -> None:
     handler.send_header("Content-Length", str(len(raw)))
     handler.end_headers()
     handler.wfile.write(raw)
+
+
+def _eh_modelo_interceptado(modelo_req: str, interceptados: set[str] | None = None) -> bool:
+    """Retorna True apenas para o(s) modelo(s) CVM que devem passar pelo gateway/RAG."""
+    nome = modelo_req.strip().lower()
+    if not nome:
+        return True
+    alvos = interceptados if interceptados is not None else CVMProxyHandler.modelos_interceptados
+    alvos_base = {a[:-7] if a.endswith(":latest") else a for a in alvos}
+    nome_base = nome[:-7] if nome.endswith(":latest") else nome
+    return nome in alvos or nome_base in alvos_base
+
+
+def _proxy_post_stream_passthrough(handler: BaseHTTPRequestHandler, path: str, raw_body: bytes) -> None:
+    """Encaminha POST direto ao Ollama real preservando streaming (NDJSON/SSE) ou JSON."""
+    consultar_cvm.garantir_ollama()
+    req = urllib.request.Request(
+        f"{OLLAMA_REAL_HOST}{path}",
+        data=raw_body,
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            ctype = r.headers.get("Content-Type", "application/json; charset=utf-8")
+            clen = r.headers.get("Content-Length")
+            is_stream = clen is None or "ndjson" in ctype.lower() or "event-stream" in ctype.lower()
+            handler.send_response(r.status)
+            handler.send_header("Content-Type", ctype)
+            if is_stream:
+                handler.send_header("Connection", "close")
+                handler.end_headers()
+                for line in r:
+                    handler.wfile.write(line)
+                    handler.wfile.flush()
+            else:
+                raw = r.read()
+                handler.send_header("Content-Length", str(len(raw)))
+                handler.end_headers()
+                handler.wfile.write(raw)
+    except urllib.error.HTTPError as e:
+        raw = e.read()
+        handler.send_response(e.code)
+        handler.send_header("Content-Type", "application/json; charset=utf-8")
+        handler.send_header("Content-Length", str(len(raw)))
+        handler.end_headers()
+        handler.wfile.write(raw)
 
 
 def _proxy_post_passthrough(handler: BaseHTTPRequestHandler, path: str, raw_body: bytes) -> None:
@@ -192,6 +244,8 @@ def _preparar_payload_ollama(
 
     if modo_ativo == "super":
         contexto, fontes, estrategia = consultar_cvm._montar_contexto_super(pergunta, top_k=5)
+        if estrategia == "Idioma não suportado":
+            return False, b"", consultar_cvm.RESPOSTA_APENAS_PORTUGUES
         if estrategia == "Filtro de escopo":
             return False, b"", consultar_cvm.RESPOSTA_SEM_CONHECIMENTO
         if estrategia == "Clarificação":
@@ -206,6 +260,8 @@ def _preparar_payload_ollama(
         return True, _montar_payload_prompt(prompt_usuario, modelo, num_gpu, stream, threads_ativo), ""
 
     if modo_ativo == "hibrido":
+        if consultar_cvm._eh_outro_idioma(pergunta):
+            return False, b"", consultar_cvm.RESPOSTA_APENAS_PORTUGUES
         tokens_brutos = set(re.findall(r"[a-z0-9]+", consultar_cvm._norm(pergunta)))
         tokens_uteis = [
             t for t in re.findall(r"[a-z0-9]+", consultar_cvm._norm(pergunta))
@@ -238,6 +294,8 @@ def _preparar_payload_ollama(
                 return True, _montar_payload_prompt(prompt_usuario, modelo, num_gpu, stream, threads_ativo), ""
 
     if modo_ativo == "depois":
+        if consultar_cvm._eh_outro_idioma(pergunta):
+            return False, b"", consultar_cvm.RESPOSTA_APENAS_PORTUGUES
         tokens_brutos = set(re.findall(r"[a-z0-9]+", consultar_cvm._norm(pergunta)))
         tokens_uteis = [
             t for t in re.findall(r"[a-z0-9]+", consultar_cvm._norm(pergunta))
@@ -339,6 +397,7 @@ def _stream_ndjson_bloqueio(
 class CVMProxyHandler(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
     modelo = consultar_cvm.MODELO_PADRAO
+    modelos_interceptados = set(MODELOS_INTERCEPTADOS_PADRAO)
     num_gpu = NUM_GPU_PADRAO
     num_thread = NUM_THREAD_PADRAO
     modo = "super"
@@ -385,6 +444,14 @@ class CVMProxyHandler(BaseHTTPRequestHandler):
             self.path.startswith("/api/chat") or self.path.startswith("/api/generate")
         ):
             _proxy_post_passthrough(self, self.path, raw_body)
+            return
+
+        if (
+            self.path.startswith("/api/generate")
+            or self.path.startswith("/api/chat")
+            or self.path.startswith("/v1/chat/completions")
+        ) and not _eh_modelo_interceptado(modelo_req, self.modelos_interceptados):
+            _proxy_post_stream_passthrough(self, self.path, raw_body)
             return
 
         if self.path.startswith("/api/generate"):
@@ -478,6 +545,23 @@ class CVMProxyHandler(BaseHTTPRequestHandler):
                 })
             return
 
+        if self.path == "/internal/sync-cvm":
+            if os.environ.get("CVM_ENABLE_SYNC_ROUTE") != "1":
+                _responder_json(self, 404, {"error": "endpoint não suportado"})
+                return
+            token_esperado = os.environ.get("CVM_SYNC_TOKEN", "").strip()
+            if token_esperado and self.headers.get("X-CVM-Sync-Token", "").strip() != token_esperado:
+                _responder_json(self, 403, {"error": "acesso negado"})
+                return
+            import sincronizar_resolucoes
+
+            relatorio = sincronizar_resolucoes.sincronizar_resolucoes(
+                dry_run=bool(body.get("dry_run", False)),
+                limite=body.get("limite"),
+            )
+            _responder_json(self, 200, relatorio)
+            return
+
         _responder_json(self, 404, {"error": "endpoint não suportado"})
 
 
@@ -486,15 +570,24 @@ def main() -> int:
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=11435)
     ap.add_argument("--modelo", default=consultar_cvm.MODELO_PADRAO)
+    ap.add_argument(
+        "--modelo-proxy",
+        default=",".join(sorted(MODELOS_INTERCEPTADOS_PADRAO)),
+        help="Modelos interceptados pelo gateway CVM (separados por vírgula). Outros passam direto ao Ollama.",
+    )
     ap.add_argument("--num-gpu", type=int, default=NUM_GPU_PADRAO)
     ap.add_argument("--num-thread", type=int, default=NUM_THREAD_PADRAO)
     args = ap.parse_args()
 
     CVMProxyHandler.modelo = args.modelo
+    CVMProxyHandler.modelos_interceptados = {
+        m.strip().lower() for m in args.modelo_proxy.split(",") if m.strip()
+    }
     CVMProxyHandler.num_gpu = args.num_gpu
     CVMProxyHandler.num_thread = args.num_thread
     server = ThreadingHTTPServer((args.host, args.port), CVMProxyHandler)
-    print(f"[proxy-cvm] ativo em http://{args.host}:{args.port} -> Ollama real {OLLAMA_REAL_HOST} (modelo={args.modelo}, num_gpu={args.num_gpu}, num_thread={args.num_thread})")
+    alvos_txt = ", ".join(sorted(CVMProxyHandler.modelos_interceptados))
+    print(f"[proxy-cvm] ativo em http://{args.host}:{args.port} -> Ollama real {OLLAMA_REAL_HOST} (intercepta=[{alvos_txt}], backend={args.modelo}, num_gpu={args.num_gpu}, num_thread={args.num_thread})")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

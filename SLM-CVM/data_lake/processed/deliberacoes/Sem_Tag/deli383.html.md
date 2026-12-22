@@ -1,0 +1,71 @@
+# Deliberação CVM nº 383 — (Sem Tag)
+- Órgão: CVM
+- Norma: Deliberação CVM nº 383
+- Data: 17/04/2001
+- Categoria (tag): (Sem Tag)
+- Assunto (ementa): (ementa não localizada; ver texto)
+
+--- TEXTO NORMATIVO ---
+
+DELIBERAÇÃO CVM No 383, DE 17 DE ABRIL DE 2001. 
+Intermediação irregular de ações no mercado de 
+valores mobiliários, por parte de pessoas não 
+integrantes do sistema de distribuição previsto no 
+art.15 da Lei no 6.385, de 7 de dezembro de 1976. 
+O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS - CVM torna público que o 
+Colegiado, em reunião realizada nesta data, com fundamento no art. 9 o, § 1o, inciso IV, da Lei n o 6.385, 
+de 7 de dezembro de 1976, combinado com o inciso I, alínea "c", da Resolução do Conselho Monetário 
+Nacional n o 702, de 26 de agosto de 1981, e considerando o que consta do Processo CVM n o 
+SP2000/0447, 
+DELIBEROU: 
+I - alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de 
+que os Srs. ALEIXO BUZZI, CPF n o 076.496.499-20, domiciliado na cidade de Blumenau – SC, 
+ANTONIO JOSÉ PIMENTEL, CPF n o 136.953.206-72, domiciliado na cidade de Vicosa – MG, 
+AURISTELA BRITO SALES, CPF n o 254.022.933-68, domiciliada na cidade de Maraba – PA, 
+CARLOS EDUARDO DE ARAÚJO GOMES, CPF no 912.641.894-00, domiciliado na cidade de Natal – 
+RN, DORGIVAL JACINTO DE OLIVEIRA JR., CPF n o 568.361.044-34, domiciliado na cidade de 
+Campina Grande – PB, ÉLCIO ANTONIO BARDELI, CPF no 437.864.489-49, domiciliado na cidade de 
+Curitiba – PR, FABRICIA BRITES LEITE, CPF n o 037.121.596-09, domiciliada na cidade de Belo 
+Horizonte – MG, FERNANDO SILVANO, CPF n o 816.664.709-53, domiciliado na cidade de Gaspar – 
+SC, FLORÊNCIO RIBEIRO DE CARVALHO, CPF n o 130.895.873-00, domiciliado na cidade de 
+Teresina – PI, FRANCISCO FERREIRA DA FONSECA, PF n o 020.326.604-82, domiciliado na cidade 
+de João Pessoa – PB, GILMAR RODRIGUES MONTEIRO, CPF n o 581.198.506-10, domiciliado na 
+cidade de Formiga – MG, JOAQUIM ALBERTO DA SILVA, CPF n o 952.900.608-04, domiciliado na 
+cidade de São Paulo – SP, JOSÉ CLAUDIO SANTOS DIAS, CPF n o 574.778.255-04, domiciliado na 
+cidade de Aracaju – SE, JOSÉ GUILHERME FRANÇA MENDES DE CARVALHO, CPF n o 
+315.676.733-68, domiciliado na cidade de Teresina – PI, LENINE RODRIGUES DE REZENDE, CPF no 
+579.124.246-87, domiciliado na cidade de Leopoldina – MG, LOURIVAL POFFO, CPF no 294.075.919-
+72, domiciliado na cidade de Rio do Sul – SC, LUCIO LIMA DE PAULA, CPF n o 002.556.965-15, 
+domiciliado na cidade de Aracaju – SE, MARCELO GENTIL DE ARAÚJO, CPF n o 020.134.104-25, 
+domiciliado na cidade de Natal – RN, MARCELO MAIDANTCHIK, CPF n o 839.323.647-91, 
+domiciliado na cidade de Rio de Janeiro – RJ, MARCOS JULIANO LUCAS DE CARVALHO, CPF n o 
+078.005.256-00, domiciliado na cidade de Belo Horizonte – MG, MARIA DE FÁTIMA CAS IMIRO, 
+CPF no 307.993.923-91, domiciliada na cidade de Natal – RN, MARTHA LEMES DA SILVA, CPF n o 
+647.314.053-00, domiciliada na cidade de Imperatriz – MA, MILTON DE ANDRADE RODRIGUES, 
+CPF no 893.825.798-34, domiciliado na cidade de São Paulo – SP, REGINA CÉLIA BEVANDA, CPF no 
+195.943.991-04, domiciliada na cidade de Goiania – GO, ROBSON BERNARDO CALIXTO, CPF n o 
+834.874.257-34, domiciliado na cidade de Maceio – AL, RONALDO CESAR DE ANDRADE, CPF n o 
+107.292.688-10, domiciliado na cidade de São Paulo – SP, SELM A MARIA FERREIRA DE 
+CARVALHO, CPF n o 077.651.852-68, domiciliada na cidade de Manaus – AM, SHIRLEY GAINO
+DELIBERAÇÃO CVM No 383, DE 17 DE ABRIL DE 2001   
+2 
+AIDAR, CPF n o 790.253.231-20, domiciliada na cidade de Goiania – GO, VALDEMIR JOSÉ 
+TOCHETTO, CPF n o 476.693.069-04, domiciliado na cidade de Seara – SC, e a empresa EB 
+PARTICIPAÇÕES LTDA., CGC n o 01.163.528/0001-44, com sede no Rio de Janeiro -  RJ, não estão 
+autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários, porquanto não 
+integram o sistema de distribuição previsto no art. 15 da Lei no 6.385, de 7 de dezembro de 1976; 
+II – determinar às referidas pessoas a imediata suspensão das atividades de compra e venda que 
+caracterizem intermediação de valores mobiliários de conformidade com art.16 da Lei n o 6.385/76, 
+alertando que a não observância da presente determinação sujeitará as pessoas envolvidas à imposição de 
+multa cominatória diária, no valor de R$500,00 (quinhentos reais), sem prejuízo da responsabilidade 
+pelas infrações já cometidas, com a imposição da penalidade cabí vel, nos termos do art. 11 da Lei n o 
+6.385/76; e 
+III – que esta Deliberação entra em vigor na data de sua publicação no Diário Oficial da União. 
+ 
+Original assinado por 
+NORMA JONSSEN PARENTE 
+Presidente em Exercício
+
+## Referencias / Situacao normativa
+
+- (Publicada no DOU de 23.04.01)

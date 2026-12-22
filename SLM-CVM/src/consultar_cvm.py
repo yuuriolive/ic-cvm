@@ -32,8 +32,10 @@ _STOPWORDS = {
     "ultima", "ultimas", "atual", "atuais", "nova", "novas", "funciona", "funcionar",
     "ajuda", "ajudar", "explica", "explicar", "isso", "aquilo", "algo", "coisa",
     "quem", "onde", "quando", "porque", "escreva", "crie", "gere",
-    "cvm", "n", "nr", "numero", "uma", "um", "ao", "aos", "se", "ou", "esta",
-    "este", "esse", "essa", "me", "fala", "fale", "diga", "sao", "pode", "quero",
+    "cvm", "n", "nr", "numero", "numeros", "uma", "um", "ao", "aos", "se", "ou", "esta",
+    "este", "esse", "essa", "me", "fala", "fale", "diga", "sao", "pode", "poderia",
+    "passar", "quero", "necessidade", "instrucao", "instrucoes", "deliberacao",
+    "deliberacoes", "oficio", "oficios", "parecer", "pareceres", "portaria", "portarias",
     "bom", "boa", "dia", "tarde", "noite", "ola", "tudo", "bem", "obrigado",
     "obrigada", "valeu",
 }
@@ -67,6 +69,46 @@ _SINONIMOS_CVM: dict[str, list[str]] = {
     "patrimonio": ["administracao", "carteiras", "fiduciario"],
     "auditor": ["auditoria", "contabeis", "independente"],
 }
+
+RESPOSTA_APENAS_PORTUGUES = (
+    "Este assistente atende exclusivamente perguntas em português (pt-BR) sobre normas da CVM. "
+    "Por favor, envie sua pergunta em português."
+)
+
+_TERMOS_OUTRO_IDIOMA = {
+    # Inglês
+    "what", "where", "when", "why", "how", "which", "who", "whose", "whom",
+    "is", "are", "was", "were", "the", "this", "that", "these", "those",
+    "with", "from", "about", "can", "could", "would", "should", "does", "did",
+    "have", "has", "please", "explain", "tell", "hello", "thanks", "english",
+    "rules", "regulation", "securities", "exchange", "commission",
+    # Espanhol
+    "hola", "buenos", "gracias", "quiero", "puedes", "dime", "usted", "ustedes",
+    "donde", "cuando", "cual", "cuales", "quien", "reglamento", "necesito",
+    "espanol", "tiene", "tienen", "estoy",
+    # Francês / Alemão
+    "bonjour", "merci", "pourquoi", "comment", "avec", "dans",
+    "was", "wie", "warum", "bitte", "danke",
+}
+
+
+def _eh_outro_idioma(pergunta: str) -> bool:
+    """Detecta perguntas fora do português (escrita não-latina, sinais estrangeiros ou termos típicos)."""
+    txt = pergunta.strip()
+    if not txt:
+        return False
+    if any(ord(ch) > 0x024F for ch in txt):
+        return True
+    if any(ch in txt for ch in ("¿", "¡", "ñ", "Ñ", "ß")):
+        return True
+    tokens = re.findall(r"[a-z]+", _norm(txt))
+    if not tokens:
+        return False
+    estrangeiros = [t for t in tokens if t in _TERMOS_OUTRO_IDIOMA]
+    if len(tokens) == 1:
+        return bool(estrangeiros)
+    return len(estrangeiros) >= 1
+
 
 RESPOSTA_NAO_ENTENDI = (
     "Não consegui entender exatamente qual norma ou tema da CVM você deseja consultar. "
@@ -161,27 +203,59 @@ def _eh_pergunta_panoramica(pergunta: str) -> bool:
     return tem_tempo and tem_dominio
 
 
+def _extrair_especie_citada(pergunta: str) -> str | None:
+    """Identifica se o usuário citou explicitamente uma espécie normativa."""
+    txt = _norm(pergunta)
+    regras = [
+        ("instrucao", ("instrucao", "instrucoes", "icvm")),
+        ("resolucao", ("resolucao", "resolucoes", "rcvm")),
+        ("deliberacao", ("deliberacao", "deliberacoes")),
+        ("oficio", ("oficio", "oficios")),
+        ("parecer", ("parecer", "pareceres")),
+        ("portaria", ("portaria", "portarias")),
+    ]
+    for especie, termos in regras:
+        if any(re.search(rf"\b{t}\b", txt) for t in termos):
+            return especie
+    return None
+
+
 def _extrair_numeros_citados(pergunta: str) -> list[str]:
     nums = re.findall(
-        r"(?:resolu[çc][ãa]o(?:\s+cvm)?\s*(?:n[º°o.]*\s*)?|res\.?\s*(?:cvm\s*)?(?:n[º°o.]*\s*)?|cvm\s*(?:n[º°o.]*\s*)?|n[º°]\s*)(\d{1,3})\b",
+        r"(?:resolu[çc][ãa]o(?:\s+cvm)?\s*(?:n[º°o.]*\s*)?|res\.?\s*(?:cvm\s*)?(?:n[º°o.]*\s*)?|instru[çc][ãaõo]+(?:es)?(?:\s+cvm)?\s*(?:n[º°o.]*\s*|n[uú]meros?\s*)?|delibera[çc][ãaõo]+(?:es)?(?:\s+cvm)?\s*(?:n[º°o.]*\s*)?|of[íi]cio(?:\s+circular)?(?:\s+cvm)?\s*(?:n[º°o.]*\s*)?|cvm\s*(?:n[º°o.]*\s*)?|n[º°]\s*|n[uú]meros?\s*)(\d{1,4})\b",
         pergunta,
         flags=re.IGNORECASE,
     )
-    return [str(int(n)) for n in nums]
+    resultado = [str(int(n)) for n in nums]
+    if resultado or _extrair_especie_citada(pergunta):
+        # Captura listas separadas por vírgula / "e" (ex.: "instruções numero 165, 282, 324, 627")
+        for n in re.findall(r"(?:^|[,;\s]|e\s+)(\d{1,4})(?=\b)", pergunta, flags=re.IGNORECASE):
+            val = str(int(n))
+            if val not in resultado:
+                resultado.append(val)
+    return resultado
 
 
 def buscar_normas(pergunta: str, indice: list[dict], top_k: int = 5) -> list[dict]:
     """Filtra normas por número explícito, intenção panorâmica ou palavras-chave."""
-    # 1. Busca por número explícito (ex.: "nº 86", "Resolução 175", "CVM 24")
+    if _eh_outro_idioma(pergunta):
+        return []
+    # 1. Busca por número explícito (ex.: "nº 86", "Resolução 175", "Instruções 165, 282")
     alvos = set(_extrair_numeros_citados(pergunta))
+    especie_alvo = _extrair_especie_citada(pergunta)
     if alvos:
         exatos = []
         for item in indice:
-            m = re.search(r"(\d+)", str(item.get("norma", "")))
+            norma_str = str(item.get("norma", ""))
+            if especie_alvo and especie_alvo not in _norm(norma_str):
+                continue
+            m = re.search(r"(\d+)", norma_str)
             if m and str(int(m.group(1))) in alvos:
                 exatos.append(item)
         if exatos:
             return exatos[:top_k]
+        # Nunca retorna números aproximados errados quando houve pedido explícito por número
+        return []
 
     # 2. Perguntas panorâmicas sobre resoluções recentes/principais da CVM
     if _eh_pergunta_panoramica(pergunta):
@@ -397,6 +471,8 @@ def consultar_rag(
 ) -> tuple[str, list[str]]:
     """Consulta usando RAG híbrido (bge-m3 + pgvector + tsvector) e responde via Ollama."""
     garantir_ollama()
+    if _eh_outro_idioma(pergunta):
+        return RESPOSTA_APENAS_PORTUGUES, []
     tokens_brutos = set(re.findall(r"[a-z0-9]+", _norm(pergunta)))
     tokens_uteis = [
         t for t in re.findall(r"[a-z0-9]+", _norm(pergunta))
@@ -485,6 +561,8 @@ def _montar_contexto_super(pergunta: str, top_k: int = 5) -> tuple[str, list[str
     - Índice panorâmico para perguntas temporais
     - Fusão de RAG pgvector+lexical com acervo completo local para perguntas de conteúdo
     """
+    if _eh_outro_idioma(pergunta):
+        return "", [], "Idioma não suportado"
     tokens_brutos = set(re.findall(r"[a-z0-9]+", _norm(pergunta)))
     tokens_uteis = [
         t for t in re.findall(r"[a-z0-9]+", _norm(pergunta))
@@ -540,6 +618,8 @@ def consultar_super(
     """Executa o modo Super (orquestrador com fusão RAG + acervo local + travas)."""
     garantir_ollama()
     contexto, fontes, estrategia = _montar_contexto_super(pergunta, top_k=top_k)
+    if estrategia == "Idioma não suportado":
+        return RESPOSTA_APENAS_PORTUGUES, [], estrategia
     if estrategia == "Filtro de escopo":
         return RESPOSTA_SEM_CONHECIMENTO, [], estrategia
     if estrategia == "Clarificação":

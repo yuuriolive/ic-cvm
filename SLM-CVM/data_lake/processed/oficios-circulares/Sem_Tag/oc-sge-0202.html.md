@@ -1,0 +1,154 @@
+# Ofício-Circular CVM/SGE 02/02 — (Sem Tag)
+- Órgão: CVM
+- Norma: Ofício-Circular CVM/SGE 02/02
+- Data: 
+- Categoria (tag): (Sem Tag)
+- Assunto (ementa): (ementa não localizada; ver texto)
+
+--- TEXTO NORMATIVO ---
+
+OFÍCIO CIRCULAR/CVM/SGE/Nº 02/2002
+ 
+Rio de Janeiro, 15 de julho de 2002
+ 
+Assunto:
+ 
+Instrução CVM n.º 358/2002
+ 
+Ref.:
+ 
+Envio das informações e documentos previstos nos artigos 11, 15 e 16
+ 
+ 
+Senhor Diretor de Relações com Investidores,
+ 
+O presente Ofício Circular tem como objetivo orientar sobre os procedimentos 
+necessários ao envio das informações e documentos sobre as negoci
+ações de 
+administradores e pessoas ligadas (artigo 11), a política de negociação de ações 
+(artigo 15) e a política de divulgação de fato relevante (artigo 16).
+ 
+As informações de que tratam os artigos acima referidos deverão ser encaminhadas 
+à CVM a partir 
+de 31 de julho de 2002, tendo em vista o que a respeito estabelece 
+a Instrução CVM n.º 369/2002.
+ 
+Tais informações deverão ser enviadas utilizando
+-
+se os três links disponibilizados 
+no site da CVM
+ 
+http://www.cvm.gov.br
+,
+ 
+envio de documentos 
+ –
+ 
+ CPF e 
+login
+ 
+(1)
+ 
+–
+ 
+upload de documentos, a saber:
+ 
+1.
+ 
+ comunicado art 11/358 
+–
+ 
+individual
+ 
+2.
+ 
+ comunicado art 11/358 
+–
+ 
+consolidado
+ 
+3) política de divulgação de fato relevante e negociação de ações
+ 
+O primeiro, negociação de administradores e pessoas ligadas 
+–
+ 
+individual, deverá 
+conter as informações sobre as negociações de cada diretor, membro do conselho 
+de administração ou fiscal ou pessoas ligadas. O segundo, negociação de 
+administradores e pessoa
+s ligadas 
+-
+ 
+consolidado deverá conter a consolidação das 
+informações constantes do primeiro formulário, sem, no entanto, identificá
+-
+los 
+nominalmente. Os formulários deverão ser enviados à CVM pelo Diretor de Relações 
+com Investidores no prazo máximo de 10 
+ (dez) dias após o término do mês, 
+utilizando a senha e login já fornecidos através do Ofício Circular CVM/SGE/n.º 
+01/02.
+ 
+Caso não tenha ocorrido negociação no período, solicitamos assinalar o campo do 
+formulário destinado a este fim, e proceder ao preenchi
+mento dos campos 
+do
+ 
+SALDO INICIAL
+ 
+e do
+ 
+SALDO FINAL
+ 
+(SALDO INICIAL = SALDO FINAL).
+ 
+A primeira informação deverá ser enviada 10 (dez) dias após o término do mês de 
+julho e deverá conter o saldo em 30 de junho de 2002 e a discriminação das 
+operações realizadas
+ 
+ até 31 de julho de 2002, inclusive. Caso as informações 
+tenham sido enviadas antes desta data, alertamos que as mesmas deverão ser 
+reapresentadas nos termos da presente orientação.
+ 
+Lembramos que o envio
+ 
+imediato
+ 
+do formulário sobre a posição dos títulos d
+everá 
+ocorrer sempre que houver nomeação para quaisquer dos cargos listados no artigo 
+11. As informações do
+ 
+formulário consolidado
+ 
+serão divulgadas na home page da 
+CVM.
+Os documentos Política de Divulgação de Ato ou Fato Relevante (artigo 16) e 
+Política de 
+Negociação de Ações da Companhia (artigo 15) devem ser enviados em 
+arquivo .doc ou .pdf ao mesmo endereço eletrônico indicado acima, no campo 
+próprio.
+ 
+Cumpre
+-
+nos alertar que o artigo 23 da Instrução/CVM/n.º 358/02 estabelece multa 
+cominatória diária, no va
+lor de R$ 500,00 (quinhentos reais), pelo não envio da 
+informação no prazo previsto de
+10 (dez) dias após o encerramento do mês, no 
+caso do artigo 11
+ 
+e, até 31 de julho de 2002, no caso do artigo 16 (Política 
+de Divulgação de Ato ou Fato Relevante) da Instr
+ução CVM n.º 358/02
+.
+ 
+ 
+Atenciosamente,
+ 
+ANA MARIA FRANÇA MARTINS BRITO
+ 
+SUPERINTENDENTE GERAL
+ 
+ 
+(1) Enviado pelo Ofício/CVM/SGE/nº01/02, 26/04/2002.

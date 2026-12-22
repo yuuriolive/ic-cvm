@@ -1,10 +1,12 @@
 # Especificações de Hardware e Desempenho (`cvm-resolucoes`)
 
-Este documento reúne os benchmarks reais medidos e os requisitos de hardware para executar o modelo **`cvm-resolucoes:latest`** (baseado em `qwen2.5-coder:7b`) localmente via **Ollama**, no modo atual **somente por prompt (sem RAG / pgvector)**.
+Este documento reúne os benchmarks reais medidos e os requisitos de hardware para executar o modelo **`cvm-resolucoes:latest`** localmente via **Ollama**, no modo **somente por prompt (sem RAG / `pgvector`)**.
+
+> **Nota de padronização:** O modelo padrão atual do projeto é o **`qwen2.5:3b`** (~1,9 GB). Os benchmarks detalhados abaixo foram medidos no perfil opcional **`qwen2.5-coder:7b`** (~4,7 GB) para documentar o limite superior de consumo de RAM/VRAM.
 
 ---
 
-## ⚙️ Especificações do Modelo Atual
+## Especificações do Perfil Medido (7B Opcional)
 
 | Parâmetro | Valor Configurado |
 |---|---|
@@ -16,7 +18,7 @@ Este documento reúne os benchmarks reais medidos e os requisitos de hardware pa
 
 ---
 
-## 📊 Benchmarks Medidos (Testes Reais)
+## Benchmarks Medidos (Testes Reais)
 
 Todos os testes abaixo foram executados localmente via API `/api/chat` do Ollama (`cvm-resolucoes:latest`), medindo o processamento completo do prompt de sistema (`8.671` tokens) e a geração da resposta:
 
@@ -33,7 +35,7 @@ Todos os testes abaixo foram executados localmente via API `/api/chat` do Ollama
 
 ---
 
-## 💻 Requisitos Recomendados por Perfil de Máquina
+## Requisitos Recomendados por Perfil de Máquina
 
 ### 1. Recomendado (Uso fluido, 100% GPU)
 * **GPU:** Dedicada com **6 GB a 8 GB de VRAM** ou superior (`num_gpu` padrão — todas as camadas na GPU).
