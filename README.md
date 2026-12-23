@@ -1,12 +1,12 @@
-# IC CVM — Data Lake, Banco Híbrido e Chunking Regulatório
+# IC CVM — Data Lake, Banco Híbrido e Busca nas Normas da CVM
 
 [![CI - Lint e Testes](https://github.com/yuuriolive/ic-cvm/actions/workflows/ci.yml/badge.svg)](https://github.com/yuuriolive/ic-cvm/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-blue)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16%20%2B%20pgvector-336791)
 ![Code Style](https://img.shields.io/badge/style-ruff%20%2B%20black-000000)
-![Testes](https://img.shields.io/badge/testes-132%20passando-brightgreen)
+![Testes](https://img.shields.io/badge/testes-160%20passando-brightgreen)
 
-Projeto de **Iniciação Científica** sobre recuperação inteligente (**RAG**) no acervo normativo da **CVM (Comissão de Valores Mobiliários)**. Este repositório reúne a **Trilha A — Dados & Banco Vetorial**: coleta das normas, governança do Data Lake com rastreabilidade por SHA-256, estruturação hierárquica dos textos, fatiamento regulatório (*chunking*) e o banco híbrido PostgreSQL + `pgvector` preparado para busca semântica e lexical.
+Projeto de **Iniciação Científica** sobre recuperação inteligente (**RAG**) no acervo normativo da **CVM (Comissão de Valores Mobiliários)**. Este repositório reúne a **Trilha A — Dados & Banco Vetorial**: coleta das normas, governança do Data Lake com rastreabilidade por SHA-256, estruturação hierárquica dos textos, fatiamento regulatório (*chunking*), banco híbrido PostgreSQL + `pgvector` com os embeddings do BAAI/bge-m3, busca híbrida (semântica + lexical) e uma interface web para fazer perguntas às normas.
 
 ---
 
@@ -16,7 +16,7 @@ Por orientação do professor, cada trilha é desenvolvida como um projeto indep
 
 | Pesquisador | Trilha | Onde está |
 |---|---|---|
-| **Yuri** | **Trilha A — Dados & Banco Vetorial**: Data Lake, manifesto, quarentena, parser estrutural, chunker e banco híbrido. | Branch `main` (este README) |
+| **Yuri** | **Trilha A — Dados & Banco Vetorial**: Data Lake, manifesto, quarentena, parser estrutural, chunker, banco híbrido com embeddings, busca híbrida e interface. | Branch `main` (este README) |
 | **Kelvin** | **Trilha B — IA & SLMs**: inferência local via Ollama, extração estruturada com Pydantic e modelo com trava de domínio. | Branch `kelvin`, pasta `SLM-CVM/` |
 
 ---
@@ -39,9 +39,11 @@ carregar_banco.py ──► Ollama (BAAI/bge-m3) ──► embedding de 1024 nú
 PostgreSQL + pgvector ── índice HNSW (vetorial) + índice GIN (lexical)
         ▼
 buscar.py ──► pergunta em linguagem comum ──► trechos de norma mais relevantes
+        ▼
+interface.py ──► página no navegador (Streamlit) para fazer as perguntas
 ```
 
-Tudo isso roda com um comando: `python src/pipeline_lote_piloto.py`.
+Da coleta até o banco, tudo roda com um comando: `python src/pipeline_lote_piloto.py`. Depois, as perguntas são feitas pelo `buscar.py`, no terminal, ou pela interface (`streamlit run src/interface.py`).
 
 ---
 
@@ -75,6 +77,8 @@ A lista de normas, com URLs de origem e status de vigência, fica em [`data_lake
 ic-cvm/
 ├── .github/workflows/
 │   └── ci.yml                    # CI: Ruff + Black + Pytest (Python 3.11 e 3.12)
+├── .streamlit/
+│   └── config.toml               # Interface: só localhost, sem estatísticas de uso
 ├── data_lake/
 │   ├── manifesto.csv             # Lote piloto: normas, assuntos, URLs e vigência
 │   ├── manifest.json             # Catálogo dos arquivos do raw (chave = SHA-256)
@@ -88,7 +92,8 @@ ic-cvm/
 │   └── migrations/               # Migrações idempotentes para bancos existentes
 ├── docs/
 │   ├── topicos.md                # Taxonomia: os 32 assuntos oficiais da CVM
-│   └── mapeamento_fontes.md      # Fontes oficiais e formatos disponíveis
+│   ├── mapeamento_fontes.md      # Fontes oficiais e formatos disponíveis
+│   └── img/interface.png         # Captura de tela da interface
 ├── src/
 │   ├── gerar_hash.py             # SHA-256 dos arquivos do raw
 │   ├── datalake_manager.py       # Manifesto + quarentena
@@ -96,11 +101,12 @@ ic-cvm/
 │   ├── chunker.py                # Chunking regulatório
 │   ├── carregar_banco.py         # Embeddings bge-m3 (Ollama) + carga no PostgreSQL
 │   ├── buscar.py                 # Busca híbrida: vetorial + lexical, fundidas por RRF
+│   ├── interface.py              # Página de busca (Streamlit)
 │   └── pipeline_lote_piloto.py   # Orquestra manifesto → parser → chunker → carga
-├── tests/                        # 132 testes automatizados
+├── tests/                        # 160 testes automatizados
 ├── docker-compose.yml            # PostgreSQL 16 + pgvector e Ollama
 ├── pyproject.toml                # Configuração de Ruff, Black e Pytest
-├── requirements.txt              # Dependências do projeto (psycopg)
+├── requirements.txt              # Dependências do projeto (psycopg, streamlit)
 └── requirements-dev.txt          # requirements.txt + lint e teste
 ```
 
@@ -133,10 +139,10 @@ docker exec ollama ollama pull bge-m3
 
 ### 3. Pipeline do lote piloto
 ```bash
-python src/pipeline_lote_piloto.py              # etapas 1 a 4, terminando com tudo no banco
+python src/pipeline_lote_piloto.py              # do data lake até o banco, com os embeddings
 python src/pipeline_lote_piloto.py --sem-banco  # para no chunking (sem Docker)
 ```
-Ou cada etapa separadamente:
+Ou cada script separadamente:
 ```bash
 python src/datalake_manager.py                              # manifest.json + quarentena
 python src/separar_estrutura.py data_lake/raw/*.docx        # JSON estruturado
@@ -153,13 +159,19 @@ python src/buscar.py "FI-FGTS" --modo lexical --k 3
 python src/buscar.py "perfil do investidor" --assunto Suitability
 ```
 
-### 5. Qualidade e testes
+### 5. Interface no navegador
+```bash
+streamlit run src/interface.py
+```
+A página abre sozinha em http://localhost:8501. Para fechar, aperte `Ctrl+C` no terminal.
+
+### 6. Qualidade e testes
 ```bash
 ruff check .
 black --check .
 pytest
 ```
-> Os testes de integração com o banco (`tests/test_banco_integracao.py` e partes de `tests/test_carregar_banco.py` e `tests/test_buscar.py`) só rodam com o container `postgres_vector` no ar, e os testes com o bge-m3 só rodam com o Ollama no ar e o modelo baixado. Sem eles, como no CI, são pulados automaticamente. Esses testes não alteram o banco: tudo roda numa transação desfeita no final.
+> Os testes de integração com o banco (`tests/test_banco_integracao.py` e partes de `tests/test_carregar_banco.py`, `tests/test_buscar.py` e `tests/test_interface.py`) só rodam com o container `postgres_vector` no ar, e os testes com o bge-m3 só rodam com o Ollama no ar e o modelo baixado. Sem eles, como no CI, são pulados automaticamente. Esses testes não alteram o banco: ou só leem, ou rodam numa transação desfeita no final.
 
 ---
 
@@ -256,7 +268,7 @@ Cada arquivo em `data_lake/processed/chunks/` traz também um bloco `"documento"
 
 ## 🧮 Embeddings e Carga no Banco
 
-O [`carregar_banco.py`](./src/carregar_banco.py) é a última etapa do pipeline. Para cada norma em `data_lake/processed/chunks/`:
+O [`carregar_banco.py`](./src/carregar_banco.py) é o último passo do pipeline. Para cada norma em `data_lake/processed/chunks/`:
 
 1. grava a norma em `documentos_regulatorios`, usando o SHA-256 como chave;
 2. gera o **embedding** de cada chunk com o **BAAI/bge-m3** no Ollama. O embedding é uma lista de 1.024 números que representa o sentido do texto, e textos de sentido parecido ficam com números parecidos;
@@ -296,7 +308,25 @@ Na fusão, a busca lexical entra com **peso 0,5**. Num teste com 23 perguntas so
 | Híbrida, pesos iguais | 20/23 | 23/23 |
 | **Híbrida, lexical com peso 0,5** | **22/23** | **23/23** |
 
-Com pesos iguais, trechos longos que repetem palavras comuns da pergunta ("mercado", "empresa") passam na frente. O bge-m3 já acerta bem sozinho neste lote, e a parte lexical fica como reforço para termos exatos. Esse teste mede só a norma. O conjunto de avaliação formal, com o artigo esperado de cada pergunta, é o próximo passo.
+Com pesos iguais, trechos longos que repetem palavras comuns da pergunta ("mercado", "empresa") passam na frente. O bge-m3 já acerta bem sozinho neste lote, e a parte lexical fica como reforço para termos exatos. Esse teste mede só a norma, não o artigo exato.
+
+Artigos longos ficam divididos em vários chunks com a mesma hierarquia. Por isso, cada resultado informa qual parte do artigo ele é ("parte 2 de 3"), e a interface mostra isso no título.
+
+---
+
+## 🖥️ Interface
+
+O [`interface.py`](./src/interface.py) é uma página feita com **Streamlit**, que usa o `buscar.py` por baixo. A pessoa digita a pergunta e vê os trechos mais relevantes:
+
+![Interface de busca nas normas da CVM](./docs/img/interface.png)
+
+- Cada resultado mostra a **norma**, o **artigo** (com o capítulo e a seção), o **assunto**, o texto do trecho e um link para a página oficial da norma no site da CVM, que vem do `manifest.json`.
+- A última linha de cada resultado diz em qual busca ele apareceu e em que posição, por exemplo "busca por sentido (1º lugar, similaridade 0,73) e busca por palavras (2º lugar)".
+- Na barra lateral, dá para escolher o tipo de busca (híbrida, por sentido ou por palavras), quantos trechos mostrar, filtrar por assunto e incluir normas não vigentes.
+- A pergunta fica no endereço da página (`?pergunta=...`). Assim, atualizar a página não perde a busca, e o link de uma pesquisa pode ser guardado.
+- Se o banco ou o Ollama estiverem fora do ar, a página explica o que fazer. Sem o Ollama, a busca por palavras continua funcionando.
+
+O [`.streamlit/config.toml`](./.streamlit/config.toml) deixa a página acessível só neste computador e desliga o envio de estatísticas de uso ao Streamlit.
 
 ---
 
@@ -320,17 +350,5 @@ O pipeline do **GitHub Actions** ([`.github/workflows/ci.yml`](./.github/workflo
 | `test_busca_hibrida_sql.py` | Igualdade entre `init.sql` e a migração 002 |
 | `test_banco_integracao.py` | Extensões, índices, busca lexical, busca vetorial e uso dos índices pelo Postgres |
 | `test_carregar_banco.py` | Chamada ao Ollama, carga de uma norma real, temas, idempotência, recarga após novo chunking e proximidade semântica do bge-m3 |
-| `test_buscar.py` | Fusão RRF com pesos, busca vetorial, lexical (acento e siglas), filtro por assunto, modo híbrido e perguntas reais com o bge-m3 |
-
----
-
-## 🗓️ Entregas por Semana (Etapa 1)
-
-| Semana | Entrega |
-|---|---|
-| **Sem01** | Docker com PostgreSQL + `pgvector` e Ollama, primeiras normas no lake e `gerar_hash.py` |
-| **Sem02** | Ruff, Black, Pytest e GitHub Actions; `datalake_manager.py` com `manifest.json` (26 arquivos) e quarentena |
-| **Sem03** | Banco híbrido: coluna `tsv_lexical`, índices HNSW e GIN, migração 002 e testes de integração |
-| **Sem04** | `chunker.py`, `carregar_banco.py` e `pipeline_lote_piloto.py`: 13 normas viram 1.933 chunks, com embeddings bge-m3, carregados no PostgreSQL + pgvector |
-
-**Etapa 2 (em andamento):** `buscar.py` com a busca híbrida. Próximos passos: interface para fazer perguntas e conjunto de avaliação com o artigo esperado de cada pergunta.
+| `test_buscar.py` | Fusão RRF com pesos, busca vetorial, lexical (acento e siglas), filtro por assunto, modo híbrido, partes de artigos divididos e perguntas reais com o bge-m3 |
+| `test_interface.py` | Formatação do texto das normas, link oficial e a página inteira rodando no `AppTest` do Streamlit (busca, opções, exemplos, erros), com busca falsa e com o banco real |

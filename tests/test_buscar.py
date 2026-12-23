@@ -8,9 +8,10 @@ precisa do Ollama: os demais tiram o vetor da pergunta do próprio banco.
 import psycopg
 import pytest
 
-from buscar import Resultado, buscar, formatar, fundir_rrf, listar_assuntos
+from buscar import Resultado, buscar, formatar, fundir_rrf, listar_assuntos, resumo_acervo
 from carregar_banco import DSN_PADRAO, OLLAMA_URL_PADRAO, gerar_embeddings_ollama
 
+HASH_RES44 = "946d5e0f70f92ae95a69eadf1cb8506100bf173b8f76ea4c970fe8f3d17c6903"  # resol044 .docx
 ASSUNTOS_DO_PILOTO = [
     "Cadastro de Investidores e PLD/FTP",
     "Companhias Abertas",
@@ -87,6 +88,12 @@ def test_formatar_mostra_norma_hierarquia_e_origem():
     assert "vetorial #1 (cosseno 0.676) + lexical #3" in texto
 
 
+def test_formatar_mostra_parte_do_artigo_dividido():
+    texto = formatar([_resultado(posicao_lexical=1, parte=2, total_partes=3)])
+
+    assert "1. Resolução CVM nº 44/2021 | Capítulo III > Art. 5º (parte 2 de 3)" in texto
+
+
 def test_formatar_sem_resultados():
     assert formatar([]) == "Nenhum trecho encontrado."
 
@@ -139,6 +146,32 @@ def test_vetorial_acha_o_proprio_chunk_em_primeiro(conexao):
     assert resultados[0].chunk_id == chunk_id
     assert resultados[0].similaridade == pytest.approx(1.0, abs=1e-4)
     assert resultados[0].assuntos == ["Companhias Abertas"]
+    assert resultados[0].hash_sha256 == HASH_RES44  # liga o trecho ao manifest.json
+    assert (resultados[0].parte, resultados[0].total_partes) == (1, 1)
+
+
+@piloto
+def test_chunk_de_artigo_dividido_sabe_qual_parte_e(conexao):
+    chunk_id, vetor, total = conexao.execute(
+        """
+        SELECT id, embedding::text, partes FROM (
+            SELECT id, embedding,
+                   row_number() OVER grupo AS parte,
+                   count(*) OVER (PARTITION BY documento_id, hierarquia_normativa) AS partes
+            FROM chunks_regulatorios
+            WINDOW grupo AS (PARTITION BY documento_id, hierarquia_normativa ORDER BY id)
+        ) numerados
+        WHERE parte = 2 ORDER BY id LIMIT 1
+        """
+    ).fetchone()
+    vetor = [float(valor) for valor in vetor.strip("[]").split(",")]
+
+    resultados = buscar(
+        "qualquer", 3, "vetorial", conexao=conexao, gerar_embeddings=lambda _: [vetor]
+    )
+
+    (achado,) = [r for r in resultados if r.chunk_id == chunk_id]
+    assert (achado.parte, achado.total_partes) == (2, total)
 
 
 @piloto
@@ -208,6 +241,21 @@ def test_lexical_nao_chama_o_ollama(conexao):
 @piloto
 def test_listar_assuntos_do_piloto(conexao):
     assert listar_assuntos(conexao) == ASSUNTOS_DO_PILOTO
+
+
+@piloto
+def test_sem_conexao_as_funcoes_abrem_a_propria():
+    assert listar_assuntos() == ASSUNTOS_DO_PILOTO
+    assert buscar("FI-FGTS", 1, "lexical")[0].norma == "Resolução CVM nº 82/2022"
+
+
+@piloto
+def test_resumo_acervo(conexao):
+    resumo = resumo_acervo(conexao)
+
+    assert resumo["normas"] >= 1
+    assert resumo["trechos"] >= resumo["normas"]
+    assert resumo["assuntos"] == ASSUNTOS_DO_PILOTO
 
 
 # ---------------------------------------------------------------------------------------------

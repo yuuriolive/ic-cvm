@@ -46,6 +46,9 @@ class Resultado:
     texto: str
     assuntos: list[str]
     status_vigencia: str
+    hash_sha256: str = ""  # identifica a norma no data_lake/manifest.json (e o link oficial)
+    parte: int = 1  # artigos longos viram vários chunks com a mesma hierarquia:
+    total_partes: int = 1  # este é o chunk ``parte`` de ``total_partes``
     pontuacao: float = 0.0
     posicao_vetorial: int | None = None
     posicao_lexical: int | None = None
@@ -98,8 +101,10 @@ _COLUNAS = """
          WHERE dt.documento_id = d.id),
         '{}'
     ) AS assuntos,
-    d.status_vigencia
+    d.status_vigencia,
+    d.hash_sha256
 """
+_N_COLUNAS = 7  # colunas de _COLUNAS; a pontuação de cada busca vem logo depois
 
 
 def _filtros(assuntos: Sequence[str] | None, apenas_vigentes: bool) -> tuple[str, dict]:
@@ -116,8 +121,47 @@ def _filtros(assuntos: Sequence[str] | None, apenas_vigentes: bool) -> tuple[str
 
 
 def _resultado(linha: tuple) -> Resultado:
-    chunk_id, norma, hierarquia, texto, assuntos, vigencia = linha[:6]
-    return Resultado(chunk_id, norma, hierarquia, texto, list(assuntos), vigencia)
+    chunk_id, norma, hierarquia, texto, assuntos, vigencia, hash_sha256 = linha[:_N_COLUNAS]
+    return Resultado(
+        chunk_id, norma, hierarquia, texto, list(assuntos), vigencia, hash_sha256=hash_sha256
+    )
+
+
+def _conectar():
+    import psycopg
+
+    return psycopg.connect(DSN_PADRAO, autocommit=True, connect_timeout=5)
+
+
+def _preencher_partes(conexao, resultados: list[Resultado]) -> None:
+    """Marca, nos chunks de artigos divididos, qual parte do artigo cada um é (ex.: 2 de 3).
+
+    As partes de um artigo têm a mesma hierarquia e foram gravadas em ordem, então a ordem dos ids
+    é a ordem das partes.
+    """
+    if not resultados:
+        return
+    with conexao.transaction(), conexao.cursor() as cursor:
+        cursor.execute(
+            """
+            SELECT id, parte, partes FROM (
+                SELECT c.id,
+                       row_number() OVER grupo AS parte,
+                       count(*) OVER (PARTITION BY c.documento_id, c.hierarquia_normativa) AS partes
+                FROM chunks_regulatorios c
+                WHERE (c.documento_id, c.hierarquia_normativa) IN (
+                    SELECT documento_id, hierarquia_normativa
+                    FROM chunks_regulatorios WHERE id = ANY(%(ids)s)
+                )
+                WINDOW grupo AS (PARTITION BY c.documento_id, c.hierarquia_normativa ORDER BY c.id)
+            ) numerados
+            WHERE id = ANY(%(ids)s)
+            """,
+            {"ids": [r.chunk_id for r in resultados]},
+        )
+        partes = {chunk_id: (parte, total) for chunk_id, parte, total in cursor.fetchall()}
+    for resultado in resultados:
+        resultado.parte, resultado.total_partes = partes.get(resultado.chunk_id, (1, 1))
 
 
 def busca_vetorial(
@@ -154,7 +198,7 @@ def busca_vetorial(
     resultados = []
     for posicao, linha in enumerate(linhas, start=1):
         resultado = _resultado(linha)
-        resultado.similaridade = float(linha[6])
+        resultado.similaridade = float(linha[_N_COLUNAS])
         resultado.posicao_vetorial = posicao
         resultado.pontuacao = resultado.similaridade
         resultados.append(resultado)
@@ -199,7 +243,7 @@ def busca_lexical(
     resultados = []
     for posicao, linha in enumerate(linhas, start=1):
         resultado = _resultado(linha)
-        resultado.relevancia_lexical = float(linha[6])
+        resultado.relevancia_lexical = float(linha[_N_COLUNAS])
         resultado.posicao_lexical = posicao
         resultado.pontuacao = resultado.relevancia_lexical
         resultados.append(resultado)
@@ -230,9 +274,7 @@ def buscar(
         raise ValueError("k deve ser >= 1")
 
     if conexao is None:
-        import psycopg
-
-        with psycopg.connect(DSN_PADRAO, autocommit=True) as nova:
+        with _conectar() as nova:
             return buscar(pergunta, k, modo, assuntos, apenas_vigentes, nova, gerar_embeddings)
 
     candidatos = max(CANDIDATOS_MINIMO, 4 * k) if modo == "hibrida" else k
@@ -244,10 +286,10 @@ def buscar(
     if modo in ("hibrida", "lexical"):
         lexicais = busca_lexical(conexao, pergunta, candidatos, assuntos, apenas_vigentes)
 
-    if modo == "vetorial":
-        return vetoriais
-    if modo == "lexical":
-        return lexicais
+    if modo != "hibrida":
+        resultados = vetoriais if modo == "vetorial" else lexicais
+        _preencher_partes(conexao, resultados)
+        return resultados
 
     por_id: dict[int, Resultado] = {r.chunk_id: r for r in vetoriais}
     for lexical in lexicais:
@@ -267,17 +309,32 @@ def buscar(
         resultado = por_id[chunk_id]
         resultado.pontuacao = pontuacao
         resultados.append(resultado)
+    _preencher_partes(conexao, resultados)
     return resultados
 
 
-def listar_assuntos(conexao) -> list[str]:
+def listar_assuntos(conexao=None) -> list[str]:
     """Assuntos que têm ao menos uma norma carregada (para filtros na interface)."""
+    if conexao is None:
+        with _conectar() as nova:
+            return listar_assuntos(nova)
     with conexao.transaction(), conexao.cursor() as cursor:
         cursor.execute(
             "SELECT DISTINCT t.nome FROM temas t "
             "JOIN documento_temas dt ON dt.tema_id = t.id ORDER BY t.nome"
         )
         return [nome for (nome,) in cursor.fetchall()]
+
+
+def resumo_acervo(conexao=None) -> dict:
+    """Quantas normas e trechos estão no banco, e de quais assuntos (para a interface)."""
+    if conexao is None:
+        with _conectar() as nova:
+            return resumo_acervo(nova)
+    with conexao.transaction(), conexao.cursor() as cursor:
+        cursor.execute("SELECT count(DISTINCT documento_id), count(*) FROM chunks_regulatorios")
+        normas, trechos = cursor.fetchone()
+    return {"normas": normas, "trechos": trechos, "assuntos": listar_assuntos(conexao)}
 
 
 # ---------------------------------------------------------------------------------------------
@@ -298,8 +355,9 @@ def formatar(resultados: list[Resultado], tamanho_trecho: int = 300) -> str:
         trecho = " ".join(r.corpo.split())
         if len(trecho) > tamanho_trecho:
             trecho = trecho[:tamanho_trecho].rsplit(" ", 1)[0] + " ..."
+        parte = f" (parte {r.parte} de {r.total_partes})" if r.total_partes > 1 else ""
         blocos.append(
-            f"{posicao}. {r.norma} | {r.hierarquia}\n"
+            f"{posicao}. {r.norma} | {r.hierarquia}{parte}\n"
             f"   Assuntos: {', '.join(r.assuntos)} | {' + '.join(origem)}\n"
             f"   {trecho}"
         )

@@ -1,0 +1,16 @@
+# Configuração da interface (streamlit run src/interface.py), lida a partir da raiz do projeto.
+
+[browser]
+# Não envia estatísticas de uso para os servidores do Streamlit.
+gatherUsageStats = false
+
+[server]
+# Só este computador acessa a página. Isso também evita que o Streamlit consulte um serviço externo
+# para descobrir o IP público. Para abrir em outro computador da mesma rede, apague a linha abaixo.
+address = "localhost"
+# Não pede e-mail no terminal na primeira execução.
+showEmailPrompt = false
+
+[client]
+# Esconde o botão "Deploy" e o menu de desenvolvedor.
+toolbarMode = "minimal"
