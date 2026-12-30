@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 542
 - Data: 09/07/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a adoção de procedimentos preventivos e orientadores no âmbito da atividade fiscalizadora da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

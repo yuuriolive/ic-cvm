@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 23 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 23
-- Data: 
+- Data: 10/02/1981
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Resolução CMN 680, de 22.01.81, que altera a estrutura administrativa das Bolsas de Valores.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 02/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 02/15
-- Data: 
+- Data: 26/02/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre os procedimentos que devem ser observados pelos emissores de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

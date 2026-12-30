@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 28
 - Data: 04/01/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos a serem observados na adaptação da Instrução 215/94 , quando da elaboração de Regulamentos de fundos de investimento em ações - carteira livre, cuja política de investimentos seja direcionada para aplicações nos países do Mercosul.
 
 --- TEXTO NORMATIVO ---
 

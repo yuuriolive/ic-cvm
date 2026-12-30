@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 687
 - Data: 04/10/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 09(R1) do Comitê de Pronunciamentos Contábeis, que trata de demonstrações contábeis individuais, demonstrações separadas, demonstrações consolidadas e aplicação do método da equivalência patrimonial.
 
 --- TEXTO NORMATIVO ---
 

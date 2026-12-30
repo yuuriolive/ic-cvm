@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 372
 - Data: 23/01/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Contratação irregular de agenciadores no mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

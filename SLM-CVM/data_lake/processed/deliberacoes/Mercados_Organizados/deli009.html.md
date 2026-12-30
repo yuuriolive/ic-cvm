@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 9
 - Data: 24/10/1980
 - Categoria (tag): Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Admite a negociação em Bolsa de Valores de recibos de subscrição de valores mobiliários integralizados.
 
 --- TEXTO NORMATIVO ---
 

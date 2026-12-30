@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 824
 - Data: 6/08/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga o item II da Deliberação CVM nº 443 , de 16 de julho de 2002. (Publicada no DOU de 07.08.2019)
 
 --- TEXTO NORMATIVO ---
 

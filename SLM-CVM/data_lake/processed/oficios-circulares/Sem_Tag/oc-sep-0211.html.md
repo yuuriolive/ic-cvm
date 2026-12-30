@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 02/11 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 02/11
-- Data: 
+- Data: 05/01/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre o preenchimento dos Formulários DFP e ITR.
 
 --- TEXTO NORMATIVO ---
 

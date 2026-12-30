@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 310
 - Data: 9/07/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as obrigações do custodiante e subcustodiante de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

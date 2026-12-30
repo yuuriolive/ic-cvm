@@ -1,9 +1,9 @@
 # Instrução CVM nº 450 — Intermediários
 - Órgão: CVM
 - Norma: Instrução CVM nº 450
-- Data: 
+- Data: 30/03/2007
 - Categoria (tag): Intermediários
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 306/99 , 387/03 , 391/03 e 409/04 e revoga as Instruções 316/99 , 322/00 , 326/00 , 327/00 , 329/00 , 336/00 , e 338/00 .
 
 --- TEXTO NORMATIVO ---
 

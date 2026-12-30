@@ -1,7 +1,7 @@
 # Resolução CVM nº 232 — Companhia , Ofertas Publicas
 - Órgão: CVM
 - Norma: Resolução CVM nº 232
-- Data: Thu Jul 03 10:00:00 BRT 2025
+- Data: 03/07/2025
 - Categoria (tag): Companhia , Ofertas Publicas
 - Assunto (ementa): Dispõe sobre as regras aplicáveis ao regime de Facilitação do Acesso a Capital e de Incentivos a Listagens – FÁCIL no âmbito do mercado de capitais.
 

@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 17/2025
 - Data: 14/02/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a instauração de Processo Administrativo de Responsabilização - PAR, previsto na Lei nº 12.846, de 2013.
 
 --- TEXTO NORMATIVO ---
 

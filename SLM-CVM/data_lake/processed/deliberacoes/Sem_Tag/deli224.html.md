@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 224
 - Data: 12/09/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza a transformação ou incorporação de Fundos Mútuos de Investimento em Ações - Carteira Livre e Fundos Mútuos de Investimento em Quotas de Fundos Mútuos de Investimento em Ações em Fundos de investimento Financeiro ou em Fundos de Aplicação em Quotas de Fundos de Investimento.
 
 --- TEXTO NORMATIVO ---
 

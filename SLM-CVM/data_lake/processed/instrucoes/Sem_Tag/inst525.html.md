@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 525
 - Data: 10/09/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos das Instruções 400/03 e 480/09 .
 
 --- TEXTO NORMATIVO ---
 

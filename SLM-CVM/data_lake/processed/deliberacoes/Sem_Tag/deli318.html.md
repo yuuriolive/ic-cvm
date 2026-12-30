@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 318
 - Data: 22/10/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza a realização de oferta pública voluntária de compra de ações da Embraer - Empresa Brasileira de Aeronáutica S.A. em mercado de balcão.
 
 --- TEXTO NORMATIVO ---
 

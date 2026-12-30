@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 112
 - Data: 11/01/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o recolhimento da taxa de fiscalização de Títulos e Valores Mobiliários, instituída pela Lei nº 7.940/89, alterando o disposto no art. 2º da Instrução 110/89 .
 
 --- TEXTO NORMATIVO ---
 

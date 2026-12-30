@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 14/2025
 - Data: 31/01/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza e institui, no âmbito da Comissão de Valores Mobiliários, o Plano de Prevenção ao Assédio e à Discriminação da Comissão de Valores Mobiliários (PPEAD-CVM).
 
 --- TEXTO NORMATIVO ---
 

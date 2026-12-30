@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 11
 - Data: 20/04/1981
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Adverte e determina sobre os pedidos de procurações publicados por acionistas do Banco Mercantil do Brasil S.A.
 
 --- TEXTO NORMATIVO ---
 

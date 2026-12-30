@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 142
 - Data: 16/04/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, administração e o funcionamento de fundos de privatização integralizados com direitos de conversão de créditos sujeitos a acordos de reestruturação da divida externa brasileira - "Depositary Facilities Agreement (DFA)", com recursos depositados junto ao Banco Central do Brasil, correspondentes a juros vencidos de empresas não financeiras, conforme o disposto no art. 2º do Decreto nº 99.463/90, e com direitos relativos a obrigações, depósitos e bônus de que trata a Resolução CMN nº 1.810/91.
 
 --- TEXTO NORMATIVO ---
 

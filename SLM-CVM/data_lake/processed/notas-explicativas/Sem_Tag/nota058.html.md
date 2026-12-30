@@ -1,9 +1,9 @@
-# Instrução CVM nº 058 — (Sem Tag)
+# Nota Explicativa CVM nº 058 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 058
-- Data: 
+- Norma: Nota Explicativa CVM nº 058
+- Data: 17/12/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 058/86 , que dispõe sobre a contabilização das companhias abertas que exploram a atividade de arrendamento mercantil.
 
 --- TEXTO NORMATIVO ---
 

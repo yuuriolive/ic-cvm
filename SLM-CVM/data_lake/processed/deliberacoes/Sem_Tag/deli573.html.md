@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 573
 - Data: 14/04/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Srs. Wagner de Aguiar Moraes, Alexandre de Aguiar Moraes, Marcelo Costa Rocha e Wanderley Dias Bertolucci.
 
 --- TEXTO NORMATIVO ---
 

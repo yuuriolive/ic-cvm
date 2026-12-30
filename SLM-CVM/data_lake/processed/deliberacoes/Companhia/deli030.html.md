@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 30
 - Data: 17/02/1986
 - Categoria (tag): Companhia
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa, durante o ano de 1986, o registro de emissão previsto no artigo 19 da Lei 64.04/76, para as emissões de ações efetivadas por companhia de pequeno e médio porte definida no art. 4º do Decreto 92.181/85.
 
 --- TEXTO NORMATIVO ---
 

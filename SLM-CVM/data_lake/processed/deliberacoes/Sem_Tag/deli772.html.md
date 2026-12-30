@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 772
 - Data: 7/06/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Registro de Valores Mobiliários – SRE para apreciar pedidos de dispensa dos requisitos previstos nos incisos I e II do art. 6º da Instrução CVM nº 414/04, para colocação de CRI lastreados em créditos considerados imobiliários pela sua destinação junto a investidores não qualificados, em ofertas públicas de distribuição realizadas no âmbito da Instrução CVM nº 400/03.
 
 --- TEXTO NORMATIVO ---
 

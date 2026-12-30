@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 392
 - Data: 18/07/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a prestação de garantias para operações do próprio fundo e de empréstimo de títulos e valores mobiliários pelos fundos de investimento financeiro e pelos fundos de aplicação em cotas de fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

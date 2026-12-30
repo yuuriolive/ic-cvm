@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 360
 - Data: 29/01/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 279/98 , que dispõe sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS.
 
 --- TEXTO NORMATIVO ---
 

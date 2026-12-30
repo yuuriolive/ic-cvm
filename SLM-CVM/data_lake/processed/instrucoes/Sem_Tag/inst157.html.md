@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 157
 - Data: 21/08/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, administração e o funcionamento dos fundos mútuos de privatização integralizados com créditos e títulos representativos da dívida externa brasileira, admitidos no âmbito do programa nacional de desestatização (PND).
 
 --- TEXTO NORMATIVO ---
 

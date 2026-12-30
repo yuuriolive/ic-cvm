@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 545
 - Data: 29/07/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Estrutura Organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

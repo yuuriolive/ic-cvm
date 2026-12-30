@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 542
 - Data: 20/12/2013
 - Categoria (tag): Infraestrutura do Mercado , Intermediários
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a prestação de serviços de custódia de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

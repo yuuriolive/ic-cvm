@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 180
 - Data: 24/02/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a estrutura organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

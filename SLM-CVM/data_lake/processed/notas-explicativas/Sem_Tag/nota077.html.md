@@ -1,9 +1,9 @@
-# Instrução CVM nº 077 — (Sem Tag)
+# Nota Explicativa CVM nº 077 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 077
-- Data: 
+- Norma: Nota Explicativa CVM nº 077
+- Data: 11/05/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 077/88 , que dispõe sobre os mercados futuros.
 
 --- TEXTO NORMATIVO ---
 

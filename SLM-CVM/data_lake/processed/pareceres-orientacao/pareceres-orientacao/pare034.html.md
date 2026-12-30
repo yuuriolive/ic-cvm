@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 34
 - Data: 18/08/2006
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Impedimento de voto em casos de benefício particular em operações de incorporação e incorporação de ações em que sejam atribuídos diferentes valores para as ações de emissão de companhia envolvida na operação, conforme sua espécie, classe ou titularidade. Interpretação do §1º do art. 115 da Lei 6.404/76.
 
 --- TEXTO NORMATIVO ---
 

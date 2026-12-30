@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 524
 - Data: 03/08/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a concessão de prazo para adaptação do contrato social de agentes autônomos de investimento - pessoa jurídica.
 
 --- TEXTO NORMATIVO ---
 

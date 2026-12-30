@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 1
 - Data: 23/02/1978
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nomenclatura de Atos a serem expedidos pela CVM.
 
 --- TEXTO NORMATIVO ---
 

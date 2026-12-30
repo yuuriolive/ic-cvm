@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 15
 - Data: 28/12/1987
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos a serem observados pelas companhias abertas e auditores independentes na elaboração e publicação das demonstrações financeiras, do relatório da administração e do parecer de auditoria relativos aos exercícios sociais encerrados a partir de dezembro de 1987.
 
 --- TEXTO NORMATIVO ---
 

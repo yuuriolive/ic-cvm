@@ -1,9 +1,9 @@
 # Deliberação CVM nº 802 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 802
-- Data: 
+- Data: 01/11/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 13 referente aos Pronunciamentos Técnicos CPC 02 (R2), CPC 03 (R2), CPC 04 (R1), CPC 11, CPC 15 (R1), CPC 16 (R1), CPC 18 (R2), CPC 19 (R2), CPC 20 (R1), CPC 25, CPC 26 (R1), CPC 27, CPC 28, CPC 29, CPC 32, CPC 33 (R1), CPC 37 (R1), CPC 39, CPC 40 (R1), CPC 47 e CPC 48 e às Interpretações Técnicas ICPC 01 (R1) e ICPC 12 emitidos pelo Comitê de Pronunciamentos Contábeis - CPC. (Publicada no DOU de 05.11.18) (Retificada no DOU de 06.11.18)
 
 --- TEXTO NORMATIVO ---
 

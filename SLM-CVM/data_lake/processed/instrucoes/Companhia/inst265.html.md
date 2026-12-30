@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 265
 - Data: 18/07/1997
 - Categoria (tag): Companhia
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro de sociedades beneficiárias de recursos oriundos de incentivos fiscais.
 
 --- TEXTO NORMATIVO ---
 

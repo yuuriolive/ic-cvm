@@ -1,7 +1,7 @@
 # Resolução CVM nº 77 — Companhia
 - Órgão: CVM
 - Norma: Resolução CVM nº 77
-- Data: Tue Mar 29 09:30:00 BRT 2022
+- Data: 29/03/2022
 - Categoria (tag): Companhia
 - Assunto (ementa): Dispõe sobre a negociação de ações e a aquisição de debêntures de própria emissão, e revoga as Instruções CVM nº 567 , de 17 de setembro de 2015, e 620 , de 17 de março de 2020.
 

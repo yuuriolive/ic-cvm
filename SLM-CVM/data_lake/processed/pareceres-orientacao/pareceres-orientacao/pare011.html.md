@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 11
 - Data: 15/09/1986
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos a serem observados pelas companhias abertas na elaboração das demonstrações financeiras relativas ao encerramento do exercício social a partir de 28.02.86.
 
 --- TEXTO NORMATIVO ---
 

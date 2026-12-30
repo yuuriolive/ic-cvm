@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 06 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 06
-- Data: 
+- Data: 22/02/1978
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Resolução 460 do CMN, que dispõe sobre Aplicação das Reservas das Entidades de Previdência Privada.
 
 --- TEXTO NORMATIVO ---
 

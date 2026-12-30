@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 582
 - Data: 22/11/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM nº 543 , de 20 de dezembro de 2013, a Instrução CVM nº 555 , de 17 de dezembro de 2014, e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

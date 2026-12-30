@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 9
 - Data: 01/10/1981
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Garantia de acesso nos aumentos de capital por subscrição pública.
 
 --- TEXTO NORMATIVO ---
 

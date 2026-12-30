@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 518
 - Data: 23/01/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 279/98 .
 
 --- TEXTO NORMATIVO ---
 

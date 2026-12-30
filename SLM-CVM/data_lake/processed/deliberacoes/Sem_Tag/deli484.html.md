@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 484
 - Data: 24/06/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a revogação de delegações de competências e revoga as Deliberações 04/79 ; 35/86 ; 148/92 e 159/93 .
 
 --- TEXTO NORMATIVO ---
 

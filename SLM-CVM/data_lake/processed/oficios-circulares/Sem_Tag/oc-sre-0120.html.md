@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 01/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 01/20
-- Data: 
+- Data: 05/03/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelos emissores/ofertantes e intermediários em ofertas públicas de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

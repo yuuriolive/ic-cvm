@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 659
 - Data: 24/02/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a incorporação da Decisão 31/10 do Conselho do Mercado Comum (CMC) do MERCOSUL, aprovada no XL CMC de 16 de dezembro de 2010, que trata da Regulamentação Mínima do Mercado de Valores Mobiliários sobre a Elaboração e Divulgação das Demonstrações Financeiras.
 
 --- TEXTO NORMATIVO ---
 

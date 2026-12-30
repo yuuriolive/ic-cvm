@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 227
 - Data: 8/10/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa do registro de distribuição secundária, previsto na Instrução 88/88 , a venda das ações ordinárias da Companhia União de Seguros Gerais.
 
 --- TEXTO NORMATIVO ---
 

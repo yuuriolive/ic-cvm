@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 02/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 02/19
-- Data: 
+- Data: 19/02/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações relativas à aplicação da Deliberação CVM 809 .
 
 --- TEXTO NORMATIVO ---
 

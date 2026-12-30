@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 567
 - Data: 17/09/2015
 - Categoria (tag): Companhia , Companhias Abertas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a negociação por companhias abertas de ações de sua própria emissão e derivativos nelas referenciados e altera dispositivos da Instrução CVM nº 480 , de 7 de dezembro de 2009, da Instrução CVM nº 481 , de 17 de dezembro de 2009, e da Instrução CVM nº 552 , de 9 de outubro de 2014.
 
 --- TEXTO NORMATIVO ---
 

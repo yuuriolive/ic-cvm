@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/25 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/25
-- Data: 
+- Data: 23/01/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação de dispositivos da Parte Geral e do Anexo Normativo IV da Resolução CVM nº 175
 
 --- TEXTO NORMATIVO ---
 

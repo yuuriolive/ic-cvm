@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 263
 - Data: 19/06/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral de que Aristóteles de Morais e Silva não está autorizado por esta Autarquia a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

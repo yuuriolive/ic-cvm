@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 41
 - Data: 3/01/1985
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM nº 32 , de 16 de março de 1984, que dispõe sobre registro de companhia para negociação de seus valores mobiliários em Bolsa de Valores ou no Mercado de Balcão.
 
 --- TEXTO NORMATIVO ---
 

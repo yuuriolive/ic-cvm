@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 01/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 01/19
-- Data: 
+- Data: 01/02/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novas funcionalidades do Sistema Empresas.NET
 
 --- TEXTO NORMATIVO ---
 

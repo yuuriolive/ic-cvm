@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 439
 - Data: 22/08/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o prazo de adaptação dos fundos de investimento referidos no art. 1º da Instrução CVM 438/06 , às disposições do Plano Contábil dos Fundos de Investimento - COFI.
 
 --- TEXTO NORMATIVO ---
 

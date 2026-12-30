@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 26
 - Data: 05/02/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o pronunciamento emitido pelo Instituto Brasileiro de Contadores-IBRACON sobre transações entre partes relacionadas.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 635
 - Data: 28/07/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários – Construtora Cunha Ribeiro Limitada e Srs. Alexandre Azevedo Cunha e Angelo Azevedo Cunha.
 
 --- TEXTO NORMATIVO ---
 

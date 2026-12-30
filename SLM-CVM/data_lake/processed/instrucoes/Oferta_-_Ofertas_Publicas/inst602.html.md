@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 602
 - Data: 27/08/2018
 - Categoria (tag): Oferta , Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a oferta pública de distribuição de contratos de investimento coletivo hoteleiro.
 
 --- TEXTO NORMATIVO ---
 

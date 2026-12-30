@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 296
 - Data: 18/12/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro de distribuição pública de contratos de investimento coletivo.
 
 --- TEXTO NORMATIVO ---
 

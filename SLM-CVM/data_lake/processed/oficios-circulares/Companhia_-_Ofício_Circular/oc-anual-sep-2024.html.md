@@ -1,9 +1,9 @@
 # Ofício Circular Anual 2024 CVM/SEP — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular Anual 2024 CVM/SEP
-- Data: 
+- Data: 07/03/2024
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelas companhias abertas, estrangeiras e incentivadas.
 
 --- TEXTO NORMATIVO ---
 

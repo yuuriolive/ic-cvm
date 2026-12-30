@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 712
 - Data: 18/06/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Objetiva Gestão e Vendas S/S Ltda. e Sr. João Rodrigues Gimenez.
 
 --- TEXTO NORMATIVO ---
 

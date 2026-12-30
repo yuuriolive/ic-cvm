@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC 06/08 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC 06/08
-- Data: 
+- Data: 03/04/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Envio de Informações Periódicas Anuais e Atualização Cadastral.
 
 --- TEXTO NORMATIVO ---
 

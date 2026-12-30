@@ -1,7 +1,7 @@
 # Resolução CVM nº 233 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 233
-- Data: Mon Jul 14 18:00:00 BRT 2025
+- Data: 14/07/2025
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera a Resolução CVM nº 24 , de 5 de março de 2021.
 

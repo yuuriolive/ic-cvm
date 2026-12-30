@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 68
 - Data: 29/06/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os procedimentos a serem adotados pelas companhias abertas acerca dos ajustes e da divulgação dos efeitos decorrentes da aplicação do Fator de Deflação estabelecido no Decreto-Lei nº 2.335/87 e alterações posteriores.
 
 --- TEXTO NORMATIVO ---
 

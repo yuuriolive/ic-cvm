@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 385
 - Data: 17/04/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que DI 1000 Telefone e Auto Taxi Ltda., Arnaldo Ferreira Muller, Antonio Daniel Ribeiro, Elza Borba da Rocha, Eva Aparecida Candido de Souza, Júlio César Kopsch, Maria Isabel Nunes, Oscar Schweitzer Netto, Raieldo Borba da Rocha, Rosilene Soares de Oliveira Santos e WA Assessoria Financeira e Comércio Exterior Ltda. não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

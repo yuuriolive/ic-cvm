@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 457
 - Data: 23/12/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece procedimentos a serem observados na tramitação de processos administrativos sancionadores.
 
 --- TEXTO NORMATIVO ---
 

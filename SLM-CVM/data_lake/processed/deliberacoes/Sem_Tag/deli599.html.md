@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 599
 - Data: 15/09/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 32 do Comitê de Pronunciamentos Contábeis, que trata de tributos sobre o lucro. Revoga a Deliberação 273/98 . (Publicada no DOU de 16.09.09)
 
 --- TEXTO NORMATIVO ---
 

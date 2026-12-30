@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 209
 - Data: 13/02/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Composição da Comissão Consultiva sobre a Política de Divulgação de Informações das Companhias Abertas ao Mercado de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

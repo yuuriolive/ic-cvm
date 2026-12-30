@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 123
 - Data: 13/06/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Composição da Comissão Consultiva sobre Políticas de Divulgação de Informações das companhias abertas ao MVM.
 
 --- TEXTO NORMATIVO ---
 

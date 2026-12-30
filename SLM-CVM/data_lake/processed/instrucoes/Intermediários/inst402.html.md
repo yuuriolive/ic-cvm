@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 402
 - Data: 27/01/2004
 - Categoria (tag): Intermediários
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece normas e procedimentos para a organização e o funcionamento das corretoras de mercadorias.
 
 --- TEXTO NORMATIVO ---
 

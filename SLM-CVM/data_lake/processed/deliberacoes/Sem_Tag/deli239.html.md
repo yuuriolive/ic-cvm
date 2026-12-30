@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 239
 - Data: 28/01/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa do registro de distribuição secundária, previsto na Instrução 88/88 , a venda das ações da COELCE - Companhia Energética do Ceará.
 
 --- TEXTO NORMATIVO ---
 

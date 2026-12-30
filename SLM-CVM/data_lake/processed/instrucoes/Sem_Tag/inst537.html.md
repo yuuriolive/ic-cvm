@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 537
 - Data: 16/09/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 359/02 .
 
 --- TEXTO NORMATIVO ---
 

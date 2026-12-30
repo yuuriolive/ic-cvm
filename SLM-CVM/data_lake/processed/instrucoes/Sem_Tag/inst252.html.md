@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 252
 - Data: 11/07/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a obrigatoriedade da prestação de informações à Comissão de Valores Mobiliários, pelas Bolsas de Valores, Bolsas de Futuros e Companhias de Liquidação e Compensação de Operações com Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

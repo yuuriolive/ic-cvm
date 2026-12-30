@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 03/11 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 03/11
-- Data: 
+- Data: 18/01/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais para instituições autorizadas a funcionar pelo Banco Central do Brasil acerca do envio dos Formulários DFP e ITR e das demonstrações financeiras relativas ao exercício findo em 31.12.2010.
 
 --- TEXTO NORMATIVO ---
 

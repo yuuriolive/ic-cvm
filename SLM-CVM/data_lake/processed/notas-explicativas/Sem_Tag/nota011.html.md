@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 11 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 11
-- Data: 
+- Data: 20/01/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Resolução do CMN 512 de 24.01.79, que trata da reestruturação do Comitê de Divulgação do Mercado de Capitais - CODIMEC.
 
 --- TEXTO NORMATIVO ---
 

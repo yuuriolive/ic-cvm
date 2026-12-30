@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 13
 - Data: 06/07/1987
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): A aplicação dos procedimentos relativos à alteração da taxa de câmbio previstos pela Deliberação 08/80 , vigorou exclusivamente em relação às alterações havidas no decorrer do exercício social que incluísse o mês de dezembro de 1979; os ajustes decorrentes de alterações na taxa de câmbio constituem receita ou despesa do período e integram a apuração do resultado, excetuando-se os encargos financeiros líquidos que se referirem a obrigações vinculadas ao financiamento de ativos em fase de formação ou pré-operacional.
 
 --- TEXTO NORMATIVO ---
 

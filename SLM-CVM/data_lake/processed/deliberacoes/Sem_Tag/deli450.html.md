@@ -1,9 +1,9 @@
 # Deliberação CVM nº 450 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 450
-- Data: 
+- Data: 01/10/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Alexandro Cambuim Barreto, Amplo Fomento Mercantil Ltda., Ana Maria Lage Pessoa Patrus, Ana Paula Pereira dos Santos, Carlos Andre Lopes da Silva, Cassio Tadeu Siqueira, Catia Soraia Beck Kirchner, Cristhian Reis Fidelis, Denison Resplandes dos Santos, Edivando Ferreira Lara, Eli Moreira da Silva, Erneide de Araújo Gomes, Giovanni Porto Miglio, Girlane Coutinho de Melo, Gleidson Correia Sena Tome, Gloria Peixoto Calixto, Igor Luciano Vieira, Isabel Cristina Franco Cavalcante, Jaqueline Franco Miranda Batista, JLC Representações Ltda., José Airton Santiago Pereira, Juarez Felissimo Soares, Lucival de Lima Rabelo, Luciano Charlon Silva Cruz, Magna Maria de Oliveira, Marconi de Azevedo, Maria de Lourdes da Silva, Maria Ivonete Sabino da Silva, Maria Marlene Silva Monteiro, Mirna Kelly Raiol Fontes, Nadja Tereza Barroso dos Santos, Nelson Farina Fonseca, Osmar dos Santos, Oziel Ramos, Renato Zanol Santos Neves, Samuel Azevedo dos Santos, Sebastião Rodrigues Monteiro -, Vanderlei Lamas Gomes, Vilma Terezinha da Silva e Zelia Maria Nicolino de Mendonça não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/11 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/11
-- Data: 
+- Data: 22/08/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação aos prestadores de serviços de análise e consultoria de valores mobiliários, de administração de fundos de investimento e carteiras, bem como para os representantes de investidores não residentes.
 
 --- TEXTO NORMATIVO ---
 

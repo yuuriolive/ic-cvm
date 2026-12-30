@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 34
 - Data: 31/05/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atualização da Tabela de Corretagens adotada pelos membros das Bolsas de Valores.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Deliberação CVM nº 706 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 706
-- Data: 
+- Data: 27/03/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 498/06 .
 
 --- TEXTO NORMATIVO ---
 

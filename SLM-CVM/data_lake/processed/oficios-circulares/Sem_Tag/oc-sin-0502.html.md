@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 05/02 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 05/02
-- Data: 
+- Data: 26/11/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novas informações obrigatórias sobre fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

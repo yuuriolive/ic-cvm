@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 01/10 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 01/10
-- Data: 
+- Data: 19/01/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelas companhias abertas e estrangeiras.
 
 --- TEXTO NORMATIVO ---
 

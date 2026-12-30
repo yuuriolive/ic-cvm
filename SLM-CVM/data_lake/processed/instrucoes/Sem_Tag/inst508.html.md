@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 508
 - Data: 19/10/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta artigo à Instrução 461/07 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 582
 - Data: 31/07/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 22 do Comitê de Pronunciamentos Contábeis, que trata de informações por segmento.
 
 --- TEXTO NORMATIVO ---
 

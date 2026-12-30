@@ -1,9 +1,9 @@
 # Instrução CVM nº 532 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 532
-- Data: 
+- Data: 27/03/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 504/11 , que dispõe sobre o envio de informações dos fundos de investimento que especifica ao Sistema de Informações de Créditos - SCR do Banco Central do Brasil - BCB.
 
 --- TEXTO NORMATIVO ---
 

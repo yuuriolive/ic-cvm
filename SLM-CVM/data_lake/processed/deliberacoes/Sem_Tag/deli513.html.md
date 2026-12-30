@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 513
 - Data: 18/12/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a colocação irregular de Contratos de Investimento Coletivo - CIC no mercado de valores mobiliários - Reds Real Estate Development Services Ltda., e seus sócios Marcus Vinicius Parpinelli e Mirtes Cavalcanti Parpinelli.
 
 --- TEXTO NORMATIVO ---
 

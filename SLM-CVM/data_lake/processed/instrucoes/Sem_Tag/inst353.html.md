@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 353
 - Data: 17/07/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Acrescenta parágrafo ao art. 2° da Instrução 325/00 , que dispõe sobre o registro, na CVM, de investidor não residente no País, de que trata a Resolução do CMN n° 2.689/00.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 265
 - Data: 2/07/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Luís Felipe Souza Andrada e Gilberto Vilela, que se apresentam como sócios da GNF Consultoria e Investimento S/A, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

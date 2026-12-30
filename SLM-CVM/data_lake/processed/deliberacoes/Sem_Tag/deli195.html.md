@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 195
 - Data: 14/08/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determina que o Sr. Michel Rubeiz suspenda a oferta de venda de ações de emissão da Autolatina Brasil S/A.
 
 --- TEXTO NORMATIVO ---
 

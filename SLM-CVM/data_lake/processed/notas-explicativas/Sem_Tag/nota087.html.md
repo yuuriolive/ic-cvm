@@ -1,9 +1,9 @@
-# Instrução CVM nº 087 — (Sem Tag)
+# Nota Explicativa CVM nº 087 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 087
+- Norma: Nota Explicativa CVM nº 087
 - Data: 03/11/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 087/88 , que dispõe sobre Planos de Poupança e Investimento (PAIT).
 
 --- TEXTO NORMATIVO ---
 

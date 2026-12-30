@@ -1,9 +1,9 @@
 # Instrução CVM nº 315 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 315
-- Data: 
+- Data: 27/09/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece o procedimento de análise preliminar confidencial de pedidos de registro de emissão e distribuição pública de valores mobiliários e de companhia aberta nas condições que especifica.
 
 --- TEXTO NORMATIVO ---
 

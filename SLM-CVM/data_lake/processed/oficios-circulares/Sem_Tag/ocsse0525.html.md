@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 05/25 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 05/25
-- Data: 
+- Data: 23/07/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Ofício Circular para comunicar ao mercado a respeito de atualizações no sistema FundosNet, com aprimoramentos nos formulários estruturados.
 
 --- TEXTO NORMATIVO ---
 

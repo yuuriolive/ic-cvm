@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 485
 - Data: 26/07/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Deliberação 61/88 .
 
 --- TEXTO NORMATIVO ---
 

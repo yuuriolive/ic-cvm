@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 549
 - Data: 10/09/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a rotatividade dos auditores independentes na prestação de serviços de auditoria independente de demonstrações contábeis para um mesmo cliente, no âmbito do mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

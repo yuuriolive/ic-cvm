@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 437
 - Data: 5/07/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 387/03 .
 
 --- TEXTO NORMATIVO ---
 

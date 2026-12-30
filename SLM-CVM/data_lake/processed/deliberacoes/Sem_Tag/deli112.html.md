@@ -1,9 +1,9 @@
 # Deliberação CVM nº 112 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 112
-- Data: 
+- Data: 20/03/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Transfere para Brasília-DF, a partir desta data, a SNC e a GNA.
 
 --- TEXTO NORMATIVO ---
 

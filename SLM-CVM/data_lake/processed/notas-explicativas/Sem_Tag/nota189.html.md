@@ -1,9 +1,9 @@
-# Instrução CVM nº 189 — (Sem Tag)
+# Nota Explicativa CVM nº 189 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 189
+- Norma: Nota Explicativa CVM nº 189
 - Data: 25/06/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 189/92 , que estipula o tratamento contábil a ser dado à reserva de reavaliação, inclusive impostos e contribuições incidentes, em consonância com os efeitos da Lei nº 8.200, de 28.06.91.
 
 --- TEXTO NORMATIVO ---
 

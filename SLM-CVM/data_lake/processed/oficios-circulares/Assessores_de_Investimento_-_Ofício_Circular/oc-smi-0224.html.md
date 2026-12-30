@@ -1,9 +1,9 @@
 # Ofício-Circular nº 2/2024/CVM/SMI — Assessores de Investimento , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício-Circular nº 2/2024/CVM/SMI
-- Data: 
+- Data: 25/04/2024
 - Categoria (tag): Assessores de Investimento , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Informa os assessores de investimento sobre alteração no sistema de credenciamento da Ancord e sobre interpretação da SMI acerca do art. 24, §1º, da Resolução CVM 178.
 
 --- TEXTO NORMATIVO ---
 

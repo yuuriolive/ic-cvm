@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 173
 - Data: 29/01/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 116 e 117/90 , que dispõem sobre a carteira própria de valores mobiliários das sociedades distribuidoras e corretoras.
 
 --- TEXTO NORMATIVO ---
 

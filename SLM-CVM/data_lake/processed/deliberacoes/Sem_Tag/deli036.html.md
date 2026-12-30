@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 36
 - Data: 28/07/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende por dez dias os processos de registro de emissões primárias e de distribuições secundárias de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

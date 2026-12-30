@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 10
 - Data: 25/11/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delibera que a partir de 26.11.80 todas as operações envolvendo ações componentes de garantias de quaisquer operações efetuadas no mercado, prestadas pelo chamado Grupo Chalam, deverão ser submetidas a leilão comum, com prévia comunicação ao mercado.
 
 --- TEXTO NORMATIVO ---
 

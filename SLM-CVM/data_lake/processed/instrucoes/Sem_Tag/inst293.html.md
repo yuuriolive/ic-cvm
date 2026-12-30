@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 293
 - Data: 30/10/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 276/98 , que dispõe sobre os procedimentos a serem adotados para a adequação dos sistemas eletrônicos visando ao correto processamento das datas posteriores ao ano de 1999.
 
 --- TEXTO NORMATIVO ---
 

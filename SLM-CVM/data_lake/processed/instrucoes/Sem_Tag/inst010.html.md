@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 10
 - Data: 14/02/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a aquisição por companhias abertas de ações de sua própria emissão, para cancelamento ou permanência em tesouraria e respectiva alienação.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 60
 - Data: 14/01/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro de companhia para negociação de seus valores mobiliários em Bolsa de Valores ou no Mercado de Balcão, consolidando as Instruções 32/84 , 39/84 e 41/85 e aprova os formulários anexos.
 
 --- TEXTO NORMATIVO ---
 

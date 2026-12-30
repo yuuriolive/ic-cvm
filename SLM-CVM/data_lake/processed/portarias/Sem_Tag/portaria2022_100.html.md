@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 100/2022
 - Data: 12/07/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a utilização das credenciais de vagas de garagem.
 
 --- TEXTO NORMATIVO ---
 

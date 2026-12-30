@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 654
 - Data: 28/12/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Orientação OCPC 05 do Comitê de Pronunciamentos Contábeis, que trata de Contratos de Concessão.
 
 --- TEXTO NORMATIVO ---
 

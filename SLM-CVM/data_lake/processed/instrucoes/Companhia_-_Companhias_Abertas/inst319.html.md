@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 319
 - Data: 3/12/1999
 - Categoria (tag): Companhia , Companhias Abertas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as operações de incorporação, fusão e cisão envolvendo companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

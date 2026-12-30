@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 108/2020
 - Data: 28/09/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determina a revisão e consolidação dos atos normativos editados pela CVM, nos termos do Decreto nº 10.139, de 28 de novembro de 2019.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 03/22 — Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 03/22
-- Data: 
+- Data: 30/12/2022
 - Categoria (tag): Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelas instituições intermediários nos requerimentos de registro automático de ofertas públicas de distribuição de valores mobiliários - Resolução CVM nº 160/2022.
 
 --- TEXTO NORMATIVO ---
 

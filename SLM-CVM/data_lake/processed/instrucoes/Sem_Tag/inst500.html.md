@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 500
 - Data: 15/07/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o artigo 1º da Instrução 476/09 .
 
 --- TEXTO NORMATIVO ---
 

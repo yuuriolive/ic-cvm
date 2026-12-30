@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto CVM/SEP/SRE 01/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto CVM/SEP/SRE 01/19
-- Data: 
+- Data: 30/04/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Errata da orientação sobre identificação do caráter reservado ( Deliberação CVM 809 ).
 
 --- TEXTO NORMATIVO ---
 

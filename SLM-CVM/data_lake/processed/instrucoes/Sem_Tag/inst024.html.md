@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 24
 - Data: 10/05/1982
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o mercado a futuro de ações.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 06/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 06/15
-- Data: 
+- Data: 26/08/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta os administradores de carteiras de valores mobiliários quanto a procedimentos recomendáveis para investimento em instrumentos financeiros estruturados.
 
 --- TEXTO NORMATIVO ---
 

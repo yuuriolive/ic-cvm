@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 02/07 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 02/07
-- Data: 
+- Data: 18/05/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Edital sobre as demonstrações financeiras consolidadas com base nas normas contábeis internacionais.
 
 --- TEXTO NORMATIVO ---
 

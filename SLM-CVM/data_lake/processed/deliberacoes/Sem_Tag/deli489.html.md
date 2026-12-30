@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 489
 - Data: 03/10/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento do IBRACON NPC nº 22 sobre Provisões, Passivos, Contingências Passivas e Contingências Ativas.
 
 --- TEXTO NORMATIVO ---
 

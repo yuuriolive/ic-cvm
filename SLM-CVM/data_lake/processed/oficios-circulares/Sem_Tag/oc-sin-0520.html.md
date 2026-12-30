@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 05/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 05/20
-- Data: 
+- Data: 09/03/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova Plataforma Eletrônica para voto a distância de fundos de investimento imobiliário
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 511
 - Data: 5/12/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 480/09 .
 
 --- TEXTO NORMATIVO ---
 

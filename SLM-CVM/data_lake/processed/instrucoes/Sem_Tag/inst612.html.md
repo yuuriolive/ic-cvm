@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 612
 - Data: 21/08/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera, acrescenta e revoga dispositivos à Instrução CVM nº 505 , de 27 de setembro de 2011, e revoga a Instrução CVM nº 380 , de 23 de dezembro de 2002. (Publicada no DOU de 22.08.2019)
 
 --- TEXTO NORMATIVO ---
 

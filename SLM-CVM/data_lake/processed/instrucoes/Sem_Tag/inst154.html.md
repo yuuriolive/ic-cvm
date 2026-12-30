@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 154
 - Data: 24/07/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Permite a utilização de quotas de fundos fechados de investimento em ações como garantia nos mercados futuros de índice.
 
 --- TEXTO NORMATIVO ---
 

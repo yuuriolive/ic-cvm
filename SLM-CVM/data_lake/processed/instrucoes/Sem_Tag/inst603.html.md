@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 603
 - Data: 31/10/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos das Instruções CVM nº 414 , de 30 de dezembro de 2004, nº 480 , de 7 de dezembro de 2009, e nº 600 , de 1º de agosto de 2018. (Publicada no DOU de 01.11.18)
 
 --- TEXTO NORMATIVO ---
 

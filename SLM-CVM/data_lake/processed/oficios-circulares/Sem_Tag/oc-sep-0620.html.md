@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 06/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 06/20
-- Data: 
+- Data: 14/07/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre a vigência das versões 15.0.0.2 e 16 do Sistema Empresas.NET.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 27
 - Data: 27/01/1994
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos a serem observados pelas companhias abertas na elaboração e divulgação das demonstrações financeiras em moeda de capacidade aquisitiva constante.
 
 --- TEXTO NORMATIVO ---
 

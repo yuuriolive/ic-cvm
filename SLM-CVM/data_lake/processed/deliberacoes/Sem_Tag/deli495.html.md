@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 495
 - Data: 03/01/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Tropical Flora Reflorestadora Ltda. não se encontra habilitada a oferecer publicamente quaisquer títulos ou contratos de investimento coletivo, conforme definidos no inciso IX do art.2º da Lei nº 6.385/76, tendo em vista não estar registrada como emissora de valores mobiliários nesta Comissão.
 
 --- TEXTO NORMATIVO ---
 

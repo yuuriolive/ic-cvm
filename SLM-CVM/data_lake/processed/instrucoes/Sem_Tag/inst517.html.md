@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 517
 - Data: 29/12/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 472/08 .
 
 --- TEXTO NORMATIVO ---
 

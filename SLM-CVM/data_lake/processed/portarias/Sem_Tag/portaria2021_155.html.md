@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 155/2021
 - Data: 31/08/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a Política de Segurança da Informação – PoSIn no âmbito da CVM.
 
 --- TEXTO NORMATIVO ---
 

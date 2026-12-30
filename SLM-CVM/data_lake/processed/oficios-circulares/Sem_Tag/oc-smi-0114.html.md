@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 01/14 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 01/14
-- Data: 
+- Data: 31/03/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos na abertura de conta corrente previsto na Instrução CVM nº 301/99.
 
 --- TEXTO NORMATIVO ---
 

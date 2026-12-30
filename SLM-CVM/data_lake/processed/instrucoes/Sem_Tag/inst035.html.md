@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 35
 - Data: 23/07/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre operações sujeitas a procedimentos especiais nas bolsas de valores.
 
 --- TEXTO NORMATIVO ---
 

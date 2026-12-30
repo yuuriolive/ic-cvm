@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 272
 - Data: 19/08/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cancela a autorização de realização de leilão de venda de ações ordinárias da Companhia Catarinense de Águas e Saneamento - CASAN.
 
 --- TEXTO NORMATIVO ---
 

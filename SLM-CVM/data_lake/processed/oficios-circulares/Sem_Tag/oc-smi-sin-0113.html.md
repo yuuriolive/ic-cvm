@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI/SIN 01/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI/SIN 01/13
-- Data: 
+- Data: 03/05/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Comunicados publicados pelo GAFI/FATF.
 
 --- TEXTO NORMATIVO ---
 

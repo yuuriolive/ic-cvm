@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 10
 - Data: 23/05/1986
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos a serem observados pelas cias. abertas na elaboração das Demonstrações Financeiras Extraordinárias de 28.02.86.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 436
 - Data: 14/05/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Antonio de Pádua Collet e Silva Filho, Luiz Carlos Santiago, Marcelo Luiz Santiago, Nelson Izecson e Nilce Engel não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

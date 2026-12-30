@@ -1,9 +1,9 @@
 # Ofício-Circular nº 6/2024/CVM/SIN — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular nº 6/2024/CVM/SIN
-- Data: 
+- Data: 15/10/2024
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação de dispositivos da Resolução CVM nº 175
 
 --- TEXTO NORMATIVO ---
 

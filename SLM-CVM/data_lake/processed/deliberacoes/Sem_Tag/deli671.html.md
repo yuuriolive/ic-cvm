@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 671
 - Data: 5/10/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários – Stroll Marketing e Entretenimento Ltda e ao Sr. Aislan Rolim Gomes.
 
 --- TEXTO NORMATIVO ---
 

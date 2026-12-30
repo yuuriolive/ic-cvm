@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SNC/SEP 03/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SNC/SEP 03/20
-- Data: 
+- Data: 16/04/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação quanto aos impactos das medidas de enfrentamento à pandemia da COVID19 no cálculo de perdas esperadas para fins de aplicação da Deliberação CVM 763, de 22 de dezembro de 2016.
 
 --- TEXTO NORMATIVO ---
 

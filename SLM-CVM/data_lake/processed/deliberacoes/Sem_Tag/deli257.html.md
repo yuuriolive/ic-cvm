@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 257
 - Data: 21/05/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensar do registro de distribuição secundária, previsto na Instrução 88/88 , a alienação de debêntures de emissão da INVESC permutáveis em ações ordinárias de emissão da CELESC.
 
 --- TEXTO NORMATIVO ---
 

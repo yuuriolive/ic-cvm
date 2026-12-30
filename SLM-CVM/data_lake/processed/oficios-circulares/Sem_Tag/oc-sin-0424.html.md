@@ -1,9 +1,9 @@
 # Ofício-Circular nº 4/2024/CVM/SIN — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular nº 4/2024/CVM/SIN
-- Data: 
+- Data: 06/08/2024
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Preço teórico de cotas de fundos de índices referenciados em ativos de renda fixa (ETFs de Renda Fixa)
 
 --- TEXTO NORMATIVO ---
 

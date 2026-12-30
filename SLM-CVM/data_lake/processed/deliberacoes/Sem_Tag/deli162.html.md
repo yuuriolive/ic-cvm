@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 162
 - Data: 27/01/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a Deliberação 87/90 .
 
 --- TEXTO NORMATIVO ---
 

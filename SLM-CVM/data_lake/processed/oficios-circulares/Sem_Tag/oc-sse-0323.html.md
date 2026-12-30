@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 03/23 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 03/23
-- Data: 
+- Data: 17/03/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Criação de nova associação no Sistema Fundos.NET e padronização das informações fornecidas no subitem 1.2.2 do Informe Trimestral Estruturado.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular n. 1/2016/CVM/SOI/GOI-1 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular n. 1/2016/CVM/SOI/GOI-1
-- Data: 
+- Data: 20/10/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspensão temporária da obrigação de envio periódico de arquivos.
 
 --- TEXTO NORMATIVO ---
 

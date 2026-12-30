@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 04/25 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 04/25
-- Data: 
+- Data: 18/08/2025
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização do manual de envio de informações periódicas e eventuais pelo Sistema Empresas.Net.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 457
 - Data: 13/07/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a elaboração e divulgação das demonstrações financeiras consolidadas, com base no padrão contábil internacional emitido pelo International Accounting Standards Board - IASB.
 
 --- TEXTO NORMATIVO ---
 

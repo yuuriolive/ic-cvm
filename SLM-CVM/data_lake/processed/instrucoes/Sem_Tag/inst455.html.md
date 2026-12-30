@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 455
 - Data: 13/06/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Inclui as companhias hipotecárias entre as entidades autorizadas a administrar fundos de investimento imobiliário e altera a Instrução 205/94 .
 
 --- TEXTO NORMATIVO ---
 

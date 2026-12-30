@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 840
 - Data: 18/12/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários por parte de pessoa não autorizada pela CVM, nos termos dos artigos 23 e 27-E da Lei nº 6.385, de 7 de dezembro de 1976 e art. 2º da Instrução CVM nº 558/15.
 
 --- TEXTO NORMATIVO ---
 

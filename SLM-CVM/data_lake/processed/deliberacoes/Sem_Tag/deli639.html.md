@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 639
 - Data: 7/10/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 01(R1) do Comitê de Pronunciamentos Contábeis - CPC sobre redução ao valor recuperável de ativos.
 
 --- TEXTO NORMATIVO ---
 

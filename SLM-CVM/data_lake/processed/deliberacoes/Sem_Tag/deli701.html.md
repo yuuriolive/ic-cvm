@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 701
 - Data: 08/01/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Sr. Hindemburg Melão Junior.
 
 --- TEXTO NORMATIVO ---
 

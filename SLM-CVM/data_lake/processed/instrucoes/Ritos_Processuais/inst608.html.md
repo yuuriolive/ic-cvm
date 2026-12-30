@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 608
 - Data: 25/06/2019
 - Categoria (tag): Ritos Processuais
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre multas cominatórias e revoga a Instrução CVM nº 452 , de 30 de abril de 2007. (Publicada no DOU de 26.06.19)
 
 --- TEXTO NORMATIVO ---
 

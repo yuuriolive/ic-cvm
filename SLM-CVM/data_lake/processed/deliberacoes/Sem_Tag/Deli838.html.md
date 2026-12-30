@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 838
 - Data: 10/12/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a Deliberação CVM nº 829 , de 27 de setembro de 2019.
 
 --- TEXTO NORMATIVO ---
 

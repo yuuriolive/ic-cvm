@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 373
 - Data: 28/06/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dá nova redação ao art. 4° e revoga o art. 12 da Instrução 202/93 .
 
 --- TEXTO NORMATIVO ---
 

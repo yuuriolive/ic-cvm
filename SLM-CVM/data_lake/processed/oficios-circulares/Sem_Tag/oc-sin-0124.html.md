@@ -1,9 +1,9 @@
 # Ofício-Circular nº 1/2024/CVM/SIN — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular nº 1/2024/CVM/SIN
-- Data: 
+- Data: 29/05/2024
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Limites de concentração para aplicação em ativos no exterior
 
 --- TEXTO NORMATIVO ---
 

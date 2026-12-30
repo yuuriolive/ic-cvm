@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 81/2026
 - Data: 15/04/2026
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Institui o Programa de Gestão e Desempenho (PGD) no âmbito da Comissão de Valores Mobiliários (CVM) e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

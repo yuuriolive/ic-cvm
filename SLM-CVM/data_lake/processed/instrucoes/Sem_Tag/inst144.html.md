@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 144
 - Data: 25/04/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a redação do art. 13 da Instrução 120/90 (mercados futuros, a termo e de opções).
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 206
 - Data: 29/11/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o prazo previsto na Deliberação 183/95 para reversão das reavaliações contabilizadas antes de 1º de julho de 1995, sobre a possibilidade de reversão da Reserva de Correção Especial - Lei 8.200/91, e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

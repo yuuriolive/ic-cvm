@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 410
 - Data: 9/11/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 273/98 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 735
 - Data: 15/04/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários – B.I.G. Construção e Incorporação Ltda. – EPP, Sr. Francisco Guilherme de Souza Gomes e Sra. Neuza Maêve.
 
 --- TEXTO NORMATIVO ---
 

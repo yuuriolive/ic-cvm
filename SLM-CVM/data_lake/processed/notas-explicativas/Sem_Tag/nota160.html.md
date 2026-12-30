@@ -1,9 +1,9 @@
-# Instrução CVM nº 160 — (Sem Tag)
+# Nota Explicativa CVM nº 160 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 160
+- Norma: Nota Explicativa CVM nº 160
 - Data: 21/08/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 160/91 , que dispõe sobre o registro, na CVM, de instituições financeiras e investidores institucionais estrangeiros que venham a constituir carteira de títulos e valores mobiliários no País, de que trata a Resolução nº 1.832, de 31.05.91, e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI/SIN 01/2020 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI/SIN 01/2020
-- Data: 
+- Data: 17/01/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Comunicados que relacionam países e jurisdições com deficiências estratégicas na prevenção à lavagem de dinheiro e no combate ao financiamento do terrorismo.
 
 --- TEXTO NORMATIVO ---
 

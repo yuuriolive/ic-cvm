@@ -1,9 +1,9 @@
-# Instrução CVM nº 091 — (Sem Tag)
+# Nota Explicativa CVM nº 091 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 091
+- Norma: Nota Explicativa CVM nº 091
 - Data: 06/12/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 091/88 , que estabelece disposições acerca dos Fundos de Conversão e consolida a legislação sobre a matéria.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 104
 - Data: 17/01/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria, na Delegacia Regional de São Paulo, as Gerências de Acompanhamento de Mercado e de Fiscalização Externa.
 
 --- TEXTO NORMATIVO ---
 

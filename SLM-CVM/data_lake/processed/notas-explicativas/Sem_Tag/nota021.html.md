@@ -3,7 +3,7 @@
 - Norma: Nota Explicativa CVM nº 21
 - Data: 3/11/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 015/80 , que dispões sobre as normas e procedimentos para elaboração de demonstrações financeiras consolidadas de companhia aberta e de sociedade de comando de grupo de sociedades que inclua companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

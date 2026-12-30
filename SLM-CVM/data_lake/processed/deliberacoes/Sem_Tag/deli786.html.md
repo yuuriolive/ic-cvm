@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 786
 - Data: 21/12/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 21 do Comitê de Pronunciamentos Contábeis, que trata de transação em moeda estrangeira e adiantamento.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 66
 - Data: 14/06/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre leilões de ações de propriedade de pessoas jurídicas de direito público e de entidades controladas direta ou indiretamente pelo Poder Público.
 
 --- TEXTO NORMATIVO ---
 

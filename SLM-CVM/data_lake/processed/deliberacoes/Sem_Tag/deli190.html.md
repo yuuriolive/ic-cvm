@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 190
 - Data: 9/05/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dilata o prazo de apresentação da informação trimestral devida em 15 de maio de 1996 para 31 de maio de 1996.
 
 --- TEXTO NORMATIVO ---
 

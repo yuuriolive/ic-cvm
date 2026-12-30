@@ -1,9 +1,9 @@
 # Ofício-Circular nº 7/2020-CVM/SMI — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular nº 7/2020-CVM/SMI
-- Data: 
+- Data: 26/08/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre a remuneração de agentes autônomos na negociação de ativos na modalidade Retail Liquidity Provider - RLP.
 
 --- TEXTO NORMATIVO ---
 

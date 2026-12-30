@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 424
 - Data: 04/10/2005
 - Categoria (tag): Cadastro de Participantes Regulados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o cadastramento de bancos comerciais, bancos múltiplos sem carteira de investimentos na CVM, da Caixa Econômica Federal e das cooperativas de crédito, como condição para exercício das atividades que menciona.
 
 --- TEXTO NORMATIVO ---
 

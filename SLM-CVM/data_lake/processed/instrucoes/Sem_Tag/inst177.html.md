@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 177
 - Data: 6/02/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de investimento em ações - carteira livre.
 
 --- TEXTO NORMATIVO ---
 

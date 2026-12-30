@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 586
 - Data: 8/06/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Instrução CVM nº 480 , de 7 de dezembro de 2009.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular Conjunto CVM/SIN/SMI/SSE 01/25 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular Conjunto CVM/SIN/SMI/SSE 01/25
-- Data: 
+- Data: 10/03/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Conteúdo cadastral mínimo de investidores a ser mantido pelas entidades administradoras de mercados organizados (EAMOs) e pelas instituições operadoras de sistema do mercado financeiro (IOSMFs).
 
 --- TEXTO NORMATIVO ---
 

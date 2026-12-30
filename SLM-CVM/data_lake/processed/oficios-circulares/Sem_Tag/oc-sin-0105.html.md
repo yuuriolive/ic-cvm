@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 01/05 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 01/05
-- Data: 
+- Data: 11/01/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Adaptação dos fundos de investimento à Instrução CVM nº 409, de 18.08.2004 - Alteração excepcional de prazo de envio dos documentos "Extrato de Informações Sobre o Fundo" e "Perfil Mensal".
 
 --- TEXTO NORMATIVO ---
 

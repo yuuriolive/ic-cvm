@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 80
 - Data: 11/06/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Decreta o recesso das Bolsas de Valores no dia 12.06.89.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 688
 - Data: 04/10/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 18(R1) do Comitê de Pronunciamentos Contábeis, que trata de Investimento em coligada e em controlada.
 
 --- TEXTO NORMATIVO ---
 

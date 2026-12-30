@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 711
 - Data: 28/05/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - BWM Investments Ltda, Sr. Richard Neville Baumann e Sra. Cristiane Domiciano.
 
 --- TEXTO NORMATIVO ---
 

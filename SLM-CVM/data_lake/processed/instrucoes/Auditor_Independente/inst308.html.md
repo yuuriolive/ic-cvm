@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 308
 - Data: 14/05/1999
 - Categoria (tag): Auditor Independente
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro e o exercício da atividade de auditoria independente no âmbito do mercado de valores mobiliários, define os deveres e as responsabilidades dos administradores das entidades auditadas no relacionamento com os auditores independentes.
 
 --- TEXTO NORMATIVO ---
 

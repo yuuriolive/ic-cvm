@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 184
 - Data: 19/02/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 179/92 e dá outras providências (fluxo de informações para acompanhamento de mercado).
 
 --- TEXTO NORMATIVO ---
 

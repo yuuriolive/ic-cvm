@@ -1,9 +1,9 @@
 # Ofício Circular Anual 2026 CVM/SRE — Ofertas Publicas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular Anual 2026 CVM/SRE
-- Data: 
+- Data: 14/09/2026
 - Categoria (tag): Ofertas Publicas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelos emissores/ofertantes e intermediários em ofertas públicas de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

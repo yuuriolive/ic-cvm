@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 346
 - Data: 30/06/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Eugênio Kirchner, Teresinha Schmidt Dal Paz, Norival Krueger, Rogério Alves da Rocha, Sylvio Carlos Sobrosa Rocha, Rita Isabel Rocha, Leandro Tadeu Silvestrini, Sergio Aidar, Luiz Ildefonso Augusto da Silva, Vicente João Gomes, Paulo Volni Broering Filho, Sergio Augusto Gomes Coelho, Coracy Machado Kern, Fabio de Souza Neto, Valdir Luis Berticelli, Eleda Toigo Berticelli, Manoel Marques de Souto Nóbrega, Almério de Oliveira Nóbrega, Joaquim Carlota Junior, Susanna Ribeiro Dornelles, Ronan Bernardes Galdino, Walfredo Barbosa Oliveira, Romero Maranhão Carneiro, Sebastião Cândido Dos Santos, Protec Projetos Técnicos e Obras de Engenharia Ltda. e Jr Repres Com Ass Int Neg Mobiliários Ltda. não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

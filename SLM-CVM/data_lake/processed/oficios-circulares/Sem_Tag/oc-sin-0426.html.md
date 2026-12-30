@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 04/26 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 04/26
-- Data: 
+- Data: 11/02/2026
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Inaplicabilidade da exigência de registro na CVM para investidores não residentes que operam com derivativos do agronegócio
 
 --- TEXTO NORMATIVO ---
 

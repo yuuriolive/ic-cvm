@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/08 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/08
-- Data: 
+- Data: 07/08/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre Procedimentos Relativos ao Funcionamento, à Administração e à Distribuição de Cotas de Fundos de Investimento.
 
 --- TEXTO NORMATIVO ---
 

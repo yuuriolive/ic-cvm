@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 29
 - Data: 11/04/1996
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta as companhias abertas, fundos de investimentos imobiliários e demais entidades reguladas pela CVM quanto à elaboração e à divulgação voluntária de demonstrações financeiras e informações periódicas em moeda de capacidade aquisitiva constante.
 
 --- TEXTO NORMATIVO ---
 

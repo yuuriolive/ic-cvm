@@ -1,7 +1,7 @@
 # Resolução CVM nº 231 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 231
-- Data: Thu Jul 03 10:00:00 BRT 2025
+- Data: 03/07/2025
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera as Resoluções CVM nº 80 , de 29 de março de 2022, e CVM nº 166 , de 1º de setembro de 2022.
 

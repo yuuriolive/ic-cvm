@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 886
 - Data: 15/02/2023
 - Categoria (tag): Sandbox Regulatório
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 875 , de 30 de setembro de 2021.
 
 --- TEXTO NORMATIVO ---
 

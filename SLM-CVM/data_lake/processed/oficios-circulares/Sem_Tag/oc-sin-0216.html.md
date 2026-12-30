@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/2016 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/2016
-- Data: 
+- Data: 31/03/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Ofício-circular com orientação sobre procedimentos operacionais aplicáveis aos investidores não residentes não requalificados, nos termos da Resolução CMN nº 4373/14 e Instrução CVM 560/15.
 
 --- TEXTO NORMATIVO ---
 

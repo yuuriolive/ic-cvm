@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 367
 - Data: 29/05/2002
 - Categoria (tag): Companhia , Companhias Abertas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a declaração da pessoa eleita membro do conselho de administração de companhia aberta, de que trata o § 4° do art. 147 da Lei nº 6.404/76.
 
 --- TEXTO NORMATIVO ---
 

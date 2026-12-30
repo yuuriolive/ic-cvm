@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 212/2021 (Revogada)
 - Data: 14/12/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a estrutura de comitês da CVM.
 
 --- TEXTO NORMATIVO ---
 

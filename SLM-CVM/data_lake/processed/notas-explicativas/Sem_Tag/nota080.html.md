@@ -1,9 +1,9 @@
-# Instrução CVM nº 080 — (Sem Tag)
+# Nota Explicativa CVM nº 080 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 080
+- Norma: Nota Explicativa CVM nº 080
 - Data: 22/06/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 080/88 , que regulamenta a integralização, em ações, de quotas de Fundos Mútuos de Ações.
 
 --- TEXTO NORMATIVO ---
 

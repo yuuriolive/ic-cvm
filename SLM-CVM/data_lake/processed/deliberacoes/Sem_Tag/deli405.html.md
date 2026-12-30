@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 405
 - Data: 10/10/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Superintendente de Relações com o Mercado e Intermediários para baixar Atos Declaratórios de autorização da prestação de serviços de valores mobiliários escriturais, de custódia, compensação e liquidação de valores mobiliários e de agente emissor de certificados.
 
 --- TEXTO NORMATIVO ---
 

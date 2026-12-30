@@ -1,9 +1,9 @@
 # Ofício CVM/SRE 211/05 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício CVM/SRE 211/05
-- Data: 
+- Data: 25/02/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cancelamento Parcial de Certificados de Investimento Audiovisual - CAV.
 
 --- TEXTO NORMATIVO ---
 

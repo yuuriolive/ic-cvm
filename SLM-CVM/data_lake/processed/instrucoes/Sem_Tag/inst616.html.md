@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 616
 - Data: 3/12/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Instrução CVM nº 361 , de 5 de março de 2002. (Publicada no DOU de 04.12.2019)
 
 --- TEXTO NORMATIVO ---
 

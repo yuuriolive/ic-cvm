@@ -1,9 +1,9 @@
 # Portaria CVM/PTE Nº 26/2025 — (Sem Tag)
 - Órgão: CVM
 - Norma: Portaria CVM/PTE Nº 26/2025
-- Data: 
+- Data: 07/03/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Institui a Política de Governança de Dados da Comissão de Valores Mobiliários - CVM.
 
 --- TEXTO NORMATIVO ---
 

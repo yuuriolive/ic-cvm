@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 07/22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 07/22
-- Data: 
+- Data: 09/09/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Entrada em vigor do Sistema de Registro de Consultores de Valores Mobiliários ("REGCON")
 
 --- TEXTO NORMATIVO ---
 

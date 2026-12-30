@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 420
 - Data: 02/01/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa A. S. Froes Participações Empresariais Ltda. e Antonio da Silva Froes não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários. Alertar também sobre o fato de que o Antonio da Silva Froes teve cassada a autorização para o exercício da atividade de agente autônomo de investimento no julgamento do IA CVM 16/96, em 16.07.98.
 
 --- TEXTO NORMATIVO ---
 

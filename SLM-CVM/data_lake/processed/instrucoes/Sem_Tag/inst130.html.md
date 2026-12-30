@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 130
 - Data: 08/08/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 67/87 , dispensando as entidades mencionadas no art. 2º do Decreto-Lei nº 2.285/86, de terem como seu objeto exclusivo a aplicação de recursos no mercado de capitais brasileiro. (carteira de títulos e valores mobiliários).
 
 --- TEXTO NORMATIVO ---
 

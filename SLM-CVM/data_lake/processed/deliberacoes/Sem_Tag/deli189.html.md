@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 189
 - Data: 26/04/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria a Comissão Consultiva de Assuntos Tributários.
 
 --- TEXTO NORMATIVO ---
 

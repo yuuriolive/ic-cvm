@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 854
 - Data: 24/04/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 15 referente aos Pronunciamentos Técnicos CPC 38, CPC 40 (R1) e CPC 48 emitidos pelo Comitê de Pronunciamentos Contábeis - CPC.
 
 --- TEXTO NORMATIVO ---
 

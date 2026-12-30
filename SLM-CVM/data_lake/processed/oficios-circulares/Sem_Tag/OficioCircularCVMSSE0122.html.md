@@ -1,9 +1,9 @@
 # Ofício-Circular nº 1/2022-CVM/SSE — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular nº 1/2022-CVM/SSE
-- Data: 
+- Data: 21/06/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Sistema Fundos.net para envio do novo regime informacional de securitizadoras e migração dos registros para as categorias S1 e S2 (Resolução CVM 60)
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 557
 - Data: 27/01/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 426/05 .
 
 --- TEXTO NORMATIVO ---
 

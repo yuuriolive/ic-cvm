@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 04/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 04/12
-- Data: 
+- Data: 12/09/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação sobre procedimentos relativos ao funcionamento de fundos de investimento, registro de investidor não residente e às atividades de administração de carteiras, consultoria e análise de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

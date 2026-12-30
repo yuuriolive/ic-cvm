@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 299
 - Data: 4/06/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a SP Assessoria e Participações S/A Ltda. e seus sócios José Roberto Latréquia, Rosane Hoefler e Sandra Akiko Jesus Machado De Castro, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

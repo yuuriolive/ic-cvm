@@ -1,9 +1,9 @@
 # Parecer de Orientação CVM nº 25 — pareceres-orientacao
 - Órgão: CVM
 - Norma: Parecer de Orientação CVM nº 25
-- Data: 
+- Data: 12/02/1992
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação do art. 30 da Instrução 177/92 .
 
 --- TEXTO NORMATIVO ---
 

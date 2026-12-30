@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 17
 - Data: 26/09/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Divulga fatos aos participantes do mercado (COBRASFER).
 
 --- TEXTO NORMATIVO ---
 

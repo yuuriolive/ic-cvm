@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 541
 - Data: 20/12/2013
 - Categoria (tag): Infraestrutura do Mercado
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a prestação de serviços de depósito centralizado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,7 +1,7 @@
 # Ofício-Circular CVM/SIN 09/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 09/18
-- Data: 
+- Data: 28/08/2018
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): (ementa não localizada; ver texto)
 

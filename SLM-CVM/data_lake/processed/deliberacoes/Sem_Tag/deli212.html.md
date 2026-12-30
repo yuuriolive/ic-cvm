@@ -1,9 +1,9 @@
 # Deliberação CVM nº 212 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 212
-- Data: 
+- Data: 14/03/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a composição da Comissão Consultiva sobre Regulação de Instrumentos de Investimento Coletivo.
 
 --- TEXTO NORMATIVO ---
 

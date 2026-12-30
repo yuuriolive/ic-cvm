@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 266
 - Data: 10/07/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensar do registro de distribuição secundária, previsto na Instrução 88/88 , a alienação de ações ordinárias de emissão da ELEKTRO - Eletricidade e Serviços S/A.
 
 --- TEXTO NORMATIVO ---
 

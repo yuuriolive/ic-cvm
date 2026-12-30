@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 487
 - Data: 25/11/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 361/02 .
 
 --- TEXTO NORMATIVO ---
 

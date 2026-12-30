@@ -1,9 +1,9 @@
 # Instrução CVM nº 33 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 33
-- Data: 
+- Data: 26/03/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Define os tipos de ordem de compra ou de venda de valores mobiliários em Bolsas de Valores e estabelece normas e procedimentos a serem observados pelas sociedades corretoras e seus clientes.
 
 --- TEXTO NORMATIVO ---
 

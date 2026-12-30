@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 220
 - Data: 15/09/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 33/84 , que estabelece normas e procedimentos a serem observados nas operações em bolsa de valores e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

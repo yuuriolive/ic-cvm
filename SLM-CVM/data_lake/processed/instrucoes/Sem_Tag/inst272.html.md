@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 272
 - Data: 4/02/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o inciso III do art. 3º e revoga o art. 4º da Instrução CVM nº 174/92 .
 
 --- TEXTO NORMATIVO ---
 

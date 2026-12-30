@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 19
 - Data: 27/12/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Mantém suspensas as negociações em Bolsas de Valores das ações de emissão da COBRASFER.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 103
 - Data: 4/01/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Transfere para Brasília-DF, a partir de 09.01.91, os componentes organizacionais que menciona.
 
 --- TEXTO NORMATIVO ---
 

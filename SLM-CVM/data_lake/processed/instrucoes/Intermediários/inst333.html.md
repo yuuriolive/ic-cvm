@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 333
 - Data: 6/04/2000
 - Categoria (tag): Intermediários
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre operações irregulares no mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

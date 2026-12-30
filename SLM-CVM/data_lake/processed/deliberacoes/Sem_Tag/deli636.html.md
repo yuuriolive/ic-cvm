@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 636
 - Data: 06/08/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 41 do Comitê de Pronunciamentos Contábeis, que trata da determinação e apresentação do resultado por ação.
 
 --- TEXTO NORMATIVO ---
 

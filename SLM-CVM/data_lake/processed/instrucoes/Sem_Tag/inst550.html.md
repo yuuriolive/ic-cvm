@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 550
 - Data: 17/07/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivo à Instrução 401/03 .
 
 --- TEXTO NORMATIVO ---
 

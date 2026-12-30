@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 09/2019 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 09/2019
-- Data: 
+- Data: 18/12/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Melhores práticas de Suitability para adoção de carteira de alocação de ativos.
 
 --- TEXTO NORMATIVO ---
 

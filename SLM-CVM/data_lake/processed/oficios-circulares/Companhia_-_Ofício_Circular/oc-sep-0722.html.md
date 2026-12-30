@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 07/22 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 07/22
-- Data: 
+- Data: 30/12/2022
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Formulário de Referência - FRe na plataforma web do Sistema Empresas.NET
 
 --- TEXTO NORMATIVO ---
 

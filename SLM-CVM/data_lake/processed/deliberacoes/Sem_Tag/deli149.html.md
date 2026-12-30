@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 149
 - Data: 23/07/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga a aplicação dos artigos 1º e 2º Instrução 189/92, e estabelece procedimentos para a elaboração das Informações Trimestrais - ITR.
 
 --- TEXTO NORMATIVO ---
 

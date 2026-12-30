@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 664
 - Data: 27/07/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários – Swim Worldwide.
 
 --- TEXTO NORMATIVO ---
 

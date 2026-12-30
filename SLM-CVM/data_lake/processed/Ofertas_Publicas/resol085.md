@@ -1,7 +1,7 @@
 # Resolução CVM nº 85 — Ofertas Publicas
 - Órgão: CVM
 - Norma: Resolução CVM nº 85
-- Data: Thu Mar 31 12:00:00 BRT 2022
+- Data: 31/03/2022
 - Categoria (tag): Ofertas Publicas
 - Assunto (ementa): Dispõe sobre as ofertas públicas de aquisição de ações de companhia aberta e revoga as Instruções CVM nº 361 , de 5 de março de 2002, nº 436 , de 5 de julho de 2006, nº 487 , de 25 de novembro de 2010, nº 492 , de 23 de fevereiro de 2011, e nº 616 , de 3 de dezembro de 2019.
 

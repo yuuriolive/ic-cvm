@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 08/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 08/19
-- Data: 
+- Data: 24/07/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Envio das informações periódicas e eventuais com referência às emissões de CRA e CRI, quando constituído o patrimônio separado nos termos da lei 9.514/97.
 
 --- TEXTO NORMATIVO ---
 

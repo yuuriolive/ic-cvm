@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 25 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 25
-- Data: 
+- Data: 29/01/1982
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 020/82 , que disciplina a divulgação de informações na aquisição de ações com direito a voto de companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

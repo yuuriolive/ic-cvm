@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 866
 - Data: 16/09/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Superintendente de Registro de Valores Mobiliários - SRE para conceder dispensa do cumprimento do requisito previsto no artigo 55 da Instrução CVM nº 400/03, sob determinadas condições, no âmbito das ofertas públicas de distribuição de ações.
 
 --- TEXTO NORMATIVO ---
 

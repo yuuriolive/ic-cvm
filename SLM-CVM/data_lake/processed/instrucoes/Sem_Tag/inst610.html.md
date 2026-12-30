@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 610
 - Data: 5/08/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM nº 497 , de 3 de junho de 2011. (Publicada no DOU de 06.08.19)
 
 --- TEXTO NORMATIVO ---
 

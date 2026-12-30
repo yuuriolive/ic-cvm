@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 02/26 — Ofertas Publicas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 02/26
-- Data: 
+- Data: 12/03/2026
 - Categoria (tag): Ofertas Publicas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre procedimentos a serem observados pelos coordenadores nos requerimentos de registro de ofertas públicas de distribuição de valores mobiliários (OPD) ou de aquisição de ações (OPA) em caso de indisponibilidade do Sistema SRE.
 
 --- TEXTO NORMATIVO ---
 

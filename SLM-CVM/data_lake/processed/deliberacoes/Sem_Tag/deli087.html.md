@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 87
 - Data: 2/05/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determina às Bolsas que informem, imediatamente, à SMI/CVM, quaisquer irregularidades operacionais ou regulamentares praticadas pelas sociedades corretoras-membros.
 
 --- TEXTO NORMATIVO ---
 

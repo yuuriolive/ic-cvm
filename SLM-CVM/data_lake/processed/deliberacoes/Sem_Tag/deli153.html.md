@@ -1,9 +1,9 @@
 # Deliberação CVM nº 153 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 153
-- Data: 
+- Data: 31/03/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Chefe do Departamento de Normas da Área Internacional da CVM com o fim de baixar Atos Declaratórios autorizando a constituição, no Brasil, de Carteira de Títulos e Valores Mobiliários e Conta Coletiva.
 
 --- TEXTO NORMATIVO ---
 

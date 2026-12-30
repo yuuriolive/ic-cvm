@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 495
 - Data: 20/04/2011
 - Categoria (tag): Clubes de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a elaboração e divulgação das Demonstrações Financeiras dos Clubes de Investimento.
 
 --- TEXTO NORMATIVO ---
 

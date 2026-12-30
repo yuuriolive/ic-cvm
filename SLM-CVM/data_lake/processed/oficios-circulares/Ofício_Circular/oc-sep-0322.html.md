@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 03/22 — Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 03/22
-- Data: 
+- Data: 13/05/2022
 - Categoria (tag): Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Comunicação sobre Demandas Societárias - Anexo I da Resolução CVM 80/2022.
 
 --- TEXTO NORMATIVO ---
 

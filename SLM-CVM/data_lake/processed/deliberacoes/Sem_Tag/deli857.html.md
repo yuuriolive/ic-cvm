@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 857
 - Data: 2/06/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 749 , de 15 de janeiro de 2016. (Publicada no DOU de 03.06.2020) (Retificada no DOU de 03.07.2020)
 
 --- TEXTO NORMATIVO ---
 

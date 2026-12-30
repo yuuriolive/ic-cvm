@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 619
 - Data: 6/02/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e revoga dispositivos da Instrução CVM nº 592 , de 17 de novembro de 2017. (Publicada no DOU de 07.02.2020)
 
 --- TEXTO NORMATIVO ---
 

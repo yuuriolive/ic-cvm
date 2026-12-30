@@ -3,7 +3,7 @@
 - Norma: Ofício-Circular CVM/SNC/SEP 01/05
 - Data: 13/12/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação sobre a elaboração de Informações Contábeis pelas Companhias Abertas.
 
 --- TEXTO NORMATIVO ---
 

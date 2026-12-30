@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 431
 - Data: 29/05/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 331/00 e 332/00 .
 
 --- TEXTO NORMATIVO ---
 

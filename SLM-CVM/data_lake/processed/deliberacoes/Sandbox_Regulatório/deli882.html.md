@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 882
 - Data: 31/05/2022
 - Categoria (tag): Sandbox Regulatório
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 877 , de 27 de dezembro de 2021. (Publicada no DOU de 01.06.2022)
 
 --- TEXTO NORMATIVO ---
 

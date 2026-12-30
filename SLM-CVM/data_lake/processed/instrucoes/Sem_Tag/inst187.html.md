@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 187
 - Data: 28/04/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atualização monetária das demonstrações contábeis, a partir de janeiro de 1992.
 
 --- TEXTO NORMATIVO ---
 

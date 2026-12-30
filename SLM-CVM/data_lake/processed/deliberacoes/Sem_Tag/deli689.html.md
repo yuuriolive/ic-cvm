@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 689
 - Data: 19/10/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Futura Agente Autônomo de Investimentos S/S Ltda., Sr. Adriano Maia Moreno e Sr. Moacy Veiga de Bulhões; Futurainvest SPE 1 Ltda., Sr. Daniel de Almeida Lopes e Sr. Henrique Manoel Santos Souza.
 
 --- TEXTO NORMATIVO ---
 

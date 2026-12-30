@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 03 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 03
-- Data: 
+- Data: 23/12/1977
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Resolução 454 do BACEN, que dispõe sobre Processo Administrativo.
 
 --- TEXTO NORMATIVO ---
 

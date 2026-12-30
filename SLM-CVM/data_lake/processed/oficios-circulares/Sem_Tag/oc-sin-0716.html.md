@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN nº 7/2016 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN nº 7/2016
-- Data: 
+- Data: 06/10/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos acerca do envio de informações periódicas e eventuais relativas a Fundos de Investimento Imobiliário.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Ofício Circular CVM/SRE 05/24
 - Data: 19/01/2015
 - Categoria (tag): Ofertas Publicas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação acerca da distribuição pública de Letras de Crédito do Desenvolvimento - LCD.
 
 --- TEXTO NORMATIVO ---
 

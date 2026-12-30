@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 624
 - Data: 28/01/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o documento de revisão nº 01 referente aos Pronunciamentos CPC 02, CPC 03, CPC 16, CPC 26 e CPC 36 e à Orientação Técnica OCPC 01 emitidos pelo Comitê de Pronunciamentos Contábeis.
 
 --- TEXTO NORMATIVO ---
 

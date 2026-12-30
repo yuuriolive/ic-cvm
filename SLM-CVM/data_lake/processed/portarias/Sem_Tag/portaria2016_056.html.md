@@ -1,9 +1,9 @@
 # Portaria CVM/PTE Nº 56/2016 — (Sem Tag)
 - Órgão: CVM
 - Norma: Portaria CVM/PTE Nº 56/2016
-- Data: 
+- Data: 09/03/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova as regras contidas no Manual de Fiscalização de Contratos.
 
 --- TEXTO NORMATIVO ---
 

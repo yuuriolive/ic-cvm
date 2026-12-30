@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 148
 - Data: 8/07/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Diretor de Normas da CVM com o fim de baixar Atos Declaratórios autorizando a constituição de Carteira de Títulos e Valores Mobiliários-Conta Coletiva (no Brasil).
 
 --- TEXTO NORMATIVO ---
 

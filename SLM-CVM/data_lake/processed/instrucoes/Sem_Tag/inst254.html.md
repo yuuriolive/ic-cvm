@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 254
 - Data: 19/09/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza a criação de fundos mútuos de investimento em ações - carteira livre destinados exclusivamente a investidores qualificados e altera dispositivos da Instrução 215/94 .
 
 --- TEXTO NORMATIVO ---
 

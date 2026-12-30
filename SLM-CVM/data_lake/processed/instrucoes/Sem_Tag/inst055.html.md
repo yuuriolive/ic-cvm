@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 55
 - Data: 20/10/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o disposto no inciso XXVIII da Instrução CVM nº 03 , de 17.08.78 (cancelamento de registro de companhia aberta).
 
 --- TEXTO NORMATIVO ---
 

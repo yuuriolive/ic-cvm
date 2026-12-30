@@ -1,9 +1,9 @@
 # Deliberação CVM nº 443 — Intermediários
 - Órgão: CVM
 - Norma: Deliberação CVM nº 443
-- Data: 
+- Data: 16/07/2002
 - Categoria (tag): Intermediários
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Utilização, por participantes do mercado de valores mobiliários, de pesquisas de opinião pública relativas às eleições ou aos candidatos, para conhecimento público.
 
 --- TEXTO NORMATIVO ---
 

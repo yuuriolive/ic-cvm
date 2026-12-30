@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 52
 - Data: 18/06/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a Correção Monetária complementar com base na OTN de Cz$ 106,40 (cento e quarenta e seis cruzados e quarenta centavos).
 
 --- TEXTO NORMATIVO ---
 

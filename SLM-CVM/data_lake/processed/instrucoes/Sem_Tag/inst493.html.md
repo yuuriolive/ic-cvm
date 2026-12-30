@@ -1,9 +1,9 @@
 # Instrução CVM nº 493 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 493
-- Data: 
+- Data: 24/03/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM 332/00 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 578
 - Data: 25/06/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Premium Intermediação, Administração e Participação Ltda e Srs. Ailton Rattis, Alexandre Audino Campos e Lucimara de Carvalho Gouveia.
 
 --- TEXTO NORMATIVO ---
 

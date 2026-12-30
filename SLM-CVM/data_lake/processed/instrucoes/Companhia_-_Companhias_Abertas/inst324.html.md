@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 324
 - Data: 19/01/2000
 - Categoria (tag): Companhia , Companhias Abertas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Fixa escala reduzindo, em função do capital social, as porcentagens mínimas de participação acionária necessárias ao pedido de instalação de Conselho Fiscal de companhia aberta previsto no § 2° do art. 161 da Lei nº 6.404, de 15 de dezembro de 1976.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 500
 - Data: 17/02/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que o BNP Paribas Brain Fundo de Investimento para Investidores Não Residentes, administrado pelo Banco BNP Paribas Brasil S/A não se encontra registrado nesta CVM.
 
 --- TEXTO NORMATIVO ---
 

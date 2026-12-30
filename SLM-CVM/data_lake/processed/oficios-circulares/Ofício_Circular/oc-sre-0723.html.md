@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 07/23 — Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 07/23
-- Data: 
+- Data: 03/07/2023
 - Categoria (tag): Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novas orientações sobre procedimentos a serem observados pelos coordenadores nos requerimentos de registro automático de ofertas públicas de distribuição de valores mobiliários - Resolução CVM nº 160/2022.
 
 --- TEXTO NORMATIVO ---
 

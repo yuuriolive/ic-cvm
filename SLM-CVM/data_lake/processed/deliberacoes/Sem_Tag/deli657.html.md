@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 657
 - Data: 07/02/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 390/01 .
 
 --- TEXTO NORMATIVO ---
 

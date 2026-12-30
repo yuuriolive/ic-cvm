@@ -1,9 +1,9 @@
 # Instrução CVM nº 466 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 466
-- Data: 
+- Data: 12/03/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 441/06 .
 
 --- TEXTO NORMATIVO ---
 

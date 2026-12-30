@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 392
 - Data: 8/05/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a suspensão de registro de companhia aberta - Indústrias Químicas do Norte S.A. - Quimicanorte.
 
 --- TEXTO NORMATIVO ---
 

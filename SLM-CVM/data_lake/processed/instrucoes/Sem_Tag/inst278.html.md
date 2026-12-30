@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 278
 - Data: 8/05/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, o funcionamento e a administração dos Fundos Mútuos de Investimento em Empresas emergentes - Capital Estrangeiro.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 391
 - Data: 16/07/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Participações.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 884
 - Data: 30/11/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspensão de oferta pública de valor mobiliário com o fim de prevenir situação anormal de mercado. (Publicada no DOU de 02.12.2022)
 
 --- TEXTO NORMATIVO ---
 

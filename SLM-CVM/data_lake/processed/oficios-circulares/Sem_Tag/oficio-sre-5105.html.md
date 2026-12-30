@@ -1,9 +1,9 @@
 # Ofício CVM/SRE 51/05 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício CVM/SRE 51/05
-- Data: 
+- Data: 19/01/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Envio dos documentos eventuais dos fundos de investimento imobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 250
 - Data: 14/06/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 243/96 .
 
 --- TEXTO NORMATIVO ---
 

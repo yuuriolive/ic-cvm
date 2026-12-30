@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 505
 - Data: 19/06/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento do IBRACON sobre Eventos Subseqüentes à Data do Balanço Patrimonial.
 
 --- TEXTO NORMATIVO ---
 

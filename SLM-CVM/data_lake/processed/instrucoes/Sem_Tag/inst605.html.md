@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 605
 - Data: 25/01/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos às Instruções CVM nº 476 , de 16 de janeiro de 2009, nº 521 , de 25 de abril de 2012, e nº 555 , de 17 de dezembro de 2014. (Publicada no DOU de 28.01.19)
 
 --- TEXTO NORMATIVO ---
 

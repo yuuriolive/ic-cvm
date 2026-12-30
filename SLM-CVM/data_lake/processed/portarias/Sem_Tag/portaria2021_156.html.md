@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 156/2021
 - Data: 31/08/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Regulamenta a estrutura organizacional dedicada à concepção, ao planejamento e à implementação de diretrizes de segurança da informação.
 
 --- TEXTO NORMATIVO ---
 

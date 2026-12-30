@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 65
 - Data: 19/05/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atualização da Tabela de Corretagens adotada pelos membros das Bolsas de Valores.
 
 --- TEXTO NORMATIVO ---
 

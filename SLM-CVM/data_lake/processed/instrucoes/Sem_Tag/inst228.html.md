@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 228
 - Data: 23/12/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 215/94 , que dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de investimento em ações, fundos de investimento em ações carteira livre e fundos de investimento em quotas de fundo mútuo de investimento em ações.
 
 --- TEXTO NORMATIVO ---
 

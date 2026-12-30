@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 04/2021 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 04/2021
-- Data: 
+- Data: 30/08/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Melhores práticas para a realização, por parte dos intermediários, de procedimentos de liquidação compulsória de posições abertas detidas pelos clientes, em especial em mercados de liquidação futura.
 
 --- TEXTO NORMATIVO ---
 

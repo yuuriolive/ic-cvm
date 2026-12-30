@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 07/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 07/19
-- Data: 
+- Data: 19/06/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Implantação de novos campos no Informe Mensal de FIDC - Instrução CVM nº 576/16
 
 --- TEXTO NORMATIVO ---
 

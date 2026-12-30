@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SNC 01/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SNC 01/12
-- Data: 
+- Data: 04/12/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação sobre os deveres e responsabilidades dos administradores e dos auditores independentes, na elaboração e divulgação de informações contábeis dos Fundos de Investimento em Direitos Creditórios (“FIDC”).
 
 --- TEXTO NORMATIVO ---
 

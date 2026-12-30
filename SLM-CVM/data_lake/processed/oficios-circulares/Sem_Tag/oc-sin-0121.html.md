@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 01/21 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 01/21
-- Data: 
+- Data: 18/02/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação do artigo 2º, VI, da Instrução 555.
 
 --- TEXTO NORMATIVO ---
 

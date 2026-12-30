@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 02/14 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 02/14
-- Data: 
+- Data: 21/03/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações referentes à nova versão do Sistema Empresas.Net versão 7.0.
 
 --- TEXTO NORMATIVO ---
 

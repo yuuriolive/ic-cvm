@@ -1,7 +1,7 @@
 # Resolução CVM nº 240 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 240
-- Data: Thu Mar 05 18:00:00 BRT 2026
+- Data: 05/03/2026
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera o Anexo Normativo II da Resolução CVM nº 175 , de 23 de dezembro de 2022.
 

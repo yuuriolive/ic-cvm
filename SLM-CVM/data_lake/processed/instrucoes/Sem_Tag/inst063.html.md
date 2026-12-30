@@ -1,9 +1,9 @@
 # Instrução CVM nº 63 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 63
-- Data: 
+- Data: 31/03/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a correção monetária das Demonstrações Financeiras das companhias abertas a partir do mês de janeiro de 1987.
 
 --- TEXTO NORMATIVO ---
 

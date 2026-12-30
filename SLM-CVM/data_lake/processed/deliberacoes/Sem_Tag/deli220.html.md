@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 220
 - Data: 14/08/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alerta os participantes do mercado de valores mobiliários e o público em geral de que a Avaupac - Administradora de Valores Mobiliários S/C Ltda. não está autorizada, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

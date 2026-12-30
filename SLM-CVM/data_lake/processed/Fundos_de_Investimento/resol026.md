@@ -1,7 +1,7 @@
 # Resolução CVM nº 26 — Fundos de Investimento
 - Órgão: CVM
 - Norma: Resolução CVM nº 26
-- Data: Wed Mar 31 18:46:00 BRT 2021
+- Data: 31/03/2021
 - Categoria (tag): Fundos de Investimento
 - Assunto (ementa): Dispõe sobre a postergação dos prazos para entrega de determinadas informações dos fundos de investimento e do formulário de referência dos administradores de carteiras de valores mobiliários. (Publicada no DOU de 06.04.2021)
 

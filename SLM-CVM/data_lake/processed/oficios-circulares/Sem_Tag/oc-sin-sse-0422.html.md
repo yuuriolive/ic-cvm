@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN/SSE 04/22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN/SSE 04/22
-- Data: 
+- Data: 29/12/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações complementares sobre a incidência e o recolhimento da taxa de fiscalização dos mercados de títulos e valores mobiliários de que trata a lei nº 7.940/1989.
 
 --- TEXTO NORMATIVO ---
 

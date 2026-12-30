@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 350
 - Data: 3/04/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Instrução 296/98 , que dispõe sobre o registro de distribuição pública de títulos ou contratos de investimento coletivo.
 
 --- TEXTO NORMATIVO ---
 

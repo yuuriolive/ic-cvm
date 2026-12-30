@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 8
 - Data: 8/01/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determina que as companhias abertas deverão adotar os procedimentos a seguir indicados para elaboração e apresentação das DF's previstas na Lei 6.404/76, no que se refere à variação cambial especial decorrente das alterações das taxas de câmbio havidas no exercício social que incluir o mês de dezembro de 1979.
 
 --- TEXTO NORMATIVO ---
 

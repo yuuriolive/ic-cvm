@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 72
 - Data: 30/11/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre Atualização Monetária de Dividendos.
 
 --- TEXTO NORMATIVO ---
 

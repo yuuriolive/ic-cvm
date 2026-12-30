@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 680
 - Data: 24/07/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Sr. Leandro Marciano César.
 
 --- TEXTO NORMATIVO ---
 

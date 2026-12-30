@@ -1,9 +1,9 @@
-# Resolução CVM nº 156 — Normas Contabeis
+# Nota Explicativa CVM nº 156 — Normas Contabeis
 - Órgão: CVM
-- Norma: Resolução CVM nº 156
+- Norma: Nota Explicativa CVM nº 156
 - Data: 23/06/2022
 - Categoria (tag): Normas Contabeis
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Ref.: Resolução CVM nº 156 , de 23 de junho de 2022, que dispõe sobre a divulgação voluntária de informações de natureza não contábil denominadas LAJIDA e LAJIR.
 
 --- TEXTO NORMATIVO ---
 

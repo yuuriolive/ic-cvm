@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 399
 - Data: 21/11/2003
 - Categoria (tag): Fundos de Investimento , Fundos de Investimento em Direitos Creditórios
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Regulamenta a constituição e o funcionamento de fundos de Investimento em direitos creditórios no âmbito do Programa de Incentivo à Implementação de Projetos de Interesse Social - FIDC-PIPS, nos termos da Lei nº 10.735/03.
 
 --- TEXTO NORMATIVO ---
 

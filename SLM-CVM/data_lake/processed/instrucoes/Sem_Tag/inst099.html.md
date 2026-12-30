@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 99
 - Data: 13/06/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a remessa de relação de comitentes à CVM.
 
 --- TEXTO NORMATIVO ---
 

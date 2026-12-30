@@ -1,9 +1,9 @@
-# Instrução CVM nº 084 — (Sem Tag)
+# Nota Explicativa CVM nº 084 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 084
+- Norma: Nota Explicativa CVM nº 084
 - Data: 21/09/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 084/88 , que tem duplo objetivo: desburocratizar o processo de negociação de pequenas ordens de compra e facilitar o acesso do pequeno investidor ao Mercado de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

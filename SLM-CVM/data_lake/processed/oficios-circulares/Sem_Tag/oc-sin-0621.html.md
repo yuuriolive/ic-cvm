@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 06/21 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 06/21
-- Data: 
+- Data: 22/06/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Entrada em vigor do novo Sistema de Gestão de Fundos de Investimento (SGF)
 
 --- TEXTO NORMATIVO ---
 

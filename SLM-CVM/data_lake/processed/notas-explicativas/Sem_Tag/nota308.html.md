@@ -1,9 +1,9 @@
-# Instrução CVM nº 308 — (Sem Tag)
+# Nota Explicativa CVM nº 308 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 308
+- Norma: Nota Explicativa CVM nº 308
 - Data: 14/05/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 308/99 , que dispõe sobre o registro e o exercício da atividade de auditoria independente no âmbito do mercado de valores mobiliários, define os deveres e as responsabilidades dos administradores das entidades auditadas no relacionamento com os auditores independentes, e revoga as Instruções CVM 216/94 e CVM 275/98 .
 
 --- TEXTO NORMATIVO ---
 

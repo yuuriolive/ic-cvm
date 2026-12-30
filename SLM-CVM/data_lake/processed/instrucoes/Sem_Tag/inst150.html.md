@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 150
 - Data: 10/07/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre documentos a serem fornecidos pelos integrantes do sistema de distribuição de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

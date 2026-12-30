@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 02/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 02/18
-- Data: 
+- Data: 12/12/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Registros contábeis referentes ao reconhecimento de receita nos contratos de compra e venda de unidade imobiliária não concluída nas companhias abertas do setor de incorporação imobiliária, a serem observados na elaboração das Demonstrações Financeiras para o exercício social encerrado em 31.12.2018
 
 --- TEXTO NORMATIVO ---
 

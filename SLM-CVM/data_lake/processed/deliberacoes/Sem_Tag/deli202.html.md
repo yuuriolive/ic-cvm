@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 202
 - Data: 25/10/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece procedimentos a serem seguidos nos pedidos de recurso ao Colegiado de decisões dos Superintendentes da CVM.
 
 --- TEXTO NORMATIVO ---
 

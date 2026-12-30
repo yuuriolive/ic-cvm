@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SNC/SEP 04/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SNC/SEP 04/20
-- Data: 
+- Data: 01/12/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação quanto a aspectos relevantes do CPC n. 47 - IFRS n. 15 e do CPC n. 48 – IFRS n. 9 a serem observados na elaboração das Demonstrações Contábeis das Companhias Transmissoras de Energia Elétrica.
 
 --- TEXTO NORMATIVO ---
 

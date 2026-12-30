@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 85
 - Data: 11/04/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende, em caráter excepcional, a obrigatoriedade de publicação de Demonstrações Financeiras, relativas a exercícios sociais encerrados até 15.03.90, nos termos da alínea "a", inciso I da Instrução 02/78 .
 
 --- TEXTO NORMATIVO ---
 

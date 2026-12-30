@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 155
 - Data: 07/08/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a simplificação dos requisitos exigidos para obtenção de registro de distribuição de notas promissórias e dispensa de registro de companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

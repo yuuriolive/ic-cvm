@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 06/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 06/19
-- Data: 
+- Data: 13/08/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Reapresentação do FRE - Item 13.11, do anexo 24, da Instrução CVM nº 480/09
 
 --- TEXTO NORMATIVO ---
 

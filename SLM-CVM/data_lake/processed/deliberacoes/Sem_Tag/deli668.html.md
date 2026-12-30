@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 668
 - Data: 09/08/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 36(R2) do Comitê de Pronunciamentos Contábeis que trata de demonstrações consolidadas.
 
 --- TEXTO NORMATIVO ---
 

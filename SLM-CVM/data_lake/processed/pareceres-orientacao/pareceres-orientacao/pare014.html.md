@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 14
 - Data: 14/12/1987
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos a serem observados pelas cias. abertas na elaboração e divulgação de demonstrações contábeis complementares em moeda de capacidade aquisitiva constante. Inteligência de dispositivos da Instrução 64/87 .
 
 --- TEXTO NORMATIVO ---
 

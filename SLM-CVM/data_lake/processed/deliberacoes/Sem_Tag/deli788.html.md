@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 788
 - Data: 21/12/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 12 referente aos Pronunciamentos Técnicos CPC 01 (R1), CPC 02 (R2), CPC 04 (R1), CPC 07 (R1), CPC 10 (R1), CPC 11, CPC 15 (R1), CPC 16 (R1), CPC 18 (R2), CPC 20 (R1), CPC 21 (R1), CPC 23, CPC 24, CPC 25, CPC 26 (R1), CPC 27, CPC 28, CPC 31, CPC 32, CPC 37 (R1), CPC 39, CPC 40 (R1), CPC 41, CPC 45 e CPC 46 e às Interpretações Técnicas ICPC 01 (R1), ICPC 03, ICPC 13, e ICPC 16 emitidos pelo Comitê de Pronunciamentos Contábeis - CPC.
 
 --- TEXTO NORMATIVO ---
 

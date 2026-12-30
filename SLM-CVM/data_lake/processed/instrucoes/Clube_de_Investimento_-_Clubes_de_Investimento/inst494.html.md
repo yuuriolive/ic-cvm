@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 494
 - Data: 20/04/2011
 - Categoria (tag): Clube de Investimento , Clubes de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, a administração, o funcionamento, a divulgação de informações e a distribuição de cotas dos Clubes de Investimento.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 80
 - Data: 22/06/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece procedimentos a serem observados pelos fundos mútuos de ações para aceitar integralização, em ações, de quotas de sua emissão.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 04/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 04/20
-- Data: 
+- Data: 16/04/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova funcionalidade do Sistema Empresas.NET.
 
 --- TEXTO NORMATIVO ---
 

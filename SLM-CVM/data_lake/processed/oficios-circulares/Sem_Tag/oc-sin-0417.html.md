@@ -1,9 +1,9 @@
 # Oficio circular CVM/SIN 04/17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Oficio circular CVM/SIN 04/17
-- Data: 
+- Data: 19/12/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Refere-se à contabilização de despesas dos fundos de investimento por meio da taxa de administração, considerando-se o art. 132 da Instrução CVM 555/14.
 
 --- TEXTO NORMATIVO ---
 

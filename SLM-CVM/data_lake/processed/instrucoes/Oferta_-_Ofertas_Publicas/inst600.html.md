@@ -1,9 +1,9 @@
 # Instrução CVM nº 600 — Oferta , Ofertas Publicas
 - Órgão: CVM
 - Norma: Instrução CVM nº 600
-- Data: 
+- Data: 01/08/2018
 - Categoria (tag): Oferta , Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o regime dos Certificados de Recebíveis do Agronegócio objeto de oferta pública de distribuição, e altera dispositivos da Instrução CVM nº 400 , de 29 de dezembro de 2003, da Instrução CVM nº 414 , de 30 de dezembro de 2004, da Instrução CVM nº 476 , de 16 de janeiro de 2009, da Instrução CVM nº 480 , de 7 de dezembro de 2009, e da Instrução CVM nº 583 , de 20 de dezembro de 2016. (Publicada no DOU de 02.08.18) (Retificada no DOU de 30.08.18)
 
 --- TEXTO NORMATIVO ---
 

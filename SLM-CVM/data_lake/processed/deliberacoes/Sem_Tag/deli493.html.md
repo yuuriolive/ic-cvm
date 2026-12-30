@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 493
 - Data: 29/11/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Marcos Lenzi não se encontra habilitado a oferecer publicamente quaisquer títulos ou contratos de investimento coletivo.
 
 --- TEXTO NORMATIVO ---
 

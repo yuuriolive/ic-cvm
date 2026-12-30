@@ -1,9 +1,9 @@
 # Instrução CVM nº 140 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 140
-- Data: 
+- Data: 20/03/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a composição da carteira de títulos e valores mobiliários dos fundos de conversão - Capital Estrangeiro e Fundos de Conversão - Capital Estrangeiro (Áreas Incentivadas).
 
 --- TEXTO NORMATIVO ---
 

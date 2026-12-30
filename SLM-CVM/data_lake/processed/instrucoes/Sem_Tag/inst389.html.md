@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 389
 - Data: 3/06/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 205/94 .
 
 --- TEXTO NORMATIVO ---
 

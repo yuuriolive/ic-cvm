@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 435
 - Data: 5/07/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 209/94 , 356/01 , 391/03 , 398/03 , e 399/03 .
 
 --- TEXTO NORMATIVO ---
 

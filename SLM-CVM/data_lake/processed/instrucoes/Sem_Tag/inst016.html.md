@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 16
 - Data: 10/11/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a sistemática de arrecadação e distribuição das anuidades pagas às Bolsas de Valores pelas empresas beneficiárias dos Fundos de Investimentos Regionais e Setoriais (FINOR, FINAM, FISET e FUNRES).
 
 --- TEXTO NORMATIVO ---
 

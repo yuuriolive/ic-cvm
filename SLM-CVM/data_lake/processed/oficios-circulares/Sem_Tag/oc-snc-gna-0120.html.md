@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SNC/GNA 01/2020 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SNC/GNA 01/2020
-- Data: 
+- Data: 09/04/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos relacionados à atuação do auditor contábil independente no âmbito do mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

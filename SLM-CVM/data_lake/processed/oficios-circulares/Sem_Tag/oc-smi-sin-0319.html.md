@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI/SIN 03/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI/SIN 03/19
-- Data: 
+- Data: 11/06/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novas rotinas na Instrução CVM 301 decorrentes da Lei nº 13.810, de 8 de março de 2019.
 
 --- TEXTO NORMATIVO ---
 

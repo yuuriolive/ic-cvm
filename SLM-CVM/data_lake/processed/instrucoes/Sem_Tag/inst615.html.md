@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 615
 - Data: 2/10/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e revoga dispositivos das Instruções CVM 153 , de 24 de julho de 1991; 186 , de 17 de março de 1992; 227 , de 23 de dezembro de 1994; 279 , de 14 de maio de 1998; 356 , de 17 de dezembro de 2001; 359 , de 22 de janeiro de 2002; 398 , de 28 de outubro de 2003; 399 , de 21 de novembro 2003; 462 , de 26 de novembro de 2007; 472 , de 31 de outubro de 2008; 555 , de 17 de dezembro de 2014 e 578 , de 30 de agosto de 2016. (Publicada no DOU de 03.10.19)
 
 --- TEXTO NORMATIVO ---
 

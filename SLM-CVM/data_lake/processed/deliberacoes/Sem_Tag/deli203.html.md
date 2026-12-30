@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 203
 - Data: 28/10/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a Deliberação 200/96 e determina que a Trikem S/A divulgue fato relevante.
 
 --- TEXTO NORMATIVO ---
 

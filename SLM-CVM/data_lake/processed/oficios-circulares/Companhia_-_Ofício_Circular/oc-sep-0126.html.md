@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 01/26 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 01/26
-- Data: 
+- Data: 26/03/2026
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Criação de novas associações no Sistema Empresas.NET - Companhias de Menor Porte (CMP) - Resolução CVM nº 232/25.
 
 --- TEXTO NORMATIVO ---
 

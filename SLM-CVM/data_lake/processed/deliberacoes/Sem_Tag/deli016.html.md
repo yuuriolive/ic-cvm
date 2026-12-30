@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 16
 - Data: 24/02/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprovação do Colegiado para a Instauração de Inquérito Administrativo para apurar atos ilegais e práticas não eqüitativas de administradores de companhias abertas, dos intermediários e dos demais participantes do MVM.
 
 --- TEXTO NORMATIVO ---
 

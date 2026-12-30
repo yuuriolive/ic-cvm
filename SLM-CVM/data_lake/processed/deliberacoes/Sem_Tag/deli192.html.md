@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 192
 - Data: 11/07/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determina suspensão do exercício das atividades de intermediação no mercado de valores mobiliários da AC-ASSESSORIA E ADMINISTRAÇÃO LTDA.
 
 --- TEXTO NORMATIVO ---
 

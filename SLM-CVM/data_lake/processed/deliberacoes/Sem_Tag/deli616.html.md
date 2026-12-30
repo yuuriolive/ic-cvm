@@ -1,9 +1,9 @@
 # Deliberação CVM nº 616 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 616
-- Data: 
+- Data: 22/12/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 06 do Comitê de Pronunciamentos Contábeis, que trata de hedge de investimento líquido em operação no exterior.
 
 --- TEXTO NORMATIVO ---
 

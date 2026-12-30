@@ -1,9 +1,9 @@
 # Deliberação CVM nº 537 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 537
-- Data: 
+- Data: 04/03/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Estrutura Organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

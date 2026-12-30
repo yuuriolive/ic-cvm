@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto CVM/SEP/SIN/SMI/SNC/SSE 1/21 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto CVM/SEP/SIN/SMI/SNC/SSE 1/21
-- Data: 
+- Data: 09/08/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Funcionalidade “Arquivos para Download”
 
 --- TEXTO NORMATIVO ---
 

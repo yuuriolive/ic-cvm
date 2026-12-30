@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 351
 - Data: 21/08/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Paulo Joaquim Antonio não está autorizado, por esta Autarquia, a exercer a atividade de auditoria independente no âmbito do mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

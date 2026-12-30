@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 280
 - Data: 25/09/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Composição da Comissão Consultiva sobre Regulação de Fundos de Investimento Imobiliário.
 
 --- TEXTO NORMATIVO ---
 

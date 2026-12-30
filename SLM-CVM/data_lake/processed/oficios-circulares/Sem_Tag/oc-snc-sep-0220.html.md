@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 02/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 02/20
-- Data: 
+- Data: 10/03/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Efeitos do Coronavírus nas Demonstrações Financeiras
 
 --- TEXTO NORMATIVO ---
 

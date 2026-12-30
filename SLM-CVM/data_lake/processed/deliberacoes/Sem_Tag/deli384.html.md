@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 384
 - Data: 17/04/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Carlos Roberto Pinheiro, Gerson Aires Rigonato, Paulo Henrique Torres de Carvalho, Francisco Bernardino Sena e José de Fátima Carnieto não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

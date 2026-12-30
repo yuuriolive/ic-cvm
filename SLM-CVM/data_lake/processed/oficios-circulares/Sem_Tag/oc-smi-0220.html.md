@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 02/2020 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 02/2020
-- Data: 
+- Data: 13/03/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Recomendações para os intermediários sobre adoção de plano de contingência em razão de possível situação de estresse operacional causada pela disseminação do COVID-19 (Coronavírus).
 
 --- TEXTO NORMATIVO ---
 

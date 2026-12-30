@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 594
 - Data: 15/09/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 25 do Comitê de Pronunciamentos Contábeis, que trata de provisões, passivos contingentes e ativos contingentes.
 
 --- TEXTO NORMATIVO ---
 

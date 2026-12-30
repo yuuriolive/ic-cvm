@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 316
 - Data: 15/10/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 302/99 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 371
 - Data: 27/06/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro contábil do ativo fiscal diferido decorrente de diferenças temporárias e de prejuízos fiscais e base negativa de contribuição social.
 
 --- TEXTO NORMATIVO ---
 

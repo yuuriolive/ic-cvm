@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 01/09 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 01/09
-- Data: 
+- Data: 30/01/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre as Demonstrações Contábeis de 2008.
 
 --- TEXTO NORMATIVO ---
 

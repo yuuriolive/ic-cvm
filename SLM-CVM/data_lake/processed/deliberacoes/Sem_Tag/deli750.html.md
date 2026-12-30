@@ -1,9 +1,9 @@
 # Deliberação CVM nº 750 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 750
-- Data: 
+- Data: 03/03/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários sem os competentes registros previstos na Lei n.º 6.385, de 7 de dezembro de 1976, na Instrução CVM n° 296, de 18 de dezembro de 1998, na Instrução CVM nº 400, de 29 de dezembro de 2003, e na Instrução CVM nº 480, de 7 de dezembro de 2009, ou sem a dispensa de registro prevista na Deliberação CVM n° 734, de 17 de março de 2015.
 
 --- TEXTO NORMATIVO ---
 

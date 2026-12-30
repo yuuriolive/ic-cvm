@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 622
 - Data: 17/04/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera, acrescenta e revoga dispositivos da Instrução CVM nº 481 , de 17 de dezembro de 2009. (Publicada no DOU de 20.04.2020) (Retificada no DOU de 22.04.2020)
 
 --- TEXTO NORMATIVO ---
 

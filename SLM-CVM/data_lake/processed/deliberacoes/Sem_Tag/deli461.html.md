@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 461
 - Data: 22/07/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o novo conceito de valor mobiliário e sua aplicação aos fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

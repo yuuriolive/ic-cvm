@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 02/23 — Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 02/23
-- Data: 
+- Data: 11/01/2023
 - Categoria (tag): Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Sistema para envio de informações relativas às ofertas de companhias securitizadoras (Resolução CVM 60 e Resolução CVM 160) e outros esclarecimentos relativos às operações de securitização (Lei 14.430).
 
 --- TEXTO NORMATIVO ---
 

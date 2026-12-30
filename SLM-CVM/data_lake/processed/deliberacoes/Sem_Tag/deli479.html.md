@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 479
 - Data: 18/02/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza à Embratel Participações S.A. a prática dos atos proibidos pela Deliberação 478/05 .
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 06/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 06/18
-- Data: 
+- Data: 08/06/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova funcionalidade relativa a substituição de administrador de fundo, no Sistema de Gestão de Fundos Estruturados - SGF.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 06/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 06/12
-- Data: 
+- Data: 11/12/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Avaliação de BDRs Nível 1 Não Patrocinados em Carteiras de Fundos de Investimento.
 
 --- TEXTO NORMATIVO ---
 

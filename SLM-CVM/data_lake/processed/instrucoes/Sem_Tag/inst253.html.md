@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 253
 - Data: 14/08/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Amplia o conceito de empresa emergente e reduz o valor da quota dos Fundos de que trata a Instrução 209/94 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 262
 - Data: 18/06/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensar do registro de distribuição secundária, previsto na Instrução 88/88 , a alienação de ações ordinárias de emissão da Companhia Riograndense de Telecomunicações - CRT.
 
 --- TEXTO NORMATIVO ---
 

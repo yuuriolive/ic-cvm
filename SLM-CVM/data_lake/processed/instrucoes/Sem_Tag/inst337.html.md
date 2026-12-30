@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 337
 - Data: 15/05/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 279/98 , que dispõe sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS destinados à aquisição de valores mobiliários, com recursos disponíveis da conta vinculada do Fundo de Garantia do Tempo de Serviço - FGTS.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/18
-- Data: 
+- Data: 31/01/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimento acerca da futura desativação da ferramenta "Download Múltiplo".
 
 --- TEXTO NORMATIVO ---
 

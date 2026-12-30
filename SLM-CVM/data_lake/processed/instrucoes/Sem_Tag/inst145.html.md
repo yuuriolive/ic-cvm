@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 145
 - Data: 10/05/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as normas técnicas de auditoria independente a serem observadas pelos Auditores Independentes registrados na CVM, em complemento às disposições contidas nas Instruções 04/78 e 38/84 .
 
 --- TEXTO NORMATIVO ---
 

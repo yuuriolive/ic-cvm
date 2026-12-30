@@ -1,7 +1,7 @@
 # Resolução CVM nº 236 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 236
-- Data: Tue Dec 09 17:16:00 BRST 2025
+- Data: 09/12/2025
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera as Resoluções CVM nº 47 , de 31 de agosto de 2021, e CVM nº 232 , de 3 de julho de 2025.
 

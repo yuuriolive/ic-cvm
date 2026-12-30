@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 355
 - Data: 31/08/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Elenca exigências a serem cumpridas pela Odebrecht S.A. por força da suspensão da oferta pública de compra de ações.
 
 --- TEXTO NORMATIVO ---
 

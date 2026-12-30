@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 758
 - Data: 07/12/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do art. 23 da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 558, de 25 de março de 2015.
 
 --- TEXTO NORMATIVO ---
 

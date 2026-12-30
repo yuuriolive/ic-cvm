@@ -1,9 +1,9 @@
 # Portaria CVM/PTE Nº 71/2025 — (Sem Tag)
 - Órgão: CVM
 - Norma: Portaria CVM/PTE Nº 71/2025
-- Data: 
+- Data: 02/06/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece a Estratégia de Uso de Software e de Serviços de Computação em Nuvem da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

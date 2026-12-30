@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 482
 - Data: 09/05/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nomeia administrador temporário para os fundos sob a administração do Banco Santos S.A. - em liquidação extrajudicial, e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

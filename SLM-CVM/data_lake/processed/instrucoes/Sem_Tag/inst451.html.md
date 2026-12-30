@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 451
 - Data: 03/04/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 398/03 .
 
 --- TEXTO NORMATIVO ---
 

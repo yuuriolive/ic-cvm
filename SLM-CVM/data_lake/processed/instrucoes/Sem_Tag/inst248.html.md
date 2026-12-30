@@ -1,9 +1,9 @@
 # Instrução CVM nº 248 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 248
-- Data: 
+- Data: 29/03/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a elaboração e a divulgação de demonstrações financeiras e informações trimestrais adaptadas às disposições contidas nos arts. 4º e 5º da Lei 9.249/95.
 
 --- TEXTO NORMATIVO ---
 

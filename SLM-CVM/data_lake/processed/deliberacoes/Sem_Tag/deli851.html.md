@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 851
 - Data: 14/04/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Estrutura Organizacional da CVM. (Publicada no DOU de 15.04.2020)
 
 --- TEXTO NORMATIVO ---
 

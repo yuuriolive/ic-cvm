@@ -1,7 +1,7 @@
 # Resolução CVM nº 66 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 66
-- Data: Fri Mar 04 10:00:00 BRT 2022
+- Data: 04/03/2022
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera a Resolução CVM nº 24 , de 5 de março de 2021.
 

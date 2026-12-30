@@ -1,7 +1,7 @@
 # Resolução CVM nº 86 — Ofertas Publicas
 - Órgão: CVM
 - Norma: Resolução CVM nº 86
-- Data: Thu Mar 31 12:00:00 BRT 2022
+- Data: 31/03/2022
 - Categoria (tag): Ofertas Publicas
 - Assunto (ementa): Dispõe sobre a oferta pública de distribuição de contratos de investimento coletivo hoteleiro e revoga a Instrução CVM nº 602 , de 27 de agosto de 2018.
 

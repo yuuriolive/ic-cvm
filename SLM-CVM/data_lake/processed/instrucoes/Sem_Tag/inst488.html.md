@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 488
 - Data: 16/12/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta artigos às Instruções 400/03 , 476/09 , 480/09 .
 
 --- TEXTO NORMATIVO ---
 

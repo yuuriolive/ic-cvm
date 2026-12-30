@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 614
 - Data: 3/09/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM nº 481 , de 17 de dezembro de 2009. (Publicada no DOU de 05.09.19)
 
 --- TEXTO NORMATIVO ---
 

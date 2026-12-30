@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 530
 - Data: 11/01/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Sr. LUIZ GUSTAVO FERNANDO ORTIZ e ICII International Consultant Limited.
 
 --- TEXTO NORMATIVO ---
 

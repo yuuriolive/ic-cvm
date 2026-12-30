@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 505
 - Data: 27/09/2011
 - Categoria (tag): Intermediários
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece normas e procedimentos a serem observados nas operações realizadas com valores mobiliários em mercados regulamentados de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

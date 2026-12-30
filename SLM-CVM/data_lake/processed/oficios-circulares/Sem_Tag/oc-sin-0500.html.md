@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 05/00 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 05/00
-- Data: 
+- Data: 25/07/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Recadastramento de Investidores Institucionais Estrangeiros – Anexo IV.
 
 --- TEXTO NORMATIVO ---
 

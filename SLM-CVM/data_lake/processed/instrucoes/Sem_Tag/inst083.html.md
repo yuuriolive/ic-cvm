@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 83
 - Data: 21/09/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores.
 
 --- TEXTO NORMATIVO ---
 

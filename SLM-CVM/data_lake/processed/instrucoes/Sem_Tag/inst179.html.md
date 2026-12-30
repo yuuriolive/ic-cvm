@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 179
 - Data: 13/02/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre fluxo de informações para acompanhamento de mercado, consideradas relevantes.
 
 --- TEXTO NORMATIVO ---
 

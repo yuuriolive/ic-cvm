@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 134
 - Data: 1/11/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe acerca da emissão de nota promissória para distribuição pública.
 
 --- TEXTO NORMATIVO ---
 

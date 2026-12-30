@@ -1,7 +1,7 @@
 # Resolução CVM nº 181 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 181
-- Data: Tue Mar 28 19:00:00 BRT 2023
+- Data: 28/03/2023
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera a Resolução CVM nº 175 , de 23 de dezembro de 2022. (Publicada no DOU de 30.03.2023) (Retificada no DOU de 31.03.2023 e 04.04.2023)
 

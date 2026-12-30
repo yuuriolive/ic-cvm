@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 03/26 — Administradores de Carteiras , Consultores de Valores Mobiliarios , Fundos de Investimento em Direitos Creditórios , Ofício Circular , Taxas/Débitos/Restituições
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 03/26
-- Data: 
+- Data: 11/09/2026
 - Categoria (tag): Administradores de Carteiras , Consultores de Valores Mobiliarios , Fundos de Investimento em Direitos Creditórios , Ofício Circular , Taxas/Débitos/Restituições
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Impossibilidade de vinculação da taxa de performance de FIDC à remuneração da consultoria.
 
 --- TEXTO NORMATIVO ---
 

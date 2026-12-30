@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 145
 - Data: 5/05/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a estrutura organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

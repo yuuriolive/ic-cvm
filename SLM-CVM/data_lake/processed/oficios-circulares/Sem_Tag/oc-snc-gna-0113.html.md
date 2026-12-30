@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC GNA 01/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC GNA 01/13
-- Data: 
+- Data: 08/02/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos relacionados à atuação do auditor no âmbito do mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 68
 - Data: 18/10/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o dever de comunicar e divulgar fato relevante referente à conversão de créditos externos para investimento em companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

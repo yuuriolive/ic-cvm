@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 414
 - Data: 30/12/2004
 - Categoria (tag): Companhias Securitizadoras
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro de companhia aberta para companhias securitizadoras de créditos imobiliários e de oferta pública de distribuição de Certificados de Recebíveis Imobiliários - CRI.
 
 --- TEXTO NORMATIVO ---
 

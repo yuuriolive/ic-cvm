@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 675
 - Data: 13/12/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Conceitual Básico do Comitê de Pronunciamentos Contábeis que dispõe sobre a Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro.
 
 --- TEXTO NORMATIVO ---
 

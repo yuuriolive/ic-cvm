@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 50
 - Data: 9/06/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Multa Cominatória.
 
 --- TEXTO NORMATIVO ---
 

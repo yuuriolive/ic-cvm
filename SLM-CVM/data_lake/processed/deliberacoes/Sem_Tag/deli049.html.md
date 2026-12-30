@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 49
 - Data: 9/06/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a multa cominatória a que está sujeita a companhia aberta que não efetuar o grupamento de suas ações ou a padronização das respectivas cautelas.
 
 --- TEXTO NORMATIVO ---
 

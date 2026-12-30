@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 331
 - Data: 6/04/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende a oferta pública voluntária de compra de ações emitidas por S.A. White Martins.
 
 --- TEXTO NORMATIVO ---
 

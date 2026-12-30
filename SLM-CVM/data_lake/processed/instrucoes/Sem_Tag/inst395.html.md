@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 395
 - Data: 23/09/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Acrescenta § 11 ao art. 10 da Instrução 387/03 , que dispõe sobre normas e procedimentos a serem observados nas operações realizadas com valores mobiliários, em pregão e em sistemas eletrônicos de negociação e de registro em bolsas de valores e bolsas de mercadorias e futuros e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 10/20 — Companhia
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 10/20
-- Data: 
+- Data: 29/10/2020
 - Categoria (tag): Companhia
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorrogação da utilização da versão 16.0 do Sistema Empresas.NET.
 
 --- TEXTO NORMATIVO ---
 

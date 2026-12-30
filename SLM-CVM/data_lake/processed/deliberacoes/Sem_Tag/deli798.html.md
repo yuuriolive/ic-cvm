@@ -1,9 +1,9 @@
 # Deliberação CVM nº 798 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 798
-- Data: 
+- Data: 01/08/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revogação de proibição temporária de atuação no âmbito de ofertas públicas de distribuição de valores mobiliários amparadas pelo regime específico da Instrução CVM n° 476, de 16 de janeiro de 2009. (Publicada no DOU de 03.08.18)
 
 --- TEXTO NORMATIVO ---
 

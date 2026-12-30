@@ -1,9 +1,9 @@
 # Deliberação CVM nº 899 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 899
-- Data: 
+- Data: 01/07/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do artigo 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Resolução CVM nº 21, de 25 de fevereiro de 2021.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 348
 - Data: 23/01/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre hipótese de infração grave, nos termos do disposto no art. 11, § 3°, da Lei nº 6.385/76.
 
 --- TEXTO NORMATIVO ---
 

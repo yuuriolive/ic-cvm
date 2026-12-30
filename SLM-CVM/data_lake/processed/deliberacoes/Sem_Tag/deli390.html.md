@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 390
 - Data: 08/05/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a celebração de Termo de Compromisso e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

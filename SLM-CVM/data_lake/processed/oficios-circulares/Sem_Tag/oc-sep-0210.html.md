@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 02/10 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 02/10
-- Data: 
+- Data: 02/03/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Programa para preenchimento e envio do Formulário Cadastral.
 
 --- TEXTO NORMATIVO ---
 

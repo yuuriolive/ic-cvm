@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 24 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 24
-- Data: 
+- Data: 27/11/1981
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Resolução CMN 702, de 26.08.81, que conceitua "situações anormais de mercado" para efeito do § 1° do art. 9° da Lei n° 6.385, de 07.12.76.
 
 --- TEXTO NORMATIVO ---
 

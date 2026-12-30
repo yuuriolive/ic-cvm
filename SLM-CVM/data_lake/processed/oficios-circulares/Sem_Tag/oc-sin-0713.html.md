@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 07/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 07/13
-- Data: 
+- Data: 02/09/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Arquivo Padrão XML da Lâmina de Informações Essenciais de FI.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 123/2022
 - Data: 30/08/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Enuncia a listagem dos atos normativos vigentes editados pela Comissão de Valores Mobiliários até 1º de agosto de 2022, nos termos do art. 19-A, I, do Decreto nº 10.139, de 28 de novembro de 2019.
 
 --- TEXTO NORMATIVO ---
 

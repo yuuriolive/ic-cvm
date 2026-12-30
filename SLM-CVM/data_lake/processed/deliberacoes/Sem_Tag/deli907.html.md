@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 907
 - Data: 15/04/2026
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Oferta irregular de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976.
 
 --- TEXTO NORMATIVO ---
 

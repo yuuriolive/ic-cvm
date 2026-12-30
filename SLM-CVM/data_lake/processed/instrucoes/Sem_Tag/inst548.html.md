@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 548
 - Data: 6/05/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera, acrescenta e revoga dispositivos da Instrução 400/03 .
 
 --- TEXTO NORMATIVO ---
 

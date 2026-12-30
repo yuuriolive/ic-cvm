@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 663
 - Data: 13/07/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários – Privatiers Asset Management e Sr. Cristiano Zen.
 
 --- TEXTO NORMATIVO ---
 

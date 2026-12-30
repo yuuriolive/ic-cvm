@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 94
 - Data: 04/01/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Acrescenta parágrafo único ao art. 11 da Instrução 82/88 , que dispõe sobre a administração de carteira de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

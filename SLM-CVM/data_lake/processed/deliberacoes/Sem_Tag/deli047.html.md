@@ -1,9 +1,9 @@
 # Deliberação CVM nº 47 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 47
-- Data: 
+- Data: 30/03/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Multa Cominatória.
 
 --- TEXTO NORMATIVO ---
 

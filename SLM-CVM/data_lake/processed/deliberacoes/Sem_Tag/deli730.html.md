@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 730
 - Data: 27/11/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 19 do Comitê de Pronunciamentos Contábeis, que trata de tributos.
 
 --- TEXTO NORMATIVO ---
 

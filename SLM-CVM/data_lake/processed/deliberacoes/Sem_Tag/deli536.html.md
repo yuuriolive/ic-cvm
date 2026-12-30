@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 536
 - Data: 29/02/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a dispensa de constituição e exigência, cobrança administrativa e cobrança judicial dos créditos tributários de titularidade da CVM de valores irrisórios cuja cobrança não justifique o custo respectivo.
 
 --- TEXTO NORMATIVO ---
 

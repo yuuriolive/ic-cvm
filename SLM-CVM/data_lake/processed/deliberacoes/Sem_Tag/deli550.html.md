@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 550
 - Data: 17/10/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a apresentação de informações sobre instrumentos financeiros derivativos em nota explicativa às informações trimestrais - ITR.
 
 --- TEXTO NORMATIVO ---
 

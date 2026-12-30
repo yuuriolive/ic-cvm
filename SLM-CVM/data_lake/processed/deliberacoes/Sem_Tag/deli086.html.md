@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 86
 - Data: 29/04/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Intima as companhias abertas a prestar à CVM, no prazo de três dias úteis, as informações que menciona - Lei 8.033/90 - Incidência IOF.
 
 --- TEXTO NORMATIVO ---
 

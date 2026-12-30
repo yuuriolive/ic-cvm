@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 194
 - Data: 05/08/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o valor nominal unitário mínimo para emissão de debêntures com cláusula de variação cambial previsto na Resolução CMN 1.833/91.
 
 --- TEXTO NORMATIVO ---
 

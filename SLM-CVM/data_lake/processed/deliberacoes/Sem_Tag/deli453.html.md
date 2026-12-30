@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 453
 - Data: 10/10/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participante do mercado de valores mobiliários e o público em geral sobre o fato de que a Agente Autônomo de Investimento Celi Binda não está autorizada por esta Autarquia a receber ou entregar a seus clientes numerário, títulos ou valores mobiliários, ou quaisquer outros valores.
 
 --- TEXTO NORMATIVO ---
 

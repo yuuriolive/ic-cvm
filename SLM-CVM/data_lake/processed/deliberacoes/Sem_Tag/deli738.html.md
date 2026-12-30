@@ -1,9 +1,9 @@
 # Deliberação CVM nº 738 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 738
-- Data: 
+- Data: 01/07/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários - Panela Futebol Clube Intermediações de Negócios Ltda ., Sr. Alex Fabiano Santos de Paula, Sr. Diego Fernandes, Sr. Evandro Nunes Junior, Sr. Gean Carlos Moreira Moraes, Sr. Menfis Augusto Nogueira e Silva e Sr. Roberto de Assis Moreira.
 
 --- TEXTO NORMATIVO ---
 

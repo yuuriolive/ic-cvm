@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 462
 - Data: 26/11/2007
 - Categoria (tag): Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o Fundo de Investimento do Fundo de Garantia do Tempo de Serviço.
 
 --- TEXTO NORMATIVO ---
 

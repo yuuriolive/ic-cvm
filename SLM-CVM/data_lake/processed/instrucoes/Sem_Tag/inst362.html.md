@@ -1,9 +1,9 @@
 # Instrução CVM nº 362 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 362
-- Data: 
+- Data: 05/03/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece regras transitórias a serem observadas pelas bolsas de mercadorias e de futuros.
 
 --- TEXTO NORMATIVO ---
 

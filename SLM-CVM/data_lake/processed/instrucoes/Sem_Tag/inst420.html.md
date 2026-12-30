@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 420
 - Data: 24/06/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o recolhimento da Taxa de Fiscalização de Títulos e Valores Mobiliários instituída pela Lei nº 7.940/89, altera a Instrução 110/89 e revoga a Instrução 112/90 , a Instrução 128/90 e a Instrução 219/94 .
 
 --- TEXTO NORMATIVO ---
 

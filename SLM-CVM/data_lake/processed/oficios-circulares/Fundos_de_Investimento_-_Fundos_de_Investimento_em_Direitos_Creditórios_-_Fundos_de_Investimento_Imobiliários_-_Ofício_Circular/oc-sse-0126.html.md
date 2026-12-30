@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 01/26 — Fundos de Investimento , Fundos de Investimento em Direitos Creditórios , Fundos de Investimento Imobiliários , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 01/26
-- Data: 
+- Data: 06/02/2026
 - Categoria (tag): Fundos de Investimento , Fundos de Investimento em Direitos Creditórios , Fundos de Investimento Imobiliários , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Envio das informações periódicas e as multas cominatórias ordinárias pelos atrasos.
 
 --- TEXTO NORMATIVO ---
 

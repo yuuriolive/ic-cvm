@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 102
 - Data: 4/01/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determina a suspensão da negociação no mercado secundário de balcão dos extratos demonstrativos dos créditos oriundos de empréstimo compulsório conversíveis em ações preferenciais nominativas classe "B" de emissão da ELETROBRÁS.
 
 --- TEXTO NORMATIVO ---
 

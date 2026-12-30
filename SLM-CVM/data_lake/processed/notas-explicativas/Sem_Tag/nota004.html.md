@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 04 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 04
-- Data: 
+- Data: 23/12/1977
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Resolução 457 do BACEN, que dispõe sobre Novo Conceito de Sociedade Anônima de Capital Aberto.
 
 --- TEXTO NORMATIVO ---
 

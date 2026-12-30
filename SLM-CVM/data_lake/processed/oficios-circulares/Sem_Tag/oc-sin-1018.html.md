@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 10/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 10/18
-- Data: 
+- Data: 17/09/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre ferramentas de gestão de liquidez para fundos de investimento abertos.
 
 --- TEXTO NORMATIVO ---
 

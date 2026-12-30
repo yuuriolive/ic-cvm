@@ -1,9 +1,9 @@
-# Instrução CVM nº 404 — (Sem Tag)
+# Nota Explicativa CVM nº 404 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 404
+- Norma: Nota Explicativa CVM nº 404
 - Data: 13/02/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 404/04 , que dispõe sobre o procedimento simplificado de registro e padrões de cláusulas e condições que devem ser adotados nas escrituras de emissão de debêntures destinadas à negociação em segmento especial de Bolsa de Valores ou entidades de Mercado de Balcão Organizado.
 
 --- TEXTO NORMATIVO ---
 

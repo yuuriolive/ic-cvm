@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 08/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 08/20
-- Data: 
+- Data: 18/05/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Companhias securitizadoras de créditos financeiros e competência da Comissão de Valores Mobiliários (CVM).
 
 --- TEXTO NORMATIVO ---
 

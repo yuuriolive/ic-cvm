@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 4
 - Data: 30/04/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Superintendente de Normas Contábeis e de Auditoria da CVM para baixar Atos Declaratórios autorizando o exercício de atividades de auditoria independente.
 
 --- TEXTO NORMATIVO ---
 

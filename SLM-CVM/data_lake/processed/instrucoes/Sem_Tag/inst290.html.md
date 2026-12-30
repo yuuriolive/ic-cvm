@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 290
 - Data: 11/09/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a aquisição, por companhias abertas, de ações de sua própria emissão, mediante operações com opções.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 04/23 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 04/23
-- Data: 
+- Data: 04/04/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Caracterização dos “tokens de recebíveis” ou “tokens de renda fixa” como valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

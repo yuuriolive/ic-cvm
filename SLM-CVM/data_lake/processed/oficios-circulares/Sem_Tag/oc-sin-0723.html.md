@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 07/23 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 07/23
-- Data: 
+- Data: 06/10/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação de dispositivos do Suplemento B da Resolução CVM nº 175
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI-SIN 04/17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI-SIN 04/17
-- Data: 
+- Data: 13/12/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Ofício-Circular dando publicidade da última versão da lista do Grupo de Ação Financeira contra a Lavagem de DInheiro e o Financiamento de Terrorismo (GAFI/FATF), que aponta as jurísdições com deficiências estratégicas de prevenção à lavagem de dinheiro e do financiamento do terrorismo.
 
 --- TEXTO NORMATIVO ---
 

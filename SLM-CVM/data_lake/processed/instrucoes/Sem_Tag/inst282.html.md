@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 282
 - Data: 26/06/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 165/91 .
 
 --- TEXTO NORMATIVO ---
 

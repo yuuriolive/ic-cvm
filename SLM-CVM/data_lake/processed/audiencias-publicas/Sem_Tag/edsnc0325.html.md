@@ -1,9 +1,9 @@
 # Consulta Pública SNC 03/25 — (Sem Tag)
 - Órgão: CVM
 - Norma: Consulta Pública SNC 03/25
-- Data: 
+- Data: 08/12/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Edital
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Deliberação CVM nº 109 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 109
-- Data: 
+- Data: 07/03/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Transfere para Brasília-DF, a partir desta data, os componentes organizacionais que menciona.
 
 --- TEXTO NORMATIVO ---
 

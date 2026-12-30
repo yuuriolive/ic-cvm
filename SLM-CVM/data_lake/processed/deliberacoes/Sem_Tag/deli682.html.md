@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 682
 - Data: 23/08/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Aliança Incórpori Incorporação & Planejamento Ltda, Sr. João Paulo Alves da Silva e Sr. Valdomiro Moisés dos Santos.
 
 --- TEXTO NORMATIVO ---
 

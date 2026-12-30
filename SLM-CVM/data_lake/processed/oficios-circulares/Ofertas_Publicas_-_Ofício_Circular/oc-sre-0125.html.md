@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 01/25 — Ofertas Publicas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 01/25
-- Data: 
+- Data: 28/04/2025
 - Categoria (tag): Ofertas Publicas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre requerimentos de registro automático de ofertas públicas de distribuição de FIAGRO e de Outros Títulos de Securitização (que não sejam Certificados de Recebíveis) - Lei nº 14.430 e Resoluções CVM nºs 60 e 160 - e ampliação do convênio com a Anbima.
 
 --- TEXTO NORMATIVO ---
 

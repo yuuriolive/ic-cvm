@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 374
 - Data: 6/08/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Acrescenta o parágrafo único ao art. 4º da Instrução 303/99 .
 
 --- TEXTO NORMATIVO ---
 

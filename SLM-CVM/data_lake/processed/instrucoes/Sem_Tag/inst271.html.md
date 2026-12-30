@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 271
 - Data: 28/01/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza a inclusão de quotas de Fundos de Investimento Financeiro como garantia de operações nas Bolsas de Valores e Bolsas de Futuros.
 
 --- TEXTO NORMATIVO ---
 

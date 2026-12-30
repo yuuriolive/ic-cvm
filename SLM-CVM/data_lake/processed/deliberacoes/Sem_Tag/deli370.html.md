@@ -1,9 +1,9 @@
 # Deliberação CVM nº 370 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 370
-- Data: 
+- Data: 01/12/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa do registro de distribuição secundária, previsto na Instrução 88/88 , a venda das ações e outros valores mobiliários do Banco Econômico S.A. - em Liquidação Extrajudicial.
 
 --- TEXTO NORMATIVO ---
 

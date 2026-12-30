@@ -1,9 +1,9 @@
 # Deliberação CVM nº 167 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 167
-- Data: 
+- Data: 29/03/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria a Comissão Consultiva sobre relações institucionais internacionais.
 
 --- TEXTO NORMATIVO ---
 

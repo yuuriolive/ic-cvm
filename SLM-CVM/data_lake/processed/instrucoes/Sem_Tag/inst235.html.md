@@ -1,9 +1,9 @@
 # Instrução CVM nº 235 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 235
-- Data: 
+- Data: 23/03/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a divulgação, em Nota Explicativa, do valor de mercado dos instrumentos financeiros, reconhecidos ou não nas demonstrações financeiras das companhias abertas e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

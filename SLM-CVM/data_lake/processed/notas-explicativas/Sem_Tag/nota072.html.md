@@ -1,9 +1,9 @@
-# Instrução CVM nº 072 — (Sem Tag)
+# Nota Explicativa CVM nº 072 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 072
-- Data: 
+- Norma: Nota Explicativa CVM nº 072
+- Data: 30/11/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 072/87 , que dispõe sobre atualização monetária de dividendos.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC 01/04 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC 01/04
-- Data: 
+- Data: 30/06/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Artigo 31 da Instrução CVM N° 308/99 - Rotatividade dos Auditores Independentes.
 
 --- TEXTO NORMATIVO ---
 

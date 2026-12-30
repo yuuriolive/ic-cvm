@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 835
 - Data: 10/12/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 00 (R2) – Estrutura Conceitual para Relatório Financeiro emitido pelo Comitê de Pronunciamentos Contábeis - CPC. Revoga a Deliberação CVM 675/11 .
 
 --- TEXTO NORMATIVO ---
 

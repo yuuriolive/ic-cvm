@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 335
 - Data: 4/05/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 251/96 que dispõe sobre as hipóteses de aplicação do rito sumário no processo administrativo.
 
 --- TEXTO NORMATIVO ---
 

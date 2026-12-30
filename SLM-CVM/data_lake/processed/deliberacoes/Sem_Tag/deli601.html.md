@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 601
 - Data: 7/10/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 08 do Comitê de Pronunciamentos Contábeis, que trata da contabilização da proposta de pagamento de dividendos.
 
 --- TEXTO NORMATIVO ---
 

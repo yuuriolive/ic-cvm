@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 644
 - Data: 2/12/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 04(R1) do Comitê de Pronunciamentos Contábeis sobre ativo intangível.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 114/2025
 - Data: 19/09/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Define os critérios e os procedimentos para o acompanhamento e avaliação de desempenho dos servidores efetivos em estágio probatório da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

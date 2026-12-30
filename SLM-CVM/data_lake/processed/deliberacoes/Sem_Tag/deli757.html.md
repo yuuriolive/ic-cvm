@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 757
 - Data: 24/11/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece o Sistema Integrado de Gestão de Riscos da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

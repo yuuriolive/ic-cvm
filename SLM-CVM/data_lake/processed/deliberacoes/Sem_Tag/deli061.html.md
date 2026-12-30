@@ -1,9 +1,9 @@
 # Deliberação CVM nº 61 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 61
-- Data: 
+- Data: 08/03/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a autorização para "THE BRAZIL FUND, INC" constituir Carteira de Títulos e Valores Mobiliários no país.
 
 --- TEXTO NORMATIVO ---
 

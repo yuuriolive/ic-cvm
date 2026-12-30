@@ -1,9 +1,9 @@
 # Deliberação CVM nº 248 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 248
-- Data: 
+- Data: 20/03/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensar do registro de distribuição secundária, previsto na Instrução 88/88 , a venda das ações da Eletropaulo Metropolitana Eletricidade de São Paulo S/A e da EBE - Empresa Bandeirante de Energia S/A.
 
 --- TEXTO NORMATIVO ---
 

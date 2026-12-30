@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 432
 - Data: 30/04/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 236/97 que dispõe sobre a Estrutura da CVM.
 
 --- TEXTO NORMATIVO ---
 

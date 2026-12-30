@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 545
 - Data: 29/01/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o processo administrativo sancionador de rito sumário.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,7 +1,7 @@
 # Resolução CVM nº 74 — Normas Contabeis
 - Órgão: CVM
 - Norma: Resolução CVM nº 74
-- Data: Tue Mar 22 15:00:00 BRT 2022
+- Data: 22/03/2022
 - Categoria (tag): Normas Contabeis
 - Assunto (ementa): Aprova a Consolidação do Pronunciamento Técnico CPC 29, do Comitê de Pronunciamentos Contábeis - CPC, que trata de ativo biológico e produto agrícola. (Publicada no DOU de 23.03.2022) (Retificada no DOU de 07.04.2022)
 

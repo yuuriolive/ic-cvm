@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 196
 - Data: 26/08/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a redação do art. 13 da Instrução 93 , de 26.12.88 (mercado de balcão).
 
 --- TEXTO NORMATIVO ---
 

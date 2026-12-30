@@ -1,9 +1,9 @@
-# Instrução CVM nº 059 — (Sem Tag)
+# Nota Explicativa CVM nº 059 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 059
-- Data: 
+- Norma: Nota Explicativa CVM nº 059
+- Data: 22/12/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 059/86 , que dispõe sobre a obrigatoriedade de elaboração e publicação da demonstração das mutações do patrimônio líquido pelas companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

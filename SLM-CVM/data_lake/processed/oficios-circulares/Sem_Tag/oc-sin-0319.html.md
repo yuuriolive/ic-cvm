@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/19
-- Data: 
+- Data: 15/03/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre Envio de Documentos pelo Sistema de Agências Classificadoras de Risco de Crédito, Solicitações de alterações cadastrais, e Envio de Declaração Eletrônica de Conformidade
 
 --- TEXTO NORMATIVO ---
 

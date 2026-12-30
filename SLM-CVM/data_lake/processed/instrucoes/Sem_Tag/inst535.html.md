@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 535
 - Data: 28/06/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 391/03 .
 
 --- TEXTO NORMATIVO ---
 

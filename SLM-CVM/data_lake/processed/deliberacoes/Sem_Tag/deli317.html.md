@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 317
 - Data: 19/10/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Defere os registros de distribuição secundária e de oferta pública voluntária de compra de ações emitidas por Companhia Paulista de Força e Luz - CPFL.
 
 --- TEXTO NORMATIVO ---
 

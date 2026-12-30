@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SGE 02/02 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SGE 02/02
-- Data: 
+- Data: 15/07/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Instrução CVM nº 358/2002 - Envio das informações e documentos previstos nos artigos 11, 15 e 16.
 
 --- TEXTO NORMATIVO ---
 

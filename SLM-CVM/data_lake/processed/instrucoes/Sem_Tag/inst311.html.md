@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 311
 - Data: 13/08/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 265/97 que dispõe sobre o registro de sociedades beneficiárias de recursos oriundos de incentivos fiscais.
 
 --- TEXTO NORMATIVO ---
 

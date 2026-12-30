@@ -1,9 +1,9 @@
 # Instrução CVM nº 432 — Fundos de Investimento
 - Órgão: CVM
 - Norma: Instrução CVM nº 432
-- Data: 
+- Data: 01/06/2006
 - Categoria (tag): Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, a administração, o funcionamento dos fundos de investimento destinados à garantia de locação imobiliária e a cessão fiduciária, em garantia de locação imobiliária, de cotas de emissão de outros fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

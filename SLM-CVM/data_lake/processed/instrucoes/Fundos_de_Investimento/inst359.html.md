@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 359
 - Data: 22/01/2002
 - Categoria (tag): Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, a administração e o funcionamento dos Fundos de Índice, com cotas negociáveis em bolsa de valores ou mercado de balcão organizado.
 
 --- TEXTO NORMATIVO ---
 

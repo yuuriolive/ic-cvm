@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 796
 - Data: 20/07/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Proibição temporária de atuação no âmbito de ofertas públicas de distribuição de valores mobiliários amparadas pelo regime específico da Instrução CVM n° 476, de 16 de janeiro de 2009. (Publicada no DOU de 23.07.18)
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 253
 - Data: 18/05/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral de que a Associação Acionistas Açominas, Airton dos Santos Melo e Lúcia Maria Andrade Amorim não estão autorizados por esta Autarquia a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

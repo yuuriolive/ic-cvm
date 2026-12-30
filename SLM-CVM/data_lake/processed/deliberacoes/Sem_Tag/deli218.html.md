@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 218
 - Data: 24/07/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 197/96 , no que diz respeito à subordinação das Gerências de Orientação a Investidores.
 
 --- TEXTO NORMATIVO ---
 

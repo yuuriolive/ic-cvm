@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 623
 - Data: 26/01/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Legítima Assessoria e Consultoria Ltda., Srs. Antônio Luiz Thomé Gantus e Antônio Luiz Thomé Gantus Filho e Crown International Investments (NBD) SDN BHD.
 
 --- TEXTO NORMATIVO ---
 

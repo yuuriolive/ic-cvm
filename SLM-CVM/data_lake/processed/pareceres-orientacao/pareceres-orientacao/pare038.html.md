@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 38
 - Data: 25/09/2018
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Deveres fiduciários dos administradores no âmbito dos contratos de indenidade celebrados entre as companhias abertas e seus administradores. (Publicado no DOU de 26.09.18)
 
 --- TEXTO NORMATIVO ---
 

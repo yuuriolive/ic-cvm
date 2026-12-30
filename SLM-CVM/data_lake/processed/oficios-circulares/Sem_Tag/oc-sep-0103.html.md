@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 01/03 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 01/03
-- Data: 
+- Data: 06/03/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos.
 
 --- TEXTO NORMATIVO ---
 

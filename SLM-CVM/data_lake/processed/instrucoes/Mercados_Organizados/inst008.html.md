@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 8
 - Data: 08/10/1979
 - Categoria (tag): Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre condições artificiais de demanda, oferta ou preço de valores mobiliários, manipulação de preço, operações fraudulentas e práticas não eqüitativa.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 592
 - Data: 17/11/2017
 - Categoria (tag): Consultores de Valores Mobiliarios
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atividade de consultoria de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

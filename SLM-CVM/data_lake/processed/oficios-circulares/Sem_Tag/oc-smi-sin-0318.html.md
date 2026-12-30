@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI/SIN 03/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI/SIN 03/18
-- Data: 
+- Data: 29/11/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação ao intermediário brasileiro, na hipótese de adotar o cadastro simplificado para investidores não residentes, na situação em que as informações necessárias ao pleno conhecimento do investidor não residente não tiverem sido supridas pelo intermediário estrangeiro.
 
 --- TEXTO NORMATIVO ---
 

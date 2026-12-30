@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 164
 - Data: 05/11/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Fixa escala reduzindo, em função do capital social, o percentual mínimo de participação acionária necessário ao requerimento do processo de voto múltiplo para a eleição dos membros do conselho de administração de companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

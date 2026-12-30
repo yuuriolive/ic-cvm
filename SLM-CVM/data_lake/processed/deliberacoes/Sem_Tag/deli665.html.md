@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 665
 - Data: 04/08/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 15(R1) do Comitê de Pronunciamentos Contábeis, que trata de combinação de negócios.
 
 --- TEXTO NORMATIVO ---
 

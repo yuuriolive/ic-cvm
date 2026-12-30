@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 814
 - Data: 03/04/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 558 , de 12 de novembro de 2008. (Publicada no DOU 05.04.2019)
 
 --- TEXTO NORMATIVO ---
 

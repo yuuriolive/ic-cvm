@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 620
 - Data: 22/12/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 11 do Comitê de Pronunciamentos Contábeis, que trata de recebimento em transferência de ativos dos clientes.
 
 --- TEXTO NORMATIVO ---
 

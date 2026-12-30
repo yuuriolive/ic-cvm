@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 412
 - Data: 7/12/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 388/03 , que dispõe sobre a atividade de analista de valores mobiliários e estabelece condições para seu exercício.
 
 --- TEXTO NORMATIVO ---
 

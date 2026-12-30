@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI/SIN 05/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI/SIN 05/15
-- Data: 
+- Data: 22/12/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Lista de indivíduos e entidades submetidos às sanções do CSNU
 
 --- TEXTO NORMATIVO ---
 

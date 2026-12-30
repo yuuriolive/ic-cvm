@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 347
 - Data: 30/06/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Mauro Ramos dos Santos, Agente Autônomo de Investimento, não está autorizado, por esta Autarquia, a praticar operações com valores mobiliários em seu próprio nome, bem como manter escritório acessível ao público.
 
 --- TEXTO NORMATIVO ---
 

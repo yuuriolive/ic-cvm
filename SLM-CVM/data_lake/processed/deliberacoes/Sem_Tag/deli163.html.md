@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 163
 - Data: 17/02/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza a adoção de procedimento especial na distribuição secundária de ações no âmbito do Pragrama Nacional de Desestatização.
 
 --- TEXTO NORMATIVO ---
 

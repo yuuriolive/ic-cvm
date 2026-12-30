@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 352
 - Data: 25/06/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atividade de agente autônomo de investimento.
 
 --- TEXTO NORMATIVO ---
 

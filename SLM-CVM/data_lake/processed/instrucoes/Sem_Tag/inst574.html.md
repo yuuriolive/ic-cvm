@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 574
 - Data: 17/12/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM nº 560 , de 27 de março de 2015.
 
 --- TEXTO NORMATIVO ---
 

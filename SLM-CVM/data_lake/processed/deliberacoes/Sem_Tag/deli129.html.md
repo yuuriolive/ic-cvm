@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 129
 - Data: 7/08/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o item II da Deliberação 96/90 - Composição da Comissão Consultiva sobre Políticas de Divulgação de Informações.
 
 --- TEXTO NORMATIVO ---
 

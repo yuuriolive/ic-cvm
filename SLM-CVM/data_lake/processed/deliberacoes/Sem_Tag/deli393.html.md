@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 393
 - Data: 16/05/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a Deliberação 308/99 , que suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo de emissão de Chalet Agropecuária Ltda.
 
 --- TEXTO NORMATIVO ---
 

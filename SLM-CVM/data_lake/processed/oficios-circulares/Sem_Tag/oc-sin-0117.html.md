@@ -1,7 +1,7 @@
 # Oficio circular CVM/SIN 01/17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Oficio circular CVM/SIN 01/17
-- Data: 
+- Data: 06/04/2017
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): (ementa não localizada; ver texto)
 

@@ -5,7 +5,7 @@
 ![Ollama](https://img.shields.io/badge/Ollama-qwen2.5%3A3b-000000?logo=ollama&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL%2016-pgvector-4169E1?logo=postgresql&logoColor=white)
 ![Ruff](https://img.shields.io/badge/Lint-Ruff-D7FF64?logo=ruff&logoColor=black)
-![Pytest](https://img.shields.io/badge/Tests-30%2F30%20passed-2EA44F?logo=pytest&logoColor=white)
+![Pytest](https://img.shields.io/badge/Tests-37%2F37%20passed-2EA44F?logo=pytest&logoColor=white)
 
 Projeto de Iniciação Científica dedicado ao processamento, à extração estruturada de metadados e à recuperação aumentada por geração (**RAG**) sobre normas da **Comissão de Valores Mobiliários (CVM)**, executando **Small Language Models (SLMs)** localmente com privacidade, controle de escopo e validação estrita de contratos.
 
@@ -212,7 +212,7 @@ Comandos disponíveis no chat via proxy: `!super`, `!hibrido`, `!antes`, `!depoi
 | Verificação | Comando | Resultado Atual |
 |---|---|---|
 | **Lint** | `ruff check .` | `All checks passed!` |
-| **Testes Unitários** | `python -m pytest -v` | **30/30 aprovados** |
+| **Testes Unitários** | `python -m pytest -v` | **37/37 aprovados** |
 | **Bateria Híbrida (`pgvector`)** | `python -m src.avaliar_hibrido` | **62/62 aprovados** |
 | **Extração Estruturada (`qwen2.5:3b`)** | Bateria real com `CVMMetadata` | **5/5 JSONs válidos** |
 
@@ -228,12 +228,13 @@ python -c "from schemas.cvm import exportar_json_schema; print(exportar_json_sch
 
 - **Etapa 01 (`UC01` — Semanas 01 a 04): Concluída**
   - Infraestrutura Docker (`pgvector` + `Ollama`), limpeza de 253 resoluções, chunker hierárquico, embeddings `bge-m3`, carga piloto no `pgvector`, orquestrador `!super` e bateria de 62 casos.
-- **Etapa 02 (`UC02` — Semanas 05 a 07): Concluídas**
+- **Etapa 02 (`UC02` — Semanas 05 a 08): Concluídas**
   - **S05:** Contratos Pydantic v2 (`schemas/common.py`, `schemas/cvm.py`), JSON Schema exportado, exemplos, `schemas/README.md`, `tests/test_schema_s05.py` e validação real com `qwen2.5:3b`.
   - **S06:** Template *few-shot* (`prompts/cvm/s06_fewshot.txt`), validador/extrator (`src/extrair_s06_fewshot.py`), `tests/test_s06_fewshot.py` e bateria real `5/5` com `qwen2.5:3b`.
-  - **S07:** Fila assíncrona (`workers/core.py` com `asyncio.Queue`), adaptador CVM (`workers/cvm_worker.py`) e `tests/test_s07_worker.py` (`30/30` no `pytest`).
-- **Próximas Entregas (`S08` a `S26`):** Acompanhe o backlog completo em [`tasks/pendencias/README.md`](./tasks/pendencias/README.md), incluindo:
-  - **S08:** Avaliação formal em 50 documentos CVM (TP/FP/FN, recall, F1 e JSON válido).
+  - **S07:** Fila assíncrona (`workers/core.py` com `asyncio.Queue`), adaptador CVM (`workers/cvm_worker.py`) e `tests/test_s07_worker.py`.
+  - **S08:** Gold Dataset estratificado (`361` docs em JSON + Excel), avaliador `TP/FP/FN` (`src/avaliar_s08.py`) e relatório [`Relatorio Tecnicos/RELATORIO_AVALIACAO_S08.md`](./Relatorio%20Tecnicos/RELATORIO_AVALIACAO_S08.md) (`37/37` no `pytest`).
+- **Próximas Entregas (`S09` a `S26`):** Acompanhe o backlog completo em [`tasks/pendencias/README.md`](./tasks/pendencias/README.md), incluindo:
+  - **S09–S14:** Benchmark `bge-m3` vs. `multilingual-e5-large`, Contextual Retrieval e carga completa no `pgvector`.
   - **S16–S18:** Benchmark HNSW (`pgvector`) e integração de *reranker* (`bge-reranker-v2-m3`).
   - **S21:** Migração do roteamento para **LangGraph** com arquitetura híbrida **norma + dado vivo** (`pgvector` para regras normativas + MCP [`Mcp-Brasil/mcp-brasil`](https://github.com/Mcp-Brasil/mcp-brasil) via DuckDB/`dados.cvm.gov.br` para dados cadastrais e numéricos atuais).
   - **S22, S25 e S26:** LLM de produção, exposição via FastAPI (`POST /cvm/chat`) e avaliação automatizada com **Ragas**.

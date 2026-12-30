@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN GIE 01/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN GIE 01/12
-- Data: 
+- Data: 25/01/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações ao mercado quanto ao atendimento à Instrução CVM nº 504/11.
 
 --- TEXTO NORMATIVO ---
 

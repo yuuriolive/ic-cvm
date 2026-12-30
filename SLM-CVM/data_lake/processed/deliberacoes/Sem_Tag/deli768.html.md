@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 768
 - Data: 26/04/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do artigo 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 483, de 06 julho de 2010.
 
 --- TEXTO NORMATIVO ---
 

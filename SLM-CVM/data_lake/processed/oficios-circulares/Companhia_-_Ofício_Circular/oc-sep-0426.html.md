@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 04/26 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 04/26
-- Data: 
+- Data: 10/07/2026
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações às entidades administradoras de mercados organizados para pedidos de migração de registro de companhia aberta registrada para a condição de companhias de menor porte (CMP).
 
 --- TEXTO NORMATIVO ---
 

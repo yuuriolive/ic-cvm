@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 398
 - Data: 28/10/2003
 - Categoria (tag): Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos Fundos de Financiamento da Indústria Cinematográfica Nacional - FUNCINE.
 
 --- TEXTO NORMATIVO ---
 

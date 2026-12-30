@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 419
 - Data: 2/05/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o cadastramento de investidores não-residentes, altera e acrescenta dispositivo à Instrução 387/03 , e acrescenta dispositivo à Instrução 325/00 .
 
 --- TEXTO NORMATIVO ---
 

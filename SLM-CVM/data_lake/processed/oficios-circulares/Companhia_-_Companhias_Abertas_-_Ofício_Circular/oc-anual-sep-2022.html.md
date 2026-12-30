@@ -1,9 +1,9 @@
 # Ofício Circular Anual 2022 CVM/SEP — Companhia , Companhias Abertas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular Anual 2022 CVM/SEP
-- Data: 
+- Data: 24/02/2022
 - Categoria (tag): Companhia , Companhias Abertas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelas companhias abertas, estrangeiras e incentivadas.
 
 --- TEXTO NORMATIVO ---
 

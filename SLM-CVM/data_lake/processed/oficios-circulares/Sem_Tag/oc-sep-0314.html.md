@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 03/14 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 03/14
-- Data: 
+- Data: 15/09/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Companhias incentivadas - envio de informações periódicas e eventuais.
 
 --- TEXTO NORMATIVO ---
 

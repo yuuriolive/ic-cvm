@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 21
 - Data: 21/04/1982
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre limite operacional para as operações no mercado a Futuro.
 
 --- TEXTO NORMATIVO ---
 

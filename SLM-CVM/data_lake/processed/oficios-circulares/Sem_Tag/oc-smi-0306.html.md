@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 03/06 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 03/06
-- Data: 
+- Data: 19/05/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novos campos do arquivo XML do CDA.
 
 --- TEXTO NORMATIVO ---
 

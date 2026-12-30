@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 03/25 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 03/25
-- Data: 
+- Data: 10/07/2025
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprimoramentos no Sistema Empresas.Net.
 
 --- TEXTO NORMATIVO ---
 

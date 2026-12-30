@@ -1,9 +1,9 @@
 # Portaria CVM/PTE Nº 61/2021 — (Sem Tag)
 - Órgão: CVM
 - Norma: Portaria CVM/PTE Nº 61/2021
-- Data: 
+- Data: 18/03/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os prazos e as metas dos processos relacionados à atividade sancionadora na Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

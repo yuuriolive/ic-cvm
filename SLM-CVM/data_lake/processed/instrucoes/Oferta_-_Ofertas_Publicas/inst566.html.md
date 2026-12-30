@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 566
 - Data: 31/07/2015
 - Categoria (tag): Oferta , Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a oferta pública de distribuição de nota promissória.
 
 --- TEXTO NORMATIVO ---
 

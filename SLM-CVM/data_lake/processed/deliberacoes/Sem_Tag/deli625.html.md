@@ -1,9 +1,9 @@
 # Deliberação CVM nº 625 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 625
-- Data: 
+- Data: 03/03/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Senior Imobiliária Administração e Corretagem de Imóveis Ltda.
 
 --- TEXTO NORMATIVO ---
 

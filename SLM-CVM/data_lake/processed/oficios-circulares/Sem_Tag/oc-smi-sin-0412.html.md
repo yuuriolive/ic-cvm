@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI/SIN 04/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI/SIN 04/12
-- Data: 
+- Data: 07/12/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Comunicados publicados pelo GAFI/FATF.
 
 --- TEXTO NORMATIVO ---
 

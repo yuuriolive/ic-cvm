@@ -1,7 +1,7 @@
 # Resolução CVM nº 201 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 201
-- Data: Wed Mar 27 16:55:00 BRT 2024
+- Data: 27/03/2024
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera a Resolução CVM nº 24 , de 5 de março de 2021.
 

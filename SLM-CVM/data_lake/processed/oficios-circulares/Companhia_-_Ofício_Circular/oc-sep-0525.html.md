@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 05/25 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 05/25
-- Data: 
+- Data: 14/10/2025
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova forma de acesso ao Sistema Empresas.Net – Uso da conta Gov.BR.
 
 --- TEXTO NORMATIVO ---
 

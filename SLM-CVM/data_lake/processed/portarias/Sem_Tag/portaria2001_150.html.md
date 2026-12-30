@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 150/2001
 - Data: 13/08/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Edita as instruções complementares relativas à reversão no interesse da Administração de inativos procedentes do quadro efetivo da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

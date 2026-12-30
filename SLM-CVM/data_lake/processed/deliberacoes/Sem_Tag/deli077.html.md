@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 77
 - Data: 2/05/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a concessão de autorização para manutenção de reserva no exterior pelo THE BRAZIL FUND, INC.
 
 --- TEXTO NORMATIVO ---
 

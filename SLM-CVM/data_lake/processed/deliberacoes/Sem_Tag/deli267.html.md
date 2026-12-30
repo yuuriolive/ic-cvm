@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 267
 - Data: 24/07/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensar do registro de distribuição secundária, previsto na Instrução 88/88 , a alienação de ações ordinárias e preferenciais de emissão da CETERP - Centrais Telefônicas de Ribeirão Preto S/A.
 
 --- TEXTO NORMATIVO ---
 

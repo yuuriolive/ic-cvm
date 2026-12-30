@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 05/26 — Ofertas Publicas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 05/26
-- Data: 
+- Data: 04/09/2026
 - Categoria (tag): Ofertas Publicas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelas instituições intermediárias nos requerimentos de registro como coordenador de ofertas públicas de distribuição de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

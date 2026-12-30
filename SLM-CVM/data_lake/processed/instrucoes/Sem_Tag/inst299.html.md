@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 299
 - Data: 9/02/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Companhia Aberta - Dispõe sobre divulgação de informações na alienação de controle acionário e no aumento de participação de acionistas controladores, administradores e membros do conselho fiscal, acresce regras relativamente à negociação de ações de própria emissão, e disciplina ofertas públicas para aquisição de ações.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 1
 - Data: 27/09/1978
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Inteligência do art. 170, § 1º da Lei 6.404/76.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SGE 01/03 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SGE 01/03
-- Data: 
+- Data: 22/01/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Envio de Informações Periódicas e Eventuais - IPE.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 427
 - Data: 10/04/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participante do mercado de valores mobiliários e o público em geral sobre o fato de que os Agentes Autônomos de Investimento Milton Robinson, Sadi Sergio Sartori e Danilo Edwino Moebus não estão autorizados por esta Autarquia a receber ou entregar a seus clientes numerário, títulos ou valores mobiliários, ou quaisquer outros valores.
 
 --- TEXTO NORMATIVO ---
 

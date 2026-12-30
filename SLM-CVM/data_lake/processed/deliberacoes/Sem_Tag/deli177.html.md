@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 177
 - Data: 8/02/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao SIN para o fim de baixar Atos Declaratórios autorizando a constituição, no Brasil, de Carteira de títulos e valores mobiliários - conta coletiva - na forma prevista no Regulamento Anexo IV à Resolução 1.289/87.
 
 --- TEXTO NORMATIVO ---
 

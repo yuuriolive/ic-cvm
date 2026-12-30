@@ -1,9 +1,9 @@
 # Ofício-Circular-Conjunto CVM/SMI-SRE-SEP 01/22 — Companhia , Infraestrutura do Mercado , Intermediários , Ofício Circular , Publicação
 - Órgão: CVM
 - Norma: Ofício-Circular-Conjunto CVM/SMI-SRE-SEP 01/22
-- Data: 
+- Data: 15/12/2022
 - Categoria (tag): Companhia , Infraestrutura do Mercado , Intermediários , Ofício Circular , Publicação
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarece sobre listagem de emissores e admissão de valores mobiliários à negociação ou ao registro de operações previamente realizadas, em mercados organizados de bolsa e balcão.
 
 --- TEXTO NORMATIVO ---
 

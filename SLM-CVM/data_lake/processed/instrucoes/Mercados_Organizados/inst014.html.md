@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 14
 - Data: 17/10/1980
 - Categoria (tag): Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Define as operações em bolsa de valores com opções de compra e venda de ações e estabelece os requisitos para sua realização.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 10/2023
 - Data: 23/01/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Política de Finanças Sustentáveis da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

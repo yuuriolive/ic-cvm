@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 496
 - Data: 11/05/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta artigos à Instrução 391/03 .
 
 --- TEXTO NORMATIVO ---
 

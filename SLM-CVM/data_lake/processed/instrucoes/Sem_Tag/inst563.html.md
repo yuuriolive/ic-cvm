@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 563
 - Data: 18/05/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Instrução 555 , de 17 de dezembro de 2014.
 
 --- TEXTO NORMATIVO ---
 

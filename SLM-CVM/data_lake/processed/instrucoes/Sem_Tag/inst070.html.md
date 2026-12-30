@@ -1,9 +1,9 @@
 # Instrução CVM nº 70 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 70
-- Data: 
+- Data: 09/10/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atualização da Tabela de Corretagens adotada pelos membros das Bolsas de Valores.
 
 --- TEXTO NORMATIVO ---
 

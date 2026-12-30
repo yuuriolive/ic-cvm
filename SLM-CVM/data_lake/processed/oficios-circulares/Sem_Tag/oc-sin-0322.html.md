@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 03/22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 03/22
-- Data: 
+- Data: 26/04/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação aos representantes de investidores não residentes sobre as alterações promovidas na Resolução CVM nº 13 pela Resolução CVM nº 64 de 7 de fevereiro de 2022.
 
 --- TEXTO NORMATIVO ---
 

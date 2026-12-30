@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 222
 - Data: 21/10/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a composição da carteira dos fundos de privatização - capital estrangeiro.
 
 --- TEXTO NORMATIVO ---
 

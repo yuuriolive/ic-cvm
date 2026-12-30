@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 01/26 — Ofertas Publicas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 01/26
-- Data: 
+- Data: 26/02/2026
 - Categoria (tag): Ofertas Publicas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre o preenchimento de requerimentos de registro de ofertas públicas de distribuição de valores mobiliários com benefícios fiscais (Lei nº 12.431/11 e Lei nº 14.801/24).
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 666
 - Data: 04/08/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 19(R1) do Comitê de Pronunciamentos Contábeis, que trata de investimento em empreendimento controlado em conjunto.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 628
 - Data: 11/05/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 498/06 .
 
 --- TEXTO NORMATIVO ---
 

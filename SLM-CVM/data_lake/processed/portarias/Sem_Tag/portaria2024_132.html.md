@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 132/2024
 - Data: 20/12/2024
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Divulga o perfil profissional desejável para a ocupação dos Cargos Comissionados Executivos - CCE e das Funções Comissionadas Executivas - FCE de níveis 11 a 17 alocados na estrutura regimental da CVM.
 
 --- TEXTO NORMATIVO ---
 

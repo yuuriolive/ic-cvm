@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 94
 - Data: 19/06/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Extingue a Delegacia Regional de Fortaleza, a partir de 01.07.90.
 
 --- TEXTO NORMATIVO ---
 

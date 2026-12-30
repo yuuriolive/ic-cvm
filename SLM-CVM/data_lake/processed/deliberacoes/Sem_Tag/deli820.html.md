@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 820
 - Data: 25/06/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos dos artigos 23 e 27-E da Lei nº 6.385, de 7 de dezembro de 1976 e art. 2º da Instrução CVM nº 558/15. (Publicada no DOU de 26.06.19)
 
 --- TEXTO NORMATIVO ---
 

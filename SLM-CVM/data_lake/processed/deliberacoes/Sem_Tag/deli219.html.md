@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 219
 - Data: 7/08/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determina a imediata suspensão do exercício das atividades de intermediação no mercado de valores mobiliários da New Way Técnicas Administrativas Assessoria e Planejamento Ltda.
 
 --- TEXTO NORMATIVO ---
 

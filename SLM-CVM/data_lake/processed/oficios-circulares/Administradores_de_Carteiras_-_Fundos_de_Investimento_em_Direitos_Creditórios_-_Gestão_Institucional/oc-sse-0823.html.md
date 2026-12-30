@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 08/23 — Administradores de Carteiras , Fundos de Investimento em Direitos Creditórios , Gestão Institucional
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 08/23
-- Data: 
+- Data: 27/09/2023
 - Categoria (tag): Administradores de Carteiras , Fundos de Investimento em Direitos Creditórios , Gestão Institucional
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Registro dos direitos creditórios e as funções do gestor, administrador e custodiante.
 
 --- TEXTO NORMATIVO ---
 

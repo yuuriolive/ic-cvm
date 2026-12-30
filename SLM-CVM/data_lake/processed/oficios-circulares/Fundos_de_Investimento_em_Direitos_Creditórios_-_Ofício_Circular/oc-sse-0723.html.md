@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 07/23 — Fundos de Investimento em Direitos Creditórios , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 07/23
-- Data: 
+- Data: 14/08/2023
 - Categoria (tag): Fundos de Investimento em Direitos Creditórios , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Ajustes no informe mensal de FIDC - novo modelo do Suplemento G da Resolução CVM nº 175/22
 
 --- TEXTO NORMATIVO ---
 

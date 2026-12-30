@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 9
 - Data: 11/10/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Regulamento anexo que dispõe sobre registro de companhia para negociação de seus valores mobiliários em Bolsas de Valores ou no mercado de balcão e divulgação de informações a ela referentes.
 
 --- TEXTO NORMATIVO ---
 

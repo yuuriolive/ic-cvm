@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 508
 - Data: 20/09/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determinar a suspensão imediata da oferta irregular de ações no mercado de valores mobiliários pela Universidades Hotel Campinas S/A e alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a "Home Hunters Assessoria Imobiliária e Serviços" não está autorizada por esta Autarquia para atuação como entidade integrante do sistema de distribuição.
 
 --- TEXTO NORMATIVO ---
 

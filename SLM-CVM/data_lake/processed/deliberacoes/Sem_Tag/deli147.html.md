@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 147
 - Data: 25/06/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Transfere para a Sede em Brasília, o Departamento de Administração - DEADR que passa a denominar-se DEADB.
 
 --- TEXTO NORMATIVO ---
 

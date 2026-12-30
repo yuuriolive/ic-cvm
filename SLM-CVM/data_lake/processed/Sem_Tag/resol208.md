@@ -1,7 +1,7 @@
 # Resolução CVM nº 208 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 208
-- Data: Tue Aug 13 10:00:00 BRT 2024
+- Data: 13/08/2024
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera a Resolução CVM nº 160 , de 13 de julho de 2022.
 

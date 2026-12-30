@@ -1,9 +1,9 @@
 # Ofício-Circular nº 9/2023/CVM/SIN — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular nº 9/2023/CVM/SIN
-- Data: 
+- Data: 16/11/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova dinâmica operacional para os investidores não residentes dispensados de registro na CVM nos termos da Resolução CVM nº 13
 
 --- TEXTO NORMATIVO ---
 

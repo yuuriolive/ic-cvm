@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 01/25 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 01/25
-- Data: 
+- Data: 02/01/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova dinâmica operacional para a obtenção de cadastro e CPF para os investidores não residentes dispensados de registro na CVM nos termos da Resolução CVM nº 13
 
 --- TEXTO NORMATIVO ---
 

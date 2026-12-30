@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 05/21 — Companhia
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 05/21
-- Data: 
+- Data: 04/10/2021
 - Categoria (tag): Companhia
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Formulário Cadastral (FCA) na plataforma web do Sistema Empresas.Net.
 
 --- TEXTO NORMATIVO ---
 

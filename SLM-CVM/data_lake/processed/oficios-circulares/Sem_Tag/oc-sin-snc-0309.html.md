@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SNC 03/09 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SNC 03/09
-- Data: 
+- Data: 08/10/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Constituição de Provisão para Direitos Creditórios de Liquidação Duvidosa em Carteiras de FIDC.
 
 --- TEXTO NORMATIVO ---
 

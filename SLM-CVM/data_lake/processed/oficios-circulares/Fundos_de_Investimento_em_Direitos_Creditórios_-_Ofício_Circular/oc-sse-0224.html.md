@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 02/24 — Fundos de Investimento em Direitos Creditórios , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 02/24
-- Data: 
+- Data: 28/03/2024
 - Categoria (tag): Fundos de Investimento em Direitos Creditórios , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Registro dos valores mobiliários e integralização de cotas subordinadas em direitos creditórios.
 
 --- TEXTO NORMATIVO ---
 

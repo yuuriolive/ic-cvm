@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 04/11 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 04/11
-- Data: 
+- Data: 27/09/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novo Informe Mensal de FIDC/FIDC-NP/FIDC-PIPS/FICFIDC – Instrução CVM nº 489/11.
 
 --- TEXTO NORMATIVO ---
 

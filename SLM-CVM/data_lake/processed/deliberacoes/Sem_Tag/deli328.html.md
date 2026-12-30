@@ -1,9 +1,9 @@
 # Deliberação CVM nº 328 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 328
-- Data: 
+- Data: 03/03/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Gold Administração Consultoria e Participações Ltda., Antônio Marcelo Manfredo Guedes Barbosa, Horácio Pires Adão e Francisco Ferreira da Silva não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 07/25 — Administradores de Carteiras , Cadastro de Participantes Regulados , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 07/25
-- Data: 
+- Data: 16/09/2025
 - Categoria (tag): Administradores de Carteiras , Cadastro de Participantes Regulados , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Unificação dos cadastros de Administrador de FIDC e FII com o cadastro de Administrador de Carteiras.
 
 --- TEXTO NORMATIVO ---
 

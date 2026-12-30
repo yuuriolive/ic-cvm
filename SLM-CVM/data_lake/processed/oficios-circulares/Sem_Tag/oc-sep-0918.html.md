@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 09/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 09/18
-- Data: 
+- Data: 30/10/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização do Sistema Empresas.NET - Parecer de Orientação CVM nº 38
 
 --- TEXTO NORMATIVO ---
 

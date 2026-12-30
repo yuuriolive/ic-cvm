@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 499
 - Data: 6/02/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 51/87 .
 
 --- TEXTO NORMATIVO ---
 

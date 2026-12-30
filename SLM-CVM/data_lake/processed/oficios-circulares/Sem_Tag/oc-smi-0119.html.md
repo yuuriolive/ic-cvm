@@ -1,9 +1,9 @@
 # Ofício-Circular nº 1/2019-CVM/SMI — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular nº 1/2019-CVM/SMI
-- Data: 
+- Data: 07/08/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Ofício Circular SMI 1/19 esclarece sobre obrigações relacionadas ao uso do novo tipo de oferta Retail Liquidity Provider (“RLP”) por intermediários.
 
 --- TEXTO NORMATIVO ---
 

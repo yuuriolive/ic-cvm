@@ -1,9 +1,9 @@
 # Ofício-Circular-Conjunto CVM/SIN-SNC 01/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular-Conjunto CVM/SIN-SNC 01/19
-- Data: 
+- Data: 18/01/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Divulgação de análise de sensibilidade de risco de mercado em demonstrações financeiras de fundos de investimento
 
 --- TEXTO NORMATIVO ---
 

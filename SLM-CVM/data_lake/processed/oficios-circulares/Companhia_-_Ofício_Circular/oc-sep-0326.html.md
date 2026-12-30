@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 03/26 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 03/26
-- Data: 
+- Data: 18/05/2026
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Descontinuidade do endereço https://www.rad.cvm.gov.br/ENET para acesso ao Sistema Empresas.Net
 
 --- TEXTO NORMATIVO ---
 

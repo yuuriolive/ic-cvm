@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 475
 - Data: 17/12/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a apresentação de informações sobre instrumentos financeiros, em nota explicativa específica, e sobre a divulgação do quadro demonstrativo de análise de sensibilidade.
 
 --- TEXTO NORMATIVO ---
 

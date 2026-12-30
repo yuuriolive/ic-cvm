@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 66
 - Data: 02/06/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre aplicações de recursos de Clubes de Investimento no mercado futuro de índices de ações.
 
 --- TEXTO NORMATIVO ---
 

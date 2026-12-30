@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 579
 - Data: 30/08/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a elaboração e divulgação das demonstrações contábeis dos Fundos de Investimento em Participações.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 39
 - Data: 11/12/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova Modelo de Contrato de Índice Futuro e Regulamento de Operações da BBF, no que se relaciona ao Mercado Futuro de Índice de Ações e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 72
 - Data: 2/02/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os procedimentos para elaboração de demonstrações financeiras extraordinárias pelas companhias abertas, com vistas à adaptação à nova unidade do sistema monetário instituída pela Lei 7.730/89 e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

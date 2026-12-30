@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 883
 - Data: 19/08/2022
 - Categoria (tag): Sandbox Regulatório
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 874 , de 30 de setembro de 2021.
 
 --- TEXTO NORMATIVO ---
 

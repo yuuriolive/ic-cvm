@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 08 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 08
-- Data: 
+- Data: 17/08/1978
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 003/78 , que dispõe sobre cancelamento de Registro de Companhias.
 
 --- TEXTO NORMATIVO ---
 

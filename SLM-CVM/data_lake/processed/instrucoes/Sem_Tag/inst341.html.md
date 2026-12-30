@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 341
 - Data: 13/07/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o anúncio de convocação de Assembléia Geral.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 370
 - Data: 18/06/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera os arts. 25 e 26 da Instrução 13/80 , acrescenta o § 1º e renumera o parágrafo único do art. 20 da Instrução 88/88 , e altera o art. 6º da Instrução 286/98 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 489
 - Data: 14/01/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a elaboração e divulgação das Demonstrações Financeiras dos Fundos de Investimento em Direitos Creditórios - FIDC e dos Fundos de Investimento em Cotas de Fundos de Investimento em Direitos Creditórios - FIC-FIDC, regidos pela Instrução 356/01 , dos Fundos de Investimento em Direitos Creditórios no âmbito do Programa de Incentivo à Implementação de Projetos de Interesse Social - FIDC-PIPS, regidos pela Instrução 399/03 e dos Fundos de Investimento em Direitos Creditórios Não Padronizados - FIDC-NP, regidos pela Instrução 444/06 .
 
 --- TEXTO NORMATIVO ---
 

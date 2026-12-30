@@ -1,9 +1,9 @@
-# Instrução CVM nº 502 — (Sem Tag)
+# Nota Explicativa CVM nº 502 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 502
-- Data: 
+- Norma: Nota Explicativa CVM nº 502
+- Data: 01/09/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 502/11 , que altera os anexos A, B, C e D da Instrução CVM nº 489/11 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 805
 - Data: 27/12/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 42 do Comitê de Pronunciamentos Contábeis, que trata de contabilidade em economia hiperinflacionária.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 885
 - Data: 24/01/2023
 - Categoria (tag): Companhia , Companhias Securitizadoras , Ritos Processuais
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Relações com Empresas – SEP para apreciar pedidos de dispensa de requisitos de cancelamento de registro de companhia aberta na categoria B às companhias securitizadoras registradas nas categorias S1 ou S2.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Deliberação CVM nº 891 — Sandbox Regulatório
 - Órgão: CVM
 - Norma: Deliberação CVM nº 891
-- Data: 
+- Data: 06/03/2024
 - Categoria (tag): Sandbox Regulatório
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 874 , de 30 de setembro de 2021, a Deliberação CVM nº 875 , de 30 de setembro de 2021 e a Deliberação CVM nº 877 , de 27 de dezembro de 2021.
 
 --- TEXTO NORMATIVO ---
 

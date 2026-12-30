@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 436
 - Data: 5/07/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Acrescenta o Anexo III e altera a Instrução 361/02 .
 
 --- TEXTO NORMATIVO ---
 

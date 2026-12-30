@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 69
 - Data: 29/12/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a criação da Delegacia Regional de Fortaleza.
 
 --- TEXTO NORMATIVO ---
 

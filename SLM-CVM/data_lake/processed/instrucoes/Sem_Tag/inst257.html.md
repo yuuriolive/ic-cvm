@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 257
 - Data: 13/01/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a autorização provisória para a constituição dos fundos regulados pela Instrução 215/94 .
 
 --- TEXTO NORMATIVO ---
 

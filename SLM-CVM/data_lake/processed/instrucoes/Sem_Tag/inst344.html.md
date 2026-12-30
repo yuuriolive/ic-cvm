@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 344
 - Data: 17/08/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Disciplina a negociação simultânea de valores mobiliários emitidos pela mesma companhia.
 
 --- TEXTO NORMATIVO ---
 

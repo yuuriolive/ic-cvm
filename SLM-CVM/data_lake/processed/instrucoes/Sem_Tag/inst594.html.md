@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 594
 - Data: 20/12/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM nº 481 , de 17 de dezembro de 2009.
 
 --- TEXTO NORMATIVO ---
 

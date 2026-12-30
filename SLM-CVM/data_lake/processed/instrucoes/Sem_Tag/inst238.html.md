@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 238
 - Data: 11/10/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o art. 19 da Instrução 202/93 .
 
 --- TEXTO NORMATIVO ---
 

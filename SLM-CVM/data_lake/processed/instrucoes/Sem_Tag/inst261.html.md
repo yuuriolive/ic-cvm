@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 261
 - Data: 25/04/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o disposto no art. 21 da Instrução 89/88 , que dispõe sobre a autorização para prestação de serviços de ações escriturais, de custódia de valores mobiliários e de agente emissor de certificados.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 762
 - Data: 22/12/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 47 do Comitê de Pronunciamentos Contábeis, que trata de receita de contrato com cliente. Revoga as Deliberações 612/09 , 620/09 , 691/12 e 692/12 .
 
 --- TEXTO NORMATIVO ---
 

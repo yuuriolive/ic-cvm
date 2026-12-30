@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 445
 - Data: 14/12/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Plano Contábil dos Fundos de Investimentos Regionais - COFIR (FINAM, FINOR e FUNRES).
 
 --- TEXTO NORMATIVO ---
 

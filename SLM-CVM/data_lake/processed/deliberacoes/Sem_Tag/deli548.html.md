@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 548
 - Data: 4/09/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 447/02 , que dispõe sobre parcelamento de débitos junto à Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

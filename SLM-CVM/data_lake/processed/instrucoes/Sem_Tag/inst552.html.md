@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 552
 - Data: 9/10/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Instrução 480/09 e altera dispositivos das Instruções 358/02 e 481/09 .
 
 --- TEXTO NORMATIVO ---
 

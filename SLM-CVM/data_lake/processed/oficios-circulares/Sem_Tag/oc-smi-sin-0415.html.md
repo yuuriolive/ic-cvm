@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI/SIN 04/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI/SIN 04/15
-- Data: 
+- Data: 22/12/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novas rotinas na ICVM 301/99 decorrentes da Lei n.º 13.170/15
 
 --- TEXTO NORMATIVO ---
 

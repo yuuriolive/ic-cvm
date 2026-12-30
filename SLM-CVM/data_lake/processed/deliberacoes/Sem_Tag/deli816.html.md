@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 816
 - Data: 9/04/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Estrutura Organizacional da CVM. (Publicada no DOU 10.04.2019)
 
 --- TEXTO NORMATIVO ---
 

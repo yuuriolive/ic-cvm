@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 03/11 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 03/11
-- Data: 
+- Data: 28/04/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação quanto a aspectos relevantes a serem observados na elaboração das demonstrações contábeis intermediárias que servirão de base para o preenchimento dos Formulários ITR.
 
 --- TEXTO NORMATIVO ---
 

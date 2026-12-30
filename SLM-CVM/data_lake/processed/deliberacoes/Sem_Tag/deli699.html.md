@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 699
 - Data: 20/12/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 46 do Comitê de Pronunciamentos Contábeis, que trata de mensuração do valor justo.
 
 --- TEXTO NORMATIVO ---
 

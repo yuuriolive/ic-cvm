@@ -1,7 +1,7 @@
 # Resolução CVM nº 245 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 245
-- Data: Wed Jul 01 18:00:00 BRT 2026
+- Data: 01/07/2026
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera a Resolução CVM nº 50 , de 31 de agosto de 2021.
 

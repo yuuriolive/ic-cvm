@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 874
 - Data: 30/09/2021
 - Categoria (tag): Sandbox Regulatório
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza, em caráter temporário, BEE4 Intermediação, Compensação e Liquidação Ltda. e Beegin Soluções em Crowdfunding Ltda. a realizar atividades reguladas pela CVM, no âmbito do Sandbox Regulatório, nos termos e condições previstos nesta Deliberação. (Publicada no DOU de 04.10.2021)
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 12/2025
 - Data: 31/01/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a estrutura de comitês da CVM.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,7 +1,7 @@
 # Resolução CVM nº 83 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 83
-- Data: Thu Mar 31 12:00:00 BRT 2022
+- Data: 31/03/2022
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Revoga a Instrução CVM nº 119 , de 31 de maio de 1990; a Instrução CVM nº 125 , de 4 de julho de 1990; a Instrução CVM nº 126 , de 4 de julho de 1990; a Instrução CVM nº 173 , de 29 de janeiro de 1992; a Instrução CVM nº 307 , de 7 de maio de 1999; a Instrução CVM nº 313 , de 10 de setembro de 1999; a Instrução CVM nº 350 , de 3 de abril de 2001; a Instrução CVM nº 421 , de 26 de julho de 2005; a Instrução CVM nº 425 , de 31 de outubro de 2005; a Instrução CVM nº 450 , de 30 de março de 2007; a Instrução CVM nº 473 , de 4 de novembro de 2008; a Instrução CVM nº 474 , de 18 de novembro de 2008; a Instrução CVM nº 503 , de 20 de setembro de 2011; a Instrução CVM nº 562 , de 15 de abril de 2015; a Instrução CVM nº 593 , de 17 de novembro de 2017; a Instrução CVM nº 599 , de 27 de julho de 2018; e a Deliberação CVM nº 519 , de 17 de abril de 2007.
 

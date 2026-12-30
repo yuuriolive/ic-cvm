@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 07/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 07/19
-- Data: 
+- Data: 23/09/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização do Sistema Empresas.NET - versão 15.0.0.2
 
 --- TEXTO NORMATIVO ---
 

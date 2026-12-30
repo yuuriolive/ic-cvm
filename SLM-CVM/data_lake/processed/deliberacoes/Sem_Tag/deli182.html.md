@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 182
 - Data: 7/04/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Operações com Opções não padronizadas.
 
 --- TEXTO NORMATIVO ---
 

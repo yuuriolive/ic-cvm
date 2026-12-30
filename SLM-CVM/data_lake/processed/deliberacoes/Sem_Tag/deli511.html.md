@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 511
 - Data: 24/10/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro especial de emissor e o registro para a distribuição pública das Obrigações de emissão da IFC - International Finance Corporation.
 
 --- TEXTO NORMATIVO ---
 

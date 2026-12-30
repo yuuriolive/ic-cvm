@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 523
 - Data: 13/07/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 457/02 .
 
 --- TEXTO NORMATIVO ---
 

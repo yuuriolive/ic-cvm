@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 401
 - Data: 29/12/2003
 - Categoria (tag): Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os registros de negociação e de distribuição pública de Certificados de Potencial Adicional de Construção - CEPAC.
 
 --- TEXTO NORMATIVO ---
 

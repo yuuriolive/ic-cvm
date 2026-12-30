@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 841
 - Data: 28/01/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarece o posicionamento da CVM quanto à aplicação do art. 16 do Decreto nº 10.178, de 18 de dezembro de 2019, que regulamenta o art. 3º, caput, incisos I e IX, § 1º, inciso I e § 8º da Lei nº 13.874, de 20 de setembro de 2019.
 
 --- TEXTO NORMATIVO ---
 

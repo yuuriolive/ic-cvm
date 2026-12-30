@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 541
 - Data: 15/05/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a obrigatoriedade de identificação, até a pessoa natural, de acionistas de companhias abertas, nos casos em que especifica.
 
 --- TEXTO NORMATIVO ---
 

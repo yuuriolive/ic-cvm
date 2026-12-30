@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 208
 - Data: 23/12/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza a redução do quorum previsto no caput do referido artigo 136 da Lei 6.404/76 para a realização da AGE da companhia aberta Alumínio S/A Extrusão e Laminação.
 
 --- TEXTO NORMATIVO ---
 

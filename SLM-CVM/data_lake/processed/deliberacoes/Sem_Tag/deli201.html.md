@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 201
 - Data: 15/10/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa do registro de distribuição secundária, previsto na Instrução 88/88 , a venda das ações ordinárias da Cia. Energética de Minas Gerais - CEMIG.
 
 --- TEXTO NORMATIVO ---
 

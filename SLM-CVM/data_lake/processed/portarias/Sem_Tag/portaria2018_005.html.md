@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 5/2018
 - Data: 24/05/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece os critérios e procedimentos relativos à participação de estudantes no Programa de Estágio da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

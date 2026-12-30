@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 405
 - Data: 27/02/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o envio de informações e o registro na CVM dos fundos de investimento que especifica.
 
 --- TEXTO NORMATIVO ---
 

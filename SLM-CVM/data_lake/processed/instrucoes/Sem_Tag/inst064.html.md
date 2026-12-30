@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 64
 - Data: 19/05/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os procedimentos para elaboração e publicação de Demonstrações Contábeis Complementares, em moeda de capacidade aquisitiva constante, para pleno atendimento ao Princípio do Denominador Comum Monetário.
 
 --- TEXTO NORMATIVO ---
 

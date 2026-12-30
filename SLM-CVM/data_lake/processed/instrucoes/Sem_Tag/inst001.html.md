@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 1
 - Data: 27/04/1978
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre normas e procedimentos para contabilização e elaboração de demonstrações financeiras, relativas a ajustes decorrentes da avaliação de investimentos relevantes de companhia aberta, sociedade coligada ou sociedade controlada.
 
 --- TEXTO NORMATIVO ---
 

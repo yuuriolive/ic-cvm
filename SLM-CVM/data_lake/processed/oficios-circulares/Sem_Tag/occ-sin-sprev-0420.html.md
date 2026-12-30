@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto CVM/SIN/SPREV 04/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto CVM/SIN/SPREV 04/20
-- Data: 
+- Data: 14/08/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre a Resolução CMN 3922/10, alterada pela Resolução CMN 4.604/17 (impossibilidade de postergação de prazo em fundo de investimento com cotistas RPPS e desenquadrado frente à Resolução CMN 3.922/10).
 
 --- TEXTO NORMATIVO ---
 

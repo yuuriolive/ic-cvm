@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 256
 - Data: 8/11/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera os arts. 13 e 25 da Instrução 208/94 .
 
 --- TEXTO NORMATIVO ---
 

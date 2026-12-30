@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 148
 - Data: 03/07/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de investimento em ações.
 
 --- TEXTO NORMATIVO ---
 

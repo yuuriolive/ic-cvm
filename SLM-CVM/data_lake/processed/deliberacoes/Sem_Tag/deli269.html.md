@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 269
 - Data: 7/08/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a Deliberação 267/98 .
 
 --- TEXTO NORMATIVO ---
 

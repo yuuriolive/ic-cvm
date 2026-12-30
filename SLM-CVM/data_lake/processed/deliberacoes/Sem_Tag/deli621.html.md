@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 621
 - Data: 22/12/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 12 do Comitê de Pronunciamentos Contábeis, que trata de mudanças em passivos por desativação, restauração e outros passivos similares.
 
 --- TEXTO NORMATIVO ---
 

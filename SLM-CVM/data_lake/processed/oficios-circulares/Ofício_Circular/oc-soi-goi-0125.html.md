@@ -1,9 +1,9 @@
 # Ofício-Circular nº 1/2025/CVM/SOI — Ofício Circular
 - Órgão: CVM
 - Norma: Ofício-Circular nº 1/2025/CVM/SOI
-- Data: 
+- Data: 02/06/2025
 - Categoria (tag): Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Verificação dos Relatórios de Ouvidoria previstos na Resolução CVM 43/2022
 
 --- TEXTO NORMATIVO ---
 

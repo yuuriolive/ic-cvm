@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 464
 - Data: 16/09/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estrutura da CVM.
 
 --- TEXTO NORMATIVO ---
 

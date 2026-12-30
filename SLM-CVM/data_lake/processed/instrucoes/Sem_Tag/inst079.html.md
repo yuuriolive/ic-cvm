@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 79
 - Data: 31/05/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): ALTERA disposições da Instrução 56/86 e da Instrução 62/87 , que dispõem sobre valor nominal mínimo e grupamento de ações emitidas por companhias abertas, bem como sobre a padronização de certificados de ações.
 
 --- TEXTO NORMATIVO ---
 

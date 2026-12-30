@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 10/2021
 - Data: 22/01/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Institui a Política de Gestão de Documentos no Âmbito da CVM.
 
 --- TEXTO NORMATIVO ---
 

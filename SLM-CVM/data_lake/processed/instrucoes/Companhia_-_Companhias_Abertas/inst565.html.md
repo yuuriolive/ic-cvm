@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 565
 - Data: 15/06/2015
 - Categoria (tag): Companhia , Companhias Abertas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre operações de fusão, cisão, incorporação e incorporação de ações envolvendo emissores de valores mobiliários registrados na categoria A.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 539
 - Data: 13/11/2013
 - Categoria (tag): Suitability
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o dever de verificação da adequação dos produtos, serviços e operações ao perfil do cliente.
 
 --- TEXTO NORMATIVO ---
 

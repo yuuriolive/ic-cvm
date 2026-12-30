@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 193
 - Data: 11/07/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a capitalização de juros e demais encargos financeiros decorrentes do financiamento de ativos em construção ou produção.
 
 --- TEXTO NORMATIVO ---
 

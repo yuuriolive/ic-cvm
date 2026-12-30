@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 492
 - Data: 23/02/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM 361/02 .
 
 --- TEXTO NORMATIVO ---
 

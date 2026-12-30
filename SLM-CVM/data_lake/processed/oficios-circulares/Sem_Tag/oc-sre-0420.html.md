@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 04/2020 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 04/2020
-- Data: 
+- Data: 09/04/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos acerca dos itens IV da Deliberação CVM 848 e VIII da Deliberação CVM 849.
 
 --- TEXTO NORMATIVO ---
 

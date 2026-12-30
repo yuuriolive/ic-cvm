@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 553
 - Data: 16/10/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 301/99 .
 
 --- TEXTO NORMATIVO ---
 

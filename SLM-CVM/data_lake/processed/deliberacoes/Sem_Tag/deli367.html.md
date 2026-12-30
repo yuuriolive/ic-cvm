@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 367
 - Data: 10/11/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Sebastião Campanha, José Luiz Fernandes e Jaime Costa Júnior não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

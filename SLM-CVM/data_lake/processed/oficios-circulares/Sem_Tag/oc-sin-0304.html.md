@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/04 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/04
-- Data: 
+- Data: 26/10/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Perfil Mensal e Extrato das Informações sobre o Fundo.
 
 --- TEXTO NORMATIVO ---
 

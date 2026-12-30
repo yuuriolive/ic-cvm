@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 7
 - Data: 25/10/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delibera sobre decisões proferidas pelos superintendentes da CVM e dos recursos e prazos ao Colegiado.
 
 --- TEXTO NORMATIVO ---
 

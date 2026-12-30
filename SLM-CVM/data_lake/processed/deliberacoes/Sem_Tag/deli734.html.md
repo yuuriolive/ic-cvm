@@ -1,9 +1,9 @@
 # Deliberação CVM nº 734 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 734
-- Data: 
+- Data: 17/03/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Registro de Valores Mobiliários para conceder dispensas em ofertas públicas de distribuição de contratos de investimento coletivo no âmbito de projetos imobiliários vinculados à participação em resultados de empreendimento hoteleiro, nas hipóteses que especifica.
 
 --- TEXTO NORMATIVO ---
 

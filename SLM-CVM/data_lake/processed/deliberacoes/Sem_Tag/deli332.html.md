@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 332
 - Data: 10/04/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cancela o leilão de compra de ações ordinárias emitidas por S.A. White Martins.
 
 --- TEXTO NORMATIVO ---
 

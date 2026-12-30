@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 365
 - Data: 29/05/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os critérios para registro e avaliação contábil de títulos e valores mobiliários e de instrumentos financeiros derivativos pelos fundos de investimento financeiro, pelos fundos de aplicação em quotas de fundos de investimento e pelos fundos de investimento no exterior.
 
 --- TEXTO NORMATIVO ---
 

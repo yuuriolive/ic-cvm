@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 31
 - Data: 24/09/1999
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Inteligência do art. 3º da Instrução 301/99 , no que se refere à manutenção e à atualização dos dados cadastrais de clientes.
 
 --- TEXTO NORMATIVO ---
 

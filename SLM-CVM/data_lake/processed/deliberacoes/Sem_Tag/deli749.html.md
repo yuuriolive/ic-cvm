@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 749
 - Data: 15/01/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a autorização para reprodução e utilização da sigla, do logotipo e do slogan da CVM. Revoga a Deliberação CVM nº 502 , de 10 de março de 2006.
 
 --- TEXTO NORMATIVO ---
 

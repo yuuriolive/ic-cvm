@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 171
 - Data: 5/08/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimento às companhias acerca das disposições contidas nos artigos 52 da Lei 8.212/91 e 942 do Decreto 1.041/94.
 
 --- TEXTO NORMATIVO ---
 

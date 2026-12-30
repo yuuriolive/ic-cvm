@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 07/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 07/20
-- Data: 
+- Data: 26/08/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Apresentações de "lives" com a presença de executivos de companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

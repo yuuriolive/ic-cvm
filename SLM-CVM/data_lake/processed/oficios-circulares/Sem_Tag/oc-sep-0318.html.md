@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 03/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 03/18
-- Data: 
+- Data: 19/03/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização do Sistema Empresas.NET versão 13.0
 
 --- TEXTO NORMATIVO ---
 

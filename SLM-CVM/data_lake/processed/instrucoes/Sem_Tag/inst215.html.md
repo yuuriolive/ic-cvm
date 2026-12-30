@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 215
 - Data: 8/06/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre constituição, funcionamento e administração dos fundos mútuos de investimentos em ações, fundos de investimentos - carteira livre, fundos de investimentos em quotas de fundos mútuos de investimentos em ações.
 
 --- TEXTO NORMATIVO ---
 

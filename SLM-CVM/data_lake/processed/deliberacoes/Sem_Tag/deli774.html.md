@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 774
 - Data: 28/06/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para autorizar o estabelecimento de quórum simples para aprovação, em assembleia geral de cotistas de Fundos de Investimento Imobiliário, das matérias em que especifica referentes às adaptações dos seus regulamentos às disposições da Instrução CVM nº 571, de 25 de novembro de 2015.
 
 --- TEXTO NORMATIVO ---
 

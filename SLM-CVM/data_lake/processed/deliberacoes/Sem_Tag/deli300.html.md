@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 300
 - Data: 4/06/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Carlos Campanha, Nelson Roberto Penteado Colnaghi, Ernesto Gomes e a Empresa Gomes & Gomes Associados, Assessoria Empresarial Ltda. e Marcello Gomes e Rogério Gomes não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

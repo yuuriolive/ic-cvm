@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 129
 - Data: 26/07/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a remessa de relação de comitentes à CVM.
 
 --- TEXTO NORMATIVO ---
 

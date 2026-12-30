@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI/SIN 01/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI/SIN 01/15
-- Data: 
+- Data: 08/01/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Comunicações relativas aos arts. 7º e 7º-A da Instrução CVM nº 301/99.
 
 --- TEXTO NORMATIVO ---
 

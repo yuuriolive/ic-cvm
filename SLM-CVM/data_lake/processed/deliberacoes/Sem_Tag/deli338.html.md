@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 338
 - Data: 14/04/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Antonio Wagner Pará de Moura, Irahy Carneiro Faria Júnior e José Enoilce Teixeira Mendonça, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

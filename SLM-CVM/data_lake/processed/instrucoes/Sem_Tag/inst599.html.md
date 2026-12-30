@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 599
 - Data: 27/07/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM nº 510 , de 29 de novembro de 2011, a Instrução CVM nº 542 , de 20 de dezembro de 2013, e a Instrução CVM nº 543 , de 20 de dezembro de 2013. (Publicada no DOU de 30.07.18)
 
 --- TEXTO NORMATIVO ---
 

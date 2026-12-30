@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 514
 - Data: 27/12/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determina a divulgação adicional de informações sobre transações com partes relacionadas em notas explicativas às demonstrações financeiras dos fundos de investimento especificados no Anexo da Instrução 438/06 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 474
 - Data: 18/11/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a Instrução 58/86 .
 
 --- TEXTO NORMATIVO ---
 

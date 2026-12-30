@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 02/06 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 02/06
-- Data: 
+- Data: 14/03/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos para companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

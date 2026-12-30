@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 03/2020 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 03/2020
-- Data: 
+- Data: 18/03/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação do art. 48 da Instrução CVM 400 à luz da edição da Deliberação CVM 846.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 520
 - Data: 16/04/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Instrução 480/09 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 301
 - Data: 16/04/1999
 - Categoria (tag): PLD/FTP
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a identificação, o cadastro, o registro, as operações, a comunicação, os limites e a responsabilidade administrativa de que tratam os incisos I e II do art. 10, I e II do art. 11 e os arts. 12 e 13, da Lei nº 9.613/98, referente aos crimes de lavagem ou ocultação de bens, direitos e valores.
 
 --- TEXTO NORMATIVO ---
 

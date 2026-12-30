@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 324
 - Data: 6/12/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Solifity DTVM Investiment, e Edson Luiz Anacleto, Vicente Adalberto Ranieri e Paulo Egídio da Silva, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

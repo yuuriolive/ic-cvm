@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 534
 - Data: 29/01/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 02 do Comitê de Pronunciamentos Contábeis, que trata dos Efeitos nas Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis.
 
 --- TEXTO NORMATIVO ---
 

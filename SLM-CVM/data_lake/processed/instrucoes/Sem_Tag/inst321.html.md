@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 321
 - Data: 10/12/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 255/96 , que dispõe sobre a emissão e negociação de certificados de depósito de valores mobiliários - BDRs com lastro em valores mobiliários de emissão de companhias abertas ou assemelhadas, com sede no exterior.
 
 --- TEXTO NORMATIVO ---
 

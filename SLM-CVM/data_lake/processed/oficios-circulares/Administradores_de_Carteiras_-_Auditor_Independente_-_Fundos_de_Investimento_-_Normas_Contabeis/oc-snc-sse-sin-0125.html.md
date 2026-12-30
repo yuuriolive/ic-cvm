@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto CVM/SNC/SSE/SIN 01/25 — Administradores de Carteiras , Auditor Independente , Fundos de Investimento , Normas Contabeis
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto CVM/SNC/SSE/SIN 01/25
-- Data: 
+- Data: 12/06/2025
 - Categoria (tag): Administradores de Carteiras , Auditor Independente , Fundos de Investimento , Normas Contabeis
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre a elaboração das demonstrações contábeis dos fundos de investimento e das classes de cotas, em relação à vigência da Resolução CVM nº 175/22.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 583
 - Data: 20/12/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o exercício da função de agente fiduciário.
 
 --- TEXTO NORMATIVO ---
 

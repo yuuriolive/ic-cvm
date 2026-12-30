@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 01/07 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 01/07
-- Data: 
+- Data: 20/03/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos para companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

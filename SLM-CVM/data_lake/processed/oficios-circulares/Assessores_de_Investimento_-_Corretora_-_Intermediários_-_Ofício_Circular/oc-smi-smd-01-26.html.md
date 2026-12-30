@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto nº 1/2026/CVM/SMI/SMD — Assessores de Investimento , Corretora , Intermediários , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto nº 1/2026/CVM/SMI/SMD
-- Data: 
+- Data: 05/03/2026
 - Categoria (tag): Assessores de Investimento , Corretora , Intermediários , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta os intermediários sobre formas de comunicação de indícios de infração.
 
 --- TEXTO NORMATIVO ---
 

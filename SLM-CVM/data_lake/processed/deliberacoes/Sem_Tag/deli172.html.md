@@ -1,9 +1,9 @@
 # Deliberação CVM nº 172 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 172
-- Data: 
+- Data: 01/09/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Composição da Comissão Consultiva sobre Normas Contábeis.
 
 --- TEXTO NORMATIVO ---
 

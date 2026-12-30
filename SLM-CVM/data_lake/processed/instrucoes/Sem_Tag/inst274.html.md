@@ -1,9 +1,9 @@
 # Instrução CVM nº 274 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 274
-- Data: 
+- Data: 12/03/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 202/93 , a Instrução 245/96 e a Deliberação 210/97 .
 
 --- TEXTO NORMATIVO ---
 

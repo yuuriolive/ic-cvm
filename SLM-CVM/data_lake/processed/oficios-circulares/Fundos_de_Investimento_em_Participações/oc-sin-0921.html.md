@@ -1,9 +1,9 @@
 # OFÍCIO-CIRCULAR/CVM/SIN/Nº 9/2021 — Fundos de Investimento em Participações
 - Órgão: CVM
 - Norma: OFÍCIO-CIRCULAR/CVM/SIN/Nº 9/2021
-- Data: 
+- Data: 07/12/2021
 - Categoria (tag): Fundos de Investimento em Participações
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Complemento e atualização das orientações do Ofício Circular CVM/SIN/nº 2/2017
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 441
 - Data: 10/11/2006
 - Categoria (tag): Infraestrutura do Mercado
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre empréstimo de valores mobiliários por entidades de compensação e liquidação de operações com valores mobiliários, altera as Instruções 40/84 e 310/99 e revoga as Instruções 249/96 , 277/98 e 300/99 .
 
 --- TEXTO NORMATIVO ---
 

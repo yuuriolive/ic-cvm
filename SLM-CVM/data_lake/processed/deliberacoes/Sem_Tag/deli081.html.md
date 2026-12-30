@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 81
 - Data: 22/06/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Veda a abertura de novas séries de opções de ações com vencimentos em agosto deste ano ou em data posterior, bem como a abertura de contratos no Mercado Futuro de Índices.
 
 --- TEXTO NORMATIVO ---
 

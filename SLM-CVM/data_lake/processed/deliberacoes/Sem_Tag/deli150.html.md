@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 150
 - Data: 12/08/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza a International Finance Corporation (IFC) a atuar como instituição integrante do sistema de distribuição de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

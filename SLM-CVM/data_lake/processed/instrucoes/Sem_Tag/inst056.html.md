@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 56
 - Data: 01/12/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o valor nominal mínimo e grupamento de ações emitidas por companhias abertas, bem como sobre a padronização de certificados de ações.
 
 --- TEXTO NORMATIVO ---
 

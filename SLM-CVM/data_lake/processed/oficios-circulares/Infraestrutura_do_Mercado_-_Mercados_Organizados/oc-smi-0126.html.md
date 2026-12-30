@@ -1,9 +1,9 @@
 # Ofício-Circular nº 1/2026/CVM/SMI — Infraestrutura do Mercado , Mercados Organizados
 - Órgão: CVM
 - Norma: Ofício-Circular nº 1/2026/CVM/SMI
-- Data: 
+- Data: 23/01/2026
 - Categoria (tag): Infraestrutura do Mercado , Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta as entidades administradoras de mercados organizados de valores mobiliários sobre a entrada em produção de novo sistema para encaminhamento de atualizações cadastrais, envio da Declaração Eletrônica de Conformidade e solicitações de autorização ou cancelamento.
 
 --- TEXTO NORMATIVO ---
 

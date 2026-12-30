@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 199
 - Data: 29/08/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Composição da Comissão Consultiva de Assuntos Internacionais.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 861
 - Data: 23/07/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece procedimentos para a realização de depoimentos por tele e videoconferência, no âmbito da atuação sancionadora da Comissão de Valores Mobiliários. (Publicada no DOU de 24.07.2020)
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 34
 - Data: 4/07/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera em parte a Estrutura Organizacional interna da CVM.
 
 --- TEXTO NORMATIVO ---
 

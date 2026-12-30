@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 422
 - Data: 20/09/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe acerca da emissão de Nota Comercial do Agronegócio para distribuição pública e dos registros de oferta pública de distribuição e de emissora desse valor mobiliário.
 
 --- TEXTO NORMATIVO ---
 

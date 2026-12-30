@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 498
 - Data: 13/06/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 153/91 ; 209/94 ; 356/01 ; 391/03 ; 398/03 ; 399/03 ; 472/08 .
 
 --- TEXTO NORMATIVO ---
 

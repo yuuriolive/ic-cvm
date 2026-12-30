@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 95
 - Data: 10/01/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece disposições sobre as sociedades de participação.
 
 --- TEXTO NORMATIVO ---
 

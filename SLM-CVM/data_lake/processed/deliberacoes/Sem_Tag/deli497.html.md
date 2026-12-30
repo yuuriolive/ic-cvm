@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 497
 - Data: 24/01/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Romen Tecnologia S.A. ("GoVoIP") não se encontra registrada nesta CVM como companhia aberta e que a ABC Idea Capital Ltda. e a RM Rodrigues Mendes Participações S.A. não estão autorizadas por esta Comissão como entidades integrantes do sistema de distribuição.
 
 --- TEXTO NORMATIVO ---
 

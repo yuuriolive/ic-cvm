@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 12
-- Data: 
+- Data: 19/02/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 006/79 , que considera falta grave o não atendimento de determinações da CVM no sentido de que as companhias abertas republiquem demonstrações financeiras, relatórios ou informações divulgadas.
 
 --- TEXTO NORMATIVO ---
 

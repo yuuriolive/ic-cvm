@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN/SSE 05/22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN/SSE 05/22
-- Data: 
+- Data: 30/12/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novidades sobre o sistema Integra-CNPJ
 
 --- TEXTO NORMATIVO ---
 

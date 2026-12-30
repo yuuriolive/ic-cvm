@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto CVM/SMI/SIN 01/2024 — Intermediários , Ofício Circular , Suitability
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto CVM/SMI/SIN 01/2024
-- Data: 
+- Data: 29/08/2024
 - Categoria (tag): Intermediários , Ofício Circular , Suitability
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Informa os intermediários da interpretação da SMI e da SIN sobre os procedimentos a adotar quando da classificação de investidores em categorias de risco sem que ele responda a questionário específico.
 
 --- TEXTO NORMATIVO ---
 

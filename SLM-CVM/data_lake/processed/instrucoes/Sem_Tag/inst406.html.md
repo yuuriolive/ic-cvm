@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 406
 - Data: 27/04/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Participações que obtenham apoio financeiro de organismos de fomento.
 
 --- TEXTO NORMATIVO ---
 

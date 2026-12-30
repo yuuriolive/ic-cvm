@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 312
 - Data: 13/08/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Empresa Premium Promotora de Vendas e Participações Ltda., e seus representantes legais, Paulo Sérgio Freitas Santos, José Alberto Freitas Santos e Lincoln Fernandes da Silva, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

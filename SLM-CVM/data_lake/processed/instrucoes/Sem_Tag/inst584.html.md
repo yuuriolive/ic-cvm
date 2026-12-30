@@ -1,9 +1,9 @@
 # Instrução CVM nº 584 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 584
-- Data: 
+- Data: 22/03/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o programa de distribuição de valores mobiliários e altera e acrescenta dispositivos à Instrução CVM nº 400 , de 29 de dezembro de 2003 e à Instrução CVM nº 480 , de 7 de dezembro de 2009.
 
 --- TEXTO NORMATIVO ---
 

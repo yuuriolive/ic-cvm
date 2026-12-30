@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 285
 - Data: 31/07/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 247/96 , que dispõe sobre a avaliação de investimentos em sociedades coligadas e controladas e sobre os procedimentos para elaboração e divulgação das demonstrações contábeis consolidadas.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Deliberação CVM nº 660 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 660
-- Data: 
+- Data: 29/03/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários – Sr. Altino de Medeiros Dantas.
 
 --- TEXTO NORMATIVO ---
 

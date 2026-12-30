@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 227
 - Data: 23/12/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece disposições sobre os fundos de conversão e consolida a legislação sobre a matéria.
 
 --- TEXTO NORMATIVO ---
 

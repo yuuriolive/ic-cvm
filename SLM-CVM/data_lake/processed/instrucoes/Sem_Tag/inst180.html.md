@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 180
 - Data: 13/02/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre limites de posições em aberto no mercado futuro de índices.
 
 --- TEXTO NORMATIVO ---
 

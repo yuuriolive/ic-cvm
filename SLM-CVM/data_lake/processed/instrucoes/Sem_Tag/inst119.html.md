@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 119
 - Data: 31/05/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o § 4º do art. 6º da Instrução 116/90 (carteira própria sociedades distribuidoras) e o inciso V do art. 1º da Instrução 113 , de 13.03.90 (multa cominatória).
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 471
 - Data: 8/08/2008
 - Categoria (tag): Oferta , Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o procedimento simplificado para registro de ofertas públicas de distribuição de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

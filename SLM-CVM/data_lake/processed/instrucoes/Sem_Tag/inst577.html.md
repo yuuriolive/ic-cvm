@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 577
 - Data: 07/07/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o Plano Contábil dos Fundos de Investimento - COFI, anexo à Instrução CVM nº 438 , de 12 de julho de 2006.
 
 --- TEXTO NORMATIVO ---
 

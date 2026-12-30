@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 103/2022
 - Data: 14/07/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Norma Geral de Processos Administrativos da Comissão de Valores Mobiliários - CVM, nos termos do anexo a esta Portaria.
 
 --- TEXTO NORMATIVO ---
 

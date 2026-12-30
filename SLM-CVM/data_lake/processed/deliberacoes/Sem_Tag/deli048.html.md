@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 48
 - Data: 28/05/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 32/86 .
 
 --- TEXTO NORMATIVO ---
 

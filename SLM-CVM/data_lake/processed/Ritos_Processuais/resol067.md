@@ -1,7 +1,7 @@
 # Resolução CVM nº 67 — Ritos Processuais
 - Órgão: CVM
 - Norma: Resolução CVM nº 67
-- Data: Thu Mar 10 10:00:00 BRT 2022
+- Data: 10/03/2022
 - Categoria (tag): Ritos Processuais
 - Assunto (ementa): Dispõe sobre o processo de normatização da Comissão de Valores Mobiliários – CVM.
 

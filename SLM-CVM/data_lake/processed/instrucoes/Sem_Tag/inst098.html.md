@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 98
 - Data: 02/06/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): PRORROGA por 90 dias o prazo previsto no parágrafo único do art. 26 da Instrução 92/88 . (Registro e fiscalização de sociedades beneficiárias de recursos oriundos de incentivos fiscais).
 
 --- TEXTO NORMATIVO ---
 

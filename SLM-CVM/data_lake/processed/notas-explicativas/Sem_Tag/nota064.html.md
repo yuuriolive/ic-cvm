@@ -1,9 +1,9 @@
-# Instrução CVM nº 064 — (Sem Tag)
+# Nota Explicativa CVM nº 064 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 064
+- Norma: Nota Explicativa CVM nº 064
 - Data: 19/05/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 064/87 , que dispõe sobre as demonstrações contábeis complementares em moeda de capacidade aquisitiva constante.
 
 --- TEXTO NORMATIVO ---
 

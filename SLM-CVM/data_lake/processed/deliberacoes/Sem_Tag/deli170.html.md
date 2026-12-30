@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 170
 - Data: 12/07/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os procedimentos especiais para elaboração de demonstrações financeiras, pelas companhias abertas, com vistas à adaptação à nova unidade do Sistema Monetário Nacional, instituída pela Lei 8.880/94, e complementada pela MP 542/94.
 
 --- TEXTO NORMATIVO ---
 

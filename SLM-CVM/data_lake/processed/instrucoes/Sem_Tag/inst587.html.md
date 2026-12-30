@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 587
 - Data: 29/06/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM nº 459 , de 17 de setembro de 2007 e da Instrução CVM nº 555 , de 17 de dezembro de 2014.
 
 --- TEXTO NORMATIVO ---
 

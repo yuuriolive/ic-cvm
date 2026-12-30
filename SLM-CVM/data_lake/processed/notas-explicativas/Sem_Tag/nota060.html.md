@@ -1,9 +1,9 @@
-# Instrução CVM nº 060 — (Sem Tag)
+# Nota Explicativa CVM nº 060 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 060
-- Data: 
+- Norma: Nota Explicativa CVM nº 060
+- Data: 14/01/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 060/87 , que dispõe sobre o registro de companhia aberta (consolida as Instruções CVM 032/84 , CVM 039/84 e CVM 041/85 e introduz alterações no Manual de Orientação para o registro de companhia aberta).
 
 --- TEXTO NORMATIVO ---
 

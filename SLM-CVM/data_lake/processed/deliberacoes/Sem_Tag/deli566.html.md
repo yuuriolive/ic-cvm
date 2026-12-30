@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 566
 - Data: 17/12/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 14 do Comitê de Pronunciamentos Contábeis, que trata do reconhecimento, mensuração e evidenciação de instrumentos financeiros.
 
 --- TEXTO NORMATIVO ---
 

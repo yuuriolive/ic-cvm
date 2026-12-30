@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 653
 - Data: 16/12/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Orientação OCPC 04 do Comitê de Pronunciamentos Contábeis, que trata da aplicação da Interpretação Técnica ICPC 02 às entidades de incorporação imobiliária brasileiras.
 
 --- TEXTO NORMATIVO ---
 

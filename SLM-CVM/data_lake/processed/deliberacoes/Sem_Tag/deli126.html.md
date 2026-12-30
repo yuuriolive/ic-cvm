@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 126
 - Data: 24/07/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao SMI para baixar Atos Declaratórios cancelando autorização para funcionamento das sociedades corretoras, bem como para o exercício das atividades das sociedades distribuidoras no mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

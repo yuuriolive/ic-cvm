@@ -1,9 +1,9 @@
 # Deliberação CVM nº 522 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 522
-- Data: 
+- Data: 05/07/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Schünke Administração de Investimentos e Sr. Murilo Schmidt Menegotti Schünke.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 01/22 — Companhia , Companhias Abertas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 01/22
-- Data: 
+- Data: 23/02/2022
 - Categoria (tag): Companhia , Companhias Abertas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualizações do Sistema Central de Inteligência Corporativa - CICORP – março/2022.
 
 --- TEXTO NORMATIVO ---
 

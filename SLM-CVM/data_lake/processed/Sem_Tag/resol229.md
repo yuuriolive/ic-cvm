@@ -1,7 +1,7 @@
 # Resolução CVM nº 229 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 229
-- Data: Thu May 22 10:00:00 BRT 2025
+- Data: 22/05/2025
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera a Resolução CVM nº 209 , de 26 de agosto de 2024, e a Resolução CVM nº 210 , de 26 de agosto de 2024.
 

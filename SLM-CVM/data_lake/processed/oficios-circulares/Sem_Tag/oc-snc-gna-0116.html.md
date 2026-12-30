@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/GNA 01/16 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/GNA 01/16
-- Data: 
+- Data: 21/01/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos relacionados à atuação do auditor no âmbito do mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

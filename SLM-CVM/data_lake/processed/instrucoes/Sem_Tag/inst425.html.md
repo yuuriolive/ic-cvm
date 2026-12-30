@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 425
 - Data: 31/10/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o prazo estabelecido no art. 5º da Instrução 419/05 , com a redação que lhe foi dada pela Instrução 421/05 .
 
 --- TEXTO NORMATIVO ---
 

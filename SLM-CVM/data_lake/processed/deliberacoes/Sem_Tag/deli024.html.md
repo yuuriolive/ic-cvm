@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 24
 - Data: 2/12/1985
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria a Comissão de Estudos das Normas do Mercado Acionário.
 
 --- TEXTO NORMATIVO ---
 

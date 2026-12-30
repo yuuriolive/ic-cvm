@@ -1,9 +1,9 @@
 # Ofício Circular CVM nº 4/2026 — Assessores de Investimento , Cadastro de Participantes Regulados , Corretora , Intermediários , Mercados Organizados , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM nº 4/2026
-- Data: 
+- Data: 27/10/2026
 - Categoria (tag): Assessores de Investimento , Cadastro de Participantes Regulados , Corretora , Intermediários , Mercados Organizados , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta os intermediários (corretoras, distribuidoras, bancos de investimento e bancos múltiplos com carteira de investimento), escrituradores, custodiantes, depositários, entidades administradoras de mercados organizados e corretoras de mercadorias sobre o Sistema de Gestão de Intermediários, que deve ser usado para informar atualizações cadastrais e para solicitar autorização para o desempenho das atividades ou cancelamento de tal autorização.
 
 --- TEXTO NORMATIVO ---
 

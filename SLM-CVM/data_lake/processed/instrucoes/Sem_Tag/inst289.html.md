@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 289
 - Data: 7/08/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 243/96 , que disciplina o mercado de balcão organizado.
 
 --- TEXTO NORMATIVO ---
 

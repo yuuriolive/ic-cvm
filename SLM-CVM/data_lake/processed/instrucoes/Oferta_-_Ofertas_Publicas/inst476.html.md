@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 476
 - Data: 16/01/2009
 - Categoria (tag): Oferta , Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as ofertas públicas de valores mobiliários distribuídas com esforços restritos e a negociação desses valores mobiliários nos mercados regulamentados.
 
 --- TEXTO NORMATIVO ---
 

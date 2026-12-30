@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 210
 - Data: 15/04/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o código operacional para investidores institucionais estrangeiros registrados na Comissão de Valores Mobiliários, na forma da Instrução 169/92 , e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

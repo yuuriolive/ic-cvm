@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 439
 - Data: 18/06/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Regina Fátima Juca Ribeiro, Roberto Welby Terceiro e Jonas Rodrigues de Lima não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 721
 - Data: 25/04/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Estrutura Organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

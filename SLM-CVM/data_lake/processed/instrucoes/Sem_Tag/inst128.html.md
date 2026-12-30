@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 128
 - Data: 26/07/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o Anexo à Instrução 110/89 , que estabelece orientações para preenchimento do DARF relativo ao recolhimento da Taxa de Fiscalização dos Mercados de Títulos e Valores Mobiliários, instituída pela Lei 7.940/89.
 
 --- TEXTO NORMATIVO ---
 

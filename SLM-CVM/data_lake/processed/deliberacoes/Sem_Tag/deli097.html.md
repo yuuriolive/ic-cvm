@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 97
 - Data: 26/07/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a multa cominatória a que está sujeita a companhia aberta que não mantiver atualizado seu registro.
 
 --- TEXTO NORMATIVO ---
 

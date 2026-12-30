@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 231
 - Data: 16/01/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a vedação da Instrução 82/88 , que dispõe sobre a administração de carteira de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

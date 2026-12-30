@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 462
 - Data: 22/07/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estrutura da CVM.
 
 --- TEXTO NORMATIVO ---
 

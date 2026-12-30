@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 62
 - Data: 8/04/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Mantém suspensas as negociações em bolsas de valores das ações de emissão da Pirâmides Brasília S.A. Indústria e Comércio.
 
 --- TEXTO NORMATIVO ---
 

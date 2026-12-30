@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 463
 - Data: 08/01/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 301/99 e dispõe acerca dos procedimentos a serem observados para o acompanhamento de operações realizadas por pessoas politicamente expostas.
 
 --- TEXTO NORMATIVO ---
 

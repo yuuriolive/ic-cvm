@@ -1,9 +1,9 @@
 # Instrução CVM nº 32 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 32
-- Data: 
+- Data: 16/03/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre registro de companhia para negociação de seus valores mobiliários em Bolsas de Valores ou no mercado de balcão.
 
 --- TEXTO NORMATIVO ---
 

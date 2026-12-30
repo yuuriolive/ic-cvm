@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 201
 - Data: 1/12/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a forma de publicação das demonstrações financeiras prevista na Lei 6.404, de 15.12.76.
 
 --- TEXTO NORMATIVO ---
 

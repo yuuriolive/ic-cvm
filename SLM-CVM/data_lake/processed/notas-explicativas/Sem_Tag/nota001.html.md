@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 01 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 01
-- Data: 
+- Data: 22/07/1977
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Resolução 435 do BACEN, que dispõe sobre a Instalação da Comissão de Valores Mobiliários (CVM).
 
 --- TEXTO NORMATIVO ---
 

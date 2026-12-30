@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 64
 - Data: 11/05/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga as Deliberações 50/87 , 52/87 , 54/87 e 55/87 .
 
 --- TEXTO NORMATIVO ---
 

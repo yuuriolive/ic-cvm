@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 601
 - Data: 23/08/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos às Instruções CVM nº 400 , de 29 de dezembro de 2003, e nº 476 , de 16 de janeiro de 2009. (Publicada no DOU de 24.08.18)
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular nº 8/2024/CVM/SIN — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular nº 8/2024/CVM/SIN
-- Data: 
+- Data: 03/12/2024
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova dinâmica operacional para a obtenção de cadastro e CPF para os investidores não residentes dispensados de registro na CVM nos termos da Resolução CVM nº 13.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 208
 - Data: 07/02/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a emissão e distribuição de certificados de investimento para a produção, distribuição, exibição e infra-estrutura técnica, de obras audiovisuais cinematográficas brasileiras.
 
 --- TEXTO NORMATIVO ---
 

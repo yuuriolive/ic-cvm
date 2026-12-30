@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 746
 - Data: 10/12/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos dos arts. 15, 19, § 4º, e 23 da Lei nº 6.385, de 7 de dezembro de 1976, e arts. 7º e 17 da Instrução CVM nº 555, de 17 de dezembro de 2014, e art. 3º da Instrução CVM nº 306, de 5 de maio de 1999
 
 --- TEXTO NORMATIVO ---
 

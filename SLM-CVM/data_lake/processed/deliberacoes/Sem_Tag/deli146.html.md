@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 146
 - Data: 10/06/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza TELEBRÁS para aquisição de ações de sua própria emissão para manutenção em tesouraria.
 
 --- TEXTO NORMATIVO ---
 

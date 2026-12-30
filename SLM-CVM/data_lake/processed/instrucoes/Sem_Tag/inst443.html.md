@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 443
 - Data: 08/12/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 414/04 .
 
 --- TEXTO NORMATIVO ---
 

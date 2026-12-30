@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 146
 - Data: 13/06/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 64/87 , que dispõe sobre os procedimentos para a elaboração e publicação de demonstrações contábeis complementares, em moeda de capacidade aquisitiva constante.
 
 --- TEXTO NORMATIVO ---
 

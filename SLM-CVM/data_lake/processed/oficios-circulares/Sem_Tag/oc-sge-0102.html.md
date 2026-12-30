@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SGE 01/02 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SGE 01/02
-- Data: 
+- Data: 26/04/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Instrução CVM nº 358/2002.
 
 --- TEXTO NORMATIVO ---
 

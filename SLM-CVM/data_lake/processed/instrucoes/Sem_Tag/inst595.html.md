@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 595
 - Data: 30/01/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Instrução CVM nº 400 , de 29 de dezembro de 2003, e à Instrução CVM nº 480 , de 07 de dezembro de 2009.
 
 --- TEXTO NORMATIVO ---
 

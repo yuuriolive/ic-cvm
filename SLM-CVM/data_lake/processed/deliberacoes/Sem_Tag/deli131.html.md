@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 131
 - Data: 21/08/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as informações trimestrais das instituições financeiras.
 
 --- TEXTO NORMATIVO ---
 

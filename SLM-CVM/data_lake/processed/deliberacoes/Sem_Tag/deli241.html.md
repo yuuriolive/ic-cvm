@@ -1,9 +1,9 @@
 # Deliberação CVM nº 241 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 241
-- Data: 
+- Data: 28/01/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral de que a Invesplan Corretora de Mercadorias Ltda., Adolpho Ribeiro Neto e Carlos Alberto Macedo Fraga não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

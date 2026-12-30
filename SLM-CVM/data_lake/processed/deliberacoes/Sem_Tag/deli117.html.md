@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 117
 - Data: 25/04/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência aos Gerentes de Acompanhamento de Mercado e de Fiscalização Externa da Delegacia Regional de São Paulo para autorizar viagens a serviço.
 
 --- TEXTO NORMATIVO ---
 

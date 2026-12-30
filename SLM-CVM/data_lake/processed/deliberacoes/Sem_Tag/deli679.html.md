@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 679
 - Data: 22/05/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - MAC'X Corretora de Mercadorias Ltda, Sr. Alexsander da Silva Trovão, Sr. Marcelo do Prado Novaes e Sr. Cristiano Otelinger Esposito.
 
 --- TEXTO NORMATIVO ---
 

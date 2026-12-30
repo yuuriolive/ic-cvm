@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 608
 - Data: 26/11/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 36, do Comitê de Pronunciamentos Contábeis, que trata de demonstrações consolidadas.
 
 --- TEXTO NORMATIVO ---
 

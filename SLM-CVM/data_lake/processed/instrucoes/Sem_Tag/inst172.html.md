@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 172
 - Data: 23/01/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o prazo para pagamento dos resgates de quotas dos fundos mútuos de investimento em ações constituídos sob a forma de condomínio aberto.
 
 --- TEXTO NORMATIVO ---
 

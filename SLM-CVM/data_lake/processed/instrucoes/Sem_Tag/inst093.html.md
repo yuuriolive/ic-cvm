@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 93
 - Data: 26/12/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Disciplina o funcionamento do mercado de balcão.
 
 --- TEXTO NORMATIVO ---
 

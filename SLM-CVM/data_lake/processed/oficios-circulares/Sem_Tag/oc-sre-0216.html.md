@@ -1,9 +1,9 @@
 # Ofício-Circular nº 02/2016/CVM/SRE — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular nº 02/2016/CVM/SRE
-- Data: 
+- Data: 24/06/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre o item 7.2 do Anexo III da Instrução CVM nº 400/03.
 
 --- TEXTO NORMATIVO ---
 

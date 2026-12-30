@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 629
 - Data: 19/05/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Estrutura Organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

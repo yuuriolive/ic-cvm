@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI/SIN 02/16 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI/SIN 02/16
-- Data: 
+- Data: 19/01/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Comunicações relativas aos arts. 7º e 7º-A da Instrução CVM nº 301/99.
 
 --- TEXTO NORMATIVO ---
 

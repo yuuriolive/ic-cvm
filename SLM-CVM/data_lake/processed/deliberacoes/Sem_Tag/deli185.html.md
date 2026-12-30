@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 185
 - Data: 30/10/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a concessão de autorização para emissão de ações do BRAZIL FUND INC.
 
 --- TEXTO NORMATIVO ---
 

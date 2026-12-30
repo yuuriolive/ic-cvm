@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 551
 - Data: 25/09/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos às Instruções 332/00 , 400/03 e 476/09 .
 
 --- TEXTO NORMATIVO ---
 

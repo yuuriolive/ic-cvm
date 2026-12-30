@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 300
 - Data: 23/02/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a realização de operações de empréstimos de ações por Clubes de Investimento na hipótese que especifica.
 
 --- TEXTO NORMATIVO ---
 

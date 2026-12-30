@@ -1,9 +1,9 @@
 # Ofício-Circular-Conjunto nº 4/2023/CVM/SIN/SSE — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular-Conjunto nº 4/2023/CVM/SIN/SSE
-- Data: 
+- Data: 22/11/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Resolução BCB nº 38, de 11 de novembro de 2020
 
 --- TEXTO NORMATIVO ---
 

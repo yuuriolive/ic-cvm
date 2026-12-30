@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 446
 - Data: 19/12/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 356/01 e 414/04 .
 
 --- TEXTO NORMATIVO ---
 

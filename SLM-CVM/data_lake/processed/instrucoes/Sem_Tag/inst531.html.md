@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 531
 - Data: 6/02/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 356/01 e da Instrução 400/03 .
 
 --- TEXTO NORMATIVO ---
 

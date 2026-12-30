@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 726
 - Data: 22/09/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a autorização para a distribuição pública de títulos de dívida pela International Finance Corporation - IFC.
 
 --- TEXTO NORMATIVO ---
 

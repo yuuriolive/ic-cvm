@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 427
 - Data: 27/01/2006
 - Categoria (tag): Companhia
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o cancelamento de ofício e a suspensão do registro de sociedades beneficiárias de recursos oriundos de incentivos fiscais.
 
 --- TEXTO NORMATIVO ---
 

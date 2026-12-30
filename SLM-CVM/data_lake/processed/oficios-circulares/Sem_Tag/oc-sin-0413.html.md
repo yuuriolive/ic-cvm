@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 04/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 04/13
-- Data: 
+- Data: 04/03/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Envio e consulta pública das Lâminas de Fundos de Investimento.
 
 --- TEXTO NORMATIVO ---
 

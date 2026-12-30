@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 04/2018 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 04/2018
-- Data: 
+- Data: 13/06/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienteção sobre os procedimentos necessários quanto às informações contidas no Formulário de Referência, em função da publicação do Acórdão proferido pela Oitava Turma Especializada do Egrégio Tribunal Regional Federal da 2ª Região.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 136
 - Data: 05/12/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as anuidades a serem pagas pelas sociedades beneficiárias de recursos oriundos de incentivos fiscais.
 
 --- TEXTO NORMATIVO ---
 

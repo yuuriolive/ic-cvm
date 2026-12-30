@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 183
 - Data: 19/06/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova Pronunciamento do IBRACON sobre Reavaliação de Ativos.
 
 --- TEXTO NORMATIVO ---
 

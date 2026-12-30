@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 725
 - Data: 10/09/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários - Cabral Garcia Empreendimentos Imobiliários Ltda., Sr. Jaime Garcia Dias e Sra. Aline Coutinho Cabral Garcia Dias.
 
 --- TEXTO NORMATIVO ---
 

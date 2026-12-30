@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 754
 - Data: 20/07/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 498 , de 24 de janeiro de 2006.
 
 --- TEXTO NORMATIVO ---
 

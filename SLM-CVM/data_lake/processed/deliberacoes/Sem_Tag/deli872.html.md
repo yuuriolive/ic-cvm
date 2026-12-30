@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 872
 - Data: 27/04/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspensão de oferta pública de valor mobiliário distribuída com esforços restritos com o fim de prevenir situação anormal de mercado. (Publicada no DOU de 28.04.2021)
 
 --- TEXTO NORMATIVO ---
 

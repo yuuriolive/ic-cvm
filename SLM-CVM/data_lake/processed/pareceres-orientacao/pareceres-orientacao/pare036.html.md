@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 36
 - Data: 23/06/2009
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Disposições estatutárias que impõem ônus a acionistas que votarem favoravelmente à supressão de cláusula de proteção à dispersão acionária.
 
 --- TEXTO NORMATIVO ---
 

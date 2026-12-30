@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 03/2020 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 03/2020
-- Data: 
+- Data: 08/04/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Melhores práticas para adoção de ‘Acordo de Nível de Serviço’ (Service Level Agreement) - SLA
 
 --- TEXTO NORMATIVO ---
 

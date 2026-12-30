@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 708
 - Data: 02/05/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 44 do CPC, que trata de demonstrações combinadas.
 
 --- TEXTO NORMATIVO ---
 

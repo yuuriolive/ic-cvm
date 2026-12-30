@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 175
 - Data: 6/02/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 157/91 , que dispõe sobre a constituição, administração e o funcionamento de fundos mútuos de privatização integralizada, com créditos e títulos representativos da dívida externa brasileira, admitidos no âmbito do programa nacional de desestatização.
 
 --- TEXTO NORMATIVO ---
 

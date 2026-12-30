@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 326
 - Data: 18/02/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Bloomberg do Brasil Comércio e Serviços Ltda.e Daniel B. Parke, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

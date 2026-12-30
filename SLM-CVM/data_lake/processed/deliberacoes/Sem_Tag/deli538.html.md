@@ -1,9 +1,9 @@
 # Deliberação CVM nº 538 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 538
-- Data: 
+- Data: 05/03/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os processos administrativos sancionadores.
 
 --- TEXTO NORMATIVO ---
 

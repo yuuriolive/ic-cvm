@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 223
 - Data: 12/09/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza a Bovespa a realizar o Leilão de Arrendamento do Terminal de Containeres - Tecon do Porto de Santos.
 
 --- TEXTO NORMATIVO ---
 

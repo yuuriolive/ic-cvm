@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 55
 - Data: 4/11/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Superintendente de Relações com o Mercado e Intermediários para o fim de autorizar a constituição dos Fundos Mútuos de Ações.
 
 --- TEXTO NORMATIVO ---
 

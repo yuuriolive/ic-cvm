@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 371
 - Data: 13/12/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento do IBRACON sobre a Contabilização de Benefícios a Empregados.
 
 --- TEXTO NORMATIVO ---
 

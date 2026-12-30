@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 08/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 08/20
-- Data: 
+- Data: 21/09/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização do Sistema Empresas.NET - versão 17.0.
 
 --- TEXTO NORMATIVO ---
 

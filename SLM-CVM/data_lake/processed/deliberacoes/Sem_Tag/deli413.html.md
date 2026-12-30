@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 413
 - Data: 12/11/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Parinvest Consultoria E Participações Ltda., Armando Santone, Rodrigo Ferreira Santone, Henrique Malta Smaal, Paulo Tarso Costa, Natalino Rodrigues, Gilson José de Souza, Otto Luiz da Costa Menezes e Edson Oliveira Dias não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

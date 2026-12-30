@@ -1,9 +1,9 @@
-# Instrução CVM nº 134 — (Sem Tag)
+# Nota Explicativa CVM nº 134 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 134
+- Norma: Nota Explicativa CVM nº 134
 - Data: 01/11/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 134/90 , que dispõe acerca da emissão de Nota Promissória para distribuição pública.
 
 --- TEXTO NORMATIVO ---
 

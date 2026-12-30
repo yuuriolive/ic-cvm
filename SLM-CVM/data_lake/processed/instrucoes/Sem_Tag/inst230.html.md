@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 230
 - Data: 16/01/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga os prazos previstos no caput e no inciso II do art. 17 da Instrução 220/94 .
 
 --- TEXTO NORMATIVO ---
 

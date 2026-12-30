@@ -1,9 +1,9 @@
 # Parecer de Orientação CVM nº 7 — (Sem Tag)
 - Órgão: CVM
 - Norma: Parecer de Orientação CVM nº 7
-- Data: 
+- Data: 05/03/1981
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Contabilização do IOF.
 
 --- TEXTO NORMATIVO ---
 

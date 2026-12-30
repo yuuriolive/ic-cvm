@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 07/21 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 07/21
-- Data: 
+- Data: 01/09/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Informe Diário – Informação sobre as saídas de caixa previstas do fundo
 
 --- TEXTO NORMATIVO ---
 

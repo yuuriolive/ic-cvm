@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/09 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/09
-- Data: 
+- Data: 19/06/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre procedimentos relativos ao funcionamento de fundos de investimento, registro de investidor não residente e às atividades de administração de carteiras, consultoria e análise de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

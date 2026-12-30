@@ -1,9 +1,9 @@
 # Ofício Circular CVM nº 3/2026 — Intermediários , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM nº 3/2026
-- Data: 
+- Data: 20/08/2026
 - Categoria (tag): Intermediários , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Informa aos intermediários sobre expansão da lista de mercado admissíveis no contexto de contratação por intermediários estrangeiros, nos termos do Parecer de Orientação CVM 33, do Memorando n o 112/2020-CVM/SMI/GME e da Decisão do Colegiado de 23/02/2021.
 
 --- TEXTO NORMATIVO ---
 

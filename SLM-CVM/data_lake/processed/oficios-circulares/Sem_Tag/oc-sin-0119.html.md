@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 01/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 01/19
-- Data: 
+- Data: 22/02/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorrogação de prazo para envio de documentos mensais de fevereiro de 2019 de fundos de investimento
 
 --- TEXTO NORMATIVO ---
 

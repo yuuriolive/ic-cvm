@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 264
 - Data: 26/06/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Bolsa de Parceria Rural - Agropecuária e Comercial Ltda.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN/SSE 01/23 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN/SSE 01/23
-- Data: 
+- Data: 11/04/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação de dispositivos da Resolução CVM nº 175
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Instrução CVM nº 620 — Companhia
 - Órgão: CVM
 - Norma: Instrução CVM nº 620
-- Data: 
+- Data: 17/03/2020
 - Categoria (tag): Companhia
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a aquisição, por companhias emissoras, de debêntures de sua própria emissão, conforme o disposto no art. 55 da Lei nº 6.404, de 15 de dezembro de 1976, nos mercados regulamentados de valores mobiliários, e altera dispositivos das instruções CVM nº 358 , de 3 de janeiro de 2002, 480 , de 7 de dezembro de 2009, 481 , de 17 de dezembro de 2009, e 583 , de 20 de dezembro de 2016.
 
 --- TEXTO NORMATIVO ---
 

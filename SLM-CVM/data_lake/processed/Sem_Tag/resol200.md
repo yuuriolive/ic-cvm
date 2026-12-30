@@ -1,7 +1,7 @@
 # Resolução CVM nº 200 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 200
-- Data: Tue Mar 12 10:00:00 BRT 2024
+- Data: 12/03/2024
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera a Resolução CVM nº 175 , de 23 de dezembro de 2022.
 

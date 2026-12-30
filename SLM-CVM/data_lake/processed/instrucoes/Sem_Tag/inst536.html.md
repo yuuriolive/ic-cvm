@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 536
 - Data: 23/08/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Acrescenta dispositivo à Instrução 409/04 .
 
 --- TEXTO NORMATIVO ---
 

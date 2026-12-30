@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 06/11 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 06/11
-- Data: 
+- Data: 10/05/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova versão do programa Empresas.net – Versão 4.0.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular nº 1/2025/CVM/SMI — Assessores de Investimento , Intermediários , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício-Circular nº 1/2025/CVM/SMI
-- Data: 
+- Data: 03/09/2025
 - Categoria (tag): Assessores de Investimento , Intermediários , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta os diretores responsáveis de sociedades de assessores de investimentos e de intermediários contratantes de assessores de investimentos sobre o Programa de Educação Continuada previsto na Resolução CVM 178.
 
 --- TEXTO NORMATIVO ---
 

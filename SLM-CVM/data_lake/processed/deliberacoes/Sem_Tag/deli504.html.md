@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 504
 - Data: 12/05/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Deliberação 457/02 .
 
 --- TEXTO NORMATIVO ---
 

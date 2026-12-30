@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 483
 - Data: 24/06/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 447/02 , que dispõe sobre parcelamento de débitos junto à Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

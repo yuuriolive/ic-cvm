@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 873
 - Data: 30/09/2021
 - Categoria (tag): Sandbox Regulatório
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza, em caráter temporário, Basement Soluções de Captação e Registro Ltda. a realizar atividades reguladas pela CVM, no âmbito do Sandbox Regulatório, nos termos e condições previstos nesta Deliberação.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 04/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 04/18
-- Data: 
+- Data: 06/04/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Disponibilização de informações do Demonstrativo de Composição de Carteira ("CDA") dos fundos de investimento regulados pela Instrução CVM nº555/14.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 795
 - Data: 18/07/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspensão de Negociação de Cotas de Fundo de Investimento Imobiliário, nos termos do art. 9°, § 1°, inciso I, da Lei nº 6.385, de 7 de dezembro de 1976. (Publicada no DOU de 19.07.18)
 
 --- TEXTO NORMATIVO ---
 

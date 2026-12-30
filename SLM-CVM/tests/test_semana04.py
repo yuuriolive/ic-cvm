@@ -283,3 +283,38 @@ def test_bloqueio_outros_idiomas():
     assert est == "Idioma não suportado"
     assert fontes == []
     assert resp == RESPOSTA_APENAS_PORTUGUES
+
+
+def test_buscar_normas_oficios_notas_consultas_e_prioridade_especie():
+    from src.consultar_cvm import buscar_normas
+
+    indice_fake = [
+        {"norma": "Instrução CVM nº 168", "tag": "Inst", "assunto": "Ajustes"},
+        {"norma": "Deliberação CVM nº 168", "tag": "Delib", "assunto": "Prorroga prazo da Instrução 204/93"},
+        {"norma": "Ofício-Circular CVM/SEP 01/00", "tag": "Oficio", "assunto": "Prazo periódico"},
+        {"norma": "Nota Explicativa CVM 01", "tag": "Nota", "assunto": "Instalação da CVM"},
+        {"norma": "Consulta Pública SNC 03/26", "tag": "Edital", "assunto": "Edital"},
+    ]
+
+    r_delib = buscar_normas(
+        "Quais são as normas da Deliberação CVM nº 168 (sobre a Instrução 204/93)?",
+        indice_fake,
+    )
+    assert [r["norma"] for r in r_delib] == ["Deliberação CVM nº 168"]
+
+    r_oficio = buscar_normas("O que determina o Ofício Circular CVM nº 01/00?", indice_fake)
+    assert [r["norma"] for r in r_oficio] == ["Ofício-Circular CVM/SEP 01/00"]
+
+    r_nota = buscar_normas("Sobre o que trata a Nota Explicativa CVM nº 01?", indice_fake)
+    assert [r["norma"] for r in r_nota] == ["Nota Explicativa CVM 01"]
+
+    r_cons = buscar_normas("Qual é o conteúdo da Consulta Pública SNC 03/26?", indice_fake)
+    assert [r["norma"] for r in r_cons] == ["Consulta Pública SNC 03/26"]
+
+    # Desempate por assunto quando há múltiplos Ofícios Circulares com mesmo número
+    indice_empate = [
+        {"norma": "Ofício-Circular CVM/SEP 02/14", "tag": "Oficio", "assunto": "Formulário de Referência"},
+        {"norma": "Ofício-Circular CVM/SIN 02/14", "tag": "Oficio", "assunto": "Resolução CORECON nº 601/14"},
+    ]
+    r_emp = buscar_normas("Qual é o conteúdo do Ofício Circular CVM nº 02/14 (sobre Resolução CORECON nº 601/14)?", indice_empate, top_k=1)
+    assert [r["norma"] for r in r_emp] == ["Ofício-Circular CVM/SIN 02/14"]

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN-SSE 02/22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN-SSE 02/22
-- Data: 
+- Data: 20/09/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aos administradores de fundos de investimento em geral, orientação sobre a incidência e o recolhimento da taxa de fiscalização dos mercados de títulos e valores mobiliários de que trata a Lei nº 7.940/1989.
 
 --- TEXTO NORMATIVO ---
 

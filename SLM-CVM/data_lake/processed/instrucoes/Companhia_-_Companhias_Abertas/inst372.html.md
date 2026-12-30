@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 372
 - Data: 28/06/2002
 - Categoria (tag): Companhia , Companhias Abertas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o adiamento de Assembléia Geral e a interrupção da fluência do prazo de sua convocação.
 
 --- TEXTO NORMATIVO ---
 

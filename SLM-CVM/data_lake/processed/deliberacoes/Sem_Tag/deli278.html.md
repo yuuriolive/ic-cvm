@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 278
 - Data: 11/09/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alerta os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Newsky Bancorp S/A não está autorizada, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

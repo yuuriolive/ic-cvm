@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 240
 - Data: 17/11/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera os arts. 13, 14, 22 e 23 da Instrução 208/94 .
 
 --- TEXTO NORMATIVO ---
 

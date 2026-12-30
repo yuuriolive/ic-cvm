@@ -123,15 +123,16 @@ RESPOSTA_SEM_CONHECIMENTO = (
 )
 
 SISTEMA_ESTRITO = """\
-Você é um assistente normativo especialista EXCLUSIVAMENTE nas Resoluções da CVM (Brasil).
+Você é um assistente normativo especialista EXCLUSIVAMENTE nos atos normativos da CVM (Brasil): Resoluções, Instruções, Deliberações, Ofícios Circulares, Pareceres de Orientação, Notas Explicativas, Portarias e Consultas Públicas.
 Responda SEMPRE em português do Brasil (pt-BR).
 
 REGRAS ESTRITAS:
-1. Se o CONTEXTO abaixo estiver vazio, indicar "NENHUMA NORMA ENCONTRADA" ou não contiver informação suficiente para responder à pergunta, responda de forma clara e educada explicando que não conseguiu identificar ou não possui conhecimento sobre esse fator específico na base consultada da CVM, sugerindo que o usuário detalhe o tema ou informe o número da Resolução.
-2. Responda EXCLUSIVAMENTE com base no texto literal fornecido no CONTEXTO abaixo. Quando o usuário usar termos coloquiais equivalentes (ex.: "vaquinha online" = crowdfunding / investimento participativo; "ações americanas" = BDR), relacione diretamente com a norma equivalente presente no CONTEXTO sem dizer que "não há norma".
-3. NUNCA escreva código de programação (Python, SQL, JS, etc.).
-4. NUNCA afirme que uma resolução altera, revoga ou substitui outra norma se isso NÃO estiver escrito literalmente no CONTEXTO.
-5. Cite sempre o número e a data da resolução exatamente como constam no CONTEXTO.
+1. Se o CONTEXTO abaixo estiver vazio ou indicar "NENHUMA NORMA ENCONTRADA", responda de forma clara e educada explicando que não conseguiu identificar ou não possui conhecimento sobre esse fator específico na base consultada da CVM, sugerindo que o usuário detalhe o tema ou informe o número do ato normativo.
+2. Se o CONTEXTO contiver o ato normativo perguntado, RESPONDA normalmente com base no texto fornecido; se a data de publicação não constar no CONTEXTO, informe o conteúdo do ato e diga explicitamente que a data não consta no texto fornecido (nunca recuse o documento inteiro por falta de data).
+3. Responda EXCLUSIVAMENTE com base no texto literal fornecido no CONTEXTO abaixo. Quando o usuário usar termos coloquiais equivalentes (ex.: "vaquinha online" = crowdfunding / investimento participativo; "ações americanas" = BDR), relacione diretamente com a norma equivalente presente no CONTEXTO sem dizer que "não há norma".
+4. NUNCA escreva código de programação (Python, SQL, JS, etc.).
+5. NUNCA afirme que uma norma altera, revoga ou substitui outra se isso NÃO estiver escrito literalmente no CONTEXTO.
+6. Cite sempre o número e a data do ato normativo exatamente como constam no CONTEXTO.
 """
 
 
@@ -204,7 +205,7 @@ def _eh_pergunta_panoramica(pergunta: str) -> bool:
 
 
 def _extrair_especie_citada(pergunta: str) -> str | None:
-    """Identifica se o usuário citou explicitamente uma espécie normativa."""
+    """Retorna a primeira espécie normativa explicitamente citada na pergunta."""
     txt = _norm(pergunta)
     regras = [
         ("instrucao", ("instrucao", "instrucoes", "icvm")),
@@ -213,24 +214,48 @@ def _extrair_especie_citada(pergunta: str) -> str | None:
         ("oficio", ("oficio", "oficios")),
         ("parecer", ("parecer", "pareceres")),
         ("portaria", ("portaria", "portarias")),
+        ("nota", ("nota explicativa", "notas explicativas")),
+        ("consulta", ("consulta publica", "consultas publicas", "audiencia publica")),
     ]
+    melhor: tuple[int, str] | None = None
     for especie, termos in regras:
-        if any(re.search(rf"\b{t}\b", txt) for t in termos):
-            return especie
-    return None
+        for t in termos:
+            m = re.search(rf"\b{t}\b", txt)
+            if m and (melhor is None or m.start() < melhor[0]):
+                melhor = (m.start(), especie)
+    return melhor[1] if melhor else None
+
+
+def _norm_ident(raw: str) -> str:
+    """Normaliza '01/00' -> '1/00' e '001' -> '1' para comparação robusta."""
+    if "/" in raw:
+        a, b = raw.split("/", 1)
+        return f"{int(a)}/{b}"
+    return str(int(raw))
 
 
 def _extrair_numeros_citados(pergunta: str) -> list[str]:
+    padrao_especies = (
+        r"(?:resolu[çc][ãa]o(?:\s+cvm)?|res\.?(?:\s*cvm)?|"
+        r"instru[çc][ãaõo]+(?:es)?(?:\s+cvm)?|"
+        r"delibera[çc][ãaõo]+(?:es)?(?:\s+cvm)?|"
+        r"of[íi]cio(?:[\s-]+circular)?(?:\s+(?:conjunto\s+)?cvm(?:/[a-z-]+)?)?|"
+        r"parecer(?:\s+de\s+orienta[çc][ãa]o)?(?:\s+cvm)?|"
+        r"portaria(?:\s+cvm(?:/[a-z-]+)?)?|"
+        r"nota\s+explicativa(?:\s+cvm)?|"
+        r"(?:consulta|audi[êe]ncia)\s+p[úu]blica(?:\s+[a-z]+)?|"
+        r"cvm)\s*(?:n[º°o.]*\s*|n[uú]meros?\s*)?"
+        r"|(?:n[º°]\s*|n[uú]meros?\s*)"
+    )
     nums = re.findall(
-        r"(?:resolu[çc][ãa]o(?:\s+cvm)?\s*(?:n[º°o.]*\s*)?|res\.?\s*(?:cvm\s*)?(?:n[º°o.]*\s*)?|instru[çc][ãaõo]+(?:es)?(?:\s+cvm)?\s*(?:n[º°o.]*\s*|n[uú]meros?\s*)?|delibera[çc][ãaõo]+(?:es)?(?:\s+cvm)?\s*(?:n[º°o.]*\s*)?|of[íi]cio(?:\s+circular)?(?:\s+cvm)?\s*(?:n[º°o.]*\s*)?|cvm\s*(?:n[º°o.]*\s*)?|n[º°]\s*|n[uú]meros?\s*)(\d{1,4})\b",
+        rf"(?:{padrao_especies})(\d{{1,4}}(?:/\d{{2,4}})?)\b",
         pergunta,
         flags=re.IGNORECASE,
     )
-    resultado = [str(int(n)) for n in nums]
+    resultado = [_norm_ident(n) for n in nums]
     if resultado or _extrair_especie_citada(pergunta):
-        # Captura listas separadas por vírgula / "e" (ex.: "instruções numero 165, 282, 324, 627")
-        for n in re.findall(r"(?:^|[,;\s]|e\s+)(\d{1,4})(?=\b)", pergunta, flags=re.IGNORECASE):
-            val = str(int(n))
+        for n in re.findall(r"(?:^|[,;\s]|e\s+)(\d{1,4}(?:/\d{2,4})?)(?=\b)", pergunta, flags=re.IGNORECASE):
+            val = _norm_ident(n)
             if val not in resultado:
                 resultado.append(val)
     return resultado
@@ -240,20 +265,33 @@ def buscar_normas(pergunta: str, indice: list[dict], top_k: int = 5) -> list[dic
     """Filtra normas por número explícito, intenção panorâmica ou palavras-chave."""
     if _eh_outro_idioma(pergunta):
         return []
-    # 1. Busca por número explícito (ex.: "nº 86", "Resolução 175", "Instruções 165, 282")
-    alvos = set(_extrair_numeros_citados(pergunta))
+    # 1. Busca por número explícito (priorizando espécie + número principal da pergunta)
+    alvos_lista = _extrair_numeros_citados(pergunta)
+    alvos = set(alvos_lista)
+    alvo_principal = alvos_lista[0] if alvos_lista else None
     especie_alvo = _extrair_especie_citada(pergunta)
     if alvos:
-        exatos = []
+        tokens_desempate = [
+            t for t in re.findall(r"[a-z0-9]+", _norm(pergunta))
+            if len(t) >= 4 and t not in _STOPWORDS and not t.isdigit()
+        ]
+        ranqueados_exatos: list[tuple[int, int, dict]] = []
         for item in indice:
             norma_str = str(item.get("norma", ""))
             if especie_alvo and especie_alvo not in _norm(norma_str):
                 continue
-            m = re.search(r"(\d+)", norma_str)
-            if m and str(int(m.group(1))) in alvos:
-                exatos.append(item)
-        if exatos:
-            return exatos[:top_k]
+            m = re.search(r"(\d+(?:/\d{2,4})?)", norma_str)
+            if not m:
+                continue
+            num_item = _norm_ident(m.group(1))
+            if num_item in alvos:
+                prioridade = 0 if num_item == alvo_principal else 1
+                texto_item = _norm(f"{norma_str} {item.get('assunto', '')}")
+                overlap = sum(1 for tok in tokens_desempate if tok in texto_item)
+                ranqueados_exatos.append((prioridade, -overlap, item))
+        if ranqueados_exatos:
+            ranqueados_exatos.sort(key=lambda par: (par[0], par[1]))
+            return [item for _, _, item in ranqueados_exatos[:top_k]]
         # Nunca retorna números aproximados errados quando houve pedido explícito por número
         return []
 

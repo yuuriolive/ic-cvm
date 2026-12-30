@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 125
 - Data: 24/07/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa do registro prévio na CVM as ofertas que envolvam a procura de interessados na aquisição de valores mobiliários de emissão de companhia incluída no processo de privatização observados os requisitos mencionados.
 
 --- TEXTO NORMATIVO ---
 

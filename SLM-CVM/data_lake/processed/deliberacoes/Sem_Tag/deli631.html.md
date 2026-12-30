@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 631
 - Data: 16/06/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a entrega anual do formulário de referência dos emissores de valores mobiliários para o ano 2010.
 
 --- TEXTO NORMATIVO ---
 

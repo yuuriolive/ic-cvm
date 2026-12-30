@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 13
-- Data: 
+- Data: 14/03/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Resolução 519 do BACEN, consubstanciando decisão do CMN, adotada na reunião de 13.03.79, e modificando a sistemática do Decreto-lei nº 1401, de 07.05.75.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 724
 - Data: 14/08/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 05 referente aos Pronunciamentos CPC 01 (R1) e CPC 38 emitidos pelo Comitê de Pronunciamentos Contábeis (CPC)
 
 --- TEXTO NORMATIVO ---
 

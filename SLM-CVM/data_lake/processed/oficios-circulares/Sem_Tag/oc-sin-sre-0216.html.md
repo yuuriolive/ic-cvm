@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SRE Nº 02/16 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SRE Nº 02/16
-- Data: 
+- Data: 17/06/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos acerca do envio de informações relativas a distribuição de cotas de fundos de investimento fechados, conforme Instruções CVM Nº 476/09 e Nº 555/14.
 
 --- TEXTO NORMATIVO ---
 

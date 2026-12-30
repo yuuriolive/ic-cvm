@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 160
 - Data: 18/10/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a delegação de competência ao Superintendente Geral para o parcelamento dos débitos relativos à Taxa de Fiscalização.
 
 --- TEXTO NORMATIVO ---
 

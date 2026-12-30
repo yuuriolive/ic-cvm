@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 413
 - Data: 30/12/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 409/04 .
 
 --- TEXTO NORMATIVO ---
 

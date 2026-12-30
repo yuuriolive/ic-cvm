@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 225
 - Data: 26/09/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Consolida os critérios para o reconhecimento de órgão equivalente à Comissão de Valores Mobiliários, para fins do disposto na Instrução 169/92 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 589
 - Data: 18/08/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM nº 578 , de 30 de agosto de 2016.
 
 --- TEXTO NORMATIVO ---
 

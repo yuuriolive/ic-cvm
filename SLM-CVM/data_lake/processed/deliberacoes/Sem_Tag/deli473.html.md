@@ -1,9 +1,9 @@
 # Deliberação CVM nº 473 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 473
-- Data: 
+- Data: 01/12/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimento ao público sobre a colocação de Cédulas de Produtor Rural - CPR representativas de venda para entrega futura de avestruz, pela empresa Avestruz Master Agro-Comercial Importação e Exportação.
 
 --- TEXTO NORMATIVO ---
 

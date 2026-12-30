@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 455
 - Data: 10/10/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delegar competência à SMI para responder por intermediação irregular de ações no mercado de valores mobiliários, por parte de pessoas não integrantes do sistema de distribuição, previsto no art. 15 da Lei nº 6.385/76, e a atuação de Agente Autônomo de Investimento, em desacordo com a Instrução 355/01 .
 
 --- TEXTO NORMATIVO ---
 

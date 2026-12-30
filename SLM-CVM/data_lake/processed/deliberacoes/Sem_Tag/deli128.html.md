@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 128
 - Data: 31/06/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Constitui comissão para preparar levantamento com o objetivo de divulgar todos os atos normativos da CVM.
 
 --- TEXTO NORMATIVO ---
 

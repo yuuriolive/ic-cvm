@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 404
 - Data: 13/02/2004
 - Categoria (tag): Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o procedimento simplificado de registro e padrões de cláusulas e condições que devem ser adotados nas escrituras de emissão de debêntures destinadas a negociação em segmento especial de bolsas de valores ou entidades do mercado de balcão organizado.
 
 --- TEXTO NORMATIVO ---
 

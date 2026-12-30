@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 01/03 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 01/03
-- Data: 
+- Data: 30/10/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Crimes de "lavagem" ou ocultação de bens, direitos e valores – Aplicação da Instrução CVM nº 301/99.
 
 --- TEXTO NORMATIVO ---
 

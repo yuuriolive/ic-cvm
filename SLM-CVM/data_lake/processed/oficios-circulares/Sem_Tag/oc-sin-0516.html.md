@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 05/16 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 05/16
-- Data: 
+- Data: 12/07/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a autorização para investimentos em fundos de índices internacionais por fundos de investimentos em índices de mercado.
 
 --- TEXTO NORMATIVO ---
 

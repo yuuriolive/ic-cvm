@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 556
 - Data: 12/11/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 08 do Comitê de Pronunciamentos Contábeis, que trata dos Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

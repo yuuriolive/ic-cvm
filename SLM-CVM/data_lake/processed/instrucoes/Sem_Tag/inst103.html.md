@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 103
 - Data: 25/10/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga até 31.12.89 o prazo previsto no parágrafo único do art. 26 da Instrução 92/88 . (Registro e fiscalização de sociedades beneficiárias de recursos oriundos de incentivos fiscais.
 
 --- TEXTO NORMATIVO ---
 

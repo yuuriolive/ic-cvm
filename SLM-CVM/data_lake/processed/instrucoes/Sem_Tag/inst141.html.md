@@ -1,9 +1,9 @@
 # Instrução CVM nº 141 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 141
-- Data: 
+- Data: 27/03/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de privatização integralizados com Certificados de Privatização.
 
 --- TEXTO NORMATIVO ---
 

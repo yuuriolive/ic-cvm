@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 351
 - Data: 24/04/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dá nova redação ao art. 16 da Instrução 202/93 .
 
 --- TEXTO NORMATIVO ---
 

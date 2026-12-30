@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 4
 - Data: 24/10/1978
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as normas relativas ao registro de auditores independentes na Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

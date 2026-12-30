@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 143
 - Data: 27/02/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza a reabertura das negociações em Bolsas de Valores com ações de emissão da Politeno Indústria e Comércio S/A.
 
 --- TEXTO NORMATIVO ---
 

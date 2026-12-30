@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 06/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 06/20
-- Data: 
+- Data: 18/08/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Melhores práticas para acompanhamento de plataformas de negociação de terceiros conectados ao OMS ( Order Management System ) dos intermediários.
 
 --- TEXTO NORMATIVO ---
 

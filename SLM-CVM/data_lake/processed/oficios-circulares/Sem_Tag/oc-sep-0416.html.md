@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 04/16 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 04/16
-- Data: 
+- Data: 26/09/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização do Sistema Empresas.NET - Versão 10.0
 
 --- TEXTO NORMATIVO ---
 

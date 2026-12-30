@@ -1,9 +1,9 @@
-# Instrução CVM nº 082 — (Sem Tag)
+# Nota Explicativa CVM nº 082 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 082
+- Norma: Nota Explicativa CVM nº 082
 - Data: 19/09/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 082/88 , que dispõe sobre a administração de carteira de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

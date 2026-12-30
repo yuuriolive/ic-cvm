@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 862
 - Data: 23/07/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga o prazo para apresentação, pelas companhias abertas com exercício social findo em 31 de dezembro de 2019, do formulário de informações trimestrais com vencimento em 14 de agosto de 2020. (Publicada no DOU de 24.07.2020)
 
 --- TEXTO NORMATIVO ---
 

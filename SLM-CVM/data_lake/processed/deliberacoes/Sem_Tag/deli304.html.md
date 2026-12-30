@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 304
 - Data: 24/06/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Sagitta Administração e Participações Ltda. e seus sócios, Renato Frischmann Bromfman, Marcos Pinheiro fe Andrade, André Luís Teixeira Corrêa, Cristina Soares Carneiro Campelo r Ilan Ryfer não estão autorizados, por esta Autarquia, a prestar serviços de consultoria de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

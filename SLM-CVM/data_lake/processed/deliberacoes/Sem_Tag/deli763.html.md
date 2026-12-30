@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 763
 - Data: 22/12/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 48 do Comitê de Pronunciamentos Contábeis, que trata de instrumentos financeiros.
 
 --- TEXTO NORMATIVO ---
 

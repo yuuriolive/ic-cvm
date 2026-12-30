@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 388
 - Data: 2/05/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Relações com Empresas para dar divulgação às determinações de refazer e republicar as Demonstrações Financeiras e as Informações Trimestrais de Companhias Abertas.
 
 --- TEXTO NORMATIVO ---
 

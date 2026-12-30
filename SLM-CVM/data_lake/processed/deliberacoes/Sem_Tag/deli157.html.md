@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 157
 - Data: 16/07/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência aos titulares da Superintendência Jurídica e das Gerências de Consultoria e Contencioso 1 e 2 para receberem citações, intimações e notificações pela CVM.
 
 --- TEXTO NORMATIVO ---
 

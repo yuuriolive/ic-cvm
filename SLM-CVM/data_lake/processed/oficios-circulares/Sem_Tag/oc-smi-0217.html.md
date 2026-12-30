@@ -1,9 +1,9 @@
 # Ofício-circular CVM/SMI 02/17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-circular CVM/SMI 02/17
-- Data: 
+- Data: 21/08/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre: (i) o pedido de registro de plataforma eletrônica de investimento participativo; e (ii) o envio de relatório anual com as ofertas realizadas nessas plataformas.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 161/2022
 - Data: 23/12/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a participação de servidores em ações de desenvolvimento, no âmbito da Comissão de Valores Mobiliários - CVM.
 
 --- TEXTO NORMATIVO ---
 

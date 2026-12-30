@@ -1,9 +1,9 @@
 # Deliberação CVM nº 705 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 705
-- Data: 
+- Data: 27/03/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Midas Investimentos Imobiliários Ltda. e Sr. Ismael José Perpetuo Decol.
 
 --- TEXTO NORMATIVO ---
 

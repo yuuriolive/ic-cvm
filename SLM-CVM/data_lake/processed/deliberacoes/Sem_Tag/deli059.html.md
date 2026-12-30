@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 59
 - Data: 8/01/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende a distribuição de ações emitidas pela BRASMOTOR.
 
 --- TEXTO NORMATIVO ---
 

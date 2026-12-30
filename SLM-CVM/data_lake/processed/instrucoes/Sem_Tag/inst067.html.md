@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 67
 - Data: 25/06/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as precondições para a concessão de autorização para a constituição e administração de Carteira de Títulos e Valores Mobiliários prevista no Regulamento ANEXO III da Resolução CMN nº 1.289/87.
 
 --- TEXTO NORMATIVO ---
 

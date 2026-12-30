@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 471
 - Data: 23/07/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o empréstimo de PIBBs - Papéis de Índice Brasil Bovespa, registrados para negociação em bolsa de valores, mediante sua equiparação a ações, para esse efeito.
 
 --- TEXTO NORMATIVO ---
 

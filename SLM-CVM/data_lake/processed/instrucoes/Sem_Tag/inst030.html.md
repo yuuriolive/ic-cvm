@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 30
 - Data: 17/01/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o disposto na letra "c" do inciso XXVI da Norma anexa à Instrução 01/78 , de 27.04.78.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Deliberação CVM nº 110 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 110
-- Data: 
+- Data: 12/03/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera, em parte, a Deliberação 83/90 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 860
 - Data: 22/07/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Superintendente de Registro de Valores Mobiliários - SRE para dispensar a necessidade de apresentação do boletim de subscrição, documento previsto no item 4, Anexo II da Instrução CVM nº 400/03, no âmbito das ofertas públicas de distribuição. (Publicada no DOU de 23.07.2020)
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 242
 - Data: 28/01/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o parcelamento de débitos relativos à Taxa de Fiscalização de que trata a Lei 7.940/89, dos débitos originários de multa aplicada em Inquérito Administrativo, nos termos do inciso II do art. 11 da Lei 6.385/76, e da aplicação da multa cominatória prevista no § 11 do citado artigo.
 
 --- TEXTO NORMATIVO ---
 

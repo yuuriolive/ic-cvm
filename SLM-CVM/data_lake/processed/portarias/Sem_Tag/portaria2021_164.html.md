@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 164/2021
 - Data: 31/08/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o processo de planejamento e execução do orçamento no âmbito da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

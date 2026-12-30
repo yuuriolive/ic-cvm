@@ -1,9 +1,9 @@
 # Deliberação CVM nº 626 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 626
-- Data: 
+- Data: 31/03/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 603/09 .
 
 --- TEXTO NORMATIVO ---
 

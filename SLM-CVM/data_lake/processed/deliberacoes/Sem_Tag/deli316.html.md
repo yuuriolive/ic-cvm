@@ -1,9 +1,9 @@
 # Deliberação CVM nº 316 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 316
-- Data: 
+- Data: 01/10/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que as empresas MCT-Factoring Fomento Mercantil Ltda., MCT-Participação e Assessoria Mercantil Ltda. e Murilo Gonçalves de Oliveira não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

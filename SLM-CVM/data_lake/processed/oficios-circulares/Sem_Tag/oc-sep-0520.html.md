@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 05/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 05/20
-- Data: 
+- Data: 03/07/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova prorrogação da utilização da versão 15.0.0.2 do Sistema Empresas.NET.
 
 --- TEXTO NORMATIVO ---
 

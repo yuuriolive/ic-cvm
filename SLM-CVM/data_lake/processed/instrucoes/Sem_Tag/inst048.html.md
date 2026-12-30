@@ -1,9 +1,9 @@
 # Instrução CVM nº 48 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 48
-- Data: 
+- Data: 20/03/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os procedimentos para elaboração de Demonstrações Financeiras Extraordinárias pelas companhias abertas com vistas à adaptação à nova unidade do sistema monetário instituída pelo Decreto-Lei nº 2284/86 e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

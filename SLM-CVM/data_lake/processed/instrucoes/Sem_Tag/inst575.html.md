@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 575
 - Data: 17/05/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM nº 471 , de 8 de agosto de 2008.
 
 --- TEXTO NORMATIVO ---
 

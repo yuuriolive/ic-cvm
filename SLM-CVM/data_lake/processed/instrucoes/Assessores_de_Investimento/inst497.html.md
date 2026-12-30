@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 497
 - Data: 3/06/2011
 - Categoria (tag): Assessores de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atividade de agente autônomo de investimento.
 
 --- TEXTO NORMATIVO ---
 

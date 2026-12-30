@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 809
 - Data: 19/02/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece dispensa com relação ao período de vedação previsto nas ofertas públicas de distribuição de valores mobiliários registradas e estabelece temporariamente a possibilidade de análise reservada de pedidos de registros de ofertas públicas de distribuição de ações e de emissores de valores mobiliários admitidos à negociação.
 
 --- TEXTO NORMATIVO ---
 

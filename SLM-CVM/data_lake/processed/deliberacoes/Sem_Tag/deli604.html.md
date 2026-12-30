@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 604
 - Data: 19/11/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova os Pronunciamentos Técnicos CPC 38, 39 e 40, do Comitê de Pronunciamentos Contábeis, que tratam do reconhecimento e mensuração, da apresentação e da evidenciação de instrumentos financeiros.
 
 --- TEXTO NORMATIVO ---
 

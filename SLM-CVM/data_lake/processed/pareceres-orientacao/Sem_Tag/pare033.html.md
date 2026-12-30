@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 33
 - Data: 30/09/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Intermediação de operações e oferta de valores mobiliários emitidos e admitidos à negociação em outras jurisdições.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 238
 - Data: 23/01/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Requisita informações às sociedades a que se refere a Instrução 270/98 .
 
 --- TEXTO NORMATIVO ---
 

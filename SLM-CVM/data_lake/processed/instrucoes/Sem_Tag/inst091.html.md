@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 91
 - Data: 6/12/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece disposições sobre fundos de conversão e consolida a legislação sobre a matéria.
 
 --- TEXTO NORMATIVO ---
 

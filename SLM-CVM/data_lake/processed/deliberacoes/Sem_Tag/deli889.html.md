@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 889
 - Data: 6/12/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 877 , de 27 de dezembro de 2021.
 
 --- TEXTO NORMATIVO ---
 

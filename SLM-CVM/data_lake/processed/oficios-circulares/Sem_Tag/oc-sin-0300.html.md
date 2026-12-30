@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/00 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/00
-- Data: 
+- Data: 11/05/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Informações sobre administradores de carteira previstas na Instrução CVM nº 306/99.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 421
 - Data: 26/07/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga prazo estabelecido no art. 5º da Instrução 419/05 .
 
 --- TEXTO NORMATIVO ---
 

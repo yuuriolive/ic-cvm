@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 132
 - Data: 04/09/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as normas de escrituração contábil a serem observadas na elaboração dos demonstrativos da carteira de títulos e valores mobiliários mantida no País por entidades mencionadas no art. 2º do Decreto-Lei nº 2.285/86.
 
 --- TEXTO NORMATIVO ---
 

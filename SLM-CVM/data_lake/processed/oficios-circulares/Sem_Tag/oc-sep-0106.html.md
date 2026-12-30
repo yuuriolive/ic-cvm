@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 01/06 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 01/06
-- Data: 
+- Data: 31/01/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova versão do Sistema ITR/DFP/IAN (CVMWIN).
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 16 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 16
-- Data: 
+- Data: 14/02/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 010/80 , que dispõe sobre a aquisição das companhias abertas de ações de sua própria emissão, para cancelamento ou permanência em tesouraria, e respectiva alienação.
 
 --- TEXTO NORMATIVO ---
 

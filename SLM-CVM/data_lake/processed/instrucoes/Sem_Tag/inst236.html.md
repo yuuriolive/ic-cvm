@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 236
 - Data: 06/06/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 209/94 , que dispõe sobre a constituição, o funcionamento e a administração dos Fundos Mútuos de investimento em empresas emergentes.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 558
 - Data: 12/11/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o procedimento de sorteio de processos e as normas atinentes ao impedimento e à suspeição dos membros do Colegiado, no âmbito da Comissão de Valores Mobiliários - CVM.
 
 --- TEXTO NORMATIVO ---
 

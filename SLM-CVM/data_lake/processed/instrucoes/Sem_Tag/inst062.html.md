@@ -1,9 +1,9 @@
 # Instrução CVM nº 62 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 62
-- Data: 
+- Data: 25/03/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera disposições da Instrução nº 56 , de 1º de dezembro de 1986, que dispõe sobre Valor Nominal Mínimo e Grupamento de Ações Emitidas por Companhias Abertas, bem como sobre a padronização de certificados de ações.
 
 --- TEXTO NORMATIVO ---
 

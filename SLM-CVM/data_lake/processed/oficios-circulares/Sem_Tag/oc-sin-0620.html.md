@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 06/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 06/20
-- Data: 
+- Data: 26/03/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação para dispositivos regulamentares aplicáveis aos fundos de investimento
 
 --- TEXTO NORMATIVO ---
 

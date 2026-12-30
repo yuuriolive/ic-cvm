@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 600
 - Data: 7/10/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 33 do Comitê de Pronunciamentos Contábeis, que trata de benefícios a empregados.
 
 --- TEXTO NORMATIVO ---
 

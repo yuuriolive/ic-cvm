@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 564
 - Data: 17/12/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 12 do Comitê de Pronunciamentos Contábeis, que trata de Ajuste a Valor Presente.
 
 --- TEXTO NORMATIVO ---
 

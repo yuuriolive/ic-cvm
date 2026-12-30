@@ -1,9 +1,9 @@
-# Instrução CVM nº 097 — (Sem Tag)
+# Nota Explicativa CVM nº 097 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 097
-- Data: 
+- Norma: Nota Explicativa CVM nº 097
+- Data: 27/04/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 097/89 , que altera dispositivos da Instrução CVM 064/87 .
 
 --- TEXTO NORMATIVO ---
 

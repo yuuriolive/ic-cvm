@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 11/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 11/19
-- Data: 
+- Data: 02/10/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Registro e atualização cadastral de fundos de investimentos regulados pela CVM
 
 --- TEXTO NORMATIVO ---
 

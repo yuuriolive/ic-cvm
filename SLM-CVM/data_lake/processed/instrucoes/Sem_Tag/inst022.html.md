@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 22
 - Data: 15/04/1982
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Modifica a Instrução CVM nº 09 , de 11.10.79, quanto ao envio de informações anuais à CVM por parte das companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

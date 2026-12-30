@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 14
 - Data: 23/12/1983
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Declara que as operações consideradas legítimas nos mercados de opções e a futuro não se confundem com negociações efetuadas nesses mercados com a finalidade de gerar lucro ou prejuízo.
 
 --- TEXTO NORMATIVO ---
 

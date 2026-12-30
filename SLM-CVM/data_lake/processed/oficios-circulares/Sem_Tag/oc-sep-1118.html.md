@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 11/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 11/18
-- Data: 
+- Data: 27/12/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização do Sistema Empresas.NET versão 14.0
 
 --- TEXTO NORMATIVO ---
 

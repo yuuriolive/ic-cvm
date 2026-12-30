@@ -1,9 +1,9 @@
 # Instrução CVM nº 74 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 74
-- Data: 
+- Data: 08/03/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a adequação aos critérios de composição e diversificação da carteira de títulos e valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

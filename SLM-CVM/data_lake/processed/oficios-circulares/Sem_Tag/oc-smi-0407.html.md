@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 04/07 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 04/07
-- Data: 
+- Data: 25/09/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novo sistema de multas cominatórias. Atualização Cadastral do e-mail do Diretor.
 
 --- TEXTO NORMATIVO ---
 

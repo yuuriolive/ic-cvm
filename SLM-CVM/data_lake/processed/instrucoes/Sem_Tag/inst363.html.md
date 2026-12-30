@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 363
 - Data: 2/04/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): ALTERA a Instrução 209/94 , que dispõe sobre o conceito de empresa emergente dos Fundos.
 
 --- TEXTO NORMATIVO ---
 

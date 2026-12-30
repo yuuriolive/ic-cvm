@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 156
 - Data: 16/07/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Superintendente de Internacionalização e Desenvolvimento para o fim de baixar Atos Declaratórios autorizando a constituição, no Brasil, de Carteira de Títulos e Valores Mobiliários e Carteira de Títulos e Valores Mobiliários - Conta Coletiva - na forma prevista no Regulamento Anexo IV.
 
 --- TEXTO NORMATIVO ---
 

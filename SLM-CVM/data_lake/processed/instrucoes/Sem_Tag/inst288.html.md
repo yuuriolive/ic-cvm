@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 288
 - Data: 7/08/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 174/92 .
 
 --- TEXTO NORMATIVO ---
 

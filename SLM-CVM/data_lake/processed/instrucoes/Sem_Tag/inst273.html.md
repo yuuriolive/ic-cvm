@@ -1,9 +1,9 @@
 # Instrução CVM nº 273 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 273
-- Data: 
+- Data: 12/03/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre multa cominatória.
 
 --- TEXTO NORMATIVO ---
 

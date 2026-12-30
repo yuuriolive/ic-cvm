@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/16 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/16
-- Data: 
+- Data: 11/05/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Ofício-circular com orientações acerca do padrão XML a ser utilizado para envio dos informações mensais de investidores não residentes.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 463
 - Data: 25/07/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece procedimentos a serem seguidos nos recursos ao Colegiado de decisões dos Superintendentes da Comissão de Valores Mobiliários, revoga a Deliberação 202/96 e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

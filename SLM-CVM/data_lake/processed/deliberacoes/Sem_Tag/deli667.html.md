@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 667
 - Data: 04/08/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 35(R1) do Comitê de Pronunciamentos Contábeis, que trata de demonstrações separadas.
 
 --- TEXTO NORMATIVO ---
 

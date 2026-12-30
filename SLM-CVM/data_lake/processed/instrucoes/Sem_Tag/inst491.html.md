@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 491
 - Data: 22/02/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre hipóteses de infração grave, nos termos do § 3º do art. 11 da Lei nº 6.385, de 7 de dezembro de 1976.
 
 --- TEXTO NORMATIVO ---
 

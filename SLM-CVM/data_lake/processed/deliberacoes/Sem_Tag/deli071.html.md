@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 71
 - Data: 16/01/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a aplicação do Fator de Conversão contido no § 1º do art. 13 da Medida Provisória 32/89.
 
 --- TEXTO NORMATIVO ---
 

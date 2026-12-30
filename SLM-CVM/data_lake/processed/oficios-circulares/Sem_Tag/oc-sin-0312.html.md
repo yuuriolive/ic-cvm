@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/12
-- Data: 
+- Data: 13/08/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações acerca das alterações previstas pela Instrução CVM nº 522.
 
 --- TEXTO NORMATIVO ---
 

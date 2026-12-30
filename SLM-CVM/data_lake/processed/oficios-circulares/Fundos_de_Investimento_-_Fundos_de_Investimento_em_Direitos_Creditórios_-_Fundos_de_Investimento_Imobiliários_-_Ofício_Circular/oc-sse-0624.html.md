@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 06/24 — Fundos de Investimento , Fundos de Investimento em Direitos Creditórios , Fundos de Investimento Imobiliários , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 06/24
-- Data: 
+- Data: 30/10/2024
 - Categoria (tag): Fundos de Investimento , Fundos de Investimento em Direitos Creditórios , Fundos de Investimento Imobiliários , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação sobre dispositivos dos Anexos Normativos II e III à Resolução CVM nº 175.
 
 --- TEXTO NORMATIVO ---
 

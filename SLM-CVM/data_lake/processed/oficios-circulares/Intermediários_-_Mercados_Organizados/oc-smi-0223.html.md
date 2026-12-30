@@ -1,9 +1,9 @@
 # Ofício-Circular nº 2/2023/CVM/SMI — Intermediários , Mercados Organizados
 - Órgão: CVM
 - Norma: Ofício-Circular nº 2/2023/CVM/SMI
-- Data: 
+- Data: 30/10/2023
 - Categoria (tag): Intermediários , Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Divulga às entidades administradoras de mercados organizados a lista de ações e ativos representativos de ações passivos de negociação em mercado de Grandes Lotes e respectivos lotes mínimos.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Deliberação CVM nº 174 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 174
-- Data: 
+- Data: 06/10/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza a adoção de procedimento especial na distribuição secundária de ações no âmbito do PND.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 638
 - Data: 06/08/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 15 do Comitê de Pronunciamentos Contábeis, que trata de passivos decorrentes de participação em um mercado específico – resíduos de equipamentos eletroeletrônicos.
 
 --- TEXTO NORMATIVO ---
 

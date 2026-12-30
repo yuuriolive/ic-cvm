@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 130
 - Data: 15/08/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Superintendente de Relações com o Mercado e Intermediários com o fim de baixar Atos Declaratórios.
 
 --- TEXTO NORMATIVO ---
 

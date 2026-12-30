@@ -1,9 +1,9 @@
-# Instrução CVM nº 057 — (Sem Tag)
+# Nota Explicativa CVM nº 057 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 057
-- Data: 
+- Norma: Nota Explicativa CVM nº 057
+- Data: 17/12/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 057/86 , que dispõe sobre a atualização de valores das demonstrações financeiras das companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

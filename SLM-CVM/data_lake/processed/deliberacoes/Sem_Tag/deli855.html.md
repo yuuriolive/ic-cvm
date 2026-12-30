@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 855
 - Data: 30/04/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece procedimentos para a realização de sessões de julgamento exclusivamente por videoconferência enquanto perdurarem as medidas de proteção para enfrentamento da emergência de saúde pública de importância internacional decorrente do coronavírus (COVID-19). (Publicada no DOU de 04.05.2020)
 
 --- TEXTO NORMATIVO ---
 

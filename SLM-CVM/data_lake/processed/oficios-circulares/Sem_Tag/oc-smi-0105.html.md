@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 01/05 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 01/05
-- Data: 
+- Data: 17/03/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Identificação dos maiores cotistas de fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

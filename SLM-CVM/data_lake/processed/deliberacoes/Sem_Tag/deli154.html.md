@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 154
 - Data: 28/06/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Concede os registros de que tratam os artigos 19 e 21 da Lei 6.385/76 à YPF Sociedade Anônima.
 
 --- TEXTO NORMATIVO ---
 

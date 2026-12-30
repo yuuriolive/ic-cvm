@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 01/24 — Intermediários
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 01/24
-- Data: 
+- Data: 28/03/2024
 - Categoria (tag): Intermediários
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta os intermediários quanto a monitoramento de operações e comunicação à CVM, nos termos do art. 33, IV e IX, da Resolução CVM 35.
 
 --- TEXTO NORMATIVO ---
 

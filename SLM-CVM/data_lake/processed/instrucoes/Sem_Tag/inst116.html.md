@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 116
 - Data: 03/05/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a carteira própria de valores mobiliários das sociedades distribuidoras e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 547
 - Data: 13/08/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 03 do Comitê de Pronunciamentos Contábeis, que trata da Demonstração dos Fluxos de Caixa - DFC.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Deliberação CVM nº 246 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 246
-- Data: 
+- Data: 12/03/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa o atendimento, por bancos comerciais, caixas econômicas, bancos múltiplos sem carteira de investimento, sociedades de crédito, financiamento e investimento e sociedades seguradoras, da condição prevista no inciso I do art. 6º da Instrução 82/88 .
 
 --- TEXTO NORMATIVO ---
 

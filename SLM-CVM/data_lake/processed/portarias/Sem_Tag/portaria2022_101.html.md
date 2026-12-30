@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 101/2022
 - Data: 14/07/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Institui o Manual de Envio e Recebimento de Correspondências Eletrônicas da Comissão de Valores Mobiliários - CVM.
 
 --- TEXTO NORMATIVO ---
 

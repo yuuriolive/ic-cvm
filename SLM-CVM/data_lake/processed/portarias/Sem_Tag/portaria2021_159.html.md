@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 159/2021
 - Data: 31/08/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Define os critérios e os procedimentos para o acompanhamento e avaliação de desempenho dos servidores efetivos em estágio probatório da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

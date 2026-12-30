@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 242
 - Data: 26/01/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a prestação de informações pelos administradores das carteiras de investidores institucionais estrangeiros, regulamentados na forma do Anexo IV à Resolução CMN 1.289/87.
 
 --- TEXTO NORMATIVO ---
 

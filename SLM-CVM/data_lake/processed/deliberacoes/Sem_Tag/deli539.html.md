@@ -1,9 +1,9 @@
 # Deliberação CVM nº 539 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 539
-- Data: 
+- Data: 14/03/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Conceitual Básico do CPC que dispõe sobre a Estrutura Conceitual para a Elaboração e Apresentação das Demonstrações Contábeis.
 
 --- TEXTO NORMATIVO ---
 

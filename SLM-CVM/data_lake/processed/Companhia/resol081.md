@@ -1,7 +1,7 @@
 # Resolução CVM nº 81 — Companhia
 - Órgão: CVM
 - Norma: Resolução CVM nº 81
-- Data: Tue Mar 29 09:30:00 BRT 2022
+- Data: 29/03/2022
 - Categoria (tag): Companhia
 - Assunto (ementa): Dispõe sobre assembleias de acionistas, debenturistas e de titulares de notas promissórias e notas comerciais.
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 702
 - Data: 24/01/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - CR7 Reflorestamento Ltda. e Sr. Christian Robert Rocha.
 
 --- TEXTO NORMATIVO ---
 

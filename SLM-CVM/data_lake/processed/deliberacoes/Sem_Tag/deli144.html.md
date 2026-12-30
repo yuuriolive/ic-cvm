@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 144
 - Data: 3/04/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa dos registros de que tratam os artigos 19 e 21 da Lei 6.385/76 nos casos que especifica.
 
 --- TEXTO NORMATIVO ---
 

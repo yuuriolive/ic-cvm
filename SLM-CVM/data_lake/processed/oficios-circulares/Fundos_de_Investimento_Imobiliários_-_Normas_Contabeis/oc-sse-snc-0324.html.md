@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE/SNC 03/24 — Fundos de Investimento Imobiliários , Normas Contabeis
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE/SNC 03/24
-- Data: 
+- Data: 27/11/2024
 - Categoria (tag): Fundos de Investimento Imobiliários , Normas Contabeis
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações complementares sobre a distribuição de resultados dos FII.
 
 --- TEXTO NORMATIVO ---
 

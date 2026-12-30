@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 235
 - Data: 30/12/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a reversão da Reserva de Correção Especial - Lei 8.200/91.
 
 --- TEXTO NORMATIVO ---
 

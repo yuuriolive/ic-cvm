@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 322
 - Data: 19/11/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre autorização para realização de leilões de precatórios em recinto de Bolsas de Valores, com liquidação pela CBLC.
 
 --- TEXTO NORMATIVO ---
 

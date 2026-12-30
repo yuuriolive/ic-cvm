@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 378
 - Data: 10/04/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que as empresas GBB Assessoria Ltda. e Beller & Brilmann Consultoria e Gestão de Ativos Ltda., e seus sócios Guilherme Brilmann e Mario Beller Ferreira, não estão autorizados por esta Autarquia a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

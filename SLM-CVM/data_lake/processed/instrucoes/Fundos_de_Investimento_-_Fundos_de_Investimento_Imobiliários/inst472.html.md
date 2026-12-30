@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 472
 - Data: 31/10/2008
 - Categoria (tag): Fundos de Investimento , Fundos de Investimento Imobiliários
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, a administração, o funcionamento, a oferta pública de distribuição de cotas e a divulgação de informações dos Fundos de Investimento Imobiliário - FII.
 
 --- TEXTO NORMATIVO ---
 

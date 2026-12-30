@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 125
 - Data: 4/07/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o § 4º do art. 6º da Instrução 117/90 (carteira própria sociedades corretoras) e o inciso IV do art. 1º da Instrução 113/90 (multa cominatória).
 
 --- TEXTO NORMATIVO ---
 

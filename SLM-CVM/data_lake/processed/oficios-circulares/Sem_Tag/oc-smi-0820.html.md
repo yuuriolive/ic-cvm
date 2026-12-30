@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 08/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 08/20
-- Data: 
+- Data: 02/12/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Oferecimento, em mercado de bolsa, de sistemas eletrônicos de busca de contrapartes pelos integrantes do sistema de distribuição de valores mobiliários ("intermediários").
 
 --- TEXTO NORMATIVO ---
 

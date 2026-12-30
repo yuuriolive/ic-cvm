@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 870
 - Data: 2/02/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Estrutura Organizacional da CVM. (Publicada no DOU de 03.02.2021) (Retificada no DOU de 08.02.2021)
 
 --- TEXTO NORMATIVO ---
 

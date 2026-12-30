@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 585
 - Data: 5/04/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Instrução CVM nº 332 , de 4 de abril de 2000, à Instrução CVM nº 476 , de 16 de janeiro de 2009, à Instrução CVM nº 480 , de 7 de dezembro de 2009, e à Instrução CVM nº 494 , de 20 de abril de 2011.
 
 --- TEXTO NORMATIVO ---
 

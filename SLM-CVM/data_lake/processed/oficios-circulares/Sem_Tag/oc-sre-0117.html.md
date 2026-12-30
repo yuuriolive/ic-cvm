@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SRE 01/17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SRE 01/17
-- Data: 
+- Data: 06/03/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelos emissores e intermediários em ofertas públicas de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

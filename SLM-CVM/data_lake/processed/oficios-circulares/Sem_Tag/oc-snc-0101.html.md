@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC 01/01 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC 01/01
-- Data: 
+- Data: 28/09/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Programa de Controle de Qualidade Externo.
 
 --- TEXTO NORMATIVO ---
 

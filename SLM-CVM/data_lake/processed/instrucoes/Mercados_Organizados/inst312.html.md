@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 312
 - Data: 13/08/1999
 - Categoria (tag): Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a admissão à negociação de valores mobiliários em bolsas de valores.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 21
 - Data: 18/04/1985
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao SMI, para o fim de baixar Atos Declaratórios.
 
 --- TEXTO NORMATIVO ---
 

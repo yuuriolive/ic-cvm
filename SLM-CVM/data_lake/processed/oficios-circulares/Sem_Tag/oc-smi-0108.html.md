@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 01/08 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 01/08
-- Data: 
+- Data: 11/01/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alteração excepcional de prazo para envio dos documentos relativos ao mês de janeiro de 2008 de que trata o inciso II do artigo 71 da Instrução CVM nº 409/2004.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 211/2021
 - Data: 14/12/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Política de Gestão da Continuidade de Negócios da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

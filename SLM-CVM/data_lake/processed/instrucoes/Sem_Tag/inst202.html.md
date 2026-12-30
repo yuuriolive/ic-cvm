@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 202
 - Data: 06/12/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro de companhia para negociações de seus valores mobiliários em bolsa de valores ou no mercado de balcão, consolidando e revogando as Instruções 60/87 , 73/87 , 118/90 e 127/90 .
 
 --- TEXTO NORMATIVO ---
 

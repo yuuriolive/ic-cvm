@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 440
 - Data: 18/10/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 243/96 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 276
 - Data: 25/08/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria a Comissão Consultiva sobre Regulação de Fundos de Investimento Imobiliário.
 
 --- TEXTO NORMATIVO ---
 

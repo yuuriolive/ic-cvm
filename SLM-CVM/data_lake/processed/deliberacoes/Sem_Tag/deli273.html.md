@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 273
 - Data: 20/08/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento do IBRACON sobre a Contabilização do Imposto de Renda e da Contribuição Social.
 
 --- TEXTO NORMATIVO ---
 

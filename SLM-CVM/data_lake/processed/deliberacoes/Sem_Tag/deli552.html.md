@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 552
 - Data: 4/11/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 538/08 .
 
 --- TEXTO NORMATIVO ---
 

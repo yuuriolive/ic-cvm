@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 01/08 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 01/08
-- Data: 
+- Data: 02/04/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Adaptação de regulamentos de fundos que estabeleçam a cobrança de taxa de performance em função da alteração implementada pela Instrução CVM nº 465.
 
 --- TEXTO NORMATIVO ---
 

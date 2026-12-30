@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 302
 - Data: 5/05/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento em títulos e valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

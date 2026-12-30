@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 561
 - Data: 17/12/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Orientação OCPC - 01 do Comitê de Pronunciamentos Contábeis, que trata de Entidades de Incorporação Imobiliária.
 
 --- TEXTO NORMATIVO ---
 

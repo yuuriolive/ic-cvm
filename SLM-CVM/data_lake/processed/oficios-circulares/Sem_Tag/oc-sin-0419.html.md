@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 04/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 04/19
-- Data: 
+- Data: 01/04/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação do artigo 20, parágrafo 1º, da Instrução CVM nº 472
 
 --- TEXTO NORMATIVO ---
 

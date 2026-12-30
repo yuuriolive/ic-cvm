@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SNC/SEP 01/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SNC/SEP 01/20
-- Data: 
+- Data: 05/02/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação quanto a aspectos relevantes a serem observados na elaboração das Demonstrações Financeiras para o exercício social encerrado em 31/12/2019 .
 
 --- TEXTO NORMATIVO ---
 

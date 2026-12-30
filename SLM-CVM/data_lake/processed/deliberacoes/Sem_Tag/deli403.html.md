@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 403
 - Data: 10/09/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Paulo Cezar de Santana e Benjamim Sterenkrantz não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

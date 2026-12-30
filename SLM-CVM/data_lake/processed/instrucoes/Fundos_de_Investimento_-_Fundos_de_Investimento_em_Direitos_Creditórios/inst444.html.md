@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 444
 - Data: 08/12/2006
 - Categoria (tag): Fundos de Investimento , Fundos de Investimento em Direitos Creditórios
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o funcionamento de Fundos de Investimento em Direitos Creditórios Não-Padronizados.
 
 --- TEXTO NORMATIVO ---
 

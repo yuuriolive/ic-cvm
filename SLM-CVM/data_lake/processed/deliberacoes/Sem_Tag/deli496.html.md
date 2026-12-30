@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 496
 - Data: 03/01/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga a entrada em vigor da Deliberação 488/05 , que aprovou o Pronunciamento do IBRACON NPC nº 27 sobre Demonstrações Contábeis - Apresentação e Divulgações.
 
 --- TEXTO NORMATIVO ---
 

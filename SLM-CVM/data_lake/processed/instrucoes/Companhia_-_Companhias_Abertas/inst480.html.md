@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 480
 - Data: 7/12/2009
 - Categoria (tag): Companhia , Companhias Abertas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro de emissores de valores mobiliários admitidos à negociação em mercados regulamentados de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

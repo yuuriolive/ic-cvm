@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 204
 - Data: 8/11/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria a Comissão Consultiva sobre a Política de Divulgação de informações das Companhias Abertas ao mercado de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

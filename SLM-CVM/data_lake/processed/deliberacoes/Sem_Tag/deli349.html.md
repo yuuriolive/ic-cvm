@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 349
 - Data: 20/07/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece procedimentos a serem observados na tramitação de inquéritos administrativos.
 
 --- TEXTO NORMATIVO ---
 

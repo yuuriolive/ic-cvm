@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 477
 - Data: 28/01/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 209/94 , que dispõe sobre a constituição, o funcionamento e a administração dos Fundos Mútuos de Investimento em Empresas Emergentes.
 
 --- TEXTO NORMATIVO ---
 

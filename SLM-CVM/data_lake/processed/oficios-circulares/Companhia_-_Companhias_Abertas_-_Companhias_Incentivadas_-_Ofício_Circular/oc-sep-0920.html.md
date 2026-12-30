@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 09/20 — Companhia , Companhias Abertas , Companhias Incentivadas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 09/20
-- Data: 
+- Data: 16/10/2020
 - Categoria (tag): Companhia , Companhias Abertas , Companhias Incentivadas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização do Manual de Envio de Informações Periódicas e Eventuais pelo Sistema Empresas.NET​.
 
 --- TEXTO NORMATIVO ---
 

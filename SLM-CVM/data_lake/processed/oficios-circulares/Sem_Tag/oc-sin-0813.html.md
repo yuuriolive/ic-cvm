@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 08/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 08/13
-- Data: 
+- Data: 17/07/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação das Agências Classificadoras de Risco de Crédito na divulgação de rating para ativos financeiros.
 
 --- TEXTO NORMATIVO ---
 

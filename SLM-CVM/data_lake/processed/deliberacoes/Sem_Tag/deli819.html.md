@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 819
 - Data: 25/06/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 463 , de 25 de julho de 2003, que estabelece procedimentos a serem seguidos nos recursos ao Colegiado de decisões dos Superintendentes da Comissão de Valores Mobiliários. (Publicada no DOU de 26.06.19)
 
 --- TEXTO NORMATIVO ---
 

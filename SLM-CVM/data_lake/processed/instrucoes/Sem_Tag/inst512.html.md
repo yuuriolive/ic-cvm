@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 512
 - Data: 20/12/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 409/04 e 438/06 .
 
 --- TEXTO NORMATIVO ---
 

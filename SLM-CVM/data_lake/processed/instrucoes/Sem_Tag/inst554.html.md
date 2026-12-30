@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 554
 - Data: 17/12/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Inclui, revoga e altera dispositivos nas Instruções 155/91 , 209/94 , 278/98 , 332/00 , 356/01 , 391/03 , 399/03 , 414/04 , 429/06 , 444/06 , 461/07 , 472/08 , 476/09 e 539/13 .
 
 --- TEXTO NORMATIVO ---
 

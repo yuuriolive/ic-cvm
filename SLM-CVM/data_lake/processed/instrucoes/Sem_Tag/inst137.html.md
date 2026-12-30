@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 137
 - Data: 20/12/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a redação do art. 13 da Instrução 120/90 (mercados futuros, a termo e de opções).
 
 --- TEXTO NORMATIVO ---
 

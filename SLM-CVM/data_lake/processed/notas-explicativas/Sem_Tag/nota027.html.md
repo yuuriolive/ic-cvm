@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 27 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 27
-- Data: 
+- Data: 23/11/1983
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 028/83 , que dispõe a cerca do exercício da função de Agente Fiduciário dos Debenturistas.
 
 --- TEXTO NORMATIVO ---
 

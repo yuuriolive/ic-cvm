@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 91/2022
 - Data: 06/07/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Política de Educação Financeira da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

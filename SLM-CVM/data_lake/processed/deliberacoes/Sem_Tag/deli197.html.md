@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 197
 - Data: 14/08/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a estrutura organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

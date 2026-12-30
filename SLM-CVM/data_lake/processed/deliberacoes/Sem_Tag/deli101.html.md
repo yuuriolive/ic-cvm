@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 101
 - Data: 21/12/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Gerente da Delegacia Regional de São Paulo para autorizar viagens a serviço.
 
 --- TEXTO NORMATIVO ---
 

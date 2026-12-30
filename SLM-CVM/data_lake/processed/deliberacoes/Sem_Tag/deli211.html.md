@@ -1,9 +1,9 @@
 # Deliberação CVM nº 211 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 211
-- Data: 
+- Data: 06/03/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Intermediação irregular de ações no mercado de valores mobiliários, por parte de pessoas não integrantes do sistema de distribuição previsto no art. 15 da Lei 6.385/76.
 
 --- TEXTO NORMATIVO ---
 

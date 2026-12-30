@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 198
 - Data: 14/08/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Composição da Comissão Consultiva sobre Normas Contábeis.
 
 --- TEXTO NORMATIVO ---
 

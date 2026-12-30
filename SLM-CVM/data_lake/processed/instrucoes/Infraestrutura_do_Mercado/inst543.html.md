@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 543
 - Data: 20/12/2013
 - Categoria (tag): Infraestrutura do Mercado
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a prestação de serviços de escrituração de valores mobiliários e de emissão de certificados de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

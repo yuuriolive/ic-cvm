@@ -1,9 +1,9 @@
-# Instrução CVM nº 346 — (Sem Tag)
+# Nota Explicativa CVM nº 346 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 346
+- Norma: Nota Explicativa CVM nº 346
 - Data: 29/09/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 346/00 , que dispõe sobre a contabilização e a divulgação de informações, pelas companhias abertas, dos efeitos decorrentes da adesão ao Programa de Recuperação Fiscal - REFIS.
 
 --- TEXTO NORMATIVO ---
 

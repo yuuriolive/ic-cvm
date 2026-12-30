@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 01/07 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 01/07
-- Data: 
+- Data: 01/08/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Adaptação dos Fundos de Investimento às Regras da Instrução CVM n° 450, de 30/03/2007.
 
 --- TEXTO NORMATIVO ---
 

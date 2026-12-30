@@ -1,9 +1,9 @@
 # Ofício-Circular-Conjunto nº 1/2024/CVM/SIN/SSE — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular-Conjunto nº 1/2024/CVM/SIN/SSE
-- Data: 
+- Data: 22/04/2024
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novidades sobre o Sistema Integra-CNPJ
 
 --- TEXTO NORMATIVO ---
 

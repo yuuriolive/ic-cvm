@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 7/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 7/15
-- Data: 
+- Data: 30/09/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações acerca do envio de documentos e informações de fundos de investimento via Sistema CVMWeb a partir da vigência da Instrução CVM 555.
 
 --- TEXTO NORMATIVO ---
 

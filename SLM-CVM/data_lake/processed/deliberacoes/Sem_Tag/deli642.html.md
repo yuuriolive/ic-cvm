@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 642
 - Data: 7/10/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 05(R1) do Comitê de Pronunciamentos Contábeis - CPC sobre divulgação de partes relacionadas.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Deliberação CVM nº 184 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 184
-- Data: 
+- Data: 09/10/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a estrutura organizacional da CVM, estabelecendo componentes, siglas e subordinação.
 
 --- TEXTO NORMATIVO ---
 

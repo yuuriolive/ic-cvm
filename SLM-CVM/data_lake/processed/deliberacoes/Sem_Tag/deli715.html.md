@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 715
 - Data: 08/10/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - kairos Consultoria e Investimentos Ltda, Sr. Kairton Batista Lima, Sr. Willians Rafael Faria e Sr. Robson de Paula Santos.
 
 --- TEXTO NORMATIVO ---
 

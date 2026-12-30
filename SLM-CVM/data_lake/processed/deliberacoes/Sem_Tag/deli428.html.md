@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 428
 - Data: 10/04/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspensão de distribuição de ações de emissão da Global Brasil Participações S.A. no mercado de valores mobiliários, sem o registro de Distribuição Pública na CVM.
 
 --- TEXTO NORMATIVO ---
 

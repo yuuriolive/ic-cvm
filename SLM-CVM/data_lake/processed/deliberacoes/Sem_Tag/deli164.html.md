@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 164
 - Data: 22/02/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a contabilização da Contribuição para Financiamento da Seguridade Social - COFINS.
 
 --- TEXTO NORMATIVO ---
 

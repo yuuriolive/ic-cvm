@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 3
 - Data: 5/04/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Superintendente Geral da CVM para suspensão de emissão ou distribuição de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

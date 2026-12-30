@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 02/14 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 02/14
-- Data: 
+- Data: 28/04/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Instrução CVM Nº 542/2013 – Art. 21, § 1º.
 
 --- TEXTO NORMATIVO ---
 

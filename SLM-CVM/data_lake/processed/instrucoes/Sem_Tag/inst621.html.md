@@ -1,9 +1,9 @@
 # Instrução CVM nº 621 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 621
-- Data: 
+- Data: 17/03/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a Instrução CVM nº 559 , de 27 de março de 2015.
 
 --- TEXTO NORMATIVO ---
 

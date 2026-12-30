@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 139/2026
 - Data: 12/06/2026
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atuação do Presidente da CVM como relator de processos administrativos sancionadores e não sancionadores.
 
 --- TEXTO NORMATIVO ---
 

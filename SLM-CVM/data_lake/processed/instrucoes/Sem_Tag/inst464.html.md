@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 464
 - Data: 29/01/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 247/96 .
 
 --- TEXTO NORMATIVO ---
 

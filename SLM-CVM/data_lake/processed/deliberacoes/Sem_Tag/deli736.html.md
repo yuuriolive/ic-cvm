@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 736
 - Data: 23/06/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM 498/06 .
 
 --- TEXTO NORMATIVO ---
 

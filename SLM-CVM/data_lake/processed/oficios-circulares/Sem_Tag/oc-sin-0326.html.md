@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 03/26 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 03/26
-- Data: 
+- Data: 28/01/2026
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova dinâmica operacional para a obtenção de cadastro e CPF para os investidores não residentes dispensados de registro na CVM nos termos da Resolução CVM nº 13
 
 --- TEXTO NORMATIVO ---
 

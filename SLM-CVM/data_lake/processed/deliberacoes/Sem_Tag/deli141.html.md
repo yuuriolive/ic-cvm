@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 141
 - Data: 23/01/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre operações especiais em Bolsa, precedidas de captação de ordens pulverizadas através de agências bancárias do país.
 
 --- TEXTO NORMATIVO ---
 

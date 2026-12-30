@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 369
 - Data: 11/06/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dá nova redação aos arts. 9º, 12 e 13 da Instrução 358/02 e prorroga os prazos previstos nos arts. 24 e 25 da mesma Instrução.
 
 --- TEXTO NORMATIVO ---
 

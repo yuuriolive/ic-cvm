@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 459
 - Data: 20/05/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre cadastro na CVM dos fundos de investimento financeiro, fundos de aplicação em cotas de fundo de investimento e fundos de investimento no exterior.
 
 --- TEXTO NORMATIVO ---
 

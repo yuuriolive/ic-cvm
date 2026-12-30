@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 211
 - Data: 15/04/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a dispensa ou cancelamento de registro das sociedades beneficiárias de recursos oriundos de incentivos fiscais.
 
 --- TEXTO NORMATIVO ---
 

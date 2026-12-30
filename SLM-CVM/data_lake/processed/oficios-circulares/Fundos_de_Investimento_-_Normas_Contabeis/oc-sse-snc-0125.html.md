@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE/SNC 01/25 — Fundos de Investimento , Normas Contabeis
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE/SNC 01/25
-- Data: 
+- Data: 03/04/2025
 - Categoria (tag): Fundos de Investimento , Normas Contabeis
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Política de distribuição de rendimentos dos Fundos de Investimento nas Cadeias Produtivas do Agronegócio - FIAGRO
 
 --- TEXTO NORMATIVO ---
 

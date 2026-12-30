@@ -1,9 +1,9 @@
 # Instrução CVM nº 113 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 113
-- Data: 
+- Data: 13/03/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre multa cominatória.
 
 --- TEXTO NORMATIVO ---
 

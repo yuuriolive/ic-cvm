@@ -1,9 +1,9 @@
 # Deliberação CVM nº 247 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 247
-- Data: 
+- Data: 20/03/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral de que a Riopart - Planejamento e Participações S/C Ltda., Sônia Marly Lauton Ignácio, Antenor Barbosa Lima e Eliezer Domingues Lima não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

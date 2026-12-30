@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 91
 - Data: 23/05/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao SIN para autorizar a constituição dos Fundos Mútuos de Ações.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular nº 3/2024/CVM/SMI — Mercados Organizados
 - Órgão: CVM
 - Norma: Ofício-Circular nº 3/2024/CVM/SMI
-- Data: 
+- Data: 27/08/2024
 - Categoria (tag): Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Informa aos administradores de mercados organizados sobre a lista de ações e ativos representativos de ações passíveis de negociação em mercado de Grande Lotes e respectivos lotes mínimos.
 
 --- TEXTO NORMATIVO ---
 

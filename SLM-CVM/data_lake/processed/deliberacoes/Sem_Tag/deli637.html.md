@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 637
 - Data: 06/08/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 13 do Comitê de Pronunciamentos Contábeis, que trata de direitos a participações decorrentes de fundos de desativação, restauração e reabilitação ambiental.
 
 --- TEXTO NORMATIVO ---
 

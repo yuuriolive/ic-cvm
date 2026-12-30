@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 01/22 — Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 01/22
-- Data: 
+- Data: 09/03/2022
 - Categoria (tag): Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações aos administradores de FI sobre o cumprimento dos prazos de pagamento de resgates previstos no regulamento do fundo e na regulamentação.
 
 --- TEXTO NORMATIVO ---
 

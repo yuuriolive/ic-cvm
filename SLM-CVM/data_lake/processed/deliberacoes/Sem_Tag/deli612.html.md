@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 612
 - Data: 22/12/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 02 do Comitê de Pronunciamentos Contábeis, que trata de contrato de construção do setor imobiliário.
 
 --- TEXTO NORMATIVO ---
 

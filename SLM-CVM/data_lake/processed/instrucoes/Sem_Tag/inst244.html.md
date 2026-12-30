@@ -1,9 +1,9 @@
 # Instrução CVM nº 244 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 244
-- Data: 
+- Data: 01/03/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a função de formação de mercado para títulos e valores mobiliários em Bolsa de Valores ou mercado de balcão organizado e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

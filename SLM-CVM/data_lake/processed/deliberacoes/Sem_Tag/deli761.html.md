@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 761
 - Data: 22/12/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 10 referente aos Pronunciamentos CPC 03 (R2) e CPC 32 emitidos pelo Comitê de Pronunciamentos Contábeis.
 
 --- TEXTO NORMATIVO ---
 

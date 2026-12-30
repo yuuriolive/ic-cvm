@@ -1,9 +1,9 @@
 # Deliberação CVM nº 166 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 166
-- Data: 
+- Data: 28/03/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera, em parte, a Deliberação 155/93 .
 
 --- TEXTO NORMATIVO ---
 

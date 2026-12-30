@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 286
 - Data: 31/07/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre alienação de ações de propriedade de pessoas jurídicas de direito público e de entidades controladas direta ou indiretamente pelo Poder Público e dispensa os registros de que tratam os arts. 19 e 21 da Lei nº 6.385/76.
 
 --- TEXTO NORMATIVO ---
 

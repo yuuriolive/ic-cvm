@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 133
 - Data: 17/09/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determina a suspensão das negociações por parte do comitente Prescontrol Prestações de Serviços Técnicos S/C Ltda.
 
 --- TEXTO NORMATIVO ---
 

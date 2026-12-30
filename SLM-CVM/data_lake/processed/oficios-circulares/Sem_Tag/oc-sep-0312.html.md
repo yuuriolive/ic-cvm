@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 03/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 03/12
-- Data: 
+- Data: 09/05/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre a elaboração do Formulário de Referência.
 
 --- TEXTO NORMATIVO ---
 

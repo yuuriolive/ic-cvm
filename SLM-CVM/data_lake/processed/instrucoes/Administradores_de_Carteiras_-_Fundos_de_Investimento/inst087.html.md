@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 87
 - Data: 3/11/1988
 - Categoria (tag): Administradores de Carteiras , Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre planos de poupança e investimento - PAIT.
 
 --- TEXTO NORMATIVO ---
 

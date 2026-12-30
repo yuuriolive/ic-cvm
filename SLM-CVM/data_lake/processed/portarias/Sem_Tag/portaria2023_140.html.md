@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 140/2023
 - Data: 4/09/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Institui a Comissão Especial de Concurso Público da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

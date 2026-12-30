@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 160
 - Data: 21/08/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro, na Comissão de Valores Mobiliários, de instituições financeiras e investidores institucionais estrangeiros que venham a constituir carteira de títulos e valores mobiliários no País, de que trata a Resolução CMN nº 1.832/91 e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

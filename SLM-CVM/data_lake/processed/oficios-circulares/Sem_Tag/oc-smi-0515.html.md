@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 05/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 05/15
-- Data: 
+- Data: 30/07/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre rotinas e controles internos relativos à prevenção à lavagem de dinheiro e ao financiamento do terrorismo (PLDFT) – Instrução CVM 301 e alterações.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 09/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 09/13
-- Data: 
+- Data: 06/09/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Instrução CVM nº 536/13 – Transformação de Fundos de Investimento.
 
 --- TEXTO NORMATIVO ---
 

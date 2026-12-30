@@ -1,9 +1,9 @@
 # Ofício-Circular Conjunto nº 2/2024/CVM/SIN/SSE — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular Conjunto nº 2/2024/CVM/SIN/SSE
-- Data: 
+- Data: 13/12/2024
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação de dispositivos da Resolução CVM nº 175
 
 --- TEXTO NORMATIVO ---
 

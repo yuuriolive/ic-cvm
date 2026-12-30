@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 614
 - Data: 22/12/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 04 do Comitê de Pronunciamentos Contábeis, que trata de alcance do Pronunciamento Técnico CPC 10 - Pagamento Baseado em Ações.
 
 --- TEXTO NORMATIVO ---
 

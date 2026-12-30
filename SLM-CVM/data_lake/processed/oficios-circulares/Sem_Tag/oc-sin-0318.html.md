@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/18
-- Data: 
+- Data: 07/03/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização da Base Cadastral de Ativos do Demonstrativo de Composição da Carteira ("CDA") dos fundos de investimento regulados pela Instrução CVM nº555/14.
 
 --- TEXTO NORMATIVO ---
 

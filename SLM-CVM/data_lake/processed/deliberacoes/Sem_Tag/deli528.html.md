@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 528
 - Data: 23/11/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - TDS System Ltda e Sr. Marco Aurélio Carvalho Côrtes.
 
 --- TEXTO NORMATIVO ---
 

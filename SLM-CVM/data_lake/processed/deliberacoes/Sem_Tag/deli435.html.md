@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 435
 - Data: 7/05/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o item I da Deliberação 413/01 (stop order - exclusão do nome de Gilson José de Souza).
 
 --- TEXTO NORMATIVO ---
 

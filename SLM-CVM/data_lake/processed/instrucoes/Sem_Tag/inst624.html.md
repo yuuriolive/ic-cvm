@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 624
 - Data: 13/05/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM nº 607 , de 17 de junho de 2019. (Publicada no DOU de 14.05.2020)
 
 --- TEXTO NORMATIVO ---
 

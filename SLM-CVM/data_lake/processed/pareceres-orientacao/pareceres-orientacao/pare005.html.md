@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 5
 - Data: 03/12/1979
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aumento de capital. Hipótese de diversidade de preços de emissão em função da diversidade de tipos (espécies, classes ou formas) das ações a serem emitidas por uma companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

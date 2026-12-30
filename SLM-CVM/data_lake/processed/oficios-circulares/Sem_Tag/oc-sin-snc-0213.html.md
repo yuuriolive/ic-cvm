@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SNC 02/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SNC 02/13
-- Data: 
+- Data: 11/06/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Conflito de interesses entre a auditoria das demonstrações financeiras de FIDC e a verificação de lastro dos direitos creditórios.
 
 --- TEXTO NORMATIVO ---
 

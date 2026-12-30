@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 138
 - Data: 28/11/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Transfere para a DRJ a Corregedoria Administrativa da CVM.
 
 --- TEXTO NORMATIVO ---
 

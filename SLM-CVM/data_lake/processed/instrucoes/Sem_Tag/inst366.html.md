@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 366
 - Data: 29/05/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 355/01 .
 
 --- TEXTO NORMATIVO ---
 

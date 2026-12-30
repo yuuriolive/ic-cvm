@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 7
 - Data: 21/09/1979
 - Categoria (tag): Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o uso de Chancela Mecânica pelas Companhias Abertas.
 
 --- TEXTO NORMATIVO ---
 

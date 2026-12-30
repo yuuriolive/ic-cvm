@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 03/24 — Ofertas Publicas
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 03/24
-- Data: 
+- Data: 11/10/2024
 - Categoria (tag): Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre procedimentos a serem observados pelos coordenadores nas ofertas públicas de distribuição de valores mobiliários com benefícios fiscais.
 
 --- TEXTO NORMATIVO ---
 

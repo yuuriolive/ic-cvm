@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 105
 - Data: 26/10/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre carteira própria de valores mobiliários das sociedades corretoras e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

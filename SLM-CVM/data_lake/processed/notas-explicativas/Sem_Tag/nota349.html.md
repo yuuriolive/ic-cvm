@@ -1,9 +1,9 @@
-# Instrução CVM nº 349 — (Sem Tag)
+# Nota Explicativa CVM nº 349 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 349
-- Data: 
+- Norma: Nota Explicativa CVM nº 349
+- Data: 06/03/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 349/01 , alterando a Instrução CVM 319/99 , que dispõe sobre as operações de incorporação, fusão e cisão envolvendo companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

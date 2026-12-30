@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 217
 - Data: 20/06/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera disposições da Deliberação 66/88 .
 
 --- TEXTO NORMATIVO ---
 

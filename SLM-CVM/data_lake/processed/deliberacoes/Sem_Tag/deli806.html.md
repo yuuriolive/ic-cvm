@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 806
 - Data: 27/12/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 23 do Comitê de Pronunciamentos Contábeis, que trata da aplicação da abordagem de atualização monetária prevista no Pronunciamento Técnico CPC 42.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 58
 - Data: 17/12/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a contabilização das companhias abertas que exploram a atividade de arrendamento mercantil.
 
 --- TEXTO NORMATIVO ---
 

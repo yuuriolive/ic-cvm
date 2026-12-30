@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN Nº 03/17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN Nº 03/17
-- Data: 
+- Data: 04/07/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Lançamento de nova arquitetura de disponibilização de dados de fundos de investimento, por ora limitada a Balancetes Mensais e Dados Cadastrais.
 
 --- TEXTO NORMATIVO ---
 

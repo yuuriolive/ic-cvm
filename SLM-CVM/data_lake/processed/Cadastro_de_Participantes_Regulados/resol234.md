@@ -1,7 +1,7 @@
 # Resolução CVM nº 234 — Cadastro de Participantes Regulados
 - Órgão: CVM
 - Norma: Resolução CVM nº 234
-- Data: Mon Aug 04 15:00:00 BRT 2025
+- Data: 04/08/2025
 - Categoria (tag): Cadastro de Participantes Regulados
 - Assunto (ementa): Dispõe sobre o cadastro de participantes do mercado de valores mobiliários na Comissão de Valores Mobiliários e revoga a Resolução CVM nº 51 , de 31 de agosto de 2021.
 

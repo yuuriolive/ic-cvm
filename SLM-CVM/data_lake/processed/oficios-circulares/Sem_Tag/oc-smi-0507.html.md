@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 05/07 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 05/07
-- Data: 
+- Data: 29/11/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novo formulário para comunicação de desenquadramentos de carteiras de fundos de investimento regulados pela Instrução CVM nº 409/04.
 
 --- TEXTO NORMATIVO ---
 

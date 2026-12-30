@@ -1,9 +1,9 @@
 # Instrução CVM nº 386 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 386
-- Data: 
+- Data: 28/03/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a auditoria independente nos fundos de investimento financeiro, fundos de aplicação em quotas de fundos de investimento financeiro e fundos de investimento no exterior.
 
 --- TEXTO NORMATIVO ---
 

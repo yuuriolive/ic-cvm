@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 504
 - Data: 21/09/2011
 - Categoria (tag): Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o envio de informações dos fundos de investimento que especifica ao Sistema de Informações de Créditos - SCR do Banco Central do Brasil - BCB.
 
 --- TEXTO NORMATIVO ---
 

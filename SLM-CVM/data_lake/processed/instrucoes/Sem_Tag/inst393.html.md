@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 393
 - Data: 22/07/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 356/01 , que regulamenta a constituição e o funcionamento de fundos de investimento em direitos creditórios e de fundos de investimento em cotas de fundos de investimento em direitos creditórios.
 
 --- TEXTO NORMATIVO ---
 

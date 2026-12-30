@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 540
 - Data: 26/11/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Acrescenta dispositivos à Instrução 391/03 .
 
 --- TEXTO NORMATIVO ---
 

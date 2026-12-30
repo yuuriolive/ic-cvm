@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 161
 - Data: 27/01/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria Comissão Consultiva sobre Normas Contábeis.
 
 --- TEXTO NORMATIVO ---
 

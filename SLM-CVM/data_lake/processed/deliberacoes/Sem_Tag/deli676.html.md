@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 676
 - Data: 13/12/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 26(R1) do Comitê de Pronunciamentos Contábeis, que trata da Apresentação das Demonstrações Contábeis.
 
 --- TEXTO NORMATIVO ---
 

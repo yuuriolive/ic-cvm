@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 480
 - Data: 22/02/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Relações com Empresas - SEP para conceder dispensa de divulgação de fato relevante na hipótese de que trata o art. 12, §5°, da Instrução 358/02 .
 
 --- TEXTO NORMATIVO ---
 

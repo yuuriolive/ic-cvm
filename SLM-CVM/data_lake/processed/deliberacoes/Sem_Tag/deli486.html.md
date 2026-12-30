@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 486
 - Data: 17/08/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Deliberações 390/01 e 457/02 .
 
 --- TEXTO NORMATIVO ---
 

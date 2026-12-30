@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 771
 - Data: 31/05/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 558 , de 12 de novembro de 2008, que dispõe sobre o procedimento de sorteio de processos e as normas atinentes ao impedimento e à suspeição dos membros do Colegiado, no âmbito da Comissão de Valores Mobiliários – CVM.
 
 --- TEXTO NORMATIVO ---
 

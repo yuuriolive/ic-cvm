@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 251
 - Data: 18/05/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral de que a Câmara Comercial Industrial e Administrativa de São Paulo Ltda., Marco Antônio Miranda Carranca, Pedro Luiz Ricci, José Ivan Gibin de Mattos, Edgar da Roz Jr., Maurício Martins, Ruy Xavier de Barros, Robson B. Silva e Sônia Regina Manzoni não estão autorizados por esta Autarquia a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

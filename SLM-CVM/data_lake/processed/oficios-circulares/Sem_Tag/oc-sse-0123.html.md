@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 01/23 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 01/23
-- Data: 
+- Data: 03/01/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Criação de novas associações no Sistema Fundos.NET.
 
 --- TEXTO NORMATIVO ---
 

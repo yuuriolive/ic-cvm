@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 458
 - Data: 29/04/2003
 - Categoria (tag): Taxas/Débitos/Restituições
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece procedimentos para arrolamento de bens e direitos previsto no Decreto no 70.235/72 que dispõe sobre o Processo Administrativo Fiscal, modificado pela Lei 10.522/02
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 216/2021
 - Data: 28/12/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o sistema de controle e frequência dos servidores da Comissão de Valores Mobiliários e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

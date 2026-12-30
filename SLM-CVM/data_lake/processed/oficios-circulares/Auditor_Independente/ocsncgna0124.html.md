@@ -3,7 +3,7 @@
 - Norma: Ofício-Circular CVM/SNC/GNA 01/24
 - Data: 20/10/2023
 - Categoria (tag): Auditor Independente
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos relacionados à atuação do auditor contábil independente no âmbito do mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

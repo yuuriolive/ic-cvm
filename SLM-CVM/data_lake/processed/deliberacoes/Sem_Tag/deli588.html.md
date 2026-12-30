@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 588
 - Data: 11/08/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - StartForex.
 
 --- TEXTO NORMATIVO ---
 

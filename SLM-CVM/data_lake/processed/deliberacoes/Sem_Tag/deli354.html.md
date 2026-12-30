@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 354
 - Data: 25/08/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determinar a suspensão da oferta pública de compra das ações em circulação no mercado de emissão da Odebrecht S.A., visando ao cancelamento de registro de que trata o art. 21 da Lei no 6.385/76.
 
 --- TEXTO NORMATIVO ---
 

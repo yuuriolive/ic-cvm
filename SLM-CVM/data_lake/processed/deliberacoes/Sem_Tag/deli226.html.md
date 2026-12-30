@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 226
 - Data: 8/10/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa do registro de distribuição secundária, previsto na Instrução 88/88 , a venda das ações da Empresa Energética de mato Grosso do Sul S/A - ENERSUL.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 256
 - Data: 20/05/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determinar que a Companhia Força e Luz Cataguases Leopoldina suspenda a publicação em contas de energia elétrica por ela emitidas de propaganda de oferta de compra de valores mobiliários por parte da P. R. Corretora e Consultoria Ltda.
 
 --- TEXTO NORMATIVO ---
 

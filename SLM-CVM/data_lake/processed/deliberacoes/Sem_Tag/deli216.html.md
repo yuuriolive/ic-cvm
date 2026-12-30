@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 216
 - Data: 5/06/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa do registro de distribuição secundária, previsto na Instrução 88/88 , a venda das ações ordinárias da COELBA - Cia. de Eletricidade do Estado da Bahia.
 
 --- TEXTO NORMATIVO ---
 

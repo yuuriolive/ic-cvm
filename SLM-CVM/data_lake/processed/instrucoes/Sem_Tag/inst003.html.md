@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 3
 - Data: 17/08/1978
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o cancelamento de registro de que trata o art. 21 da Lei nº 6385/76.
 
 --- TEXTO NORMATIVO ---
 

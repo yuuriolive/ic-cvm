@@ -1,9 +1,9 @@
 # Ofício Circular CVM nº 8/2023 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM nº 8/2023
-- Data: 
+- Data: 13/10/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação de dispositivos da Resolução CVM nº175, conforme alterada pela Resolução CVM nº 187
 
 --- TEXTO NORMATIVO ---
 

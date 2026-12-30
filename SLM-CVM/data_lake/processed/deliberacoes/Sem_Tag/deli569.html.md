@@ -1,9 +1,9 @@
 # Deliberação CVM nº 569 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 569
-- Data: 
+- Data: 10/03/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Estrutura Organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

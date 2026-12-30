@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 314
 - Data: 27/08/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Declara competência da Procuradoria e das Subprocuradorias Jurídicas para receber citações, intimações e notificações.
 
 --- TEXTO NORMATIVO ---
 

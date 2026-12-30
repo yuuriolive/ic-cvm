@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 388
 - Data: 30/04/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atividade de analista de valores mobiliários e estabelece condições para seu exercício.
 
 --- TEXTO NORMATIVO ---
 

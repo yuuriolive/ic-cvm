@@ -1,7 +1,7 @@
 # Ofício Circular CVM/SRE 03/26 — Ofertas Publicas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 03/26
-- Data: 
+- Data: 26/03/2026
 - Categoria (tag): Ofertas Publicas , Ofício Circular
 - Assunto (ementa): (ementa não localizada; ver texto)
 

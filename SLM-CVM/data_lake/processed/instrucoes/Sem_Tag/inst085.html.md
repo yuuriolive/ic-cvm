@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 85
 - Data: 4/10/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera disposições da Instrução 80/88 , que estabelece procedimentos a serem observados pelos fundos mútuos de ações para aceitar integralização, em ações, de quotas de sua emissão.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 78
 - Data: 16/05/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga até 30.06.89 o prazo previsto no inciso VIII do art. 16 da Instrução 60/87 para as Informações Trimestrais do período compreendido entre 01.01.89 a 31.03.89.
 
 --- TEXTO NORMATIVO ---
 

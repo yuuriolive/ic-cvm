@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 592
 - Data: 15/09/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 23 do Comitê de Pronunciamentos Contábeis, que trata de políticas contábeis, mudança de estimativa e retificação de erro.
 
 --- TEXTO NORMATIVO ---
 

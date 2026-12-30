@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 09/25 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 09/25
-- Data: 
+- Data: 15/12/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Melhorias na atual versão do Informe Mensal de FIDC disponível no sistema Fundos.Net
 
 --- TEXTO NORMATIVO ---
 

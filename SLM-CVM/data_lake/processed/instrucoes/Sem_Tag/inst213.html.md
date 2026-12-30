@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 213
 - Data: 23/05/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 91/88 , 148/91 , 177/92 e 186/92 , para autorizar a aplicação de recursos de fundos mútuos de investimento em ações e de fundos de investimentos cultural e artísticos em quotas de fundos de renda fixa.
 
 --- TEXTO NORMATIVO ---
 

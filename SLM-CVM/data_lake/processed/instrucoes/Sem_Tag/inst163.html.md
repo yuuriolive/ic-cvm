@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 163
 - Data: 31/10/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a redação do item XV da Instrução 135/90 (rito sumário).
 
 --- TEXTO NORMATIVO ---
 

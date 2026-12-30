@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 123
 - Data: 12/06/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o inciso II do art. 7º da Instrução 28/83 (Agente Fiduciário).
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 11/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 11/20
-- Data: 
+- Data: 20/08/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre operações com instrumentos de captação vinculados a operações ativas (CDBV, LFV e LCIV), emitidos na forma da Resolução 2.921, do Conselho Monetário Nacional.
 
 --- TEXTO NORMATIVO ---
 

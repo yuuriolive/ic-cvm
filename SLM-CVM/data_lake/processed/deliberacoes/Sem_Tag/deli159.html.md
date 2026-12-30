@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 159
 - Data: 5/08/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência aos servidores Salvador Augusto Bento, Chefe de Departamento (ASE), e José Carlos Halpern Doherty, Gerente (GDP), lotados em Brasília, para receberem, na sede, citações, intimações e notificações pela Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

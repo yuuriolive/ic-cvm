@@ -1,9 +1,9 @@
 # Deliberação CVM nº 244 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 244
-- Data: 
+- Data: 03/03/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece critérios para eximir as sociedades seguradoras e entidades abertas de previdência privada do registro de administrador de carteira de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

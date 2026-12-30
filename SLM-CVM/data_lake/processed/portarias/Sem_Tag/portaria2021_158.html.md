@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 158/2021
 - Data: 31/08/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o pagamento da Gratificação por Encargo de Curso ou Concurso, no âmbito da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

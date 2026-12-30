@@ -1,9 +1,9 @@
 # Instrução CVM nº 190 — Infraestrutura do Mercado
 - Órgão: CVM
 - Norma: Instrução CVM nº 190
-- Data: 
+- Data: 10/07/1992
 - Categoria (tag): Infraestrutura do Mercado
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a utilização dos valores mobiliários constitutivos das carteiras dos investidores estrangeiros regulamentados pelas Resoluções CMN nºs 1.289/87 e 1.832/91, para margens de posições nos mercados futuros e de opções.
 
 --- TEXTO NORMATIVO ---
 

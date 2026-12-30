@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 25
 - Data: 16/12/1985
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referenda o pronunciamento sobre procedimentos de auditoria independente de instituições financeiras e entidades equiparadas, emitido pelo Instituto Brasileiro de Contadores-IBRACON.
 
 --- TEXTO NORMATIVO ---
 

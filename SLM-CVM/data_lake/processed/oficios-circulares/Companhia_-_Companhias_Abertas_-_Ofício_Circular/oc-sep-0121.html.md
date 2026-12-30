@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 01/21 — Companhia , Companhias Abertas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 01/21
-- Data: 
+- Data: 26/02/2021
 - Categoria (tag): Companhia , Companhias Abertas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelas companhias abertas, estrangeiras e incentivadas.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 03/2021 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 03/2021
-- Data: 
+- Data: 16/07/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Oferta para clientes de varejo de operações que incluam valores mobiliários objeto de registro em mercado de balcão organizado.
 
 --- TEXTO NORMATIVO ---
 

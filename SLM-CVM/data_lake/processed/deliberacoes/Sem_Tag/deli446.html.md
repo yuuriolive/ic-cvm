@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 446
 - Data: 20/09/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspensão de distribuição de ações no mercado de valores, sem o registro de distribuição pública na CVM da Global Nordeste Participações e Investimentos S.A.
 
 --- TEXTO NORMATIVO ---
 

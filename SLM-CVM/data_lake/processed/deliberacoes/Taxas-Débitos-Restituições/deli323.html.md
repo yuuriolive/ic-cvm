@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 323
 - Data: 23/11/1999
 - Categoria (tag): Taxas/Débitos/Restituições
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece procedimento a ser seguido para a cobrança de multas aplicadas pela CVM.
 
 --- TEXTO NORMATIVO ---
 

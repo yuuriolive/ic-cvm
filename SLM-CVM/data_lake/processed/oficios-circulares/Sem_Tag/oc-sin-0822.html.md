@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 08/22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 08/22
-- Data: 
+- Data: 09/11/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Administradores de fundo de investimento
 
 --- TEXTO NORMATIVO ---
 

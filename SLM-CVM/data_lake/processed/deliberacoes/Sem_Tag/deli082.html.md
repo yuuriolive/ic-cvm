@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 82
 - Data: 30/08/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga até 20.09.89 o prazo previsto no inciso VIII do art. 16 da Instrução 60/87 para as Informações Trimestrais - ITR do período compreendido entre 03.04.89 a 30.06.89.
 
 --- TEXTO NORMATIVO ---
 

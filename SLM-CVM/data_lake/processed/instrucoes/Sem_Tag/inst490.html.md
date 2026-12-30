@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 490
 - Data: 24/01/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera artigos da Instrução 28/83 .
 
 --- TEXTO NORMATIVO ---
 

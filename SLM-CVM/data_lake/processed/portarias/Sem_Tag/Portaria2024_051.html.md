@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 51/2024 (Revogada)
 - Data: 23/05/2024
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o novo Plano de Dados Abertos (PDA) da CVM, nos termos do ANEXO A da presente Portaria.
 
 --- TEXTO NORMATIVO ---
 

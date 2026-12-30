@@ -1,9 +1,9 @@
 # Deliberação CVM nº 46 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 46
-- Data: 
+- Data: 19/03/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera em parte o item IV da Deliberação 32/86 .
 
 --- TEXTO NORMATIVO ---
 

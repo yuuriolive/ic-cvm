@@ -1,9 +1,9 @@
-# Resolução CVM nº 50 — PLD/FTP
+# Nota Explicativa CVM nº 50 — PLD/FTP
 - Órgão: CVM
-- Norma: Resolução CVM nº 50
+- Norma: Nota Explicativa CVM nº 50
 - Data: 31/08/2021
 - Categoria (tag): PLD/FTP
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Resolução CVM nº 50 , de 31 de agosto de 2021 que dispõe sobre a prevenção à lavagem de dinheiro, ao financiamento do terrorismo e ao financiamento da proliferação de armas de destruição em massa (PLD/FTP) no âmbito do mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

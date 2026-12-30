@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 131
 - Data: 17/08/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Define como infração grave o descumprimento dos arts. da Lei nº 6.404/76 que cita.
 
 --- TEXTO NORMATIVO ---
 

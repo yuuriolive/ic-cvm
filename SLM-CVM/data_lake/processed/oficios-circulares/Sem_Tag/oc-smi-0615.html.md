@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 06/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 06/15
-- Data: 
+- Data: 23/12/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): I – Orientações para elaboração do “Relatório Semestral de Controles Internos”, conforme exigido pelo artigo 4º, § 5º da Instrução CVM n.º 505/2011. II – Comunicação de ocorrência ou da identificação de indícios de violação da legislação, conforme estabelecido pelo artigo 32, inciso IV da Instrução CVM nº 505/2011. III – Solicitação para a adoção de cadastro alternativo de cliente – Instrução CVM n.º 301/1999 e Deliberação CVM n.º 707/2013
 
 --- TEXTO NORMATIVO ---
 

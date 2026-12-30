@@ -1,9 +1,9 @@
 # Deliberação CVM nº 502 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 502
-- Data: 
+- Data: 10/03/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a autorização para reprodução e utilização da sigla e do logotipo da CVM.
 
 --- TEXTO NORMATIVO ---
 

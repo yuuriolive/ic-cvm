@@ -1,7 +1,7 @@
 # Resolução CVM nº 180 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 180
-- Data: Wed Mar 22 10:00:00 BRT 2023
+- Data: 22/03/2023
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera as Resoluções CVM nº 80 , de 29 de março de 2022, e CVM nº 160 , de 13 de julho de 2022. (Publicada no DOU de 23.03.2023)
 

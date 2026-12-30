@@ -1,9 +1,9 @@
 # Instrução CVM nº 75 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 75
-- Data: 
+- Data: 25/03/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores.
 
 --- TEXTO NORMATIVO ---
 

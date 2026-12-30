@@ -1,9 +1,9 @@
-# Instrução CVM nº 118 — (Sem Tag)
+# Nota Explicativa CVM nº 118 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 118
+- Norma: Nota Explicativa CVM nº 118
 - Data: 7/05/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 118/90 , que dispõe sobre os procedimentos para elaboração das Informações Trimestrais (ITR's) das companhias abertas, a partir dos períodos encerrados que incluírem o mês de março de 1990, e dá providências com vistas à evidenciação dos efeitos produzidos pelas Leis nº 8.024 e nº 8.033, de 12.04.90.
 
 --- TEXTO NORMATIVO ---
 

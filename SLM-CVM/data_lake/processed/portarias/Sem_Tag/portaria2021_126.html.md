@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 126/2021 (Revogada)
 - Data: 21/07/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Regulamenta o Programa de Gestão no âmbito da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

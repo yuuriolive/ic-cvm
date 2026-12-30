@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 49
 - Data: 3/04/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os Procedimentos de Auditoria a serem aplicados na revisão especial das Demonstrações Financeiras Extraordinárias referidas na Instrução CVM nº 48 , de 20.03.86.
 
 --- TEXTO NORMATIVO ---
 

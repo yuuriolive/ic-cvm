@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 10/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 10/20
-- Data: 
+- Data: 10/08/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova plataforma para envio do Informe Diário dos fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

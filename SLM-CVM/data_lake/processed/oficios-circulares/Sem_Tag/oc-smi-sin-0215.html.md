@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI/SIN 02/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI/SIN 02/15
-- Data: 
+- Data: 08/05/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Comunicados publicados pelo GAFI/FATF em 27/02/2015.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 572
 - Data: 26/11/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM nº 555 , de 17 de dezembro de 2014.
 
 --- TEXTO NORMATIVO ---
 

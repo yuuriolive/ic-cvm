@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 426
 - Data: 28/12/2005
 - Categoria (tag): Administrador de Carteira , Administradores de Carteiras
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a administração de carteira de valores mobiliários do Fundo Garantidor de Parcerias Público-Privadas - FGP, de que trata a Lei nº 11.079/04.
 
 --- TEXTO NORMATIVO ---
 

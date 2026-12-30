@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 40
 - Data: 11/12/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova Modelo de Contrato para negociação de índice futuro e o Regulamento de Operações da BM&F e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Instrução CVM nº 245 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 245
-- Data: 
+- Data: 01/03/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as informações a serem prestadas pelas companhias abertas com registro para negociação de seus títulos e valores mobiliários em bolsa de valores ou mercado de balcão organizado, e cujo faturamento bruto anual consolidado seja inferior a R$ 100.000.000,00 (cem milhões de reais).
 
 --- TEXTO NORMATIVO ---
 

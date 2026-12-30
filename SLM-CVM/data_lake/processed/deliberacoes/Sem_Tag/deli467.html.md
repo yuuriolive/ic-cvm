@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 467
 - Data: 21/01/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 447/02 , que dispõe sobre parcelamento de débitos junto à Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

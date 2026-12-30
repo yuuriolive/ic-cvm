@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 01/10 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 01/10
-- Data: 
+- Data: 08/01/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação de Dispositivos da Instrução CVM nº 409/04, de 18 de agosto de 2004.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 29 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 29
-- Data: 
+- Data: 26/03/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 033/84 , que define os tipos de ordem de compra ou venda de valores mobiliários em Bolsas de Valores, e estabelece normas e procedimentos a serem observados pelas sociedades corretoras e seus clientes.
 
 --- TEXTO NORMATIVO ---
 

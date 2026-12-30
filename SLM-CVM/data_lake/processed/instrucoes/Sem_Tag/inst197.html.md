@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 197
 - Data: 19/01/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a aplicação dos arts 1º e 2º da Instrução 189/92 (reserva de reavaliação) e revoga a Instrução 192/92 (atualização monetária).
 
 --- TEXTO NORMATIVO ---
 

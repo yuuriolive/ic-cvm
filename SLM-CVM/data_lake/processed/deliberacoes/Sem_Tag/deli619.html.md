@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 619
 - Data: 22/12/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 10 do Comitê de Pronunciamentos Contábeis, que trata da aplicação inicial ao ativo imobilizado e à propriedade para investimento dos Pronunciamentos Técnicos CPC 27, 28, 37 e 43.
 
 --- TEXTO NORMATIVO ---
 

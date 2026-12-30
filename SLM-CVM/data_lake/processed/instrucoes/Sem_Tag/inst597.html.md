@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 597
 - Data: 26/04/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM nº 558 , de 26 de março de 2015.
 
 --- TEXTO NORMATIVO ---
 

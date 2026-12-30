@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 177/2026
 - Data: 15/07/2026
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Institui o Grupo de Trabalho de Tokenização com a finalidade de realizar estudos, conduzir testes, formular recomendações técnicas e propor medidas normativas em temas relacionados às atividades de registro, depósito, custódia, negociação e liquidação de valores mobiliários em infraestruturas de registro distribuído ( Distributed Ledger Technologies – DLTs).
 
 --- TEXTO NORMATIVO ---
 

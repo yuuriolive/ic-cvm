@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 54
 - Data: 22/09/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Superintendente de Relações com o Mercado e Intermediários para o fim de autorizar a constituição das Sociedades de Investimento - Capital Estrangeiro.
 
 --- TEXTO NORMATIVO ---
 

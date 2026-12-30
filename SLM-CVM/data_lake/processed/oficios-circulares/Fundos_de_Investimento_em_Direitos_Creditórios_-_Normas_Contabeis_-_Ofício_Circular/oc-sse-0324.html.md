@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 03/24 — Fundos de Investimento em Direitos Creditórios , Normas Contabeis , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 03/24
-- Data: 
+- Data: 08/05/2024
 - Categoria (tag): Fundos de Investimento em Direitos Creditórios , Normas Contabeis , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova versão de Informe Mensal para FIDC
 
 --- TEXTO NORMATIVO ---
 

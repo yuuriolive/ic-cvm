@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 448
 - Data: 13/02/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o Anexo III da Instrução 306/99 .
 
 --- TEXTO NORMATIVO ---
 

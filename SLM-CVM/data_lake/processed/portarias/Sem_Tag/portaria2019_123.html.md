@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 123/2019
 - Data: 05/07/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a descrição das atribuições do cargo de Auxiliar de Serviços Gerais.
 
 --- TEXTO NORMATIVO ---
 

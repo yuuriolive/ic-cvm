@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 03/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 03/15
-- Data: 
+- Data: 09/12/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Disponibilização da Versão 9.0 do Sistema Empresas.Net
 
 --- TEXTO NORMATIVO ---
 

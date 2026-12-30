@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 92
 - Data: 6/06/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao SIN para autorizar a constituição dos Fundos de Conversão - Capital Estrangeiro.
 
 --- TEXTO NORMATIVO ---
 

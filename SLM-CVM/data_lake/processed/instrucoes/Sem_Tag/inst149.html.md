@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 149
 - Data: 3/07/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os fundos setoriais de investimento em ações.
 
 --- TEXTO NORMATIVO ---
 

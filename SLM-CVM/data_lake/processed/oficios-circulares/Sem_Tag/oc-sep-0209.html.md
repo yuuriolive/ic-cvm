@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 02/09 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 02/09
-- Data: 
+- Data: 24/03/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelas companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

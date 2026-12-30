@@ -1,9 +1,9 @@
 # Instrução CVM nº 234 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 234
-- Data: 
+- Data: 14/03/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga os prazos previstos no caput e no inciso II do art. 17 da Instrução 220/94 .
 
 --- TEXTO NORMATIVO ---
 

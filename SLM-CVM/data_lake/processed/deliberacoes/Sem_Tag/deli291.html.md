@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 291
 - Data: 21/12/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Investplan Participações e Administração Ltda. não está autorizada, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

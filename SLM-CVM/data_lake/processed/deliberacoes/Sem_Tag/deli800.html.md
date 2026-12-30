@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 800
 - Data: 28/08/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários por parte de pessoa não autorizada pela CVM, nos termos do art. 23 da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 558, de 25 de março de 2015. (Publicada no DOU de 30.08.18)
 
 --- TEXTO NORMATIVO ---
 

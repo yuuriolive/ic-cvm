@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 775
 - Data: 10/07/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o rito simplificado de processo administrativo sancionador e acrescenta dispositivos à Deliberação CVM nº 538 , de 5 de março de 2008.
 
 --- TEXTO NORMATIVO ---
 

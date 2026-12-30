@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 732
 - Data: 09/12/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Orientação Técnica OCPC 08 do Comitê de Pronunciamentos Contábeis, que trata do reconhecimento de determinados ativos e passivos nos relatórios contábil-financeiros de propósito geral das distribuidoras de energia elétrica emitidos de acordo com as normas brasileiras e internacionais de contabilidade.
 
 --- TEXTO NORMATIVO ---
 

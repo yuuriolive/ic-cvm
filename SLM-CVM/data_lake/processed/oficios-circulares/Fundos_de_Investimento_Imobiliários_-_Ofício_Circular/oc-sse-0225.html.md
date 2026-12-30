@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 02/25 — Fundos de Investimento Imobiliários , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 02/25
-- Data: 
+- Data: 18/03/2025
 - Categoria (tag): Fundos de Investimento Imobiliários , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Responsabilidade limitada dos cotistas FII
 
 --- TEXTO NORMATIVO ---
 

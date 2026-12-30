@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 523
 - Data: 28/05/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera artigos da Instrução 301/99 .
 
 --- TEXTO NORMATIVO ---
 

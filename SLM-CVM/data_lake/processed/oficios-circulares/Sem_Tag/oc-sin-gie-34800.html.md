@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN GIE 348/00 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN GIE 348/00
-- Data: 
+- Data: 28/02/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Investidores Não Residentes – Resolução CMN n° 2.689/00 e Instrução CVM n° 325/00.
 
 --- TEXTO NORMATIVO ---
 

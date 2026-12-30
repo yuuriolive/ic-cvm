@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 460
 - Data: 10/10/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os Fundos de Investimento em Participações em Infra-Estrutura e altera a Instrução CVM nº 406/04 .
 
 --- TEXTO NORMATIVO ---
 

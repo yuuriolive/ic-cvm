@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 01/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 01/13
-- Data: 
+- Data: 08/02/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação quanto a aspectos relevantes a serem observados na elaboração das Demonstrações Contábeis para o exercício social encerrado em 31/12/2012.
 
 --- TEXTO NORMATIVO ---
 

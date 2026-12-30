@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 02/2020 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 02/2020
-- Data: 
+- Data: 13/03/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Efeitos do Coronavírus nas Ofertas Públicas registradas.
 
 --- TEXTO NORMATIVO ---
 

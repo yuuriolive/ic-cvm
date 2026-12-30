@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 86
 - Data: 20/10/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o plano de desenvolvimento do mercado de valores mobiliários e constitui o Conselho Curador.
 
 --- TEXTO NORMATIVO ---
 

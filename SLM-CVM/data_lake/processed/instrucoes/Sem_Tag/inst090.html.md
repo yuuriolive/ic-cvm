@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 90
 - Data: 14/11/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a prorrogação do prazo para adaptação de regulamento dos fundos mútuos de ações às normas estabelecidas pelo Regulamento Anexo à Resolução CMN nº 1.280/87.
 
 --- TEXTO NORMATIVO ---
 

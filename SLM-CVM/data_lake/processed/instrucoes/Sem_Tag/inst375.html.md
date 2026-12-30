@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 375
 - Data: 14/08/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os critérios para registro e avaliação contábil de títulos e valores mobiliários pelos fundos de investimento financeiro, pelos fundos de aplicação em quotas de fundos de investimento e pelos fundos de investimento no exterior.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 06/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 06/19
-- Data: 
+- Data: 18/10/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta os intermediários sobre os procedimentos para comunicação de irregularidades, na forma prevista no art. 32, IV, da Instrução CVM 505 e no art. 17, III, da Instrução CVM 497.
 
 --- TEXTO NORMATIVO ---
 

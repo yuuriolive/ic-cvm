@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 2
 - Data: 10/11/1978
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarece que se afigura inteiramente nula, de pleno direito, a oferta pública para aquisição do controle da CME formulada pela CEMIG, por não ter ela obedecido aos requisitos legais necessários a sua validade.
 
 --- TEXTO NORMATIVO ---
 

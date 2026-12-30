@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN/SSE 01/22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN/SSE 01/22
-- Data: 
+- Data: 01/08/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Companhias securitizadores de capital aberto de que trata a Resolução CVM nº 60/21 e o limite de investimento por emissor referido na Instrução CVM nº 555/14.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC 01/00 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC 01/00
-- Data: 
+- Data: 29/12/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação do Auditor Independente no Mercado de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

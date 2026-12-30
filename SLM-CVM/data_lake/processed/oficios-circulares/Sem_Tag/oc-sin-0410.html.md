@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 04/10 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 04/10
-- Data: 
+- Data: 08/11/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre procedimentos relativos ao funcionamento de fundos de investimento, registro de investidor não residente e às atividades de administração de carteiras, consultoria e análise de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

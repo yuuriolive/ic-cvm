@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 531
 - Data: 15/01/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - IFOREX.
 
 --- TEXTO NORMATIVO ---
 

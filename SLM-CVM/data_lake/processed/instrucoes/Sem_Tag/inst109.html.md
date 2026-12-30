@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 109
 - Data: 15/12/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o prazo de enquadramento da carteira própria das sociedades corretoras e distribuidoras de que tratam as Instruções 105/89 e 106/89 .
 
 --- TEXTO NORMATIVO ---
 

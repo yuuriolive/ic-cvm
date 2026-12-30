@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 640
 - Data: 7/10/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 02(R2) do Comitê de Pronunciamentos Contábeis - CPC sobre efeitos das mudanças nas taxas de câmbio e conversão de demonstrações contábeis.
 
 --- TEXTO NORMATIVO ---
 

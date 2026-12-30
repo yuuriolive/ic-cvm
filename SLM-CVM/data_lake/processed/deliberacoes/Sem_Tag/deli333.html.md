@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 333
 - Data: 10/04/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que as empresas Pelajo & Associados Empreendimentos e Participações Ltda. e Pelajo & Associados DTVM Ltda. não estão autorizadas, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

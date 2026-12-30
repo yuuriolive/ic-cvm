@@ -1,9 +1,9 @@
 # Parecer de Orientação CVM nº 35 — (Sem Tag)
 - Órgão: CVM
 - Norma: Parecer de Orientação CVM nº 35
-- Data: 
+- Data: 01/09/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Deveres fiduciários dos administradores nas operações de fusão, incorporação e incorporação de ações envolvendo a sociedade controladora e suas controladas ou sociedades sob controle comum.
 
 --- TEXTO NORMATIVO ---
 

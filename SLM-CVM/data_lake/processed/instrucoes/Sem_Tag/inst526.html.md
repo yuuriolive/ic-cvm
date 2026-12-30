@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 526
 - Data: 21/09/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera artigo da Instrução 505/11 .
 
 --- TEXTO NORMATIVO ---
 

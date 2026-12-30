@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 549
 - Data: 24/06/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 409/04 , que dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

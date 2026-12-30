@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 39
 - Data: 20/12/2021
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Publicação das demonstrações financeiras de forma resumida. (Publicado no DOU de 21.12.2021)
 
 --- TEXTO NORMATIVO ---
 

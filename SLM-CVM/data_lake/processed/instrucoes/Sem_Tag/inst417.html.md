@@ -1,9 +1,9 @@
 # Instrução CVM nº 417 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 417
-- Data: 
+- Data: 31/03/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o cadastramento de bancos comerciais e bancos múltiplos sem carteira de investimento na CVM.
 
 --- TEXTO NORMATIVO ---
 

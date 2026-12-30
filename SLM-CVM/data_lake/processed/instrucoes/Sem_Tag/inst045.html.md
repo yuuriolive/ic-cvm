@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 45
 - Data: 21/08/1985
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Inclui parágrafo na Instrução CVM nº 40 , de 07.11.84, que dispõe sobre a constituição e operação de Clubes de Investimento.
 
 --- TEXTO NORMATIVO ---
 

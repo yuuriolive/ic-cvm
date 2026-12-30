@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 454
 - Data: 30/04/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atividade de captação de ordens pulverizadas de venda de ações, revoga dispositivos da Instrução 387/03 e a Deliberação 213/97 .
 
 --- TEXTO NORMATIVO ---
 

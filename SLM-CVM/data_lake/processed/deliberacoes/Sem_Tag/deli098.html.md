@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 98
 - Data: 26/07/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a Deliberação 67/88 que criou o Conselho do Mercado de Capitais (CONSEC)/CVM.
 
 --- TEXTO NORMATIVO ---
 

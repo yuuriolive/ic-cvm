@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 27
 - Data: 17/05/1983
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os mercado futuro, de opções e a termo.
 
 --- TEXTO NORMATIVO ---
 

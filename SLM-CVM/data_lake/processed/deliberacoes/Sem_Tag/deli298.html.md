@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 298
 - Data: 7/05/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Midas Empreendimentos Imobiliários Ltda. e seus sócios Roberto Seraphim Telles e José Roberto Gomes Vianna, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 28
 - Data: 5/02/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o pronunciamento emitido pelo Instituto Brasileiro de Contadores-IBRACON sobre os Investimentos Societários no Exterior e critérios de conversão de demonstrações contábeis em outras moedas para o cruzeiro.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 282
 - Data: 2/10/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alerta os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Reversão Corretora de Futuros e Administradora de Valores Ltda. e Markinvest Participações Ltda. não estão autorizadas, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

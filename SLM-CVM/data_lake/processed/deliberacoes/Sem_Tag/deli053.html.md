@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 53
 - Data: 11/08/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende até 31.10.87 a concessão de novas autorizações para a constituição e funcionamento de Sociedades e Fundos de Investimento - Capital Estrangeiro.
 
 --- TEXTO NORMATIVO ---
 

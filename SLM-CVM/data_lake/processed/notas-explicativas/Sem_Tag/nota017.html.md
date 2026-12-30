@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 17
-- Data: 
+- Data: 23/04/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à tributação de operações relativas a títulos e valores mobiliários de que trata a Resolução CMN 610 de 18.04.80.
 
 --- TEXTO NORMATIVO ---
 

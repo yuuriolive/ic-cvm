@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 307
 - Data: 9/07/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Gado Forte Agropecuária-Empreendimentos e Participações Ltda.
 
 --- TEXTO NORMATIVO ---
 

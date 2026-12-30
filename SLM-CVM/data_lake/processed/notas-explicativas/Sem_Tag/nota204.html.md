@@ -1,9 +1,9 @@
-# Instrução CVM nº 204 — (Sem Tag)
+# Nota Explicativa CVM nº 204 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 204
+- Norma: Nota Explicativa CVM nº 204
 - Data: 07/12/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 204/93 , que altera, consolida e revoga as Instruções CVM 004/78 , CVM 038/84 e CVM 145/91 , que dispõe sobre o registro de auditores independentes para os fins previstos na Lei nº 6.385, de 07.12.76, definindo-lhes os deveres e responsabilidades quando no exercício da atividade no âmbito do mercado de valores mobiliários, bem como os casos em que o registro pode ser recusado, suspenso ou cancelado.
 
 --- TEXTO NORMATIVO ---
 

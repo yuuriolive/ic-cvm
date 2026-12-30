@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 156
 - Data: 14/08/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a dispensa ou cancelamento de registro das sociedades beneficiárias de recursos oriundos de Incentivos Fiscais.
 
 --- TEXTO NORMATIVO ---
 

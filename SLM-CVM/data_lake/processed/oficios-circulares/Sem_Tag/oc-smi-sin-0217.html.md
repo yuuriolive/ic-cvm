@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI/SIN 02/17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI/SIN 02/17
-- Data: 
+- Data: 05/05/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Ofício-Circular de comunicação aos diretores responsáveis pela Instrução CVM 301/99 acerca de comunicados publicados pelo Grupo de Ação Financeira contra a Lavagem de DInheiro e o Financiamento de Terrorismo (GAFI/FATF).
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
-# Instrução CVM nº 088 — (Sem Tag)
+# Nota Explicativa CVM nº 088 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 088
+- Norma: Nota Explicativa CVM nº 088
 - Data: 03/11/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 088/88 , que dispõe sobre distribuições secundárias de valores mobiliários e venda de sobras de ações não-subscritas durante o prazo de preferência na subscrição particular de companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

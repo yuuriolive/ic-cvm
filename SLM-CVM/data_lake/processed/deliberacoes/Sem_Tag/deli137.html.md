@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 137
 - Data: 28/11/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera os itens I, alínea "a", e II da Deliberação 132/91 .
 
 --- TEXTO NORMATIVO ---
 

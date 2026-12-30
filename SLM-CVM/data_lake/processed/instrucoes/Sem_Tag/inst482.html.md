@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 482
 - Data: 5/04/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta artigos à Instrução 400/03 e à Instrução 476/09 .
 
 --- TEXTO NORMATIVO ---
 

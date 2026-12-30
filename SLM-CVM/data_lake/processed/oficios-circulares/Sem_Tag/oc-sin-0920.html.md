@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 09/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 09/20
-- Data: 
+- Data: 29/06/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Sistema FundosNET: Nova associação para envio do Informe Anual em caso de Oferta de Distribuição Pública de Cotas.
 
 --- TEXTO NORMATIVO ---
 

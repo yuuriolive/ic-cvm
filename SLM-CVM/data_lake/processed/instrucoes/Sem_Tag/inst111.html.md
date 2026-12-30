@@ -1,9 +1,9 @@
 # Instrução CVM nº 111 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 111
-- Data: 
+- Data: 11/01/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o limite previsto no art. 1º da Instrução 100/89 . (Aquisição por companhias abertas de ações de sua própria emissão).
 
 --- TEXTO NORMATIVO ---
 

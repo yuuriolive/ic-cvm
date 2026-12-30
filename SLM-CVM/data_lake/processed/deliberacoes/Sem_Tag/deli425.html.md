@@ -1,9 +1,9 @@
 # Deliberação CVM nº 425 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 425
-- Data: 
+- Data: 19/03/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Antonio Lourenço Fernandes, Cintia Rodrigues de Souza, Brascap Administração, Participação e Empreendimentos Ltda, Pedro Matias Oscar Pablo Kuhles Ebert, Noriko Komura, Maranata - Intermediação de Negócios Ltda, Denis da Silva Gomes, William da Silva Gomes, Sanna Brasil Distribuidora de Filtros Ltda - Me, Wagner Maurício da Silva e Simone Amorim Albuquerque da Silva não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

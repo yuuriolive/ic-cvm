@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 199
 - Data: 23/06/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Permite a aquisição, por Fundos Mútuos de Investimento em ações e Fundos Mútuos de Investimento em ações - carteira livre, de certificados de depósito de ações emitidas por companhias com sede nos países signatários do Tratado de Assunção - MERCOSUL.
 
 --- TEXTO NORMATIVO ---
 

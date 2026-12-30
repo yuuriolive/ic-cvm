@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 234
 - Data: 30/12/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a apresentação de informações dos aumentos de capital mediante subscrição particular de ações e subscrições particulares dos demais valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 08/21 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 08/21
-- Data: 
+- Data: 01/12/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre a divulgação de ativos no documento Demonstrativo de Composição e Diversificação da Carteira ("CDA")
 
 --- TEXTO NORMATIVO ---
 

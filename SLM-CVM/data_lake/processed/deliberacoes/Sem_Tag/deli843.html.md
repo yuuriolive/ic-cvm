@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 843
 - Data: 5/02/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a data de divulgação do calendário de entrega de informações previsto no art. 3º da Instrução CVM nº 608 , de 25 de junho de 2019, em seu primeiro ano de vigência. (Publicada no DOU de 06.02.2020)
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 107
 - Data: 26/10/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre informações a serem fornecidas pelos bancos múltiplos, bancos de investimento e sociedades distribuidoras.
 
 --- TEXTO NORMATIVO ---
 

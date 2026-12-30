@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 20
 - Data: 01/08/1990
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos a serem observados pelas companhias abertas e respectivos auditores independentes na elaboração das Informações Trimestrais - ITR’s.
 
 --- TEXTO NORMATIVO ---
 

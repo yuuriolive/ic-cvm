@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 829
 - Data: 27/09/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a realização, pelas companhias abertas, das publicações ordenadas na Lei nº 6.404, de 15 de dezembro de 1976, de acordo com a nova redação dada ao art. 289 pela Medida Provisória nº 892, de 5 de agosto de 2019.
 
 --- TEXTO NORMATIVO ---
 

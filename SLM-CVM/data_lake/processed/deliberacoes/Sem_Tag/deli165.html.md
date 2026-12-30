@@ -1,9 +1,9 @@
 # Deliberação CVM nº 165 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 165
-- Data: 
+- Data: 01/03/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o estorno da Reserva de Reavaliação nos casos de descontinuidade dos bens reavaliados.
 
 --- TEXTO NORMATIVO ---
 

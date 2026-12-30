@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 01/11 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 01/11
-- Data: 
+- Data: 24/02/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação quanto a aspectos relevantes a serem observados na elaboração das demonstrações financeiras relativas ao exercício iniciado em, ou depois de, 01 de janeiro de 2010.
 
 --- TEXTO NORMATIVO ---
 

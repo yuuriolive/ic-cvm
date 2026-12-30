@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 215
 - Data: 9/04/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa do registro de distribuição secundária, previsto na Instrução 88 , de 3 de novembro de 1988, a venda das ações do Banco de Crédito Real de Minas Gerais - CREDIREAL.
 
 --- TEXTO NORMATIVO ---
 

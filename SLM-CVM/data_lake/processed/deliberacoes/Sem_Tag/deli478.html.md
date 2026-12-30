@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 478
 - Data: 16/02/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Proíbe à Embratel Participações S.A. a prática dos atos especificados nesta Deliberação.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 577
 - Data: 05/06/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento CPC 20 emitido pelo Comitê de Pronunciamentos Contábeis intitulado “Custos de Empréstimos”.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 23
 - Data: 31/07/1991
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aumentos de capital por subscrição pública.
 
 --- TEXTO NORMATIVO ---
 

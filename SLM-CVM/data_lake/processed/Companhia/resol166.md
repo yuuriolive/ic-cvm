@@ -1,7 +1,7 @@
 # Resolução CVM nº 166 — Companhia
 - Órgão: CVM
 - Norma: Resolução CVM nº 166
-- Data: Thu Sep 01 11:05:00 BRT 2022
+- Data: 01/09/2022
 - Categoria (tag): Companhia
 - Assunto (ementa): Dispõe sobre a forma de realização das publicações ordenadas pela Lei nº 6.404, de 15 de dezembro de 1976, por parte das companhias abertas de menor porte. (Publicada no DOU de 02.09.2022)
 

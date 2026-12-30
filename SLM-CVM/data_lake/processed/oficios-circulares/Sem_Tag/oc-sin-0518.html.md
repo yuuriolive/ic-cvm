@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 05/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 05/18
-- Data: 
+- Data: 10/05/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre o processo de adaptação à Instrução CVM 598/18, que versa sobre a atividade de análise de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

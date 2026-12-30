@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 529
 - Data: 09/01/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Relações com Mercado e Intermediários para suspender a intermediação irregular de valores mobiliários no mercado, por parte de pessoas não integrantes do sistema de distribuição, previsto no art. 15 da Lei n° 6.385/76, e a atuação de Agente Autônomo de Investimento, em desacordo com a legislação aplicável.
 
 --- TEXTO NORMATIVO ---
 

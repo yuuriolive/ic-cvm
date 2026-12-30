@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 192
 - Data: 15/07/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre ajuste a valor presente e atualização monetária nos registros contábeis na forma societária, para o pleno atendimento aos Princípios Fundamentais de Contabilidade, e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

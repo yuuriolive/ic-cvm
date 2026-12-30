@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 52
 - Data: 6/07/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao SIN para o fim de autorizar a constituição dos Fundos de Investimento-Capital Estrangeiro.
 
 --- TEXTO NORMATIVO ---
 

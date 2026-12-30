@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 298
 - Data: 18/01/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Acrescenta o art. 6º-A à Instrução 174/92 que dispõe sobre negociação de carteiras selecionadas de ações.
 
 --- TEXTO NORMATIVO ---
 

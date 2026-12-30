@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 479
 - Data: 7/12/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 422/05 .
 
 --- TEXTO NORMATIVO ---
 

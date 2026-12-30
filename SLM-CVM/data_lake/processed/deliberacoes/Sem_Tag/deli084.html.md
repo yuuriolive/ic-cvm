@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 84
 - Data: 6/04/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os Mercados Futuros, a Termo e de Opções.
 
 --- TEXTO NORMATIVO ---
 

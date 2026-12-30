@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 602
 - Data: 14/10/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga as Deliberações 49/87 ; 73/89 ; 136/91 ; 140/91 ; 182/95 ; e 459/03 .
 
 --- TEXTO NORMATIVO ---
 

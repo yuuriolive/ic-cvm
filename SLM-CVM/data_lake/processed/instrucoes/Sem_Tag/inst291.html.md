@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 291
 - Data: 25/09/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 290/98 , que dispõe sobre a aquisição, por companhias abertas, de ações de sua própria emissão, mediante operações com opções.
 
 --- TEXTO NORMATIVO ---
 

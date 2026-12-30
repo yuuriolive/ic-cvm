@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 06/04 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 06/04
-- Data: 
+- Data: 29/12/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Identificação dos maiores cotistas de fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

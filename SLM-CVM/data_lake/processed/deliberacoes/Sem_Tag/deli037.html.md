@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 37
 - Data: 30/07/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a Deliberação 36/86 .
 
 --- TEXTO NORMATIVO ---
 

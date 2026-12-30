@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 01/00 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 01/00
-- Data: 
+- Data: 02/02/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prazo de apresentação de informações periódicas.
 
 --- TEXTO NORMATIVO ---
 

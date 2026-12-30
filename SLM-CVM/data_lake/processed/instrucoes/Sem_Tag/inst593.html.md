@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 593
 - Data: 17/11/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos das Instruções CVM nº 497 , de 3 de junho de 2011, nº 539 , de 13 de novembro de 2013, e nº 558 , de 26 de março de 2015.
 
 --- TEXTO NORMATIVO ---
 

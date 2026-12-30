@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 718
 - Data: 17/12/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 03 referente aos Pronunciamentos CPC 01 (R1), CPC 02 (R2), CPC 03 (R2), CPC 04 (R1), CPC 05 (R1), CPC 06 (R1), CPC 07 (R1), CPC 10 (R1), CPC 11, CPC 15 (R1), CPC 16, CPC 19 (R2), CPC 21 (R1), CPC 23, CPC 24, CPC 26 (R1), CPC 27, CPC 28, CPC 29, CPC 31, CPC 32, CPC 36 (R3), CPC 37 (R1), CPC 38, CPC 39 e CPC 41 emitidos pelo Comitê de Pronunciamentos Contábeis.
 
 --- TEXTO NORMATIVO ---
 

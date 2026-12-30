@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 02/10 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 02/10
-- Data: 
+- Data: 01/07/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Destaques dos documentos emitidos pelo CPC - Demonstrações Contábeis de 2010.
 
 --- TEXTO NORMATIVO ---
 

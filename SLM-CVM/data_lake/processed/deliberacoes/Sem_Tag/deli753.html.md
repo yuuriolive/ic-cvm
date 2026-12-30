@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 753
 - Data: 10/06/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece critérios para dispensar as sociedades seguradoras, resseguradores, entidades abertas de previdência privada e instituições financeiras do registro de administrador de carteira de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

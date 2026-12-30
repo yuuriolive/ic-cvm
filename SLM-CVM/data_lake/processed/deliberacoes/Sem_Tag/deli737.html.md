@@ -1,9 +1,9 @@
 # Deliberação CVM nº 737 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 737
-- Data: 
+- Data: 01/07/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários - Trade Invest – Investimento e Desenvolvimento S.A., Sr. Sebastião Sussai e Sr. Bernardo Caliento Gonçalves.
 
 --- TEXTO NORMATIVO ---
 

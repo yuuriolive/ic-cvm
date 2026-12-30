@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 02/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 02/19
-- Data: 
+- Data: 18/12/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação quanto a aspectos relevantes do CPC 06 (R2) - IFRS 16 a serem observados na elaboração das Demonstações Contábeis das companhias arrendatárias, para o exercício social encerrado em 31/12/2019.
 
 --- TEXTO NORMATIVO ---
 

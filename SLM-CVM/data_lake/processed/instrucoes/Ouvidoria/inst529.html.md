@@ -1,9 +1,9 @@
 # Instrução CVM nº 529 — Ouvidoria
 - Órgão: CVM
 - Norma: Instrução CVM nº 529
-- Data: 
+- Data: 01/11/2012
 - Categoria (tag): Ouvidoria
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a instituição da Ouvidoria no âmbito do mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

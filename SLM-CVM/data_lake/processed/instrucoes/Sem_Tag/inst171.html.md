@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 171
 - Data: 23/01/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os fundos setoriais de investimento em ações do setor de mineração.
 
 --- TEXTO NORMATIVO ---
 

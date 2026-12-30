@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 533
 - Data: 29/01/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Registro de Valores Mobiliários para dispensar a apresentação de estudo de viabilidade econômico-financeira, nos casos em que especifica.
 
 --- TEXTO NORMATIVO ---
 

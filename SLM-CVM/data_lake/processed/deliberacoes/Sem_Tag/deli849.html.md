@@ -1,9 +1,9 @@
 # Deliberação CVM nº 849 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 849
-- Data: 
+- Data: 31/03/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece o prazo para apresentação, pelas companhias abertas, de informações com vencimento no exercício de 2020 e dá outras providências. (Publicada no DOU de 01.04.2020)
 
 --- TEXTO NORMATIVO ---
 

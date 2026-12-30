@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 570
 - Data: 18/11/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM nº 561 , de 7 de abril de 2015.
 
 --- TEXTO NORMATIVO ---
 

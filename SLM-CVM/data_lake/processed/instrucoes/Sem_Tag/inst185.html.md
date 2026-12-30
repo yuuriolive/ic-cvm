@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 185
 - Data: 27/02/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o cancelamento do registro de que trata o art. 21 da Lei 6.385/76.
 
 --- TEXTO NORMATIVO ---
 

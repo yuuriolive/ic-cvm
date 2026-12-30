@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 697
 - Data: 13/12/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 45 do Comitê de Pronunciamentos Contábeis, que trata de divulgação de participações em outras entidades.
 
 --- TEXTO NORMATIVO ---
 

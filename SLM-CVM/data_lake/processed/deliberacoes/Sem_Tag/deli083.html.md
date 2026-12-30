@@ -1,9 +1,9 @@
 # Deliberação CVM nº 83 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 83
-- Data: 
+- Data: 07/03/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a estrutura organizacional da CVM e revoga a Deliberação 76/89 .
 
 --- TEXTO NORMATIVO ---
 

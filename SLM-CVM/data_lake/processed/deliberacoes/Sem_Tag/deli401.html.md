@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 401
 - Data: 8/08/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera em parte a Deliberação 236/97 , que modifica a estrutura organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
-# Instrução CVM nº 237 — (Sem Tag)
+# Nota Explicativa CVM nº 237 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 237
+- Norma: Nota Explicativa CVM nº 237
 - Data: 27/07/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 237/95 , que altera a redação da Instrução CVM 215/94, no que concerne à composição da carteira e resgate de quotas dos Fundos Mútuos de Investimento em Ações - Carteira Livre.
 
 --- TEXTO NORMATIVO ---
 

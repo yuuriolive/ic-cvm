@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 555
 - Data: 17/12/2014
 - Categoria (tag): Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, a administração, o funcionamento e a divulgação das informações dos fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

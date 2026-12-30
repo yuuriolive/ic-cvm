@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 626
 - Data: 15/05/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as regras para constituição e funcionamento de ambiente regulatório experimental ( sandbox regulatório). (Publicada no DOU de 18.05.2020)
 
 --- TEXTO NORMATIVO ---
 

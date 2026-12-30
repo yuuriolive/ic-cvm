@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 233
 - Data: 24/02/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 215/94 , que dispõe sobre a constituição, o funcionamento e a administração dos Fundos Mútuos de Investimento em Ações, Fundos de Investimento em Ações Carteira Livre e Fundos de Investimento em Quotas de Fundo Mútuo de Investimento em Ações.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 122
 - Data: 06/06/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a identificação de comitentes finais em operações em Bolsas de Valores e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

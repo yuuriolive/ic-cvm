@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 01/04 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 01/04
-- Data: 
+- Data: 19/01/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação sobre a elaboração de Informações Contábeis pelas Companhias Abertas.
 
 --- TEXTO NORMATIVO ---
 

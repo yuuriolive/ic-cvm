@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 18
 - Data: 18/01/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos a serem observados pelas companhias abertas e auditores independentes na elaboração e publicação das demonstrações financeiras, do relatório da administração e do parecer de auditoria relativos aos exercícios sociais e encerrados a partir de dezembro de 1989.
 
 --- TEXTO NORMATIVO ---
 

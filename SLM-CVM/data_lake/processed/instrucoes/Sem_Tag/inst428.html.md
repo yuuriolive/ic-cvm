@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 428
 - Data: 06/02/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 67/87 .
 
 --- TEXTO NORMATIVO ---
 

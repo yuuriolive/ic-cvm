@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 400
 - Data: 29/12/2003
 - Categoria (tag): Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as ofertas públicas de distribuição de valores mobiliários, nos mercados primário ou secundário, e revoga a Instrução 13/80 e a Instrução 88/88 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 729
 - Data: 27/11/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 09(R2) do Comitê de Pronunciamentos Contábeis, que trata de demonstrações contábeis individuais, demonstrações separadas, demonstrações consolidadas e aplicação do método de equivalência patrimonial.
 
 --- TEXTO NORMATIVO ---
 

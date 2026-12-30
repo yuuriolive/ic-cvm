@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 476
 - Data: 25/01/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Superintendente de Registro de Valores Mobiliários - SRE para conceder dispensas de registro da Instrução 400/03 , bem como para aprovar minutas de contratos de estabilização de preços de que trata o § 3º do art. 23 dessa mesma Instrução.
 
 --- TEXTO NORMATIVO ---
 

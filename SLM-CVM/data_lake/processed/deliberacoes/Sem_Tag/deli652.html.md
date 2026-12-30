@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 652
 - Data: 16/12/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 16 do Comitê de Pronunciamentos Contábeis, que trata da extinção de passivos financeiros com instrumentos patrimoniais.
 
 --- TEXTO NORMATIVO ---
 

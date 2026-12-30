@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 521
 - Data: 25/04/2012
 - Categoria (tag): Agência de Rating , Agencias de Classificacao de Risco de Credito
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atividade de classificação de risco de crédito no âmbito do mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

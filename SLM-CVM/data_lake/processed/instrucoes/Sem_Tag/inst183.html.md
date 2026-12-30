@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 183
 - Data: 13/02/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o valor nominal unitário mínimo para emissão de notas promissórias previsto na Instrução 155/91 .
 
 --- TEXTO NORMATIVO ---
 

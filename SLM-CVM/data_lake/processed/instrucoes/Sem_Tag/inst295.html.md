@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 295
 - Data: 2/12/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 279/98 , que disciplina a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS destinados à aquisição de valores mobiliários, com recursos disponíveis da conta vinculada do Fundo de Garantia do Tempo de Serviço - FGTS.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 142
 - Data: 4/02/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o dever, do administrador de carteira de valores mobiliários, de fornecer a CVM, informações relativas às operações realizadas nos mercados a vista e derivativos.
 
 --- TEXTO NORMATIVO ---
 

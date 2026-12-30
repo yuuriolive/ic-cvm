@@ -1,7 +1,7 @@
 # Resolução CVM nº 172 — Fundos de Investimento
 - Órgão: CVM
 - Norma: Resolução CVM nº 172
-- Data: Tue Nov 01 13:00:00 BRST 2022
+- Data: 01/11/2022
 - Categoria (tag): Fundos de Investimento
 - Assunto (ementa): Promove alterações temporárias, em caráter experimental, em requisitos regulatórios relacionados ao envio e à publicidade de demonstrativos de composição e diversificação de carteira dos fundos de investimento que especifica.
 

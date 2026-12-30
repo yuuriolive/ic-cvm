@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 618
 - Data: 28/01/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o prazo de entrada em vigor de dispositivos da Instrução CVM nº 612 , de 21 de agosto de 2019.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 574
 - Data: 29/04/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga o prazo para apresentação, pelos auditores independentes, das informações periódicas anuais previstas na Instrução CVM nº 308 , de 14 de maio de 1999.
 
 --- TEXTO NORMATIVO ---
 

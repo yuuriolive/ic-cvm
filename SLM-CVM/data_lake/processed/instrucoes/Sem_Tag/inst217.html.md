@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 217
 - Data: 2/08/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Tabela de corretagem.
 
 --- TEXTO NORMATIVO ---
 

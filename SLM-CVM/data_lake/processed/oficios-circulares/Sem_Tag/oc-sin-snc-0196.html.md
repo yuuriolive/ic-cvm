@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SNC 01/96 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SNC 01/96
-- Data: 
+- Data: 17/06/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Carteira de Títulos e Valores Mobiliários – Anexo IV - Pareceres de Auditoria Independente.
 
 --- TEXTO NORMATIVO ---
 

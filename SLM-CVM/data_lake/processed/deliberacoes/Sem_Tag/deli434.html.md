@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 434
 - Data: 7/05/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o item I da Deliberação 397/01 (stop order - exclusão do nome de Maurício Villaça).
 
 --- TEXTO NORMATIVO ---
 

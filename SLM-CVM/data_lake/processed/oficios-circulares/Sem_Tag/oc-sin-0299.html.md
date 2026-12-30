@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/99 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/99
-- Data: 
+- Data: 10/06/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Instruções CVM nº 302 e nº 305, de 05 de Maio de 1999.
 
 --- TEXTO NORMATIVO ---
 

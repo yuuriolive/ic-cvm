@@ -1,9 +1,9 @@
 # Ofício-Circular nº 1/2023/CVM/SMI — Infraestrutura do Mercado
 - Órgão: CVM
 - Norma: Ofício-Circular nº 1/2023/CVM/SMI
-- Data: 
+- Data: 16/10/2023
 - Categoria (tag): Infraestrutura do Mercado
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta as instituições operadoras de infraestruturas de mercado financeiro sobre o cumprimento dos Princípios para Infraestrutura do Mercado Financeiro formulados pelo Comitê de Pagamentos e Infraestrutura do Mercado (CPMI) e pela Organização Internacional de Comissão de Valores Mobiliários (OICV-IOSCO).
 
 --- TEXTO NORMATIVO ---
 

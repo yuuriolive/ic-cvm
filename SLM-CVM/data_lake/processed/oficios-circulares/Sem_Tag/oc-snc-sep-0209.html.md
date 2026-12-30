@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 02/09 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 02/09
-- Data: 
+- Data: 05/05/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação sobre Informações Trimestrais - ITR's durante o ano de 2009.
 
 --- TEXTO NORMATIVO ---
 

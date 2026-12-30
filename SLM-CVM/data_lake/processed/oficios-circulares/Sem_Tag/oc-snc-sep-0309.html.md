@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 03/09 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 03/09
-- Data: 
+- Data: 19/11/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprovação da Orientação OCPC 03 que trata do reconhecimento, mensuração e evidenciação de instrumentos financeiros e revogação da Deliberação CVM nº566/08 que aprovou o Pronunciamento Técnico CPC 14.
 
 --- TEXTO NORMATIVO ---
 

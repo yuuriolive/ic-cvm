@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 2
 - Data: 15/02/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Correção monetária anual do capital social das Cias. Abertas.
 
 --- TEXTO NORMATIVO ---
 

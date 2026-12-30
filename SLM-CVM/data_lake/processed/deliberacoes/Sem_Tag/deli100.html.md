@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 100
 - Data: 27/11/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 84/90 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 293
 - Data: 2/02/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o parcelamento de débitos relativos à taxa de fiscalização de que trata a Lei n° 7.940/89, dos débitos originários de multa aplicada em inquérito administrativo, nos termos do inciso II do art. 11 da Lei n° 6.385/76, e da aplicação da multa cominatória prevista no § 11 do citado artigo.
 
 --- TEXTO NORMATIVO ---
 

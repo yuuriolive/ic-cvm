@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 418
 - Data: 19/04/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 205/94 .
 
 --- TEXTO NORMATIVO ---
 

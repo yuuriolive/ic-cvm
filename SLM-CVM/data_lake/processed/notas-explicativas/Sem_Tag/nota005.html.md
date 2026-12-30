@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 05 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 05
-- Data: 
+- Data: 23/02/1978
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Resolução 464 do BACEN, que dispõe sobre reajuste das taxas de corretagem para intermediação em Bolsas de Valores.
 
 --- TEXTO NORMATIVO ---
 

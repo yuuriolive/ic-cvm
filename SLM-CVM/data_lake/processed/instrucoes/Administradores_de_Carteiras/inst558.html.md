@@ -1,9 +1,9 @@
 # Instrução CVM nº 558 — Administradores de Carteiras
 - Órgão: CVM
 - Norma: Instrução CVM nº 558
-- Data: 
+- Data: 26/03/2015
 - Categoria (tag): Administradores de Carteiras
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o exercício profissional de administração de carteiras de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

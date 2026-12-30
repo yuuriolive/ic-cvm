@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 607
 - Data: 17/06/2019
 - Categoria (tag): Ritos Processuais
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o rito dos procedimentos relativos à atuação sancionadora no âmbito da Comissão de Valores Mobiliários. (Publicada no DOU de 18.06.19)
 
 --- TEXTO NORMATIVO ---
 

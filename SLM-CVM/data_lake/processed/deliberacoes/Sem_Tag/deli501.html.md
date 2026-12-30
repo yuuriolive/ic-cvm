@@ -1,9 +1,9 @@
 # Deliberação CVM nº 501 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 501
-- Data: 
+- Data: 03/03/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a incidência de juros de mora sobre débitos provenientes de multas aplicadas em Processo Administrativo Sancionador e multas cominatórias.
 
 --- TEXTO NORMATIVO ---
 

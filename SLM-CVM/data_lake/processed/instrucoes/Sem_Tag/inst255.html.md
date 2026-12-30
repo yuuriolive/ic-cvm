@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 255
 - Data: 31/10/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a emissão e negociação de certificados de depósito de valores mobiliários-BDR's com lastro em valores mobiliários de emissão de companhias abertas, ou assemelhadas, com sede no exterior.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 09 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 09
-- Data: 
+- Data: 24/10/1978
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 004/78 , que dispõe sobre as Normas relativas ao Registro de Auditor Independente na CVM.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto CVM/SIN/SMI 02/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto CVM/SIN/SMI 02/19
-- Data: 
+- Data: 20/05/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Comunicados que relacionam países e jurisdições com deficiências estratégicas na prevenção à lavagem de dinheiro e no combate ao financiamento do terrorismo.
 
 --- TEXTO NORMATIVO ---
 

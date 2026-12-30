@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 03/21 — Fundos de Investimento
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 03/21
-- Data: 
+- Data: 08/03/2021
 - Categoria (tag): Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Monitoramento do enquadramento aos limites de concentração em fatores de risco dos fundos de investimento de acordo com suas classes definidas na Instrução.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Portaria CVM/PTE Nº 51/2022 — (Sem Tag)
 - Órgão: CVM
 - Norma: Portaria CVM/PTE Nº 51/2022
-- Data: 
+- Data: 30/03/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os critérios e diretrizes para a celebração de convênios com entidades educacionais.
 
 --- TEXTO NORMATIVO ---
 

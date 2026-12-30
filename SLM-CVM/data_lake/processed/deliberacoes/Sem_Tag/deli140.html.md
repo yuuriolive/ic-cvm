@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 140
 - Data: 23/12/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre leilões de ações de empresas privatizadas de propriedade de entidades fechadas de previdência privada, sociedades seguradoras, sociedades de capitalização e entidades abertas de previdência privada.
 
 --- TEXTO NORMATIVO ---
 

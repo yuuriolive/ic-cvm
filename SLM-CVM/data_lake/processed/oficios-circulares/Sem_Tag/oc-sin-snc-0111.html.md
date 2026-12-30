@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SNC 01/11 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SNC 01/11
-- Data: 
+- Data: 01/09/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Implementação da Instrução CVM nº 489/11 – Normas Contábeis de FIDC.
 
 --- TEXTO NORMATIVO ---
 

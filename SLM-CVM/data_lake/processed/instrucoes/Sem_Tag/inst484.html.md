@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 484
 - Data: 21/07/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Acrescenta e altera dispositivos da Instrução CVM 356/01 .
 
 --- TEXTO NORMATIVO ---
 

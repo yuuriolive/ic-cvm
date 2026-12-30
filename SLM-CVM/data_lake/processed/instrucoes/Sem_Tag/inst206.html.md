@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 206
 - Data: 14/01/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre normas contábeis aplicáveis às demonstrações financeiras dos fundos de investimento imobiliário.
 
 --- TEXTO NORMATIVO ---
 

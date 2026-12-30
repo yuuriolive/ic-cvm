@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 561
 - Data: 7/04/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Instrução 480 , de 7 de dezembro de 2009, e à Instrução 481 , de 17 de dezembro de 2009.
 
 --- TEXTO NORMATIVO ---
 

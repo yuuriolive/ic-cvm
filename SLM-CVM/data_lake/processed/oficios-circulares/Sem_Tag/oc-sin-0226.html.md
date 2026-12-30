@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 02/26 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 02/26
-- Data: 
+- Data: 19/01/2026
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação de dispositivos da Resolução CVM nº 19/2021
 
 --- TEXTO NORMATIVO ---
 

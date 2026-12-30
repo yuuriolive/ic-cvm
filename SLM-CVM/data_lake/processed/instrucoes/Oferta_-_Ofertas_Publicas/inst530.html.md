@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 530
 - Data: 22/11/2012
 - Categoria (tag): Oferta , Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre regras de proteção ao processo de formação de preços no âmbito de ofertas públicas de distribuição de ações.
 
 --- TEXTO NORMATIVO ---
 

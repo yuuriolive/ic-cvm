@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 104/2020
 - Data: 14/09/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): - Ficam fixados, conforme quadro Anexo “A” a esta Portaria, os prazos máximos para decisão administrativa dos pedidos de atos públicos de liberação da atividade econômica apresentados à CVM. - A classificação de risco das atividades econômicas sujeitas a ato público de liberação por parte da CVM fica estabelecida no Anexo “B” a esta Portaria.
 
 --- TEXTO NORMATIVO ---
 

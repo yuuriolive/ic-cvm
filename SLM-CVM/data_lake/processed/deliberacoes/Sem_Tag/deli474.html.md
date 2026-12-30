@@ -1,9 +1,9 @@
 # Deliberação CVM nº 474 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 474
-- Data: 
+- Data: 01/12/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Top Avestruz Criação, Comércio, Importação e Exportação Ltda. não se encontra registrada perante esta CVM como companhia aberta, não estando, portanto, habilitada a oferecer publicamente quaisquer títulos ou contratos de investimento coletivo.
 
 --- TEXTO NORMATIVO ---
 

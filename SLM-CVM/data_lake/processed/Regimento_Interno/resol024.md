@@ -1,7 +1,7 @@
 # Resolução CVM nº 24 — Regimento Interno
 - Órgão: CVM
 - Norma: Resolução CVM nº 24
-- Data: Fri Mar 05 09:46:00 BRT 2021
+- Data: 05/03/2021
 - Categoria (tag): Regimento Interno
 - Assunto (ementa): Aprova o Regimento Interno da Comissão de Valores Mobiliários.
 

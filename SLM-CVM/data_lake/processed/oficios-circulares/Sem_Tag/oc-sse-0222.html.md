@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 02/22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 02/22
-- Data: 
+- Data: 21/12/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimento sobre preenchimento do Item 14 do Informe Anual.
 
 --- TEXTO NORMATIVO ---
 

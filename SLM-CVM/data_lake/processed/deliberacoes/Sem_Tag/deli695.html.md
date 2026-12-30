@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 695
 - Data: 13/12/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 33(R1) do Comitê de Pronunciamentos Contábeis, que trata de benefícios a empregados.
 
 --- TEXTO NORMATIVO ---
 

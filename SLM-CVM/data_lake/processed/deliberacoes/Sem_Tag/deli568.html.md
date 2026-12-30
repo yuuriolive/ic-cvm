@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 568
 - Data: 11/02/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 521/07 .
 
 --- TEXTO NORMATIVO ---
 

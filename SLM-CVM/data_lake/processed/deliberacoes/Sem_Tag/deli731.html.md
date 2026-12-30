@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 731
 - Data: 27/11/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 20 do Comitê de Pronunciamentos Contábeis, que trata de limite de ativo de benefício definido, requisitos de custeio ( funding ) mínimo e sua interação.
 
 --- TEXTO NORMATIVO ---
 

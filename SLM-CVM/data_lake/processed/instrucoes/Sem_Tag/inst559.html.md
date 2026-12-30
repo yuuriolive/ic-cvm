@@ -1,9 +1,9 @@
 # Instrução CVM nº 559 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 559
-- Data: 
+- Data: 27/03/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a aprovação de programas de Depositary Receipts para negociação no exterior.
 
 --- TEXTO NORMATIVO ---
 

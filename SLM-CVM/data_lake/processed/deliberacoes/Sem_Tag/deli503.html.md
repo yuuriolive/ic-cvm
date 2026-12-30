@@ -1,9 +1,9 @@
 # Deliberação CVM nº 503 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 503
-- Data: 
+- Data: 22/03/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a alteração da estrutura organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

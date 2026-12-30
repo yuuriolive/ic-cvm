@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 132
 - Data: 22/08/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atribui responsabilidades de coordenação e supervisão das atividades executadas pelos componentes organizacionais da CVM.
 
 --- TEXTO NORMATIVO ---
 

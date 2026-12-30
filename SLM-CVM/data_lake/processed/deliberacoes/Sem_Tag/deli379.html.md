@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 379
 - Data: 10/04/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Ademar Menegotti, Alexandre José Guerra Cavalcanti, André Fabricio dos Santos Zambom, Anésio de Oliveira Maia, Arli Maria Pereira de Souza, Daniel Patrus de Souza, Eugência Henrique Scaramal, Hans Dieter Didjurgeit, José Walmar Sampaio Coelho, Lenilson Maciel dos Santos, Márcio Muller, Marcos Juliano Lucas de Carvalho, Milton de Andrade Rodrigues, Nelson Corona, Paulo Martins Vieira, Ricardo Moreira Negrão, Sandra Lúcia Vilela Fontoura e Waldemar de Borba Alves Junior não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

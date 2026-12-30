@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 677
 - Data: 13/12/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 01(R1) e a Interpretação Técnica ICPC 17 do Comitê de Pronunciamentos Contábeis, que tratam da contabilização e evidenciação de contratos de concessão.
 
 --- TEXTO NORMATIVO ---
 

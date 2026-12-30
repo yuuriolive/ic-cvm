@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 74
 - Data: 28/02/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determina a imediata suspensão do exercício das atividades de intermediação no mercado de valore mobiliários da VAF - Corretora de Commodities, Consultoria, Empreendimentos e Participações Ltda.
 
 --- TEXTO NORMATIVO ---
 

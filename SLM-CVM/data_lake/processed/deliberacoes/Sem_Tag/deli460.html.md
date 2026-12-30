@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 460
 - Data: 17/06/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o item II da Deliberação 161/94 que cria a Comissão Consultiva sobre Normas Contábeis.
 
 --- TEXTO NORMATIVO ---
 

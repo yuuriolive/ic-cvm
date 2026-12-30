@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 276
 - Data: 8/05/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os procedimentos a serem adotados para a adequação dos sistemas eletrônicos visando ao correto processamento das datas posteriores ao ano de 1999.
 
 --- TEXTO NORMATIVO ---
 

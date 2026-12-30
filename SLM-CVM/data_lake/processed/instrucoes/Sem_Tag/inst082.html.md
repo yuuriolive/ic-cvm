@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 82
 - Data: 19/09/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a administração de carteira de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

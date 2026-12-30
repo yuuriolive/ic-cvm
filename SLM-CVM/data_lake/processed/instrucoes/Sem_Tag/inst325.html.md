@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 325
 - Data: 27/01/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro, na Comissão de Valores Mobiliários, de investidor não residente no País, de que trata a Resolução CMN n° 2.689/00, e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

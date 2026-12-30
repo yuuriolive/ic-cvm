@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 8
 - Data: 4/08/1981
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Homologação Parcial.
 
 --- TEXTO NORMATIVO ---
 

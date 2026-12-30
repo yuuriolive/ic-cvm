@@ -1,9 +1,9 @@
 # Deliberação CVM nº 871 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 871
-- Data: 
+- Data: 05/03/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga as deliberações que especifica.
 
 --- TEXTO NORMATIVO ---
 

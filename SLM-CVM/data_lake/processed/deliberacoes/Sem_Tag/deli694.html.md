@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 694
 - Data: 23/11/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 19(R2) do Comitê de Pronunciamentos Contábeis, que trata de negócios em conjunto.
 
 --- TEXTO NORMATIVO ---
 

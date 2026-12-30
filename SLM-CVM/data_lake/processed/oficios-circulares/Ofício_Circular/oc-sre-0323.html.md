@@ -1,7 +1,7 @@
 # Ofício Circular CVM/SRE 03/23 — Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 03/23
-- Data: 
+- Data: 08/02/2023
 - Categoria (tag): Ofício Circular
 - Assunto (ementa): (ementa não localizada; ver texto)
 

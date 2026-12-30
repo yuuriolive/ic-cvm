@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 5
 - Data: 26/12/1978
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a admissão à negociação de valores mobiliários emitidos pelas companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

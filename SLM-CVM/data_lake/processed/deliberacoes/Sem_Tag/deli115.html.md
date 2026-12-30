@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 115
 - Data: 24/04/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Transfere para a GMC as funções inerentes à administração do registro de auditores independentes. Delega competência ao SMI para o fim de baixar Atos Declaratórios. Mantém na SNC as demais atividades de acompanhamento de desempenho dos auditores independentes.
 
 --- TEXTO NORMATIVO ---
 

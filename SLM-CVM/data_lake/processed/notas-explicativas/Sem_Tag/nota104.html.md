@@ -1,9 +1,9 @@
-# Instrução CVM nº 104 — (Sem Tag)
+# Nota Explicativa CVM nº 104 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 104
+- Norma: Nota Explicativa CVM nº 104
 - Data: 26/10/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 104/89 , que dispõe sobre os mercados futuros, a termo e de opções com valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

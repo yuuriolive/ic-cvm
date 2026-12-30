@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SNC 02/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SNC 02/19
-- Data: 
+- Data: 16/05/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Demonstrações contábeis do patrimônio separado.
 
 --- TEXTO NORMATIVO ---
 

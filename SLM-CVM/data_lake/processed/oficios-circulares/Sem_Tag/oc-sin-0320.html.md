@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/20
-- Data: 
+- Data: 12/02/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Informações constantes do perfil mensal dos fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

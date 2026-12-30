@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 707
 - Data: 02/04/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à SMI para autorizar a adoção de sistemas alternativos de cadastro de que trata o § 5º do art. 3º da Instrução 301/99 .
 
 --- TEXTO NORMATIVO ---
 

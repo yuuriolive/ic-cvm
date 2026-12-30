@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto CVM/SIN/SSE 03/23 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto CVM/SIN/SSE 03/23
-- Data: 
+- Data: 02/10/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação complementar sobre o artigo 134 da Resolução CVM nº 175.
 
 --- TEXTO NORMATIVO ---
 

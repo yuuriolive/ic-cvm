@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 720
 - Data: 25/04/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria o Núcleo de Estudos Comportamentais (NEC).
 
 --- TEXTO NORMATIVO ---
 

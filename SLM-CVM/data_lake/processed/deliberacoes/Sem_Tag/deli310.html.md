@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 310
 - Data: 6/08/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Deuzeni Costa Nunes, Nilton Santos Ferreira Lara, João Batista da Cruz Anísio, Sandro Borges Leal e Francisco de Assis Nascimbene, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

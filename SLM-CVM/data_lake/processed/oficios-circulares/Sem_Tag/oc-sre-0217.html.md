@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SRE 02/17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SRE 02/17
-- Data: 
+- Data: 14/07/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre o envio de documentos à CVM previstos pela Instrução CVM nº 588/17 (ofertas de crowdfunding).
 
 --- TEXTO NORMATIVO ---
 

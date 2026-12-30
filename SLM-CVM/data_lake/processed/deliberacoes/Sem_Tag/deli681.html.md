@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 681
 - Data: 31/07/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Platz Empreendimentos e Administradora Ltda e Sr. Felipe Ferreira Franco Neto.
 
 --- TEXTO NORMATIVO ---
 

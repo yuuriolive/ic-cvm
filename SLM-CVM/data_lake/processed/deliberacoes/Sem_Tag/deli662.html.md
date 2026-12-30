@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 662
 - Data: 14/06/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Estrutura Organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

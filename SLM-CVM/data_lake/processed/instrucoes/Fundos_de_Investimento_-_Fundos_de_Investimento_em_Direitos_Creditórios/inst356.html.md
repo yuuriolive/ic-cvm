@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 356
 - Data: 17/12/2001
 - Categoria (tag): Fundos de Investimento , Fundos de Investimento em Direitos Creditórios
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Regulamenta a constituição e o funcionamento de fundos de investimento em direitos creditórios e de fundos de investimento em cotas de fundos de investimento em direitos creditórios.
 
 --- TEXTO NORMATIVO ---
 

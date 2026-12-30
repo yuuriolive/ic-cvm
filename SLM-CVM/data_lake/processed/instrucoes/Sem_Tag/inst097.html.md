@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 97
 - Data: 27/04/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): ALTERA dispositivos da Instrução 64/87 , que dispõe sobre os procedimentos para elaboração e publicação de demonstrações contábeis complementares, em moeda de capacidade aquisitiva constante, para pleno atendimento ao Princípio do Denominador Comum Monetário.
 
 --- TEXTO NORMATIVO ---
 

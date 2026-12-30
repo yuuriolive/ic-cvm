@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 538
 - Data: 23/10/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 483/10 , que dispõe sobre a atividade de analista de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

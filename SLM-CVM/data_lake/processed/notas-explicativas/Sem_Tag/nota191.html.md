@@ -1,9 +1,9 @@
-# Instrução CVM nº 191 — (Sem Tag)
+# Nota Explicativa CVM nº 191 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 191
-- Data: 
+- Norma: Nota Explicativa CVM nº 191
+- Data: 15/07/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 191/92 , que altera e consolida as Instruções CVM 064/87 , CVM 138/91 e CVM 146/91 , institui a Unidade Monetária Contábil, dispõe sobre os procedimentos para elaboração e divulgação das demonstrações contábeis em moeda de capacidade aquisitiva constante, para o pleno atendimento aos Princípios Fundamentais de Contabilidade, e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

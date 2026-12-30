@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/20
-- Data: 
+- Data: 04/02/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Divulgação de informações relacionadas à condição de aplicação e resgate em fundos de investimento
 
 --- TEXTO NORMATIVO ---
 

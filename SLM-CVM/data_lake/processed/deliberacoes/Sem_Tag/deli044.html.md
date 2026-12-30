@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 44
 - Data: 11/02/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova procedimentos para emissão de parecer de auditoria sobre demonstrações financeiras relativas a exercícios sociais encerrados em 31.01.87.
 
 --- TEXTO NORMATIVO ---
 

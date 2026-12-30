@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 08/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 08/18
-- Data: 
+- Data: 28/09/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Postergação de funcionalidade do Sistema Empresas.NET
 
 --- TEXTO NORMATIVO ---
 

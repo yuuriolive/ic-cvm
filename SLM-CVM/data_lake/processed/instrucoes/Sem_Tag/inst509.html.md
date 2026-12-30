@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 509
 - Data: 16/11/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Acrescenta artigos à Instrução 308/99 , e altera artigos e anexo da Instrução 480/09 .
 
 --- TEXTO NORMATIVO ---
 

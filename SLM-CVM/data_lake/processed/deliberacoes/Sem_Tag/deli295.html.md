@@ -1,9 +1,9 @@
 # Deliberação CVM nº 295 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 295
-- Data: 
+- Data: 26/03/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da empresa Fazendas Integradas Ouro Branco S/A e a Bawman Agropecuária e Comercial S/A.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/02 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/02
-- Data: 
+- Data: 07/05/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Envio de documentos em meio eletrônico – Prorrogação do prazo para o início da obrigatoriedade de utilização do novo sistema CVMweb.
 
 --- TEXTO NORMATIVO ---
 

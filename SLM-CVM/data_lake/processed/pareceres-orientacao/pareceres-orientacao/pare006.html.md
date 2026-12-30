@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 6
 - Data: 28/04/1980
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Inquérito e processo administrativos instaurados pela CVM.
 
 --- TEXTO NORMATIVO ---
 

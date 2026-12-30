@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 469
 - Data: 2/05/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a aplicação da Lei nº 11.638/07.
 
 --- TEXTO NORMATIVO ---
 

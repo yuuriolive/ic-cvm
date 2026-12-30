@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 498
 - Data: 24/01/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria o Comitê Consultivo de Educação.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 54
 - Data: 09/07/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): ALTERA disposições da Instrução CVM nº 40 , de 07 de novembro de 1984, que dispõe sobre a constituição e operação de Clubes de Investimento.
 
 --- TEXTO NORMATIVO ---
 

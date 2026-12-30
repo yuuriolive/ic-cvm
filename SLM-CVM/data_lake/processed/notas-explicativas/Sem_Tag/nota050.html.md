@@ -1,9 +1,9 @@
-# Instrução CVM nº 050 — (Sem Tag)
+# Nota Explicativa CVM nº 050 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 050
-- Data: 
+- Norma: Nota Explicativa CVM nº 050
+- Data: 24/04/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 050/86 , que dispõe sobre a correção monetária especial das Demonstrações Financeiras Extraordinárias de 28.02.86.
 
 --- TEXTO NORMATIVO ---
 

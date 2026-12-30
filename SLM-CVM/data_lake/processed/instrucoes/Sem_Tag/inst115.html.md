@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 115
 - Data: 11/04/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a prestação de serviço de custódia fungível de ações nominativas.
 
 --- TEXTO NORMATIVO ---
 

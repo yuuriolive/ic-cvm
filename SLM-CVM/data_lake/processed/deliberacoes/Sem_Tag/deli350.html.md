@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 350
 - Data: 11/08/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a dispensa de realização da assembléia geral de cotistas para a aprovação da incorporação de Fundos Mútuos de Privatização - FGTS, constituídos com o objetivo de participar da distribuição de ações da Petróleo Brasileiro S.A. - Petrobras.
 
 --- TEXTO NORMATIVO ---
 

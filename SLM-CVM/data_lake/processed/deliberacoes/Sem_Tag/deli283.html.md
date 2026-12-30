@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 283
 - Data: 2/10/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alerta os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Ferrari Participações e Comércio Ltda. não está autorizada, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

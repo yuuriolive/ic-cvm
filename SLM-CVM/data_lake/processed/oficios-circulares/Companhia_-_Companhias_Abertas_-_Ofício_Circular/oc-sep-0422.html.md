@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 04/22 — Companhia , Companhias Abertas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 04/22
-- Data: 
+- Data: 22/08/2022
 - Categoria (tag): Companhia , Companhias Abertas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Formulário de Referência - FRE na plataforma web do Sistema Empresas.NET para avaliação dos usuários.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 547
 - Data: 5/02/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos das Instruções 358/02 e 480/09 - Divulgação de ato ou fato relevante em portal de notícias.
 
 --- TEXTO NORMATIVO ---
 

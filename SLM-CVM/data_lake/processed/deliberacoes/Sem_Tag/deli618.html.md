@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 618
 - Data: 22/12/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 09 do Comitê de Pronunciamentos Contábeis, que trata de demonstrações contábeis individuais, demonstrações separadas, demonstrações consolidadas e aplicação do método de equivalência patrimonial.
 
 --- TEXTO NORMATIVO ---
 

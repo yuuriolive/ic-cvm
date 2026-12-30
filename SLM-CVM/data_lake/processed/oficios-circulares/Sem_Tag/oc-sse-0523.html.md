@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 05/23 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 05/23
-- Data: 
+- Data: 30/05/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualizações no Sistema Fundos.Net para envio do regime informacional das securitizadoras e de seus patrimônios separados.
 
 --- TEXTO NORMATIVO ---
 

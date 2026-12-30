@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 12
 - Data: 04/09/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Define os tipos de ordem de compra ou de venda de valores mobiliários em bolsas de valores e estabelece normas e procedimentos a serem observados pelas sociedades corretoras e seus clientes na sua execução.
 
 --- TEXTO NORMATIVO ---
 

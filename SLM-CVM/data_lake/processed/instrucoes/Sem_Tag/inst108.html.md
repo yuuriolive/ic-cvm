@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 108
 - Data: 04/12/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 64/87 , que dispõe sobre os procedimentos para a elaboração e publicação de demonstrações contábeis complementares em moeda de capacidade aquisitiva constante, para pleno atendimento ao Princípio do Denominador Comum Monetário.
 
 --- TEXTO NORMATIVO ---
 

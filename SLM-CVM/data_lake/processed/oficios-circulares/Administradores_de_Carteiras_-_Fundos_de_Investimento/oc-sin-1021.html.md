@@ -1,9 +1,9 @@
 # OFÍCIO-CIRCULAR/CVM/SIN/Nº 10/2021 — Administradores de Carteiras , Fundos de Investimento
 - Órgão: CVM
 - Norma: OFÍCIO-CIRCULAR/CVM/SIN/Nº 10/2021
-- Data: 
+- Data: 22/12/2021
 - Categoria (tag): Administradores de Carteiras , Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações aos administradores de FI sobre controles internos para o cumprimento das obirgações regulatórias de envio de documentos periódicos
 
 --- TEXTO NORMATIVO ---
 

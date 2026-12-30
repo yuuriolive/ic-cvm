@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 36
 - Data: 08/08/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os mercados a futuro, a termo e de opções.
 
 --- TEXTO NORMATIVO ---
 

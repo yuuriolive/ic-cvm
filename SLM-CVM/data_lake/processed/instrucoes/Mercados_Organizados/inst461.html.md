@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 461
 - Data: 23/10/2007
 - Categoria (tag): Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Disciplina os mercados regulamentados de valores mobiliários e dispõe sobre a constituição, organização, funcionamento e extinção das bolsas de valores, bolsas de mercadorias e futuros e mercados de balcão organizado.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 329
 - Data: 28/02/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o art. 109 da Instrução 302/99 .
 
 --- TEXTO NORMATIVO ---
 

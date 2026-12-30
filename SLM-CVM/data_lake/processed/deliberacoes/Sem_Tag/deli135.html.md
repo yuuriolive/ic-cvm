@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 135
 - Data: 30/09/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera, em parte, o item II da Deliberação 132/91 .
 
 --- TEXTO NORMATIVO ---
 

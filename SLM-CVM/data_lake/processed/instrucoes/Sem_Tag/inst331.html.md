@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 331
 - Data: 4/04/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro de companhia para emissão e nogociação de certificados de depósitos de valores mobiliários - Programas de BDRs Níveis II e III com lastro em valores mobiliários de emissão de companhias abertas ou assemelhadas, com sede no exterior.
 
 --- TEXTO NORMATIVO ---
 

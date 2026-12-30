@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SOI 01/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SOI 01/13
-- Data: 
+- Data: 14/06/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre a entrada em vigor da Instrução CVM nº 529.
 
 --- TEXTO NORMATIVO ---
 

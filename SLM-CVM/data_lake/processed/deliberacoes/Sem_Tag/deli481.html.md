@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 481
 - Data: 29/04/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a concessão de vista de autos de processos administrativos de qualquer natureza instaurados no âmbito da CVM.
 
 --- TEXTO NORMATIVO ---
 

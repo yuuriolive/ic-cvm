@@ -1,9 +1,9 @@
 # Consulta Pública SNC 01/26 — (Sem Tag)
 - Órgão: CVM
 - Norma: Consulta Pública SNC 01/26
-- Data: 
+- Data: 04/12/2026
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Edital
 
 --- TEXTO NORMATIVO ---
 

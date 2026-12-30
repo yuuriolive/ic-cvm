@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 60/2022
 - Data: 20/04/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o uso seguro de mídias sociais.
 
 --- TEXTO NORMATIVO ---
 

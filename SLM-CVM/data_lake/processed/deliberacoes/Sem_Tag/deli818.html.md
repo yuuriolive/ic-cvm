@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 818
 - Data: 30/04/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa a necessidade de aprovação prévia pela CVM de material publicitário utilizado em oferta pública de distribuição de valores mobiliários registrada. (Publicada no DOU 02.05.2019)
 
 --- TEXTO NORMATIVO ---
 

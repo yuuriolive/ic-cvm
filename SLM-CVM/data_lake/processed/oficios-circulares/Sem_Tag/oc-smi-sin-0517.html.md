@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI/SIN 05/17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI/SIN 05/17
-- Data: 
+- Data: 27/12/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações aos administradores de fundos de investimento, escrituradores de valores mobiliários, corretoras e distribuidoras de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

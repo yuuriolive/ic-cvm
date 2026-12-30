@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 96
 - Data: 18/07/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria a Comissão Consultiva sobre políticas de divulgação de informações das companhias abertas ao mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

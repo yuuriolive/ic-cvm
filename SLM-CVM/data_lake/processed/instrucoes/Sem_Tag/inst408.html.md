@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 408
 - Data: 18/08/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a inclusão de Entidades de Propósito Específico - EPE nas demonstrações contábeis consolidadas das companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

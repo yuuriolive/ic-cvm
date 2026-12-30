@@ -1,9 +1,9 @@
 # Deliberação CVM nº 214 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 214
-- Data: 
+- Data: 21/03/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a composição da Comissão Consultiva sobre a Política de Divulgação de Informações das Companhias Abertas ao Mercado de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

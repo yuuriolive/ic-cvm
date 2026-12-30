@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 122
 - Data: 13/06/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera, em parte, a Deliberação 83/90 .
 
 --- TEXTO NORMATIVO ---
 

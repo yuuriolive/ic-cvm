@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 525
 - Data: 05/09/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a obrigatoriedade de identificação dos acionistas, conforme elencados no caput do art. 12 da Instrução 358/02 , de companhias abertas e estrangeiras, até o nível das pessoas físicas.
 
 --- TEXTO NORMATIVO ---
 

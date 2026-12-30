@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 877
 - Data: 27/12/2021
 - Categoria (tag): Sandbox Regulatório
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza temporariamente Start Me Up Crowdfunding Sistemas para Investimento Colaborativo Ltda. a realizar atividades reguladas pela CVM, no âmbito do Sandbox Regulatório, nos termos e condições previstos nesta Deliberação. (Publicada no DOU de 28.12.2021)
 
 --- TEXTO NORMATIVO ---
 

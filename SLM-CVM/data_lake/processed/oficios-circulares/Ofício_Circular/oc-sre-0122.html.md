@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 01/22 — Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 01/22
-- Data: 
+- Data: 14/01/2022
 - Categoria (tag): Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre a incidência e o recolhimento da taxa de fiscalização dos mercados de títulos e valores mobiliários de que trata a Lei nº 7.940/1989 a serem observadas pelos emissores/ofertantes e intermediários em ofertas públicas de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

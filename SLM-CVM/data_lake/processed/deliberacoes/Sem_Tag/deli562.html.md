@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 562
 - Data: 17/12/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 10 do Comitê de Pronunciamentos Contábeis, que trata de Pagamento Baseado em Ações.
 
 --- TEXTO NORMATIVO ---
 

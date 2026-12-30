@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 23
 - Data: 31/10/1985
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Multa Cominatória.
 
 --- TEXTO NORMATIVO ---
 

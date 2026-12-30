@@ -1,9 +1,9 @@
-# Instrução CVM nº 469 — (Sem Tag)
+# Nota Explicativa CVM nº 469 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 469
+- Norma: Nota Explicativa CVM nº 469
 - Data: 2/05/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 469/08 , que dispõe sobre a aplicação da Lei nº 11.638/07 e altera as Instruções CVM 247/96 e CVM 331/00 .
 
 --- TEXTO NORMATIVO ---
 

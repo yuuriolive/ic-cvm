@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 04/05 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 04/05
-- Data: 
+- Data: 26/10/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Envio de informações dos Fundos de Aposentadoria Programada Individual - FAPI.
 
 --- TEXTO NORMATIVO ---
 

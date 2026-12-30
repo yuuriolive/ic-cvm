@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto CVM/SEP/SIN/SMI/SNC/SRE — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto CVM/SEP/SIN/SMI/SNC/SRE
-- Data: 
+- Data: 08/01/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Apresentação de Documentos à CVM - Protocolo Digital
 
 --- TEXTO NORMATIVO ---
 

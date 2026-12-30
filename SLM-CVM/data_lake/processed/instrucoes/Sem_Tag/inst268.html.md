@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 268
 - Data: 13/11/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o limite previsto no art. 3º da Instrução 10/80 .
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Instrução CVM nº 78 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 78
-- Data: 
+- Data: 11/05/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre fundos de conversão de capital estrangeiro para investimento nas áreas incentivadas previstas no art. 2º da Resolução CMN 1.460/88.
 
 --- TEXTO NORMATIVO ---
 

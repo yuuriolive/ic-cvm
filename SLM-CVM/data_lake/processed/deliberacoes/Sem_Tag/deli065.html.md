@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 65
 - Data: 19/05/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga por tempo indeterminado a não exigibilidade do registro de emissão das companhias de pequeno e médio porte na forma e nos termos previstos na Deliberação 30/86 .
 
 --- TEXTO NORMATIVO ---
 

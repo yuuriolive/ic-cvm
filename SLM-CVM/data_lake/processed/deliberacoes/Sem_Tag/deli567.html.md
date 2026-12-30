@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 567
 - Data: 14/01/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral que a Investverde Investimentos Sustentáveis Ltda. não se encontra habilitada a ofertar publicamente quaisquer títulos ou contratos de investimento coletivo e que a oferta pública realizada por tal sociedade também não foi registrada nesta Autarquia, configurando, portanto, procedimento irregular.
 
 --- TEXTO NORMATIVO ---
 

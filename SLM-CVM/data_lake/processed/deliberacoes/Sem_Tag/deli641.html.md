@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 641
 - Data: 7/10/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 03(R2) do Comitê de Pronunciamentos Contábeis - CPC sobre demonstração dos fluxos de caixa.
 
 --- TEXTO NORMATIVO ---
 

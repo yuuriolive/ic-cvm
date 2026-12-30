@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 07/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 07/18
-- Data: 
+- Data: 25/06/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Ofício-circular que versa sobre a mecânica de envio de informações periódicas e eventuais relativas a Fundos de Investimentos em Índice de Mercado (Exchange Traded Funds - ETFs).
 
 --- TEXTO NORMATIVO ---
 

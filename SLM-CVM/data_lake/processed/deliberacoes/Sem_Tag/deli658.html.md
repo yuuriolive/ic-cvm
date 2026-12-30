@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 658
 - Data: 18/02/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários – Investors Trust Assurance SPC e Sr. Alan Albelo.
 
 --- TEXTO NORMATIVO ---
 

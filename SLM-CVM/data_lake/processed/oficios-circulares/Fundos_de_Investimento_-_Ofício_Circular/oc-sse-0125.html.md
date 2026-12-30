@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 01/25 — Fundos de Investimento , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 01/25
-- Data: 
+- Data: 27/02/2025
 - Categoria (tag): Fundos de Investimento , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Adaptação dos Sistemas SGF e Fundos.Net ao Anexo Normativo VI à Resolução CVM nº 175 ("AN VI").
 
 --- TEXTO NORMATIVO ---
 

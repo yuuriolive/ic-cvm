@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 559
 - Data: 18/11/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Relações com Empresas para manifestar a opinião da CVM quanto ao reconhecimento de situações em que não se justifica a sua atuação para exigir o cumprimento de determinados requisitos no âmbito de operações de reestruturação societária, nos casos em que especifica..
 
 --- TEXTO NORMATIVO ---
 

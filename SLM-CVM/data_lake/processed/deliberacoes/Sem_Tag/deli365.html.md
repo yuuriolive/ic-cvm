@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 365
 - Data: 25/10/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece a obrigatoriedade de auditoria de sistemas nas corretoras de valores mobiliários que utilizam o sistema de negociação via Internet mantido pela Bolsa de Valores de São Paulo.
 
 --- TEXTO NORMATIVO ---
 

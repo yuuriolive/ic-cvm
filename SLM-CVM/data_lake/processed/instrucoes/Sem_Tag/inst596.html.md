@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 596
 - Data: 7/02/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM nº 480 , de 7 de dezembro de 2009.
 
 --- TEXTO NORMATIVO ---
 

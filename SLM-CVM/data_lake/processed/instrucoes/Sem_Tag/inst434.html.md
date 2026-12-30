@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 434
 - Data: 22/06/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atividade de agente autônomo de investimento e revoga as Instruções 355/01 e 366/02 .
 
 --- TEXTO NORMATIVO ---
 

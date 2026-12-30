@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 05/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 05/19
-- Data: 
+- Data: 11/10/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Melhores práticas para acompanhamento de operações com custos excessivos para os investidores.
 
 --- TEXTO NORMATIVO ---
 

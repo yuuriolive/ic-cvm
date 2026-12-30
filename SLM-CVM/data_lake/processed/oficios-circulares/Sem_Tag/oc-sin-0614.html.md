@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 06/14 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 06/14
-- Data: 
+- Data: 05/12/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos recomendáveis quando da aquisição de ativos de créditos privados.
 
 --- TEXTO NORMATIVO ---
 

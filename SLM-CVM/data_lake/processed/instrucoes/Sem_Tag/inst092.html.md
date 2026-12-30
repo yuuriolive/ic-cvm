@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 92
 - Data: 08/12/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro e a fiscalização de sociedades beneficiárias de recursos oriundos de incentivos fiscais e sobre a negociação, em bolsas, dos valores mobiliários de emissão dessas sociedades.
 
 --- TEXTO NORMATIVO ---
 

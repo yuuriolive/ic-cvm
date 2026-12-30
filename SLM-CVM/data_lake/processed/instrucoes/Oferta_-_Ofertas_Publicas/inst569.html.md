@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 569
 - Data: 14/10/2015
 - Categoria (tag): Oferta , Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a oferta pública de distribuição de Certificado de Operações Estruturadas – COE realizada com dispensa de registro, e altera dispositivos da Instrução CVM nº 480 , de 7 de dezembro de 2009, e da Instrução CVM nº 541 , de 20 de dezembro de 2013.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 70
 - Data: 10/01/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a contabilização da provisão para perdas, saldo e modo de conversão dos empréstimos compulsórios à ELETROBRÁS em ações.
 
 --- TEXTO NORMATIVO ---
 

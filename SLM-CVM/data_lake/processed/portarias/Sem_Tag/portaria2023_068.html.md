@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 68/2023
 - Data: 07/06/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a participação de servidores em eventos e sobre atividades custeadas por terceiros.
 
 --- TEXTO NORMATIVO ---
 

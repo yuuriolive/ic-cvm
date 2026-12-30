@@ -1,9 +1,9 @@
 # Instrução CVM nº 247 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 247
-- Data: 
+- Data: 27/03/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a avaliação de investimentos em sociedades coligadas e controladas e sobre os procedimentos para elaboração e divulgação das demonstrações contábeis consolidadas, para o pleno atendimento aos Princípios Fundamentais de Contabilidade.
 
 --- TEXTO NORMATIVO ---
 

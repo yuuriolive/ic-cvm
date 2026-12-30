@@ -1,9 +1,9 @@
 # Parecer de Orientação CVM nº 3 — (Sem Tag)
 - Órgão: CVM
 - Norma: Parecer de Orientação CVM nº 3
-- Data: 
+- Data: 15/03/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Inteligência do art. 297, da Lei 6.404/76. Caráter de excepcionalidade do dispositivo.
 
 --- TEXTO NORMATIVO ---
 

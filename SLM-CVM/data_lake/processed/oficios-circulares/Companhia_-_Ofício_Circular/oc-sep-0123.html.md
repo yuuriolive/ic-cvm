@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 01/23 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 01/23
-- Data: 
+- Data: 19/07/2023
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Assunto: Criação de novas associações no Sistema Empresas.NET para companhia estrangeira (entidade de investimentos).
 
 --- TEXTO NORMATIVO ---
 

@@ -1,7 +1,7 @@
 # Resolução CVM nº 78 — Companhia
 - Órgão: CVM
 - Norma: Resolução CVM nº 78
-- Data: Tue Mar 29 09:30:00 BRT 2022
+- Data: 29/03/2022
 - Categoria (tag): Companhia
 - Assunto (ementa): Dispõe sobre operações de fusão, cisão, incorporação e incorporação de ações, e revoga as Instruções CVM nº 319 , de 3 de dezembro de 1999, nº 349 , de 6 de março de 2001, e nº 565 , de 15 de junho de 2015.
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI/GME 01/2022 — Intermediários , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI/GME 01/2022
-- Data: 
+- Data: 25/04/2022
 - Categoria (tag): Intermediários , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta sobre os escrituradores de valores mobiliários sobre o envio das informações de que trata o art. 12 da Resolução CVM 33.
 
 --- TEXTO NORMATIVO ---
 

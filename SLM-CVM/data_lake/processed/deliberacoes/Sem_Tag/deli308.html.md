@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 308
 - Data: 16/07/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Chalet Agropecuária Ltda.
 
 --- TEXTO NORMATIVO ---
 

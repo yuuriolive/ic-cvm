@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 05/22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 05/22
-- Data: 
+- Data: 18/05/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aplicação, pelos fundos de investimento, em BDR lastreados em cotas de fundo de índice ("ETF") constituídos em outras jurisdições ("BDR-ETF").
 
 --- TEXTO NORMATIVO ---
 

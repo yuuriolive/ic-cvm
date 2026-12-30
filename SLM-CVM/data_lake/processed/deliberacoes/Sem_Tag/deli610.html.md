@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 610
 - Data: 22/12/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 43 do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial dos pronunciamentos técnicos CPC 15 a 40.
 
 --- TEXTO NORMATIVO ---
 

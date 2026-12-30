@@ -1,9 +1,9 @@
 # Instrução CVM nº 186 — Fundos de Investimento
 - Órgão: CVM
 - Norma: Instrução CVM nº 186
-- Data: 
+- Data: 17/03/1992
 - Categoria (tag): Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, o funcionamento e a administração dos fundos de investimento cultural e artístico.
 
 --- TEXTO NORMATIVO ---
 

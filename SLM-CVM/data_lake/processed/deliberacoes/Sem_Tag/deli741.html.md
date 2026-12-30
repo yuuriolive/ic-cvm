@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 741
 - Data: 18/11/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os procedimentos especiais que devem ser aplicados nas assembleias gerais de 2016 das companhias que adotarem de forma facultativa o voto a distância regulamentado pela Instrução CVM nº 561 , de 7 de abril de 2015.
 
 --- TEXTO NORMATIVO ---
 

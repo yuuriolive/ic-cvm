@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SPREV 02/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SPREV 02/18
-- Data: 
+- Data: 03/12/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alteração da Resolução CMN nº 3922 e introduziu entre outros pontos, critérios relacionados aos prestadores de serviços que podem administrar ou gerir fundos FI em que os RPPS podem aplicar seus recursos.
 
 --- TEXTO NORMATIVO ---
 

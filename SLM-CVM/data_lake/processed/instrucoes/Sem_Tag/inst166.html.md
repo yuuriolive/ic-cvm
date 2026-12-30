@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 166
 - Data: 11/12/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a execução de pequenas ordens de compra e venda de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 377
 - Data: 29/10/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 302/99 , que dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento em títulos e valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

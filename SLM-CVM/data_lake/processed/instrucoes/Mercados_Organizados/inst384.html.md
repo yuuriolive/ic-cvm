@@ -1,9 +1,9 @@
 # Instrução CVM nº 384 — Mercados Organizados
 - Órgão: CVM
 - Norma: Instrução CVM nº 384
-- Data: 
+- Data: 17/03/2003
 - Categoria (tag): Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atividade de formador de mercado para valores mobiliários em Bolsa de Valores ou Mercado de Balcão Organizado e revoga a Instrução 244/96 .
 
 --- TEXTO NORMATIVO ---
 

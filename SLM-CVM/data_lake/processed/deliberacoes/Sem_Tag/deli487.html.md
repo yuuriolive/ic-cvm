@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 487
 - Data: 30/08/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a MDD Publicidade e Marketing Ltda. e seu sócio Wellington de Souza Ribeiro não estão autorizados por esta Autarquia a captar recursos junto aos investidores, com promessa de rentabilidade, para formação de conta coletiva destinada à aplicação no denominado mercado Forex, não estando, ademais, autorizados a prestar serviços de administração de carteira de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

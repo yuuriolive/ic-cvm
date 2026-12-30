@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 170
 - Data: 03/01/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece critérios contábeis a serem adotados no registro da reserva de reavaliação e na escrituração do resultado da equivalência patrimonial de investimento no exterior.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 223
 - Data: 10/11/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Emissão de opções não padronizadas ("WARRANT").
 
 --- TEXTO NORMATIVO ---
 

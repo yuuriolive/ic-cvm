@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 534
 - Data: 04/06/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 301/99 .
 
 --- TEXTO NORMATIVO ---
 

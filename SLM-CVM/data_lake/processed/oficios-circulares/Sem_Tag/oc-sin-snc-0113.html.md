@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SNC 01/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SNC 01/13
-- Data: 
+- Data: 05/02/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre dispositivos da Instrução CVM nº 489/11.
 
 --- TEXTO NORMATIVO ---
 

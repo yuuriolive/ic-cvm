@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/15
-- Data: 
+- Data: 10/06/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta sobre a adoção dos Padrões XML de Informações Periódicas de Fundos de Investimento - Instrução CVM 555.
 
 --- TEXTO NORMATIVO ---
 

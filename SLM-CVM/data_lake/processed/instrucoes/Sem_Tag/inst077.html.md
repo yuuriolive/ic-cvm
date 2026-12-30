@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 77
 - Data: 11/05/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os mercados futuros.
 
 --- TEXTO NORMATIVO ---
 

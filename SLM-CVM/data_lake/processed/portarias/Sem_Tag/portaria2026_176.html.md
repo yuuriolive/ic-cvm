@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 176/2026
 - Data: 15/07/2026
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Plano de Dados Abertos da Comissão de Valores Mobiliários para o biênio 2026 - 2028.
 
 --- TEXTO NORMATIVO ---
 

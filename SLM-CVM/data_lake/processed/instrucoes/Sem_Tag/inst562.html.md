@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 562
 - Data: 15/04/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Instrução 510 , de 5 de dezembro de 2011.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Instrução CVM nº 449 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 449
-- Data: 
+- Data: 15/03/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 358/02 .
 
 --- TEXTO NORMATIVO ---
 

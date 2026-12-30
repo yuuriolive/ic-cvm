@@ -70,3 +70,12 @@ Registro técnico contínuo dos conceitos, métodos de engenharia e operações 
   - **Detecção incremental por *slug* (`resolNNN`):** compara links coletados em `conteudo.cvm.gov.br/legislacao/resolucoes.html` contra o acervo local (`docs/resolucoes/` + `_indice_assuntos.json`), processando apenas documentos inéditos.
   - **Reaproveitamento de pipeline:** executa limpeza (`organizar_resolucoes.limpar_arquivo`), atualização do `_indice_assuntos.json` e geração de chunks (`chunker.fatiar_texto_normativo`) exclusivamente para as novas resoluções.
   - **Modo `--dry-run`:** permite auditar novidades antes de gravar qualquer arquivo.
+
+---
+
+## 8. Avaliação Quantitativa Estruturada (`S08`)
+- **Módulos:** [`src/gerar_gold_s08.py`](../src/gerar_gold_s08.py), [`src/avaliar_s08.py`](../src/avaliar_s08.py), [`tests/test_s08_avaliacao.py`](../tests/test_s08_avaliacao.py)
+- **Conceitos e métodos:**
+  - **Amostragem estratificada (Gold Dataset):** seleção uniforme de até **50 documentos por espécie normativa** (**361 docs** no total) com URL oficial, hash `SHA-256` e exportação simultânea para JSON e planilha Excel (`.xlsx`) para validação manual complementar.
+  - **Auditoria de saída bruta vs. validada:** o pipeline `S07 + S06 + S05` registra separadamente a string bruta gerada pelo modelo e o objeto validado por `CVMMetadata`, contabilizando falhas de schema sem descartar casos difíceis.
+  - **Métricas de extração (`TP` / `FP` / `FN`):** cálculo reprodutível de *Precision*, *Recall*, *F1* por campo e micro-agregado, além da taxa de JSON válido (`100%` em 59 documentos testados em `cvm-resolucoes:latest` e `qwen2.5:3b`).

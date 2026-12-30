@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 438
 - Data: 12/07/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Plano Contábil dos Fundos de Investimento - COFI.
 
 --- TEXTO NORMATIVO ---
 

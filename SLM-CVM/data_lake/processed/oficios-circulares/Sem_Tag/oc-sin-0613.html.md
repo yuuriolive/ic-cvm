@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 06/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 06/13
-- Data: 
+- Data: 26/04/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Informe Cadastral Anual de Administradores de Carteiras e Declaração Eletrônica de Conformidade.
 
 --- TEXTO NORMATIVO ---
 

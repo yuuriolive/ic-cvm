@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 38
 - Data: 23/09/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera em parte o item III da Deliberação 32/86 .
 
 --- TEXTO NORMATIVO ---
 

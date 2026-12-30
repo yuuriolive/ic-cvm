@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 314
 - Data: 24/09/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a possibilidade de negociações privadas com valores mobiliários por parte dos Fundos de Investimentos em Títulos e Valores Mobiliários, destinados, exclusivamente, a investidores qualificados durante a vigência da Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira (CPMF).
 
 --- TEXTO NORMATIVO ---
 

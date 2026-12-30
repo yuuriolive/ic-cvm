@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI/SIN 02/2021 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI/SIN 02/2021
-- Data: 
+- Data: 01/10/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): ‘Suitability’
 
 --- TEXTO NORMATIVO ---
 

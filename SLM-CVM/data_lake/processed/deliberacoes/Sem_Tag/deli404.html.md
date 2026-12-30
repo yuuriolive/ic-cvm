@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 404
 - Data: 27/09/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o tratamento contábil dos ajustes de ativos e passivos em moeda estrangeira.
 
 --- TEXTO NORMATIVO ---
 

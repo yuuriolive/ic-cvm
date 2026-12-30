@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 826
 - Data: 13/08/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Oferta irregular de contratos de investimento coletivo no mercado de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976 e na Instrução CVM nº 400, de 29 de dezembro de 2003. (Publicada no DOU de 14.08.2019)
 
 --- TEXTO NORMATIVO ---
 

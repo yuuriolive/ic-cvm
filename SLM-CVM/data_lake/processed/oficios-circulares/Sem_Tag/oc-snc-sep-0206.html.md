@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 02/06 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 02/06
-- Data: 
+- Data: 28/12/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Divulgação das Informações sobre prestação de outros serviços pelos Auditores Independentes – Instrução CVM 381/03.
 
 --- TEXTO NORMATIVO ---
 

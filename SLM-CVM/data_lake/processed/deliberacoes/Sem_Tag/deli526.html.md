@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 526
 - Data: 18/09/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Sr. Maurício Antônio Gomes.
 
 --- TEXTO NORMATIVO ---
 

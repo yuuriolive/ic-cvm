@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 51
 - Data: 9/06/1986
 - Categoria (tag): Intermediários
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as operações de Conta Margem e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

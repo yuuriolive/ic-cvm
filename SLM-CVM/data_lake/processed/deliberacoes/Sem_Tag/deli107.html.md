@@ -1,9 +1,9 @@
 # Deliberação CVM nº 107 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 107
-- Data: 
+- Data: 05/03/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarece as companhias e os demais participantes do MVM acerca dos efeitos a serem considerados na aplicação da Lei 8.177/91, nas hipóteses a seguir indicadas - distribuição de dividendos - aumento de capital.
 
 --- TEXTO NORMATIVO ---
 

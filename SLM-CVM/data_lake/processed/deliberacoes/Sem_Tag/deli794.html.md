@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 794
 - Data: 11/07/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Oferta pública de valor mobiliário distribuída com esforços restritos em inobservância ao artigo 10 da Instrução CVM nº 476 de 16 de janeiro de 2009. (Publicada no DOU de 12.07.18)
 
 --- TEXTO NORMATIVO ---
 

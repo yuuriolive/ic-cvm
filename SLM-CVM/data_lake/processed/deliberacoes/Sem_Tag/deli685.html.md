@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 685
 - Data: 11/09/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - CRS Medianeira, Corretora de Títulos e Valores Mobiliários São Gabriel & Associados, Sr. Cristiano Rodrigues da Silva e Sr. Roberto Hideyoshi Kuriyama.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 01/09 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 01/09
-- Data: 
+- Data: 30/04/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Divulgação da carteira de fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

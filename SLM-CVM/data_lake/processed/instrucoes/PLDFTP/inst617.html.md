@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 617
 - Data: 5/12/2019
 - Categoria (tag): PLD/FTP
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a prevenção à lavagem de dinheiro e ao financiamento do terrorismo – PLDFT no âmbito do mercado de valores mobiliários. (Publicada no DOU de 06.12.2019)
 
 --- TEXTO NORMATIVO ---
 

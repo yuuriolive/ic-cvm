@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 301
 - Data: 15/06/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Indefere o registro da distribuição secundária e da oferta pública voluntária de compra de ações emitidas por Companhia Paulista de Força e Luz - CPFL e o registro de emissão de notas promissórias de DOC4 Participações S/A.
 
 --- TEXTO NORMATIVO ---
 

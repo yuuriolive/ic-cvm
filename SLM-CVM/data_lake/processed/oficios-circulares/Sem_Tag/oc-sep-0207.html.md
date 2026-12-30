@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 02/07 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 02/07
-- Data: 
+- Data: 01/06/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Sistema IPE - Nova opção de envio de documentos pelas companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

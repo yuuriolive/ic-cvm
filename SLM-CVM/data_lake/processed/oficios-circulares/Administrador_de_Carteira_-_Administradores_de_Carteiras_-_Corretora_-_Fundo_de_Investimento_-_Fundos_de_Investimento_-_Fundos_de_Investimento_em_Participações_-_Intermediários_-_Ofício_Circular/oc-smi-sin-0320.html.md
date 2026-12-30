@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI/SIN 03/2020 — Administrador de Carteira , Administradores de Carteiras , Corretora , Fundo de Investimento , Fundos de Investimento , Fundos de Investimento em Participações , Intermediários , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI/SIN 03/2020
-- Data: 
+- Data: 14/10/2020
 - Categoria (tag): Administrador de Carteira , Administradores de Carteiras , Corretora , Fundo de Investimento , Fundos de Investimento , Fundos de Investimento em Participações , Intermediários , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta os depositários centrais, custodiantes, escrituradores e administradores de fundos de investimento em participações sobre procedimentos relacionados à disponibilização feita pela CVM de ofícios judiciais ou de outros órgãos públicos competentes relacionados a identificação e bloqueio de ativos.
 
 --- TEXTO NORMATIVO ---
 

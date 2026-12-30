@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI/SIN 02/14 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI/SIN 02/14
-- Data: 
+- Data: 11/04/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Resolução CORECON nº 601, de 5 de fevereiro de 2014.
 
 --- TEXTO NORMATIVO ---
 

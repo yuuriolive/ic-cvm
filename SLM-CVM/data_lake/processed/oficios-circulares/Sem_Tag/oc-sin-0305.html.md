@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/05 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/05
-- Data: 
+- Data: 16/03/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Credenciamento de Analistas de Valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

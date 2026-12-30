@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/17
-- Data: 
+- Data: 05/06/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Ofício-circular com orientações relativas à entrada em vigor do Sistema de Gestão de Fundos Estruturados.
 
 --- TEXTO NORMATIVO ---
 

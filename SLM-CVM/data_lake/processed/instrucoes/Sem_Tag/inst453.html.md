@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 453
 - Data: 30/04/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 209/94 , 391/03 e 406/04 .
 
 --- TEXTO NORMATIVO ---
 

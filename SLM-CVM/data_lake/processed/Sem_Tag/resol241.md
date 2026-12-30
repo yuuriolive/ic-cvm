@@ -1,7 +1,7 @@
 # Resolução CVM nº 241 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 241
-- Data: Thu Mar 05 18:00:00 BRT 2026
+- Data: 05/03/2026
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera a Resolução CVM nº 24 , de 5 de março de 2021.
 

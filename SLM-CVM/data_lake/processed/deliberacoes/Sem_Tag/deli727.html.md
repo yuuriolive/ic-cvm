@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 727
 - Data: 11/11/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Orientação Técnica OCPC 07 do Comitê de Pronunciamentos Contábeis, que trata da evidenciação na divulgação dos relatórios contábil-financeiros de propósito geral.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 560
 - Data: 11/12/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 05 do Comitê de Pronunciamentos Contábeis, que trata das Divulgações sobre Partes Relacionadas.
 
 --- TEXTO NORMATIVO ---
 

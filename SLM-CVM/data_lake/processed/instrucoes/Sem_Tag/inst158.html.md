@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 158
 - Data: 21/08/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 153/91 , que dispõe sobre a constituição, o funcionamento e a administração de fundos mútuos de ações incentivadas previstos no art. 18 da Lei nº 8.167/91.
 
 --- TEXTO NORMATIVO ---
 

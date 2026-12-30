@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 456
 - Data: 22/06/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 332/00 e 409/04 .
 
 --- TEXTO NORMATIVO ---
 

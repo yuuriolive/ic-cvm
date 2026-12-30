@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 05/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 05/15
-- Data: 
+- Data: 15/07/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre rotinas e controles internos relativos à prevenção, à lavagem de dinheiro e ao financiamento do terrorismo.
 
 --- TEXTO NORMATIVO ---
 

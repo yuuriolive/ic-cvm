@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 556
 - Data: 22/01/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 265/97 e da Instrução 427/06 .
 
 --- TEXTO NORMATIVO ---
 

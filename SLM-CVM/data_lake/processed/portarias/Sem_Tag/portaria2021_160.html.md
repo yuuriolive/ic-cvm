@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 160/2021
 - Data: 31/08/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a Sistemática de Gestão de Desempenho da Comissão de Valores Mobiliários e sua aplicação na concessão de gratificação de desempenho e no desenvolvimento na carreira do servidor.
 
 --- TEXTO NORMATIVO ---
 

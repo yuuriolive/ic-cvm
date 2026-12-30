@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 01/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 01/12
-- Data: 
+- Data: 02/07/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações para os participantes do sistema de distribuição.
 
 --- TEXTO NORMATIVO ---
 

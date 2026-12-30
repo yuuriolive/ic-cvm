@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC 12/09 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC 12/09
-- Data: 
+- Data: 02/09/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Demonstrações Contábeis encerradas em 31 de dezembro de 2009 - Atuação dos Auditores Independentes.
 
 --- TEXTO NORMATIVO ---
 

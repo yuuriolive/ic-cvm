@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 892
 - Data: 28/05/2024
 - Categoria (tag): Ritos Processuais
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Relações com Empresas – SEP para apreciar pedidos de dispensa do requisito de sede no Estado do Rio Grande do Sul para os efeitos da Resolução CVM nº 202 , de 10 de maio de 2024.
 
 --- TEXTO NORMATIVO ---
 

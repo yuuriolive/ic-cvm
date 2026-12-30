@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 111/2024 (Revogada)
 - Data: 25/10/2024
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza e institui, no âmbito da Comissão de Valores Mobiliários, o novo Programa de Gestão e Desempenho (PGD) para o exercício de atividades que serão avaliadas em função da efetividade e da qualidade das entregas.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
-# Instrução CVM nº 038 — (Sem Tag)
+# Nota Explicativa CVM nº 038 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 038
+- Norma: Nota Explicativa CVM nº 038
 - Data: 13/09/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 038/84 , que dispõe acerca do exercício da atividade da auditoria independente no âmbito do Mercado de Valores Mobiliários - compreendendo a auditoria independente das companhias abertas, dos grupos de sociedades que incluam companhia aberta e das instituições, sociedades ou empresas que integram o sistema de distribuição e intermediação de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

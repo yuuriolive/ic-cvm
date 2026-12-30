@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 175
 - Data: 25/10/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Instauração de inquérito administrativo para apurar atos ilegais e práticas não eqüitativas de administradores e acionistas de cias. abertas, dos intermediários e dos demais participantes do mercado.
 
 --- TEXTO NORMATIVO ---
 

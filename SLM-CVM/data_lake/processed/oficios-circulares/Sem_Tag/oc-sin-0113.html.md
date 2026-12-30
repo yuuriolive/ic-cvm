@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 01/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 01/13
-- Data: 
+- Data: 11/01/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Registro e Atuação das Agências Classificadoras de Risco de Crédito.
 
 --- TEXTO NORMATIVO ---
 

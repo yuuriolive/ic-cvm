@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 10/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 10/15
-- Data: 
+- Data: 18/12/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Apresenta interpretações da SIN sobre dispositivos da Instrução CVM 558 e orienta os administradores de carteiras de valores mobiliários sobre procedimentos para adaptação à norma.
 
 --- TEXTO NORMATIVO ---
 

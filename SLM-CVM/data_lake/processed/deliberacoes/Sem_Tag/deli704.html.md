@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 704
 - Data: 28/02/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Inside Administradora e Participações Ltda. - ME, Inside Gestão de Recursos Ltda., Sr. Edmar de Assis, Sr. Edmilson de Assis e o Sr. Anderson de Almeida.
 
 --- TEXTO NORMATIVO ---
 

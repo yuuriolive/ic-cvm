@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 533
 - Data: 24/04/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Instrução 400/03 .
 
 --- TEXTO NORMATIVO ---
 

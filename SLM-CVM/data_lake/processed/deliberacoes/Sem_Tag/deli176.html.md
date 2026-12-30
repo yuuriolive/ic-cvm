@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 176
 - Data: 3/02/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à SNC para o fim de baixar Atos Declaratórios autorizando o exercício da atividade de auditoria independente no MVM, e cancelando a autorização de auditores independentes registrados na CVM.
 
 --- TEXTO NORMATIVO ---
 

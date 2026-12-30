@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 686
 - Data: 19/09/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - OTX Investimentos e Sr. Rafael Munhoz Cunha Dal Acqua.
 
 --- TEXTO NORMATIVO ---
 

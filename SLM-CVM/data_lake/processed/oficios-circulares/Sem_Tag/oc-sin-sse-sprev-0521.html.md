@@ -1,9 +1,9 @@
 # Oficio Circular Conjunto CVM/SIN/SSE/SPREV 5/2021 — (Sem Tag)
 - Órgão: CVM
 - Norma: Oficio Circular Conjunto CVM/SIN/SSE/SPREV 5/2021
-- Data: 
+- Data: 07/06/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre a interpretação do artigo 15 da Resolução CMN nº 3.922, de 25 de novembro de 2010 - Substituição de administrador ou gestor de fundo de investimento
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE/SNC 02/24 — Fundos de Investimento em Direitos Creditórios , Normas Contabeis , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE/SNC 02/24
-- Data: 
+- Data: 23/05/2024
 - Categoria (tag): Fundos de Investimento em Direitos Creditórios , Normas Contabeis , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre a constituição de provisão em FIDC considerando a situação de calamidade do Rio Grande do Sul.
 
 --- TEXTO NORMATIVO ---
 

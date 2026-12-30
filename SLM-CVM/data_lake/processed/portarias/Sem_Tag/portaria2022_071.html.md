@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 71/2022
 - Data: 13/05/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre procedimentos a serem adotados para a realização de negociações com valores mobiliários por profissionais ou estagiários que atuam na CVM ou seus dependentes.
 
 --- TEXTO NORMATIVO ---
 

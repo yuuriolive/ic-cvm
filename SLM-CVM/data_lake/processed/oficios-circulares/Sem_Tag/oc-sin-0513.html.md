@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 05/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 05/13
-- Data: 
+- Data: 07/03/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre os dispositivos da Instrução CVM 472.
 
 --- TEXTO NORMATIVO ---
 

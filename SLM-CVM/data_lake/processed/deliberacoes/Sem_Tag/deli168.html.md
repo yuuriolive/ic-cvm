@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 168
 - Data: 18/04/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a prorrogação do prazo de remessa de informação anual requerida na Instrução 204/93 .
 
 --- TEXTO NORMATIVO ---
 

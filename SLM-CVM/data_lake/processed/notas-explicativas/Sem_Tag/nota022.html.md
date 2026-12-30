@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 22
-- Data: 
+- Data: 10/11/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 016/80 , que altera a sistemática de arrecadação e distribuição das anuidades pagas pelas empresas beneficiárias dos Fundos de Investimentos Regionais e Setoriais (FINOR, FINAM, FISET e FUNRES).
 
 --- TEXTO NORMATIVO ---
 

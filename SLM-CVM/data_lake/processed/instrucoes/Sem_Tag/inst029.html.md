@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 29
 - Data: 13/01/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o cancelamento de ofício de registro de companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

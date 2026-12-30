@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 502
 - Data: 01/09/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera os anexos A, B, C e D da Instrução CVM nº 489/11 .
 
 --- TEXTO NORMATIVO ---
 

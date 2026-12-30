@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 219
 - Data: 15/09/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o Anexo à Instrução 128/90 , que estabelece orientações para preenchimento do DARF relativo ao recolhimento da Taxa de Fiscalização.
 
 --- TEXTO NORMATIVO ---
 

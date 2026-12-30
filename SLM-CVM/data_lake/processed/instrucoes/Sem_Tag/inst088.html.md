@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 88
 - Data: 3/11/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre distribuições secundárias de valores mobiliários e venda de sobras de ações não subscritas durante o prazo de preferência na subscrição particular de companhia aberta, sujeitas a prévio registro na CVM.
 
 --- TEXTO NORMATIVO ---
 

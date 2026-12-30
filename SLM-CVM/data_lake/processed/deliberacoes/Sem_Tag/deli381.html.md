@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 381
 - Data: 17/04/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Krasner Corretora de Mercadorias S/C Ltda. e seus sócios Roberto Krasner dos Santos e Marinho Baptista dos Santos não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

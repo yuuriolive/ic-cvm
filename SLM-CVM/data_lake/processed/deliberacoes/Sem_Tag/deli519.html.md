@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 519
 - Data: 16/04/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os critérios e diretrizes para a celebração de convênios com entidades educacionais.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Deliberação CVM nº 409 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 409
-- Data: 
+- Data: 01/11/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 404/01 , que dispõe sobre o tratamento contábil dos ajustes de ativos e passivos em moeda estrangeira.
 
 --- TEXTO NORMATIVO ---
 

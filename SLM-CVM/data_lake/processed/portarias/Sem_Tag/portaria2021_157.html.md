@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 157/2021 (Revogada)
 - Data: 31/08/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a participação de servidores em ações de desenvolvimento, no âmbito da Comissão de Valores Mobiliários - CVM.
 
 --- TEXTO NORMATIVO ---
 

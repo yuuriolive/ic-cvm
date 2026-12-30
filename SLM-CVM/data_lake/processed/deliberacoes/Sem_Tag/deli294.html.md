@@ -1,9 +1,9 @@
 # Deliberação CVM nº 294 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 294
-- Data: 
+- Data: 26/03/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o tratamento contábil dos ajustes de ativos e passivos em moeda estrangeira.
 
 --- TEXTO NORMATIVO ---
 

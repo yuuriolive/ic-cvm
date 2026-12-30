@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 383
 - Data: 17/04/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Aleixo Buzzi, Antonio José Pimentel, Auristela Brito Sales, Carlos Eduardo de Araújo Gomes, Dorgival Jacinto de Oliveira Jr., Élcio Antonio Bardeli, Fabricia Brites Leite, Fernando Silvano, Florêncio Ribeiro de Carvalho, Francisco Ferreira da Fonseca, Gilmar Rodrigues Monteiro, Joaquim Alberto da Silva, José Claudio Santos Dias, José Guilherme França Mendes de Carvalho, Lenine Rodrigues de Rezende, Lourival Poffo, Lucio Lima de Paula, Marcelo Gentil de Araújo, Marcelo Maidantchik, Marcos Juliano Lucas de Carvalho, Maria de Fátima Casimiro, Martha Lemes da Silva, Milton de Andrade Rodrigues, Regina Célia Bevanda, Robson Bernardo Calixto, Ronaldo Cesar de Andrade, Selma Maria Ferreira de Carvalho, Shirley Gaino Aidar, Valdemir José Tochetto, e a empresa EB Participações Ltda. não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

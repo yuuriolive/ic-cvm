@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 10/23 — Ofertas Publicas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 10/23
-- Data: 
+- Data: 28/09/2023
 - Categoria (tag): Ofertas Publicas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre procedimentos específicos a serem observados pelos emissores/ofertantes e intermediários em ofertas públicas de valores mobiliários (Resolução CVM 160).
 
 --- TEXTO NORMATIVO ---
 

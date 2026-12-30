@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 491
 - Data: 18/10/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Intrade Informações Ltda. e seus sócios Vicente Izquierdo Muñoz e Ghaldy Villaurrutia Arevalo, bem como o seu administrador José Rodrigues Alves, não estão autorizados por esta Autarquia a captar clientes residentes no Brasil para corretoras estrangeiras e recomendar operações no mercado FOREX, não estando, ademais, os sócios acima referidos autorizados a prestar serviços de analista de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

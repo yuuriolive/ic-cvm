@@ -1,9 +1,9 @@
-# Instrução CVM nº 052 — (Sem Tag)
+# Nota Explicativa CVM nº 052 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 052
-- Data: 
+- Norma: Nota Explicativa CVM nº 052
+- Data: 18/06/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 052/86 , que dispõe sobre a correção monetária complementar com base na OTN de Cz$ 106,40.
 
 --- TEXTO NORMATIVO ---
 

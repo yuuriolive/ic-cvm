@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 09/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 09/19
-- Data: 
+- Data: 02/09/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Gestão de Liquidez de Fundos de Investimento
 
 --- TEXTO NORMATIVO ---
 

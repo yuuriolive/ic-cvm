@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SNC 01/14 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SNC 01/14
-- Data: 
+- Data: 02/05/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre a distribuição de resultados de Fundos de Investimento Imobiliário.
 
 --- TEXTO NORMATIVO ---
 

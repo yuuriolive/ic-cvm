@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN Nº09/16 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN Nº09/16
-- Data: 
+- Data: 30/12/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos acerca do envio de informações periódicas de Fundos de Investimento em Participação (FIPs), conforme Art. 46 da Instrução CVM 578/16.
 
 --- TEXTO NORMATIVO ---
 

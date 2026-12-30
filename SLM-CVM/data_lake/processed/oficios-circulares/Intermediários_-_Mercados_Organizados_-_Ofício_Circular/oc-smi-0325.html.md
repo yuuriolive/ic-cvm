@@ -1,9 +1,9 @@
 # Ofício-Circular nº 3/2025/CVM/SMI — Intermediários , Mercados Organizados , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício-Circular nº 3/2025/CVM/SMI
-- Data: 
+- Data: 05/11/2025
 - Categoria (tag): Intermediários , Mercados Organizados , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualiza lista de ações e ativos representativos de ações passíveis de negociação em mercado de Grandes Lotes e respectivos lotes mínimos.
 
 --- TEXTO NORMATIVO ---
 

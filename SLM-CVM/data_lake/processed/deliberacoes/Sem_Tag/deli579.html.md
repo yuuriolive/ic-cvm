@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 579
 - Data: 02/07/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Filadélphia Empréstimos Consignados Ltda e Srs. Carlos Henrique Vieira, Rosa Cristina Nagib Vieira e Marilice Pimentel da Silva.
 
 --- TEXTO NORMATIVO ---
 

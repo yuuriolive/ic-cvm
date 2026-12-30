@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 527
 - Data: 04/10/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a divulgação voluntária de informações de natureza não contábil denominadas LAJIDA e LAJIR.
 
 --- TEXTO NORMATIVO ---
 

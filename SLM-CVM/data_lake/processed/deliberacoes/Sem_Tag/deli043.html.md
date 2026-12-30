@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 43
 - Data: 2/02/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga durante o ano de 1987 a dispensa de registro de que trata a Deliberação 30/86 .
 
 --- TEXTO NORMATIVO ---
 

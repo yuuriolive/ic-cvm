@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 57
 - Data: 17/12/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atualização de valores das Demonstrações Financeiras das companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

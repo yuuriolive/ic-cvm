@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 07/2015 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 07/2015
-- Data: 
+- Data: 29/12/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Marco regulatório para constituição de ônus e gravames sobre valores mobiliários sujeitos a depósito centralizado.
 
 --- TEXTO NORMATIVO ---
 

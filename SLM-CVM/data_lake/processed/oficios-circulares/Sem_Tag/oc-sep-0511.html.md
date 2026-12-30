@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 05/11 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 05/11
-- Data: 
+- Data: 31/03/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre a elaboração do Formulário de Referência.
 
 --- TEXTO NORMATIVO ---
 

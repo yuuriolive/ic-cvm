@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 359
 - Data: 6/09/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Ação & Participação Ltda. e seus sócios, Roberto Gomes da Rocha Neto e Carlos Antonio Cunha de Souza, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

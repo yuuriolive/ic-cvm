@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 249
 - Data: 11/04/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Regulamenta o empréstimo de ações pelas entidades prestadoras de serviços de liquidação, registro e custódia de ações.
 
 --- TEXTO NORMATIVO ---
 

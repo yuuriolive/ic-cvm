@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 10 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 10
-- Data: 
+- Data: 29/12/1978
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Resolução BACEN 504, que dispõe sobre Reformulação da sistemática de cobrança e distribuição das anuidades pagas pelas companhias abertas às Bolsas de Valores para admissão à negociação de seus valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

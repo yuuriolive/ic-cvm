@@ -1,9 +1,9 @@
 # Deliberação CVM nº 540 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 540
-- Data: 
+- Data: 25/03/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Srs. Hermann Greb Netto, Randergel Faria Alves Pereira e Valmir Bastos Pereira.
 
 --- TEXTO NORMATIVO ---
 

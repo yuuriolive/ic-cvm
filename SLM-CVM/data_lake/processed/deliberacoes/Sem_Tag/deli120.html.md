@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 120
 - Data: 6/06/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarece as condições estabelecidas na escritura de emissão de debêntures da Companhia de Cimento Portland Paraíso.
 
 --- TEXTO NORMATIVO ---
 

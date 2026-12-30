@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 700
 - Data: 20/12/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - WOW! Empreendimentos S/A e Sr. Andres Finazzi Postigo.
 
 --- TEXTO NORMATIVO ---
 

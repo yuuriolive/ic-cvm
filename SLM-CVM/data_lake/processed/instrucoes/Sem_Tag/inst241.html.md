@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 241
 - Data: 12/01/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre constituição, funcionamento e administração de fundos mútuos de investimento em ações - carteira livre destinados à participação no leilão de privatização de companhia aberta específica incluída no Programa Nacional de Desestatização - PND.
 
 --- TEXTO NORMATIVO ---
 

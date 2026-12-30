@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 12/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 12/18
-- Data: 
+- Data: 30/11/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): ﻿Esclarecimentos sobre a segregação entre as atividades de administração ou gestão de carteiras e outras exercidas pela atividade jurídica
 
 --- TEXTO NORMATIVO ---
 

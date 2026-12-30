@@ -1,7 +1,7 @@
 # Resolução CVM nº 79 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 79
-- Data: Tue Mar 29 09:30:00 BRT 2022
+- Data: 29/03/2022
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Revoga a Instrução CVM nº 200 , de 3 de agosto de 1993, a Instrução CVM nº 280 , de 14 de maio de 1998, a Instrução CVM nº 424 , de 4 de outubro de 2005, os itens IX e XII do Anexo A e os itens 9 e 12 do Anexo B da Resolução CVM nº 51 , de 31 de agosto de 2001, a Deliberação CVM nº 475 , de 30 de dezembro de 2004, e a Nota Explicativa à Instrução CVM nº 87 , de 3 de novembro de 1988.
 

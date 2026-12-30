@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 76
 - Data: 20/04/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera em parte a estrutura organizacional interna da CVM.
 
 --- TEXTO NORMATIVO ---
 

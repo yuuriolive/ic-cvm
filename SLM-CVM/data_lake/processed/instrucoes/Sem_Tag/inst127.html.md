@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 127
 - Data: 26/07/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dá nova redação ao caput do art. 8º da Instrução 118/90 (informações trimestrais companhias abertas).
 
 --- TEXTO NORMATIVO ---
 

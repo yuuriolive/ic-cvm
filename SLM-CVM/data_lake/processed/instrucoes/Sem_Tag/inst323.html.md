@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 323
 - Data: 19/01/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Define hipóteses de exercício abusivo do poder de controle e de infração grave.
 
 --- TEXTO NORMATIVO ---
 

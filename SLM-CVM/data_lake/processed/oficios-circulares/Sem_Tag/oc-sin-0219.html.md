@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/19
-- Data: 
+- Data: 01/03/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre a atividade de analista de valores mobiliários e dispositivos da Instrução CVM nº 598
 
 --- TEXTO NORMATIVO ---
 

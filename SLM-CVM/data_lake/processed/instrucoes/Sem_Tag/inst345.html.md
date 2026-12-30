@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 345
 - Data: 4/09/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 229/95 e 299/99 .
 
 --- TEXTO NORMATIVO ---
 

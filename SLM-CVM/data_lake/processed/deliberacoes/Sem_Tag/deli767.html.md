@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 767
 - Data: 25/04/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspensão de oferta pública de valores mobiliários distribuída com esforços restritos em inobservância ao artigo 9º da Instrução CVM nº 476 de 16 de janeiro de 2009.
 
 --- TEXTO NORMATIVO ---
 

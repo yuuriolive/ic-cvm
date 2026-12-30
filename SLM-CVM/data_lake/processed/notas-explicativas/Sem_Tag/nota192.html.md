@@ -1,9 +1,9 @@
-# Instrução CVM nº 192 — (Sem Tag)
+# Nota Explicativa CVM nº 192 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 192
-- Data: 
+- Norma: Nota Explicativa CVM nº 192
+- Data: 15/07/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 192/92 , que dispõe sobre ajuste a valor presente e atualização monetária nos registros contábeis na forma societária, para o pleno atendimento aos Princípios Fundamentais de Contabilidade, e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

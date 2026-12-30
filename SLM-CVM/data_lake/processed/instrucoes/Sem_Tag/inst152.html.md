@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 152
 - Data: 11/07/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o § 1º do art. 1º da Instrução 120/90 , que dispõe sobre os mercados futuros, a termo e de opções, com valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

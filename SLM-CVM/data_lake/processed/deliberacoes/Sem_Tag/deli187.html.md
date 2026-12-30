@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 187
 - Data: 17/01/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa o atendimento à condição estabelecida no inciso I do artigo 6º da Instrução 82/88 .
 
 --- TEXTO NORMATIVO ---
 

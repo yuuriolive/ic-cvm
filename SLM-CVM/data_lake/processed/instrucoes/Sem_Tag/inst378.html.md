@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 378
 - Data: 12/11/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga o prazo previsto no art. 22 da Instrução 376/02 .
 
 --- TEXTO NORMATIVO ---
 

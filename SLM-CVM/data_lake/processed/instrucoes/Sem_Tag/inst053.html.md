@@ -1,9 +1,9 @@
 # Instrução CVM nº 53 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 53
-- Data: 
+- Data: 01/07/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os procedimentos para elaboração e publicação de Demonstrações Financeiras Extraordinárias pelas companhias abertas que sejam instituições autorizadas a funcionar pelo Banco Central, com vistas à adaptação à nova unidade do sistema monetário instituída pelo Decreto-Lei nº 2284/86, e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

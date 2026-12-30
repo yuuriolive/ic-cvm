@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 747
 - Data: 23/12/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspensão de Negociação de Cotas de Fundo de Investimento em Direitos Creditórios Não-Padronizados, nos termos do art. 9°, § 1°, inciso I, da Lei nº 6.385, de 7 de dezembro de 1976.
 
 --- TEXTO NORMATIVO ---
 

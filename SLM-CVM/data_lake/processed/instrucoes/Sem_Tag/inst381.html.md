@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 381
 - Data: 14/01/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a divulgação, pelas Entidades Auditadas, de informações sobre a prestação, pelo auditor independente, de outros serviços que não sejam de auditoria externa.
 
 --- TEXTO NORMATIVO ---
 

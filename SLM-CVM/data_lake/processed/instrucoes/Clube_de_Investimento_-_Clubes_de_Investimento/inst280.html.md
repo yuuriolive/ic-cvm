@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 280
 - Data: 14/05/1998
 - Categoria (tag): Clube de Investimento , Clubes de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, a administração e o funcionamento de Clubes de Investimento - FGTS destinados exclusivamente à aquisição de cotas de Fundos Mútuos de Privatização - FGTS.
 
 --- TEXTO NORMATIVO ---
 

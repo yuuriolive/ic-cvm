@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 181/2023 (Revogada)
 - Data: 20/12/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece os critérios e procedimentos de funcionamento do Programa de Gestão para o desenvolvimento de atividades funcionais no exterior em regime de teletrabalho integral, excepcionalmente.
 
 --- TEXTO NORMATIVO ---
 

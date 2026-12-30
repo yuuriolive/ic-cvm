@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 458
 - Data: 16/08/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 356/01 .
 
 --- TEXTO NORMATIVO ---
 

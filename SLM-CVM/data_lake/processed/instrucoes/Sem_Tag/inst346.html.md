@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 346
 - Data: 29/09/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a contabilização e a divulgação de informações, pelas companhias abertas, dos efeitos decorrentes da adesão ao programa de Recuperação Fiscal - REFIS.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 266
 - Data: 18/07/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre constituição, funcionamento e administração de Fundos Mútuos de Investimento em Ações - Carteira livre destinados à participação em programas de privatização de companhia específica.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 853
 - Data: 22/04/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Promove alteração temporária de determinados prazos previstos na Instrução CVM n° 356 , de 17 de dezembro de 2001 e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

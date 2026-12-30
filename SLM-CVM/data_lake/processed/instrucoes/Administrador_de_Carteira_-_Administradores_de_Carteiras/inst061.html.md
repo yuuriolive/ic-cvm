@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 61
 - Data: 17/02/1987
 - Categoria (tag): Administrador de Carteira , Administradores de Carteiras
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a administração e as operações de Planos de Poupança e Investimento - PAIT e fixa o patrimônio líquido da instituição administradora.
 
 --- TEXTO NORMATIVO ---
 

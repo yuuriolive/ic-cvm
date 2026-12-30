@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 651
 - Data: 16/12/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 43(R1) do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial dos Pronunciamentos Técnicos CPC 15 a 41.
 
 --- TEXTO NORMATIVO ---
 

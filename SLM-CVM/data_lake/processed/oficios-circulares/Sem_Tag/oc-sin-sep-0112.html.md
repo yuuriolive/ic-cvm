@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SEP 01/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SEP 01/12
-- Data: 
+- Data: 12/11/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre a elaboração do Informe Trimestral.
 
 --- TEXTO NORMATIVO ---
 

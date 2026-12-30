@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 779
 - Data: 31/08/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários sem os competentes registros previstos na Lei n.º 6.385, de 7 de dezembro de 1976, na Instrução CVM nº 400, de 29 de dezembro de 2003 e na Instrução CVM nº 480, de 7 de dezembro de 2009.
 
 --- TEXTO NORMATIVO ---
 

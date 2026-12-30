@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 15
 - Data: 03/11/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as normas e procedimentos para elaboração de demonstrações financeiras consolidadas de companhia aberta e de sociedade de comando de grupo que inclua companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

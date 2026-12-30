@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 84
 - Data: 21/09/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a execução de pequenas ordens de compra e venda de ações.
 
 --- TEXTO NORMATIVO ---
 

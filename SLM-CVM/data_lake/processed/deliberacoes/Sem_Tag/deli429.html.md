@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 429
 - Data: 16/04/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa BCB Capital Intermediação de Negócios S/C Ltda. e seus sócios Friedrich Christian Georg Brugger e Adriana Jardim Bonnard não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

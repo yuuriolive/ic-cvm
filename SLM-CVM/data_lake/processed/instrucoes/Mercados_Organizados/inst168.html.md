@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 168
 - Data: 23/12/1991
 - Categoria (tag): Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre operações sujeitas a procedimentos especiais nas Bolsas de Valores.
 
 --- TEXTO NORMATIVO ---
 

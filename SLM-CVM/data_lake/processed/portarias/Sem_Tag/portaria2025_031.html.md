@@ -1,9 +1,9 @@
 # Portaria CVM/PTE Nº 31/2025 — (Sem Tag)
 - Órgão: CVM
 - Norma: Portaria CVM/PTE Nº 31/2025
-- Data: 
+- Data: 14/03/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova novo Regulamento Interno de Sindicância e de Processo Administrativo Disciplinar.
 
 --- TEXTO NORMATIVO ---
 

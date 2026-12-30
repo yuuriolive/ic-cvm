@@ -1,9 +1,9 @@
-# Instrução CVM nº 617 — (Sem Tag)
+# Nota Explicativa CVM nº 617 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 617
+- Norma: Nota Explicativa CVM nº 617
 - Data: 5/12/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Ref: Instrução CVM nº 617 , de 5 de dezembro de 2019, que dispõe sobre a prevenção à lavagem de dinheiro e ao financiamento do terrorismo – PLDFT no âmbito do mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

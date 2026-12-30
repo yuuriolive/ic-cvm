@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 04/25 — Ofertas Publicas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 04/25
-- Data: 
+- Data: 30/09/2025
 - Categoria (tag): Ofertas Publicas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelas instituições intermediárias nos requerimentos de registro de ofertas públicas de aquisição de ações ("OPA") - Resolução CVM nº 215/2025.
 
 --- TEXTO NORMATIVO ---
 

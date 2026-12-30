@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 07/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 07/19
-- Data: 
+- Data: 08/11/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarece sobre o cancelamento de negócios pelas entidades administradoras de mercados organizados de valores mobiliários previsto no art. 4º da Instrução CVM 168.
 
 --- TEXTO NORMATIVO ---
 

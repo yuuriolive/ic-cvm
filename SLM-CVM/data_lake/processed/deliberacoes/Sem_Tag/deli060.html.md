@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 60
 - Data: 10/02/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera em parte a estrutura organizacional interna da CVM.
 
 --- TEXTO NORMATIVO ---
 

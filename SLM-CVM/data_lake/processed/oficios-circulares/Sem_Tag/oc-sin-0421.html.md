@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 04/21 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 04/21
-- Data: 
+- Data: 07/04/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alteração no regime de credenciamento de consultores de valores mobiliários – Resolução CVM 19
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 04/23 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 04/23
-- Data: 
+- Data: 05/07/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação das certificações admitidas ao credenciamento de analistas de valores mobiliários - Resolução CVM nº 20/2021
 
 --- TEXTO NORMATIVO ---
 

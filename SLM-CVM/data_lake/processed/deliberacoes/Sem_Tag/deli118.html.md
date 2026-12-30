@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 118
 - Data: 2/05/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a composição da Comissão de Assuntos Jurídicos do Mercado de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

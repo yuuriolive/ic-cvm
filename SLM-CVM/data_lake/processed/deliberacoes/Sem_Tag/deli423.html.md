@@ -1,9 +1,9 @@
 # Deliberação CVM nº 423 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 423
-- Data: 
+- Data: 05/03/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Ademar João Savaris, Flávio Martins, Francisco de Assis da Silva, Jean Vanroo, João Carlos de Ávila Bortoncello, Joaquim Luiz Melo, Lizandro Oliveira Dias, Luiz Alberis Agostini, Paulo Henrique Fiuza Cruz, Sebastião Alves Vieira, Vani Antonio da Rosa, Elaine Cristina de Oliveira, Elira Maria Gotardo, Leonice Balestrin Moraes e Nelsi Engel não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

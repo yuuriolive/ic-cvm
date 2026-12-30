@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 516
 - Data: 29/12/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a elaboração e divulgação das Demonstrações Financeiras dos Fundos de Investimento Imobiliário - FII, regidos pela Instrução 472/08 .
 
 --- TEXTO NORMATIVO ---
 

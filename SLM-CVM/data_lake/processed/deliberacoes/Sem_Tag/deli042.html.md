@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 42
 - Data: 27/01/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a elaboração das demonstrações financeiras consolidadas relativas a exercícios sociais encerrados em 31.01.87.
 
 --- TEXTO NORMATIVO ---
 

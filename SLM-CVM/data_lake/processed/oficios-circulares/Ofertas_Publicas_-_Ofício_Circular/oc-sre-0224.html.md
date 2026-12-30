@@ -1,7 +1,7 @@
 # Ofício Circular CVM/SRE 02/24 — Ofertas Publicas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 02/24
-- Data: 
+- Data: 12/04/2024
 - Categoria (tag): Ofertas Publicas , Ofício Circular
 - Assunto (ementa): (ementa não localizada; ver texto)
 

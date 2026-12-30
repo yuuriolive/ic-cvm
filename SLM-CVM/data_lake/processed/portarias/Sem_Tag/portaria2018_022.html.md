@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 22/2018
 - Data: 28/02/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece os critérios e procedimentos para remoção dos servidores da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 317
 - Data: 15/10/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro na CVM de programas de "Depositary Receipts" - DRs, para negociação no exterior.
 
 --- TEXTO NORMATIVO ---
 

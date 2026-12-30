@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 783
 - Data: 17/11/2017
 - Categoria (tag): Consultores de Valores Mobiliarios
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova exames para a comprovação de qualificação técnica no processo de obtenção de autorização de consultores de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

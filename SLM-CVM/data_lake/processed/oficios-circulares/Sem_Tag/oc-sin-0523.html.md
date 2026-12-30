@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 05/23 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 05/23
-- Data: 
+- Data: 12/07/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Lançamento de funcionalidade de delegação, por usuário master, de todas as suas funções.
 
 --- TEXTO NORMATIVO ---
 

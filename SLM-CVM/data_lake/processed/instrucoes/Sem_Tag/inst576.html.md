@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 576
 - Data: 16/06/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o Informe Mensal de FIDC, Anexo A da Instrução CVM nº 489 , de 14 de janeiro de 2011.
 
 --- TEXTO NORMATIVO ---
 

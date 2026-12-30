@@ -1,7 +1,7 @@
 # Ofício-Circular/CVM/SNC/SEP/N° 01/24 — Auditor Independente , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício-Circular/CVM/SNC/SEP/N° 01/24
-- Data: 
+- Data: 20/06/2024
 - Categoria (tag): Auditor Independente , Ofício Circular
 - Assunto (ementa): (ementa não localizada; ver texto)
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 713
 - Data: 23/07/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Gerabank Administração de Investimentos Ltda e o Sr. Valdinei Antonio Domingues Bonetti.
 
 --- TEXTO NORMATIVO ---
 

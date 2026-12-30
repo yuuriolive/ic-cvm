@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 04/10 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 04/10
-- Data: 
+- Data: 01/06/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Programa para preenchimento e envio do Formulário de Referência.
 
 --- TEXTO NORMATIVO ---
 

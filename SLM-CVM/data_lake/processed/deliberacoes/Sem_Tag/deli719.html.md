@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 719
 - Data: 09/04/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a autorização para a distribuição pública de títulos de dívida pelo Banco Interamericano de Desenvolvimento – BID.
 
 --- TEXTO NORMATIVO ---
 

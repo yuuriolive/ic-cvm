@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 186
 - Data: 8/12/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria a Comissão Consultiva de Assuntos Internacionais.
 
 --- TEXTO NORMATIVO ---
 

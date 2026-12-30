@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 158
 - Data: 21/07/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao titular da Superintendência de Relações com Investidores para o fim de baixar Atos Declaratórios autorizando o exercício das atividades de consultor/analista de valores mobiliários, previstas na Instrução 43/85 e na Instrução 82/88 .
 
 --- TEXTO NORMATIVO ---
 

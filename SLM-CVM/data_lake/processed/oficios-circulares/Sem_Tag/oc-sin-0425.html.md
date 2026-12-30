@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 04/25 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 04/25
-- Data: 
+- Data: 18/07/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretações sobre os Fundos de Índice ("ETF") e BDRs-ETF
 
 --- TEXTO NORMATIVO ---
 

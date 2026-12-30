@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 20
 - Data: 29/01/1982
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Disciplina a divulgação de informações na aquisição de ações com direito a voto de companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

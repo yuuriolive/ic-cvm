@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 25
 - Data: 11/10/1982
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece limites operacionais para investidores e corretoras nas bolsas de valores.
 
 --- TEXTO NORMATIVO ---
 

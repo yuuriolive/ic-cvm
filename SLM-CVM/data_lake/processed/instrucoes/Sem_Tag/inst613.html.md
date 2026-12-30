@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 613
 - Data: 30/08/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM nº 607 , de 17 de junho de 2019.
 
 --- TEXTO NORMATIVO ---
 

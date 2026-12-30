@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 38
 - Data: 13/09/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe acerca do exercício da atividade de Auditoria Independente no âmbito do mercado de valores mobiliários, compreendendo as companhias abertas, grupos de sociedades que incluam companhia aberta, instituições, sociedades ou empresas que integram o sistema de distribuição e intermediação de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

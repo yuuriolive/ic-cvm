@@ -1,7 +1,7 @@
 # Resolução CVM nº 221 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 221
-- Data: Tue Dec 10 16:00:00 BRST 2024
+- Data: 10/12/2024
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera a Resolução CVM nº 86 , de 31 de março de 2022.
 

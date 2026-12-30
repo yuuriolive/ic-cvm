@@ -1,9 +1,9 @@
 # Deliberação CVM nº 152 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 152
-- Data: 
+- Data: 17/09/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece procedimentos a serem seguidos nos casos de refazimento ou republicação de demonstrações contábeis das companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

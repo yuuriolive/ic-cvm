@@ -1,9 +1,9 @@
 # Deliberação CVM nº 375 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 375
-- Data: 
+- Data: 06/03/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Francisco Antonio Pellegrino, José Martins da Silva, Ewerton Zucki da Silva e Ivana Gomes Schneider não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

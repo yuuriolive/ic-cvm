@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 05/21 — Fundos de Investimento
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 05/21
-- Data: 
+- Data: 28/04/2021
 - Categoria (tag): Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações quanto à interpretação dos artigos 14 e 15 da Instrução CVM 608.
 
 --- TEXTO NORMATIVO ---
 

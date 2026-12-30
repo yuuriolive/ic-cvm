@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 250
 - Data: 4/05/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral de que Laudionor Valentin da Silva Junior e Sivaldo Valentin da Silva, que se utilizam da sigla Covam - Corretora de Valores Mobiliários não estão autorizados por esta Autarquia a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

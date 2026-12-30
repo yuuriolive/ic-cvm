@@ -1,9 +1,9 @@
 # Deliberação CVM nº 897 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 897
-- Data: 
+- Data: 28/03/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a Deliberação CVM Nº 896/2025 .
 
 --- TEXTO NORMATIVO ---
 

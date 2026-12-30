@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 02/26 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 02/26
-- Data: 
+- Data: 18/05/2026
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações às entidades administradoras de mercados organizados para obtenção de registro inicial de emissor de valores mobiliários de companhias de menor porte (CMP).
 
 --- TEXTO NORMATIVO ---
 

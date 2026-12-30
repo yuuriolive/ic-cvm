@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 02/25 — Ofertas Publicas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 02/25
-- Data: 
+- Data: 28/05/2025
 - Categoria (tag): Ofertas Publicas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelas instituições intermediários nos requerimentos de registro de ofertas públicas de distribuição de valores mobiliários - Resolução CVM nº 160/2022.
 
 --- TEXTO NORMATIVO ---
 

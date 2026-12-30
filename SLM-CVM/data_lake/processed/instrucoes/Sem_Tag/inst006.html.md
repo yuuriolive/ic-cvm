@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 6
 - Data: 19/02/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre hipótese de infração grave para efeito de aplicação de penalidades dos incisos I a VI do Art. 11 da Lei nº 6385/76.
 
 --- TEXTO NORMATIVO ---
 

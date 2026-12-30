@@ -1,7 +1,7 @@
 # Ofício-Circular CVM/SNC/GNA 02/16 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/GNA 02/16
-- Data: 
+- Data: 31/05/2016
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): (ementa não localizada; ver texto)
 

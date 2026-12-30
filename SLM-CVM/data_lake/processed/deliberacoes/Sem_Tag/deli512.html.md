@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 512
 - Data: 13/12/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a alteração da estrutura organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

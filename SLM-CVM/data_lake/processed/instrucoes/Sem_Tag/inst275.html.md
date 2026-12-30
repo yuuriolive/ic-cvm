@@ -1,9 +1,9 @@
 # Instrução CVM nº 275 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 275
-- Data: 
+- Data: 12/03/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 216/94 .
 
 --- TEXTO NORMATIVO ---
 

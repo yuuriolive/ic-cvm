@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 535
 - Data: 27/02/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à SRE para dispensar certos requisitos de FIDC-NP.
 
 --- TEXTO NORMATIVO ---
 

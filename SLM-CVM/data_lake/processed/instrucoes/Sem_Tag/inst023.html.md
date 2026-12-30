@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 23
 - Data: 20/04/1982
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a remuneração de margens nos mercados a termo, a futuro ou de opções.
 
 --- TEXTO NORMATIVO ---
 

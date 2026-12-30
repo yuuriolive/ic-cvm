@@ -1,9 +1,9 @@
-# Instrução CVM nº 108 — (Sem Tag)
+# Nota Explicativa CVM nº 108 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 108
-- Data: 
+- Norma: Nota Explicativa CVM nº 108
+- Data: 04/12/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 108/89 , que dispõe sobre alterações introduzidas na Instrução CVM 064/87 , que disciplina a elaboração e publicação de demonstrações contábeis complementares em moeda de capacidade aquisitiva constante.
 
 --- TEXTO NORMATIVO ---
 

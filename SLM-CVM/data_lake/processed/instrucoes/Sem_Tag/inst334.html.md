@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 334
 - Data: 6/04/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 317/99 , que dispõe sobre o registro na CVM de Programas de "Depositary Receipts" - DRs, para negociação no exterior.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 123/2024
 - Data: 04/12/2024
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Política de Inovação Tecnológica da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

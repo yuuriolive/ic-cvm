@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 56
 - Data: 23/11/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Divulga fatos aos participantes do mercado (MANASA) e mantém suspensas as negociações das ações em Bolsa de Valores e fixa prazo até 30.11.87 para apresentação de Edital de Oferta Pública por parte de todos os adquirentes do controle acionário.
 
 --- TEXTO NORMATIVO ---
 

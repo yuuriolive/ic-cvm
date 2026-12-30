@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 05/04 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 05/04
-- Data: 
+- Data: 27/12/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Adaptação dos fundos de investimento à Instrução CVM nº 409, de 18.08.2004 e alteração do documento "extrato de informações sobre o fundo".
 
 --- TEXTO NORMATIVO ---
 

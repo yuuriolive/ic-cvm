@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 603
 - Data: 10/11/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a apresentação dos Formulários de Informações Trimestrais - ITRs relativos ao exercício de 2010 e sobre a adoção antecipada das normas contábeis que devem vigorar a partir de 2010.
 
 --- TEXTO NORMATIVO ---
 

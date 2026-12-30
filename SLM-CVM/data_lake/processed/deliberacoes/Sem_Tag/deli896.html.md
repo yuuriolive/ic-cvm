@@ -1,9 +1,9 @@
 # Deliberação CVM nº 896 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 896
-- Data: 
+- Data: 11/03/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Intermediação irregular de contratos de investimento coletivo no mercado de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976.
 
 --- TEXTO NORMATIVO ---
 

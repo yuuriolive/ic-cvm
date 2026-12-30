@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 28
 - Data: 23/11/1983
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe acerca do exercício da função de agente fiduciário dos debenturistas.
 
 --- TEXTO NORMATIVO ---
 

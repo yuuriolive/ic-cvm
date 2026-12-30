@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 564
 - Data: 11/06/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 554 e 555 , ambas de 17 de dezembro de 2014.
 
 --- TEXTO NORMATIVO ---
 

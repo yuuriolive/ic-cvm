@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 106
 - Data: 26/02/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria a Gerência de Acompanhamento de Empresas (GE3), na Delegacia Regional de São Paulo, a partir desta data.
 
 --- TEXTO NORMATIVO ---
 

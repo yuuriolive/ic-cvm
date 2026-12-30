@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 200
 - Data: 3/08/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Fixa prazos para autorização pela CVM dos atos que especifica.
 
 --- TEXTO NORMATIVO ---
 

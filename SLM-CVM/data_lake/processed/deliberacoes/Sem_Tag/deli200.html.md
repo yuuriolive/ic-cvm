@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 200
 - Data: 14/10/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende o registro da distribuição pública das debêntures de emissão da TRIKEM S/A.
 
 --- TEXTO NORMATIVO ---
 

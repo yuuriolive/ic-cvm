@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 288
 - Data: 3/12/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a possibilidade de ajuste ou reversão, pelas companhias abertas, da reavaliação do ativo imobilizado.
 
 --- TEXTO NORMATIVO ---
 

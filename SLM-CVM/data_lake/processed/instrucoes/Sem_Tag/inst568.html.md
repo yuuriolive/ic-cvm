@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 568
 - Data: 17/09/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e acrescenta dispositivos à Instrução CVM nº 358 , de 3 de janeiro de 2002, e altera dispositivos da Instrução CVM nº 480 , de 7 de dezembro de 2009.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
-# Instrução CVM nº 206 — (Sem Tag)
+# Nota Explicativa CVM nº 206 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 206
+- Norma: Nota Explicativa CVM nº 206
 - Data: 14/01/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 206/94 , referente à elaboração e divulgação de informações pelas instituições administradoras dos Fundos de Investimento Imobiliário, para o Mercado de Valores Mobiliários e encaminhamento à Comissão de Valores Mobiliários - CVM.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 348
 - Data: 13/07/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria a Comissão Consultiva sobre a Elaboração e Apresentação de Informações Contábeis dos Fundos de Investimentos em Títulos e Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

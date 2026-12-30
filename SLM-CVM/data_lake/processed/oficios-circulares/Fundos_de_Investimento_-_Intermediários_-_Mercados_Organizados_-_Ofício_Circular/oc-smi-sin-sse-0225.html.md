@@ -1,9 +1,9 @@
 # Ofício-Circular nº 2/2025/CVM/SMI/SIN/SSE — Fundos de Investimento , Intermediários , Mercados Organizados , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício-Circular nº 2/2025/CVM/SMI/SIN/SSE
-- Data: 
+- Data: 11/11/2025
 - Categoria (tag): Fundos de Investimento , Intermediários , Mercados Organizados , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta as entidades administradoras de mercado organizado, os depositários centralizados de valores mobiliários e os administradores e distribuidores de fundos de investimentos sobre os procedimentos de conciliação das cotas distribuídas por conta e ordem.
 
 --- TEXTO NORMATIVO ---
 

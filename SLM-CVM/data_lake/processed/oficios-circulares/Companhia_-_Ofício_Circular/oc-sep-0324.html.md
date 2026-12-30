@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 03/24 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 03/24
-- Data: 
+- Data: 28/02/2024
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alterações no Grupo 13 do Formulário de Referência (FRE).
 
 --- TEXTO NORMATIVO ---
 

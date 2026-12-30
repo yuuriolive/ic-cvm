@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 337
 - Data: 14/04/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a suspensão do registro de oferta pública voluntária de compra de ações emitidas por S.A. White Martins e estabelece a obrigatoriedade de concessão de novo prazo para a manifestação de vontade dos investidores em aderir ou não ao leilão.
 
 --- TEXTO NORMATIVO ---
 

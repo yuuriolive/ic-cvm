@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 376
 - Data: 11/09/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece normas e procedimentos a serem observados nas operações realizadas em bolsas e mercados de balcão organizado por meio da rede mundial de computadores e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

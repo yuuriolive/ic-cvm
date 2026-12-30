@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 494
 - Data: 30/11/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alteração na estrutura organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 396
 - Data: 10/10/2003
 - Categoria (tag): Companhia , Companhias Abertas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o envio de informações, por companhias abertas, aos cotistas de Fundos Mútuos de Privatização - FGTS e de Clubes de Investimento - FGTS, cujas carteiras sejam compostas exclusivamente por valores mobiliários de sua emissão.
 
 --- TEXTO NORMATIVO ---
 

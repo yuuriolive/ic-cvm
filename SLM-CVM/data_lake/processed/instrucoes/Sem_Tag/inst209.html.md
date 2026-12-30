@@ -1,9 +1,9 @@
 # Instrução CVM nº 209 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 209
-- Data: 
+- Data: 25/03/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, o funcionamento e a administração dos fundos de Investimento em Empresas Emergentes.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 191
 - Data: 15/07/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera e consolida as Instruções CVM 64/87 , 138/91 e 146/91 , institui a unidade monetária contábil, dispõe sobre os procedimentos para elaboração e divulgação das demonstrações contábeis em moeda de capacidade aquisitiva constante, para o pleno atendimento aos Princípios Fundamentais de Contabilidade, e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

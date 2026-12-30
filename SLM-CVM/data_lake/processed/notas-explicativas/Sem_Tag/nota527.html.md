@@ -1,9 +1,9 @@
-# Instrução CVM nº 527 — (Sem Tag)
+# Nota Explicativa CVM nº 527 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 527
+- Norma: Nota Explicativa CVM nº 527
 - Data: 04/10/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 527/11 , que dispõe sobre a divulgação voluntária de informações de natureza não contábil denominadas LAJIDA e LAJIR.
 
 --- TEXTO NORMATIVO ---
 

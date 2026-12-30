@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 02/17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 02/17
-- Data: 
+- Data: 07/06/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização do Sistema Empresas.Net
 
 --- TEXTO NORMATIVO ---
 

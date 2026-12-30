@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 210
 - Data: 13/02/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a forma de apresentação das informações periódicas previstas no art. 16 da Instrução 202/93 .
 
 --- TEXTO NORMATIVO ---
 

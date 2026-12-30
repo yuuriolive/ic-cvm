@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 670
 - Data: 22/09/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários – American Premier Trust e Sra. Viviane Sakamae Stivanello.
 
 --- TEXTO NORMATIVO ---
 

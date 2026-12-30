@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 95
 - Data: 5/07/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria a Comissão Para Desenvolvimento do Mercado de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

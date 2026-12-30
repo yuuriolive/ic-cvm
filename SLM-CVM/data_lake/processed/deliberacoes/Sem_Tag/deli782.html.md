@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 782
 - Data: 25/10/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para dispensar certos requisitos de Fundos de Investimento em Direitos Creditórios Não Padronizados (FIDC-NP).
 
 --- TEXTO NORMATIVO ---
 

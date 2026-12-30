@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 752
 - Data: 15/04/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 734 , de 17 de março de 2015.
 
 --- TEXTO NORMATIVO ---
 

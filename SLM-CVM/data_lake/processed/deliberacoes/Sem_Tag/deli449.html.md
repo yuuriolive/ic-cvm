@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 449
 - Data: 25/09/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delibera exclusão da Deliberação 346/00 de Vicente João Gomes, Sérgio Augusto Gomes Coelho e Valdir Luís Berticelli.
 
 --- TEXTO NORMATIVO ---
 

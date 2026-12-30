@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 03/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 03/15
-- Data: 
+- Data: 04/02/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Obrigatoriedade do pré-registro nas operações com debêntures nos mercados organizados de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

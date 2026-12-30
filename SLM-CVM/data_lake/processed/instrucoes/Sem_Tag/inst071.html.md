@@ -1,9 +1,9 @@
 # Instrução CVM nº 71 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 71
-- Data: 
+- Data: 11/11/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre aplicações de recursos de Fundo Mútuo de Ações no Mercado Futuro de Índices de Ações e operações de empréstimo de ações.
 
 --- TEXTO NORMATIVO ---
 

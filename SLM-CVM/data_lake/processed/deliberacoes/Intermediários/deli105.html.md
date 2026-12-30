@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 105
 - Data: 22/01/1991
 - Categoria (tag): Intermediários
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece normas para a constituição de Sociedades Corretoras e Distribuidoras de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

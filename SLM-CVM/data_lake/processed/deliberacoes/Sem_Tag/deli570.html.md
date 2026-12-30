@@ -1,9 +1,9 @@
 # Deliberação CVM nº 570 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 570
-- Data: 
+- Data: 30/03/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o Programa de Educação Continuada e sobre a necessidade de aprimoramento e treinamento dos auditores independentes em função da adoção do padrão contábil internacional emitido pelo International Accounting Standards Board - IASB.
 
 --- TEXTO NORMATIVO ---
 

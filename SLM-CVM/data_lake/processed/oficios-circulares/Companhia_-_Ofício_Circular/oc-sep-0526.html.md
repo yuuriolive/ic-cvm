@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 05/26 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 05/26
-- Data: 
+- Data: 19/08/2026
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alterações nos Formulários de Informações Trimestrais (ITR) e de Demonstrações Financeiras Padronizadas (DFP).
 
 --- TEXTO NORMATIVO ---
 

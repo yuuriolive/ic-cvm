@@ -1,7 +1,7 @@
 # Resolução CVM nº 68 — Normas Contabeis
 - Órgão: CVM
 - Norma: Resolução CVM nº 68
-- Data: Tue Mar 22 10:00:00 BRT 2022
+- Data: 22/03/2022
 - Categoria (tag): Normas Contabeis
 - Assunto (ementa): Ratifica a incorporação da Decisão 31/10 do Conselho do Mercado Comum (CMC) do MERCOSUL, aprovada no XL CMC de 16 de dezembro de 2010, que trata da Regulamentação Mínima do Mercado de Valores Mobiliários sobre a Elaboração e Divulgação das Demonstrações Financeiras, e revoga a Deliberação CVM nº 659 , de 24 de fevereiro de 2011. (Publicada no DOU de 23.03.2022)
 

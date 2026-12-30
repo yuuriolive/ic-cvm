@@ -1,9 +1,9 @@
-# Instrução CVM nº 475 — (Sem Tag)
+# Nota Explicativa CVM nº 475 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 475
+- Norma: Nota Explicativa CVM nº 475
 - Data: 17/12/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 475/08 , que dispõe sobre a apresentação de informações sobre instrumentos financeiros e divulgação do quadro demonstrativo de análise de sensibilidade.
 
 --- TEXTO NORMATIVO ---
 

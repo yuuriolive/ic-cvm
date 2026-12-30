@@ -1,9 +1,9 @@
 # Deliberação CVM nº 517 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 517
-- Data: 
+- Data: 07/03/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Oferta Pública Irregular de Ações mediante a utilização de publicidade - Mineração Titã Minas S/A.
 
 --- TEXTO NORMATIVO ---
 

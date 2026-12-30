@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 02/21 — Fundos de Investimento Imobiliários , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 02/21
-- Data: 
+- Data: 25/11/2021
 - Categoria (tag): Fundos de Investimento Imobiliários , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Impossibilidade de aquisição de cotas de Sociedades em Conta de Participação ("SCP") por Fundos de Investimento Imobiliário ("FII").
 
 --- TEXTO NORMATIVO ---
 

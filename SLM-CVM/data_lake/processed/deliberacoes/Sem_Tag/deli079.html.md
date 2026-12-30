@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 79
 - Data: 2/06/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga para 02.09.89 o prazo estabelecido no item I da Deliberação 73/89 .
 
 --- TEXTO NORMATIVO ---
 

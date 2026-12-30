@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 744
 - Data: 25/11/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos dos art. 27 da Lei nº 6.385, de 7 de dezembro de 1976 e art. 5º da Instrução CVM nº 483 de 06 de julho de 2010.
 
 --- TEXTO NORMATIVO ---
 

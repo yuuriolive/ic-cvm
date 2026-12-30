@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 02/01 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 02/01
-- Data: 
+- Data: 09/02/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização de Dados Cadastrais e Envio de Aviso de Fato Relevante.
 
 --- TEXTO NORMATIVO ---
 

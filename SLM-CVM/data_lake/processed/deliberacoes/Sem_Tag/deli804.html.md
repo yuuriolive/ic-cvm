@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 804
 - Data: 27/12/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 22 do Comitê de Pronunciamentos Contábeis, que trata de incerteza sobre o tratamento de tributos sobre o lucro.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,7 +1,7 @@
 # Resolução CVM nº 247 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 247
-- Data: Fri Oct 02 19:50:00 BRT 2026
+- Data: 02/10/2026
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera a Resolução CVM nº 60 , de 23 de dezembro de 2021 e a Resolução 175 , de 23 de dezembro de 2023..
 

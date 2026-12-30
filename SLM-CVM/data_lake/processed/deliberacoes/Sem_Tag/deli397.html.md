@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 397
 - Data: 3/07/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Dario Ferreira de Andrade, Daiuzia Maria de Moraes e Silva, Dimas Pereira do Carmo, Francisco das Chagas Filho, Giovane Rodrigues Monteiro, Homero Rocha, Joaquim Savio Maia Pereira, José Raimundo Borgea França, Manoel Azevedo dos Santos Jr., Manoel Pereira do Carmo, Maria Cristina Gomes Basile, Marisa Albertini Silvestrini, Mauricio Villaça Leite de Barros, Ricardo Benedicto Martins, Sonia Maria Correia Sena e Vitória Regia de Jesus não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

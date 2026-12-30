@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 456
 - Data: 23/12/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro provisório para a distribuição junto ao público de certificados de investimento para a produção, distribuição, exibição e infra-estrutura técnica, de obras audiovisuais cinematográficas brasileiras e a liberação dos recursos captados.
 
 --- TEXTO NORMATIVO ---
 

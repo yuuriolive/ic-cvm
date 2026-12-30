@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 728
 - Data: 27/11/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o documento de Revisão de Pronunciamentos Técnicos nº 06 referente aos Pronunciamentos CPC 04, CPC 05, CPC 10, CPC 15, CPC 22, CPC 25, CPC 26, CPC 27, CPC 28, CPC 33, CPC 38, CPC 39 e CPC 46 emitidos pelo Comitê de Pronunciamentos Contábeis.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 216
 - Data: 29/06/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro e o exercício da atividade de auditoria independente no âmbito do mercado de valores mobiliários e revoga a Instrução 204/93 .
 
 --- TEXTO NORMATIVO ---
 

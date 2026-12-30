@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 743
 - Data: 25/11/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do art. 23 da Lei nº 6.385, de 7 de dezembro de 1976 e do art. 3º da Instrução CVM nº 306, de 5 de maio de 1999.
 
 --- TEXTO NORMATIVO ---
 

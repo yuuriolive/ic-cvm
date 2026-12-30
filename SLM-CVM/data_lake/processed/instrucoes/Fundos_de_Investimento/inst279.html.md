@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 279
 - Data: 14/05/1998
 - Categoria (tag): Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS destinados à aquisição de valores mobiliários, com recursos disponíveis da conta vinculada do Fundo de Garantia de Tempo de Serviço - FGTS.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 06/10 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 06/10
-- Data: 
+- Data: 28/06/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova versão do programa para preenchimento e envio do Formulário de Referência – Empresas.net – Versão 2.1.
 
 --- TEXTO NORMATIVO ---
 

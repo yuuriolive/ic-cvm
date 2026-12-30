@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 37
 - Data: 23/08/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a carteira própria de ações mantida por sociedade corretora e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 452
 - Data: 30/04/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre multas cominatórias e revoga a Instrução 273/98 .
 
 --- TEXTO NORMATIVO ---
 

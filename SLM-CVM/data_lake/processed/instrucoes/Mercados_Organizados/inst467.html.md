@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 467
 - Data: 10/04/2008
 - Categoria (tag): Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a aprovação de contratos derivativos admitidos à negociação ou registrados nos mercados organizados de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

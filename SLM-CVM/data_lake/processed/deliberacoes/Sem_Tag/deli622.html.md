@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 622
 - Data: 05/01/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - New Life Corretora de Seguros Ltda. e Srs. Sonia Macedo de Oliveira e José Carlos Cunha de Oliveira.
 
 --- TEXTO NORMATIVO ---
 

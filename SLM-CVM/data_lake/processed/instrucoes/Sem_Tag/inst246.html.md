@@ -1,9 +1,9 @@
 # Instrução CVM nº 246 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 246
-- Data: 
+- Data: 18/03/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 209/94 , que dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de investimento em empresas emergentes.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 188/2021
 - Data: 20/10/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as competências gerais relativas à proteção de dados pessoais na Comissão de Valores Mobiliários –CVM.
 
 --- TEXTO NORMATIVO ---
 

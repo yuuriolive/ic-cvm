@@ -1,9 +1,9 @@
 # Deliberação CVM nº 31 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 31
-- Data: 
+- Data: 18/03/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarece as companhias abertas e demais participantes do MVM acerca dos efeitos a serem considerados na aplicação do Decreto-Lei 2.284/86.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 336
 - Data: 15/05/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 302/99 .
 
 --- TEXTO NORMATIVO ---
 

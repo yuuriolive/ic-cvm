@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 760
 - Data: 22/12/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 09 referente aos Pronunciamentos CPC 02 (R2), CPC 26 (R1), CPC 39 e Interpretação Técnica ICPC 09 (R2) emitidos pelo Comitê de Pronunciamentos Contábeis.
 
 --- TEXTO NORMATIVO ---
 

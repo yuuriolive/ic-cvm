@@ -1,9 +1,9 @@
 # Ofício Circular Anual 2026 CVM/SEP — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular Anual 2026 CVM/SEP
-- Data: 
+- Data: 26/02/2026
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): ASSUNTO: Orientações gerais sobre procedimentos a serem observados pelas companhias abertas, estrangeiras e incentivadas registradas na CVM.
 
 --- TEXTO NORMATIVO ---
 

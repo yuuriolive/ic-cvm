@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 722
 - Data: 24/06/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários – American Business Corporation Shares Brasil Ltda e Sr. Fabio Gustavo Mio Saito.
 
 --- TEXTO NORMATIVO ---
 

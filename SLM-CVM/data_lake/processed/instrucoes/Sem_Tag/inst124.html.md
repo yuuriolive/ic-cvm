@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 124
 - Data: 04/07/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a compensação e liquidação física de operações interpraças.
 
 --- TEXTO NORMATIVO ---
 

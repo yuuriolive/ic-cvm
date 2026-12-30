@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 88
 - Data: 9/05/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estende, em caráter excepcional, o prazo previsto no inciso IV do art. 16 da Instrução 60/87 para a prestação das IANs - exercícios sociais encerrados até 15.03.90.
 
 --- TEXTO NORMATIVO ---
 

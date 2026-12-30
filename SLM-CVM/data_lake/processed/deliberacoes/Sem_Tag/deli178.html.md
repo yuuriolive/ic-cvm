@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 178
 - Data: 13/02/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a divulgação periódica ao mercado da denominação das companhias abertas que não mantiverem atualizado o seu registro de companhia.
 
 --- TEXTO NORMATIVO ---
 

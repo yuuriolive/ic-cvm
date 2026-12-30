@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 50
 - Data: 24/04/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a correção monetária especial de Demonstrações Financeiras Extraordinárias de 28.02.86.
 
 --- TEXTO NORMATIVO ---
 

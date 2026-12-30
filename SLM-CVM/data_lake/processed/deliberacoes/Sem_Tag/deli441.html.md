@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 441
 - Data: 25/06/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera em parte a Deliberação 236/97 que dispõe sobre a Estrutura Organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

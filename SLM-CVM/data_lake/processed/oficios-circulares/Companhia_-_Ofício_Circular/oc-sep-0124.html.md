@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 01/24 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 01/24
-- Data: 
+- Data: 08/01/2024
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Criação de nova categoria no Sistema Empresas.NET - Relatório de Informações Financeiras Relacionadas à Sustentabilidade - Padrão ISSB | Resolução CVM nº 193/23.
 
 --- TEXTO NORMATIVO ---
 

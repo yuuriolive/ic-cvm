@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 745
 - Data: 10/12/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alerta de Oferta de Fundos de Investimento Inexistentes
 
 --- TEXTO NORMATIVO ---
 

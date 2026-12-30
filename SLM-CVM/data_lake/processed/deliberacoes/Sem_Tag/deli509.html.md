@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 509
 - Data: 29/09/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM - Fidelitas Investimentos Ltda., Sr. Fabrizio Domingos Costa Ferreira e Sr. Frederick Domingos Costa Ferreira.
 
 --- TEXTO NORMATIVO ---
 

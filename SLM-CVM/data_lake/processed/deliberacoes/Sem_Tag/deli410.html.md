@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 410
 - Data: 6/11/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera em parte a Deliberação 236/97 que dispõe sobre a Estrutura Organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

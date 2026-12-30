@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 01/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 01/15
-- Data: 
+- Data: 08/01/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Adaptação à Instrução CVM nº 542/13.
 
 --- TEXTO NORMATIVO ---
 

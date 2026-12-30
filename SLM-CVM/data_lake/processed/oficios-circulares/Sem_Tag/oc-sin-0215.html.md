@@ -1,9 +1,9 @@
 # Oficio-Circular CVM/SIN 02/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Oficio-Circular CVM/SIN 02/15
-- Data: 
+- Data: 23/06/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Considerações a respeito da implantação do processo de gestão de liquidez, do papel dos controles internos e da aplicação de testes de estresse.
 
 --- TEXTO NORMATIVO ---
 

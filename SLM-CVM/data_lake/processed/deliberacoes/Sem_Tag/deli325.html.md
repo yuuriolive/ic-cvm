@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 325
 - Data: 30/12/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Gilmar Neves Iendrick não está autorizado, por esta Autarquia, a praticar operações com valores mobiliários em seu próprio nome, bem como manter escritório acessível ao público e sobre o fato de que José Augusto de Souza Filho, Mário Luís Barreto Monteiro, Paulo César da Silva Costa e Sidney Cardoso da Silva não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

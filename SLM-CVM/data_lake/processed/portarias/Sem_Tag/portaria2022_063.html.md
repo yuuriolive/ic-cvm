@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 63/2022 (Revogada)
 - Data: 03/05/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a participação de servidores em eventos e sobre atividades custeadas por terceiros.
 
 --- TEXTO NORMATIVO ---
 

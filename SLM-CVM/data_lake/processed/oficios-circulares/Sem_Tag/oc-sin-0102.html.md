@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 01/02 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 01/02
-- Data: 
+- Data: 18/02/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Envio de documentos em meio eletrônico – Início de operação do novo sistema CVMweb.
 
 --- TEXTO NORMATIVO ---
 

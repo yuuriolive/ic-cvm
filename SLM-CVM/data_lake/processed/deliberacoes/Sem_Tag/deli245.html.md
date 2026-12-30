@@ -1,9 +1,9 @@
 # Deliberação CVM nº 245 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 245
-- Data: 
+- Data: 05/03/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Gallus Agropecuária S/A.
 
 --- TEXTO NORMATIVO ---
 

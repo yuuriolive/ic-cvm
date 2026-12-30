@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 294
 - Data: 30/10/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 287/98 , que dispõe sobre a suspensão e o cancelamento de ofício do registro de companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

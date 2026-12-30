@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 581
 - Data: 29/09/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM 505 , de 27 de setembro de 2011.
 
 --- TEXTO NORMATIVO ---
 

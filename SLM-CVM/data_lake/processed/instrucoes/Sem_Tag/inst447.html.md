@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 447
 - Data: 11/01/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 273/98 .
 
 --- TEXTO NORMATIVO ---
 

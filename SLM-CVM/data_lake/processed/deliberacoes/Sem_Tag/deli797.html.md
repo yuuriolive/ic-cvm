@@ -1,9 +1,9 @@
 # Deliberação CVM nº 797 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 797
-- Data: 
+- Data: 01/08/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspensão de oferta pública de valor mobiliário distribuída com esforços restritos em inobservância ao artigo 10 da Instrução CVM nº 476 de 16 de janeiro de 2009 e proibição temporária de atuação no âmbito de ofertas públicas de distribuição de valores mobiliários amparadas pelo regime específico da mesma Instrução. (Publicada no DOU de 02.08.18)
 
 --- TEXTO NORMATIVO ---
 

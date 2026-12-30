@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 475
 - Data: 30/12/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa o atendimento, por bancos comerciais, caixas econômicas, bancos múltiplos sem carteira de investimento, sociedades de crédito, financiamento e investimento, entidades fechadas de previdência privada e sociedades seguradoras, da condição prevista no inciso I do art. 7º da Instrução 306/99 .
 
 --- TEXTO NORMATIVO ---
 

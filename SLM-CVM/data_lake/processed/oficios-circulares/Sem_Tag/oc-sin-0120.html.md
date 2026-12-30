@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 01/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 01/20
-- Data: 
+- Data: 10/01/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação do art. 103, § 1º, e dos arts. 119, § 7º, c/c o art. 126, todos da Instrução CVM 555.
 
 --- TEXTO NORMATIVO ---
 

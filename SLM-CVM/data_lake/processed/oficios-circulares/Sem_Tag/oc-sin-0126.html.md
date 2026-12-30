@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 01/26 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 01/26
-- Data: 
+- Data: 19/01/2026
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação de dispositivo do Anexo Normativo I da Resolução CVM nº 175 - Fundos de Investimento Financeiro
 
 --- TEXTO NORMATIVO ---
 

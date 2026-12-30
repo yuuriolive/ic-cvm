@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 22
 - Data: 3/06/1985
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao SEP, para o fim de baixar Atos Declaratórios.
 
 --- TEXTO NORMATIVO ---
 

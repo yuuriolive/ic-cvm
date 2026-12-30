@@ -1,9 +1,9 @@
 # Deliberação CVM nº 75 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 75
-- Data: 
+- Data: 30/03/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro de que trata a Instrução 92/88 , das sociedades não enquadradas no parágrafo único do artigo 26 da citada Instrução.
 
 --- TEXTO NORMATIVO ---
 

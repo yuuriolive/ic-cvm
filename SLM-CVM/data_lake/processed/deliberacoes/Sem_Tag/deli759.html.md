@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 759
 - Data: 16/12/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 390 , de 8 de maio de 2001.
 
 --- TEXTO NORMATIVO ---
 

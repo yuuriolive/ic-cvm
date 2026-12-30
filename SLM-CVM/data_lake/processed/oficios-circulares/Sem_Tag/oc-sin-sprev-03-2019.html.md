@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto CVM/SIN/SPREV 03/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto CVM/SIN/SPREV 03/19
-- Data: 
+- Data: 08/02/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre alteração da Resolução CMN nº 3922, de 25 de novembro de 2010, por meio da Resolução CMN nº 4.695, de 27 de novembro de 2018: cumprimento de compromissos de subscrição e manutenção de recursos em fundos de investimentos por cotistas caracterizados como RPPS.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 488
 - Data: 03/10/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento do IBRACON NPC nº 27 sobre Demonstrações Contábeis - Apresentação e Divulgação.
 
 --- TEXTO NORMATIVO ---
 

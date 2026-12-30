@@ -1,9 +1,9 @@
 # Instrução CVM nº 114 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 114
-- Data: 
+- Data: 30/03/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o prazo para pagamento dos resgates de quotas dos fundos mútuos de ações.
 
 --- TEXTO NORMATIVO ---
 

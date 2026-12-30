@@ -1,9 +1,9 @@
-# Instrução CVM nº 092 — (Sem Tag)
+# Nota Explicativa CVM nº 092 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 092
+- Norma: Nota Explicativa CVM nº 092
 - Data: 08/12/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 092/88 , que dispõe sobre o registro e a fiscalização de sociedades beneficiárias de recursos oriundos de incentivos fiscais e sobre a negociação, em Bolsas, dos valores mobiliários de emissão dessas sociedades.
 
 --- TEXTO NORMATIVO ---
 

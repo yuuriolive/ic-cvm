@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 172/2021
 - Data: 14/09/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a descrição das atribuições do cargo de Agente Executivo da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

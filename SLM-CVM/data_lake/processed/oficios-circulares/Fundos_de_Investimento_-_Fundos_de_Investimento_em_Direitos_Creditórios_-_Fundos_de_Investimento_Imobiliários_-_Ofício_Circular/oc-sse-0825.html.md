@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 08/25 — Fundos de Investimento , Fundos de Investimento em Direitos Creditórios , Fundos de Investimento Imobiliários , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 08/25
-- Data: 
+- Data: 17/11/2025
 - Categoria (tag): Fundos de Investimento , Fundos de Investimento em Direitos Creditórios , Fundos de Investimento Imobiliários , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação de dispositivos dos Anexos Normativos II, III e VI à Resolução nº 175.
 
 --- TEXTO NORMATIVO ---
 

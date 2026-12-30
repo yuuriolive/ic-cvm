@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 135
 - Data: 16/11/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as hipóteses de aplicação do rito sumário no processo administrativo.
 
 --- TEXTO NORMATIVO ---
 

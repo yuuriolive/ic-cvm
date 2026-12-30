@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 887
 - Data: 4/05/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 874 , de 30 de setembro de 2021. (Publicada no DOU de 05.05.2023)
 
 --- TEXTO NORMATIVO ---
 

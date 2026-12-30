@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 740
 - Data: 11/11/2015
 - Categoria (tag): Administradores de Carteiras
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova exames para a comprovação de qualificação técnica no processo de obtenção de autorização de administradores de carteiras de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

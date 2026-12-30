@@ -1,9 +1,9 @@
 # Ofício-Circular/CVM/SNC/SEP/N° 01/23 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular/CVM/SNC/SEP/N° 01/23
-- Data: 
+- Data: 13/02/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações quanto a aspectos relevantes a serem observados quando da elaboração e publicação das Demonstrações Contábeis para o exercício social encerrado em 31/12/2022, em face de decisão do STF sobre coisa julgada em matéria tributária.
 
 --- TEXTO NORMATIVO ---
 

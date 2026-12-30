@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 178
 - Data: 13/02/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 171/92 (fundos setoriais de investimento em ações do setor de mineração).
 
 --- TEXTO NORMATIVO ---
 

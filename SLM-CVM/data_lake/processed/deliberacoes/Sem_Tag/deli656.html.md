@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 656
 - Data: 25/01/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 603/09 .
 
 --- TEXTO NORMATIVO ---
 

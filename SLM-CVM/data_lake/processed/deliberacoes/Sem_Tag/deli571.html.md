@@ -1,9 +1,9 @@
 # Deliberação CVM nº 571 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 571
-- Data: 
+- Data: 31/03/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para conceder a dispensa de atendimento ao art. 105 da Instrução 409/04 , e o cancelamento do registro de fundos de investimento, nas hipóteses que especifica.
 
 --- TEXTO NORMATIVO ---
 

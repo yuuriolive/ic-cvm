@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SRE 01/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SRE 01/15
-- Data: 
+- Data: 06/11/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Instrução CVM nº 260/97 – Contrato de Distribuição dos CAV – Intervenientes Limites de Atuação – Assessoramento Administrativo e Financeiro.
 
 --- TEXTO NORMATIVO ---
 

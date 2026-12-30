@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 518
 - Data: 04/04/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - FX-BR Forex Trading, Sr. Carlos Cezar Baú e Sra. Maria do Socorro de Queiroz Fernandes Oliveira.
 
 --- TEXTO NORMATIVO ---
 

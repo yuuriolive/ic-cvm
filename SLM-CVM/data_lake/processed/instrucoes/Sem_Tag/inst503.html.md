@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 503
 - Data: 20/09/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga as Instruções 11/80 ; 16/80 ; 17/81 ; 67/87 ; 74/88 ; 86/88 ; 95/89 ; 111/90 ; 130/90 ; 141/91 ; 143/91 ; 157/91 ; 162/91 ; 175/92 ; 182/92 ; 194/92 ; 217/94 ; 222/94 ; 405/04 ; 407/04 ; 428/06 .
 
 --- TEXTO NORMATIVO ---
 

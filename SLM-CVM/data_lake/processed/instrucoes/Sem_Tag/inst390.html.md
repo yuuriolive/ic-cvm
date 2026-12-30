@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 390
 - Data: 8/07/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a negociação, por companhias abertas, de ações de sua própria emissão, mediante operações com opções.
 
 --- TEXTO NORMATIVO ---
 

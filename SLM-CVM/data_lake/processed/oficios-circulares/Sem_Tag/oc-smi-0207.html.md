@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 02/07 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 02/07
-- Data: 
+- Data: 25/06/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorrogação dos prazos para utilização obrigatória das novas versões dos arquivos do CDA, do Perfil Mensal e do Extrato de informações sobre o Fundo.
 
 --- TEXTO NORMATIVO ---
 

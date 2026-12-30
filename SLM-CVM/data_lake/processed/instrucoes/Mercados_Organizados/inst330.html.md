@@ -1,9 +1,9 @@
 # Instrução CVM nº 330 — Mercados Organizados
 - Órgão: CVM
 - Norma: Instrução CVM nº 330
-- Data: 
+- Data: 17/03/2000
 - Categoria (tag): Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a negociação, em bolsas de valores, de Recibos de Subscrição de ações de emissão de companhias abertas quando houver distribuição simultânea no Brasil e no exterior.
 
 --- TEXTO NORMATIVO ---
 

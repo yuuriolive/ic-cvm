@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 423
 - Data: 28/09/2005
 - Categoria (tag): Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o envio de informações e o registro na CVM dos Fundos de Aposentadoria Programada Individual - FAPI.
 
 --- TEXTO NORMATIVO ---
 

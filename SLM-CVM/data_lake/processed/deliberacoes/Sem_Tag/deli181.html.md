@@ -1,9 +1,9 @@
 # Deliberação CVM nº 181 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 181
-- Data: 
+- Data: 14/03/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a competência para o julgamento em Primeira e Segunda instâncias dos processos atinentes à cobrança da Taxa de Fiscalização.
 
 --- TEXTO NORMATIVO ---
 

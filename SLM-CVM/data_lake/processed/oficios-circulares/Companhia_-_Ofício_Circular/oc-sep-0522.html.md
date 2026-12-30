@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 05/22 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 05/22
-- Data: 
+- Data: 23/11/2022
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Criação de uma categoria específica no Sistema Empresa.NET (ENET) para envio do Relato Integrado - Resolução CVM nº 14/20.
 
 --- TEXTO NORMATIVO ---
 

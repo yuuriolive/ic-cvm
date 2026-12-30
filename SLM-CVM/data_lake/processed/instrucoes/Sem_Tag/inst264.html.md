@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 264
 - Data: 4/07/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 215/94 , facultando aos Fundos Mútuos de Investimento em Ações e aos Fundos Mútuos de Investimento em Ações - Carteira Livre a aplicação de seus recursos em "Depositary Receipts".
 
 --- TEXTO NORMATIVO ---
 

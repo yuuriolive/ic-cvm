@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 04/14 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 04/14
-- Data: 
+- Data: 15/09/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Informações Constantes do Perfil Mensal dos Fundos de Investimento.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Deliberação CVM nº 108 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 108
-- Data: 
+- Data: 07/03/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera, em parte, a Deliberação 83/90 .
 
 --- TEXTO NORMATIVO ---
 

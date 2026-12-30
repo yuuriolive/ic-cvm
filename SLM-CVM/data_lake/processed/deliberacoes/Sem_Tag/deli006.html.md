@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 6
 - Data: 26/07/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Declara a proibição de a instituição responsável pela custódia dispor dos títulos custodiados em proveito próprio.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 565
 - Data: 17/12/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 13 do Comitê de Pronunciamentos Contábeis, que trata da Adoção Inicial da Lei nº 11.638/07.
 
 --- TEXTO NORMATIVO ---
 

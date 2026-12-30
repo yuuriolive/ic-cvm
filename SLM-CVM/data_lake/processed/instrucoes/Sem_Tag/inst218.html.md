@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 218
 - Data: 12/08/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre aplicação de recursos administrados pelas Bolsas de Valores e pelas Empresas de Liquidação e Custódia.
 
 --- TEXTO NORMATIVO ---
 

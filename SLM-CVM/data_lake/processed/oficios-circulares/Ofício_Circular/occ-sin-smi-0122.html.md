@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto CVM/SIN/SMI 01/22 — Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto CVM/SIN/SMI 01/22
-- Data: 
+- Data: 31/01/2022
 - Categoria (tag): Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Compartilhamento regular de informações para fins de prevenção à lavagem de dinheiro, ao financiamento do terrorismo e ao financiamento da proliferação de armas de destruição em massa
 
 --- TEXTO NORMATIVO ---
 

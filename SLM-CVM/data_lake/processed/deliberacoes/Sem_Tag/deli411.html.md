@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 411
 - Data: 12/11/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Alexandre Magno, Anderson José Correia Sena, Arsenio Scherer, Carla Cristina Martinazzo Urbancic, Jorair Fernandes de Moraes, Laudemira Souza Monteiro, Manoel Azevedo dos Santos, Maria da Penha Miguel Ribeiro Scaramal, Menia Rejane Monteiro, Nilson Macedo, Rita Bernadete Carvalho Pampolha, Roberto Gonçalves Vellozo, Sueli da Silva e Victor Luiz Leite Pastana não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 194
 - Data: 14/08/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa do registro de que trata o art. 19 da Lei 6.385/76, no caso que especifica.
 
 --- TEXTO NORMATIVO ---
 

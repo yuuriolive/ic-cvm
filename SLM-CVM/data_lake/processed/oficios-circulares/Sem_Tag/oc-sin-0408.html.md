@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 04/08 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 04/08
-- Data: 
+- Data: 25/11/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização cadastral do encerramento do exercício social de fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

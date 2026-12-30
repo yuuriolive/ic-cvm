@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 532
 - Data: 29/01/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Relações com Investidores Institucionais para conceder autorização para transferência de ativos entre investidores não residentes, no âmbito da Resolução CMN nº 2.689/00.
 
 --- TEXTO NORMATIVO ---
 

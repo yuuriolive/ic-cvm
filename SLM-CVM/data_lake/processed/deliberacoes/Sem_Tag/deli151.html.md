@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 151
 - Data: 3/09/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa a aplicação da condição estabelecida no inciso I, do artigo 6º da Instrução 82/88 .
 
 --- TEXTO NORMATIVO ---
 

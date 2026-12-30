@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 714
 - Data: 19/09/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 18 do Comitê de Pronunciamentos Contábeis, que trata dos custos de remoção de estéril ( stripping ) de mina de superfície na fase de produção.
 
 --- TEXTO NORMATIVO ---
 

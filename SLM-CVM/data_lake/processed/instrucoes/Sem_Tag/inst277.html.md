@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 277
 - Data: 8/05/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 249/96 .
 
 --- TEXTO NORMATIVO ---
 

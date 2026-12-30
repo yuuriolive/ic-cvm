@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 01/24 — Fundos de Investimento Imobiliários
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 01/24
-- Data: 
+- Data: 22/02/2024
 - Categoria (tag): Fundos de Investimento Imobiliários
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alterações na Lei nº 8.668, de 25 de junho de 1993, promovidas pela Lei nº 14.754, de 12 de dezembro de 2023.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 173
 - Data: 30/09/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga para 31.12.94 o prazo previsto na Instrução 216/94 , para os auditores independentes - pessoa jurídica adaptarem os respectivos contratos sociais.
 
 --- TEXTO NORMATIVO ---
 

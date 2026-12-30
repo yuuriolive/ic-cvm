@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 281
 - Data: 4/06/1998
 - Categoria (tag): Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro de distribuição pública de debêntures por companhias securitizadoras de créditos financeiros.
 
 --- TEXTO NORMATIVO ---
 

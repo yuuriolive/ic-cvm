@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 648
 - Data: 14/12/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a regulamentação do disposto no Decreto nº 7.259, de 10 de agosto de 2010.
 
 --- TEXTO NORMATIVO ---
 

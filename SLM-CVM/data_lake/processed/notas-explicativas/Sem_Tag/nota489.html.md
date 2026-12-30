@@ -1,9 +1,9 @@
-# Instrução CVM nº 489 — (Sem Tag)
+# Nota Explicativa CVM nº 489 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 489
+- Norma: Nota Explicativa CVM nº 489
 - Data: 14/01/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 489/11 , que dispõe sobre a elaboração e divulgação das Demonstrações Financeiras dos Fundos de Investimento em Direitos Creditórios – FIDC e dos Fundos de Investimento em Cotas de Fundos de Investimento em Direitos Creditórios – FIC-FIDC, regidos pela Instrução CVM 356/01 , dos Fundos de Investimento em Direitos Creditórios no âmbito do Programa de Incentivo à Implementação de Projetos de Interesse Social – FIDC-PIPS, regidos pela Instrução CVM 399/03 e dos Fundos de Investimento em Direitos Creditórios Não Padronizados – FIDC-NP, regidos pela Instrução CVM 444/06 .
 
 --- TEXTO NORMATIVO ---
 

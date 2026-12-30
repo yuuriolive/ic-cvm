@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 32
 - Data: 30/09/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Uso da Internet em ofertas de valores mobiliários e na intermediação de operações.
 
 --- TEXTO NORMATIVO ---
 

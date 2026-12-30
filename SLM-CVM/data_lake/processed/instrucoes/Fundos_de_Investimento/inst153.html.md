@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 153
 - Data: 24/07/1991
 - Categoria (tag): Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de ações incentivadas previstos no art. 18 da Lei nº 8.167/91.
 
 --- TEXTO NORMATIVO ---
 

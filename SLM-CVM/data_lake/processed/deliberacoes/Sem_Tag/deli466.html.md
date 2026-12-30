@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 466
 - Data: 26/12/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a prestação do Exame de Qualificação Técnica para fins de registro como Auditor Independente na Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 623
 - Data: 5/05/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM nº 481 , de 17 de dezembro de 2009. (Publicada no DOU de 06.05.2020)
 
 --- TEXTO NORMATIVO ---
 

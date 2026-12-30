@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 01/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 01/18
-- Data: 
+- Data: 12/01/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos acerca do investimento, pelos fundos de investimento regulados pela Instrução CVM 555/14, em criptomoedas.
 
 --- TEXTO NORMATIVO ---
 

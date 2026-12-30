@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 546
 - Data: 04/08/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para conceder autorização para negociação privada de ativos detidos por fundos de investimento, nos moldes do art. 110, I, e em exceção às disposições dos arts. 12 e 64, VI, da Instrução 409/04 .
 
 --- TEXTO NORMATIVO ---
 

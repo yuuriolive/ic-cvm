@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 519
 - Data: 26/01/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera artigos da Instrução 28/83 .
 
 --- TEXTO NORMATIVO ---
 

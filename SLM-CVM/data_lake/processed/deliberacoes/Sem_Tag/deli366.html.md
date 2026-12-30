@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 366
 - Data: 10/11/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para proceder ao registro de investidores não residentes, na forma prevista na Resolução do Conselho Monetário Nacional n° 2.689/00 e na Instrução 325/00 .
 
 --- TEXTO NORMATIVO ---
 

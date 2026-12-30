@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/14 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/14
-- Data: 
+- Data: 27/06/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorrogação de prazo para envio de informações e documentos periódicos de fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

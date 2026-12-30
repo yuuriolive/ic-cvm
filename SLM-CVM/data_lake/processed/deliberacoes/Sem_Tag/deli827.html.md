@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 827
 - Data: 21/08/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Convalida e extingue colegiados. (Publicada no DOU de 22.08.2019)
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto CVM/SIN/SRPC 06/23 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto CVM/SIN/SRPC 06/23
-- Data: 
+- Data: 10/07/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre a aplicação das regras de desenquadramento passivo previstas na Resolução CMN nº 4.963, de 2021, relativas à classificação de risco de crédito dos ativos presentes nos fundos de investimento com recursos de RPPS e ao prazo para desinvestimentos que podem afetar as decisões de alocação de outros investidores.
 
 --- TEXTO NORMATIVO ---
 

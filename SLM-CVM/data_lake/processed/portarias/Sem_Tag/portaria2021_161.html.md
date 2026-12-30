@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 161/2021
 - Data: 31/08/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o Programa de Recompensas e o Pacote de Benefícios para Gestores da Comissão de Valores Mobiliários - CVM.
 
 --- TEXTO NORMATIVO ---
 

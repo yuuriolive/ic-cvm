@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 571
 - Data: 25/11/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM nº 472 , de 31 de outubro de 2008, e da Instrução CVM nº 400 , de 29 de dezembro de 2003.
 
 --- TEXTO NORMATIVO ---
 

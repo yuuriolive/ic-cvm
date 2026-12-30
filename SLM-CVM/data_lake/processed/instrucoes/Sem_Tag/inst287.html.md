@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 287
 - Data: 7/08/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a suspensão e o cancelamento de ofício do registro de companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

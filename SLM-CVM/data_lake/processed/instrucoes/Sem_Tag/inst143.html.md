@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 143
 - Data: 18/04/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a corretagem de debêntures e nota promissória de que trata a Instrução 134/90 , negociadas em Bolsa de Valores.
 
 --- TEXTO NORMATIVO ---
 

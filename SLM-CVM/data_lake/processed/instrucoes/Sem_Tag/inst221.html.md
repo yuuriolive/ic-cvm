@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 221
 - Data: 22/09/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a liquidação física e financeira das operações realizadas em Bolsa de Valores.
 
 --- TEXTO NORMATIVO ---
 

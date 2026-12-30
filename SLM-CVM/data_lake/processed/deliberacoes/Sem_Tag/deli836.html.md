@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 836
 - Data: 10/12/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 14 referente aos Pronunciamentos Técnicos CPC 03 (R2), CPC 04 (R1), CPC 06 (R2), CPC 09, CPC 10 (R1), CPC 11, CPC 15 (R1), CPC 20 (R1), CPC 21 (R1), CPC 23 (R1), CPC 25, CPC 26 (R1), CPC 27, CPC 28, CPC 29, CPC 32, CPC 37 (R1), CPC 46, CPC 47, CPC 48, às Interpretações Técnicas ICPC 01 (R1), ICPC 16, ICPC 17, ICPC 18, ICPC 21 e à Orientação OCPC 05 emitidos pelo Comitê de Pronunciamentos Contábeis - CPC.
 
 --- TEXTO NORMATIVO ---
 

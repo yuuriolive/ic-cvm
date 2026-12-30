@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 40
 - Data: 11/10/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Os CriptoAtivos e o Mercado de Valores Mobiliários
 
 --- TEXTO NORMATIVO ---
 

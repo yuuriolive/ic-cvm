@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 684
 - Data: 30/08/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 40(R1) do Comitê de Pronunciamentos Contábeis, que trata de Instrumentos Financeiros: Evidenciação.
 
 --- TEXTO NORMATIVO ---
 

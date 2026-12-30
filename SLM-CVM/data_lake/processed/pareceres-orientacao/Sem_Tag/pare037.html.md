@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 37
 - Data: 22/09/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Recepção dos conceitos de representação verdadeira e apropriada ( true and fair view ) e da primazia da essência sobre a forma no ordenamento contábil brasileiro.
 
 --- TEXTO NORMATIVO ---
 

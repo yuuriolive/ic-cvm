@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 13
 - Data: 15/10/1981
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Reserva de Reavaliação.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 02/2019 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 02/2019
-- Data: 
+- Data: 27/02/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelos emissores e intermediários em ofertas públicas de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

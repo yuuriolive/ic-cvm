@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 41
 - Data: 21/08/2023
 - Categoria (tag): Parecer de Orientação
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): As Sociedades Anônimas do Futebol (SAF) e o Mercado de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

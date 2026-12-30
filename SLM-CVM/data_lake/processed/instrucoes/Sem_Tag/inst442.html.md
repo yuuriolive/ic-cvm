@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 442
 - Data: 08/12/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 356/01 e 400/03 .
 
 --- TEXTO NORMATIVO ---
 

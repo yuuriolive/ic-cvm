@@ -1,7 +1,7 @@
 # Resolução CVM nº 87 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 87
-- Data: Thu Mar 31 12:00:00 BRT 2022
+- Data: 31/03/2022
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera e determina a republicação da Resolução CVM nº 59 , de 22 de dezembro de 2021.
 

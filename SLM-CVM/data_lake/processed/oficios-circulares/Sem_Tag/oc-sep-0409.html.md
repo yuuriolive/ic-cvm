@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 04/09 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 04/09
-- Data: 
+- Data: 30/06/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova versão (9.2) do Sistema ITR/DFP/IAN (CVMWIN).
 
 --- TEXTO NORMATIVO ---
 

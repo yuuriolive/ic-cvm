@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 09/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 09/15
-- Data: 
+- Data: 17/12/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta os representantes de investidores não residentes sobre os padrões XML para envio de informações mensais em atendimento à Instrução CVM 560/15.
 
 --- TEXTO NORMATIVO ---
 

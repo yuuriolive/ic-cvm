@@ -1,9 +1,9 @@
 # Deliberação CVM nº 751 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 751
-- Data: 
+- Data: 28/03/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência à Superintendência de Registro de Valores Mobiliários – SRE para conceder dispensas à observância dos limites de que trata o artigo 15 da Instrução CVM nº 361 , de 5 de março de 2002, nas ofertas públicas de aquisição de ações para saída dos segmentos especiais de negociação de valores mobiliários da BM&FBovespa.
 
 --- TEXTO NORMATIVO ---
 

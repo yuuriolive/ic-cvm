@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 01/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 01/19
-- Data: 
+- Data: 11/01/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação quanto a aspectos relevantes a serem observados na elaboração das Demonstrações Financeiras para o exercício social encerrado em 31.12.2018
 
 --- TEXTO NORMATIVO ---
 

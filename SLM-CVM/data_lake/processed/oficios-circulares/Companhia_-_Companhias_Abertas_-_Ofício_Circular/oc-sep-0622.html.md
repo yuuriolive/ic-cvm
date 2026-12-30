@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 06/22 — Companhia , Companhias Abertas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 06/22
-- Data: 
+- Data: 29/12/2022
 - Categoria (tag): Companhia , Companhias Abertas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Criação de novas associações no Sistema Empresas.NET.
 
 --- TEXTO NORMATIVO ---
 

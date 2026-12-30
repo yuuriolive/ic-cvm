@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 239
 - Data: 11/10/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a prestação de informação das posições detidas pelos fundos de investimento que especifica.
 
 --- TEXTO NORMATIVO ---
 

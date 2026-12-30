@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 858
 - Data: 18/06/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Situação anormal de mercado em infração ao artigo 8°, caput, combinado com o inciso II do artigo 2°, ambos da Instrução CVM nº 588, de 13 de julho de 2017 e ao inciso III do artigo 4º da Deliberação CVM nº 749, de 15 de janeiro de 2016. (Publicada no DOU de 19.06.2020)
 
 --- TEXTO NORMATIVO ---
 

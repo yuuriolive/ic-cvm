@@ -1,7 +1,7 @@
 # Resolução CVM nº 25 — Companhia
 - Órgão: CVM
 - Norma: Resolução CVM nº 25
-- Data: Tue Mar 30 15:42:00 BRT 2021
+- Data: 30/03/2021
 - Categoria (tag): Companhia
 - Assunto (ementa): Dispõe sobre regra transitória para aplicação do disposto no art. 124, § 1º, II da Lei nº 6.404, de 15 de dezembro de 1976. (Publicada no DOU de 31.03.2021)
 

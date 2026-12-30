@@ -1,9 +1,9 @@
 # Instrução CVM nº 560 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 560
-- Data: 
+- Data: 27/03/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro, as operações e a divulgação de informações de investidor não residente no País.
 
 --- TEXTO NORMATIVO ---
 

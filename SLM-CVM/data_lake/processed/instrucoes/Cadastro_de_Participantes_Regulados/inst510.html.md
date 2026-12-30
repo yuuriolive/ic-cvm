@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 510
 - Data: 5/12/2011
 - Categoria (tag): Cadastro de Participantes Regulados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o cadastro de participantes do mercado de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

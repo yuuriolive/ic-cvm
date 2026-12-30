@@ -1,9 +1,9 @@
 # Deliberação CVM nº 243 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 243
-- Data: 
+- Data: 28/01/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral de que a Rioinvest Consultoria Empreendimentos e Participações Ltda., Gilson Braga Júnior e René Fleury Chiletto, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

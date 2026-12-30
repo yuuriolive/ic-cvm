@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 305
 - Data: 05/05/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre as demonstrações contábeis dos fundos de investimento em títulos e valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

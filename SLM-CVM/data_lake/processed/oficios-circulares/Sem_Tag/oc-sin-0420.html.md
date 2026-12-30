@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 04/20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 04/20
-- Data: 
+- Data: 27/02/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aquisição de ativos financeiros no exterior e divulgação de informações publicitárias de fundos de investimento
 
 --- TEXTO NORMATIVO ---
 

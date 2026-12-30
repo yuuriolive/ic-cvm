@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 557
 - Data: 12/11/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 09 do Comitê de Pronunciamentos Contábeis, que trata da Demonstração do Valor Adicionado.
 
 --- TEXTO NORMATIVO ---
 

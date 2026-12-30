@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 260
 - Data: 9/04/1997
 - Categoria (tag): Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a emissão e distribuição de certificados de investimento para a produção, distribuição, exibição e infra-estrutura técnica de obras audiovisuais cinematográficas brasileiras.
 
 --- TEXTO NORMATIVO ---
 

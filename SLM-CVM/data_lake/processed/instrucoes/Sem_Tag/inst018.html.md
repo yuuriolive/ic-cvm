@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 18
 - Data: 17/11/1981
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre hipótese de infração grave para efeito de aplicação de penalidades dos incisos I a VI do art. 11 da Lei nº 6.385, de 7 de dezembro de 1976.
 
 --- TEXTO NORMATIVO ---
 

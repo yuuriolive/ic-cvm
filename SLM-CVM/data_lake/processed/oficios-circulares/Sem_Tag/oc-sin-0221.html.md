@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 02/21 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 02/21
-- Data: 
+- Data: 23/02/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações quanto aos elementos mínimos que devem compor as atividades de compliance e o Relatório de Conformidade previstos nos arts. 19 a 22 da Instrução CVM 558.
 
 --- TEXTO NORMATIVO ---
 

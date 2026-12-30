@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 326
 - Data: 11/02/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 302/99 , 303/99 e 304/99 .
 
 --- TEXTO NORMATIVO ---
 

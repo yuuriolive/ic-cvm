@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 119
 - Data: 21/05/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera em parte a Deliberação 83/90 .
 
 --- TEXTO NORMATIVO ---
 

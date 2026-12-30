@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 02/24 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 02/24
-- Data: 
+- Data: 15/02/2024
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Melhorias no Sistema Empresas.Net.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 05/06 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 05/06
-- Data: 
+- Data: 04/08/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novo padrão de arquivo para balancetes de fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

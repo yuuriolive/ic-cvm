@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 139
 - Data: 11/12/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a correção monetária das informações trimestrais.
 
 --- TEXTO NORMATIVO ---
 

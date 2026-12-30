@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 328
 - Data: 18/02/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 223/94 , que dispõe sobre a emissão de opções não padronizadas ("Warrants").
 
 --- TEXTO NORMATIVO ---
 

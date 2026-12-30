@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 258
 - Data: 22/01/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Acrescenta parágrafo ao art. 1º da Instrução 215/94 .
 
 --- TEXTO NORMATIVO ---
 

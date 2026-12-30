@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 42
 - Data: 28/02/1985
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Regulamenta a prestação de informações relativas às negociações com ações realizadas no Mercado Secundário de Balcão.
 
 --- TEXTO NORMATIVO ---
 

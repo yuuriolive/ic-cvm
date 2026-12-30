@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 5
 - Data: 22/05/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Considera irregular as emissões de certificados de depósitos de valores mobiliários por instituições não autorizadas pela CVM.
 
 --- TEXTO NORMATIVO ---
 

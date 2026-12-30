@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 693
 - Data: 08/11/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 35(R2) do Comitê de Pronunciamentos Contábeis, que trata de demonstrações separadas.
 
 --- TEXTO NORMATIVO ---
 

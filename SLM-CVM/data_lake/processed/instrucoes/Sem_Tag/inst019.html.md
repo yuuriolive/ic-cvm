@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 19
 - Data: 11/01/1981
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o mercado futuro de ações.
 
 --- TEXTO NORMATIVO ---
 

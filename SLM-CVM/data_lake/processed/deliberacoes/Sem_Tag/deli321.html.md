@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 321
 - Data: 19/11/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Ernesto José Miola, Elizabeth Charlote Miola, Lindamir Antônia Schacht, Antônio Clênio Mirandolli, Evanês de Ávila Falcão, Wagner Oseas Oliveira dos Anjos e Elizeu dos Santos não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

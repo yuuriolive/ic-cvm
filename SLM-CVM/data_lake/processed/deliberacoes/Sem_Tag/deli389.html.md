@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 389
 - Data: 8/05/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Colocação irregular de Contratos de Investimento Coletivo - CIC, de emissão da Bawman Agropecuária e Comercial S/A, no mercado de valores mobiliários, sem o competente registro previsto na Lei 10.198/01 e na Instrução 296/98 .
 
 --- TEXTO NORMATIVO ---
 

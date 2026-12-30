@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 136
 - Data: 23/10/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os limites vinculados ao volume de exportações das cias. emissoras de debêntures com cláusula de variação cambial.
 
 --- TEXTO NORMATIVO ---
 

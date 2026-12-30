@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 126
 - Data: 04/07/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o art. 11 e parágrafos da Instrução 117/90 (carteira própria das sociedades corretoras).
 
 --- TEXTO NORMATIVO ---
 

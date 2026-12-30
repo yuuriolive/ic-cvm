@@ -1,9 +1,9 @@
 # Oficio Circular CVM SIN Nº 01 / 2016 — (Sem Tag)
 - Órgão: CVM
 - Norma: Oficio Circular CVM SIN Nº 01 / 2016
-- Data: 
+- Data: 04/02/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorrogação de Prazo para Envio dos Documentos Mensais dos Fundos de Investimento – Posição de Janeiro de 2016
 
 --- TEXTO NORMATIVO ---
 

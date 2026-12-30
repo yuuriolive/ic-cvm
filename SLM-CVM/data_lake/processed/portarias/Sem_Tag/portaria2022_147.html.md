@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 147/2022 (Revogada)
 - Data: 18/11/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece os critérios e procedimentos de funcionamento do Programa de Gestão para o desenvolvimento de atividades funcionais no exterior em regime de teletrabalho integral, excepcionalmente.
 
 --- TEXTO NORMATIVO ---
 

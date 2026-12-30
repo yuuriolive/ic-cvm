@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 106
 - Data: 26/10/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre carteira própria de valores mobiliários das sociedades distribuidoras e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

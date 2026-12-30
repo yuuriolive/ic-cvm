@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 32
 - Data: 14/05/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera em parte a Estrutura Organizacional interna da CVM.
 
 --- TEXTO NORMATIVO ---
 

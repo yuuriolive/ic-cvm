@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 07/25 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 07/25
-- Data: 
+- Data: 12/12/2025
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Assunto: Sistema Empresas.Net - Associação para envio de Termo de Emissão de Nota Comercial
 
 --- TEXTO NORMATIVO ---
 

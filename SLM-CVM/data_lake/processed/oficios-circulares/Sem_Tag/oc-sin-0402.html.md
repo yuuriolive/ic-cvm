@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 04/02 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 04/02
-- Data: 
+- Data: 10/07/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Informações aos Cotistas.
 
 --- TEXTO NORMATIVO ---
 

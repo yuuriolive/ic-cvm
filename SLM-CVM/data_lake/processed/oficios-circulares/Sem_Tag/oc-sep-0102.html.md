@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 01/02 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 01/02
-- Data: 
+- Data: 12/03/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização de cadastro.
 
 --- TEXTO NORMATIVO ---
 

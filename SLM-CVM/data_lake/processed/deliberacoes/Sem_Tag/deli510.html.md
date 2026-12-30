@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 510
 - Data: 18/10/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 463/03 .
 
 --- TEXTO NORMATIVO ---
 

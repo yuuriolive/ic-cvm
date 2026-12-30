@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 01/25 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 01/25
-- Data: 
+- Data: 05/02/2025
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novas associações para envio dos mapas de votação - Sistema Empresas.Net.
 
 --- TEXTO NORMATIVO ---
 

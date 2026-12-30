@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 05/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 05/12
-- Data: 
+- Data: 01/10/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova versão do Sistema Empresas.net – Versão 6.0.
 
 --- TEXTO NORMATIVO ---
 

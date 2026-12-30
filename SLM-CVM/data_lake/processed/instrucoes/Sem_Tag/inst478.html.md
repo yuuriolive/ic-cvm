@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 478
 - Data: 11/09/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 472/08 , que dispõe sobre a constituição, a administração, o funcionamento, a oferta pública de distribuição de cotas e a divulgação de informações dos Fundos de Investimento Imobiliário - FII.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 609
 - Data: 22/12/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 37 do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial das normas internacionais de contabilidade.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 05/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 05/19
-- Data: 
+- Data: 26/04/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Funcionalidade de Transformação de Fundos 555 em fundos estruturados e implantação de melhorias em determinados campos no sistema SGF
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 249
 - Data: 8/04/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensar do registro de distribuição secundária, previsto na Instrução 88/88 , a venda das ações da EPTE - Empresa Paulista de Transmissão de Energia Elétrica S/A.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 481
 - Data: 17/12/2009
 - Categoria (tag): Companhia , Companhias Abertas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre informações e pedidos públicos de procuração para exercício do direito de voto em assembléias de acionistas.
 
 --- TEXTO NORMATIVO ---
 

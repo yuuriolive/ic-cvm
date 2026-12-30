@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 407
 - Data: 10/05/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 405/04 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 35
 - Data: 18/07/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao SMI para autorizar a constituição de clube de investimento com número superior a 150 pessoas.
 
 --- TEXTO NORMATIVO ---
 

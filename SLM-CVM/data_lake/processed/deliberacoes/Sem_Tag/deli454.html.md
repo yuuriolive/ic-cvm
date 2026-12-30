@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 454
 - Data: 10/10/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Luiz Antonio Lisboa Soares, Francisco Assis Gorski, Renato de Medeiros Botteselle, Rubem Putten Scherer Júnior, Fabrício Taschetto, Juarez José Castilhos Peixoto e Siegbert Ribeiro Chang Ching Thing não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

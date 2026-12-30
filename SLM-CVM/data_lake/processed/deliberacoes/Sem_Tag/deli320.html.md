@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 320
 - Data: 11/11/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a suspensão dos registros de distribuição secundária e de oferta pública voluntária de compra de ações emitidas por Companhia Paulista de Força e Luz - CPFL, e estabelece a obrigatoriedade de concessão de novo prazo para a manifestação de vontade dos investidores em aderir ou não aos leilões.
 
 --- TEXTO NORMATIVO ---
 

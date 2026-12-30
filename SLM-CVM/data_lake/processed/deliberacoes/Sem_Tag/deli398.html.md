@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 398
 - Data: 17/07/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Claudinei Treyman, Deise Maria de Mello Leal, Ednéia Marchesini, Luciane do Pilar Alves Wolff, Marcelo José Predis dos Santos, Reginaldo de Albuquerque Santos, Rodrigo Araújo Ferreira, Rozimary Santos Dias, Salustiano Pereira Magalhães Filho, Vilma Dantas da Silva Damasceno e Zilma Maria do Carmo Fonseca não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

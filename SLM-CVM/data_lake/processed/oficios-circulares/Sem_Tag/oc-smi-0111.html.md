@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 01/11 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 01/11
-- Data: 
+- Data: 11/04/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Supervisão de Agente Autônomo de Investimento.
 
 --- TEXTO NORMATIVO ---
 

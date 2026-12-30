@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 19
-- Data: 
+- Data: 30/09/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 013/80 , que dispõe sobre o aumento de capital por subscrição de ações e registro de distribuição de ações mediante subscrição pública, de que tratam os artigos 82 e 170, da Lei n° 6.404, de 15.12.76.
 
 --- TEXTO NORMATIVO ---
 

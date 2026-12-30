@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 270
 - Data: 23/01/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro de companhia emissora de títulos ou contratos de investimento coletivo e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

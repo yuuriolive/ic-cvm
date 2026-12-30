@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 696
 - Data: 13/12/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 18(R2) do Comitê de Pronunciamentos Contábeis, que trata de investimento em coligada, em controlada e empreendimento controlado em conjunto.
 
 --- TEXTO NORMATIVO ---
 

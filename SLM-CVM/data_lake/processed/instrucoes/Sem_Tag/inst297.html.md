@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 297
 - Data: 18/12/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre normas e procedimentos relativos à suspensão de negociação com valores mobiliários nos mercados secundários.
 
 --- TEXTO NORMATIVO ---
 

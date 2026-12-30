@@ -1,9 +1,9 @@
 # Deliberação CVM nº 906 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 906
-- Data: 
+- Data: 11/03/2026
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispensa requisitos normativos para a constituição, funcionamento e divulgação de informações de fundos de investimento constituídos no âmbito do Programa de Mobilização de Capital Privado Externo e Proteção Cambial – Programa Eco Invest Brasil, instituído pela Lei nº 14.995, de 10 de outubro de 2024.
 
 --- TEXTO NORMATIVO ---
 

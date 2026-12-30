@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 2
 - Data: 04/05/1978
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o regime das publicações ordenadas pela Lei nº 6.404/76.
 
 --- TEXTO NORMATIVO ---
 

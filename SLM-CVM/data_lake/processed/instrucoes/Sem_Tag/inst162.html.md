@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 162
 - Data: 11/09/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o critério de composição e diversificação das carteiras do fundo de privatização - capital estrangeiro e do fundo de privatização - CP.
 
 --- TEXTO NORMATIVO ---
 

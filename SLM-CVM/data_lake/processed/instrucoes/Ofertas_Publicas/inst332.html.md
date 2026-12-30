@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 332
 - Data: 4/04/2000
 - Categoria (tag): Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a emissão e negociação de certificados de depósito de valores mobiliários - BDRs com lastro em valores mobiliários de emissão de companhias abertas, ou assemelhadas, com sede no exterior e revoga a Instrução 255/96 .
 
 --- TEXTO NORMATIVO ---
 

@@ -1,7 +1,7 @@
 # Resolução CVM nº 230 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 230
-- Data: Wed Jun 18 18:00:00 BRT 2025
+- Data: 18/06/2025
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera as Resoluções CVM nº 215 e 216 , ambas de 29 de outubro de 2024.
 

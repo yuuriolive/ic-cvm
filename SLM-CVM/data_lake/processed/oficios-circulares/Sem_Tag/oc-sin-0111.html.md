@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 01/11 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 01/11
-- Data: 
+- Data: 10/02/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorrogação excepcional de prazo para envio dos documentos mensais de fundos de investimento regulados pela Instrução 409/2004, relativos ao mês de fevereiro de 2011.
 
 --- TEXTO NORMATIVO ---
 

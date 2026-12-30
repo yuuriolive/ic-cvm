@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 102/2022 (Revogada)
 - Data: 14/07/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece os procedimentos a serem observados pela Comissão de Valores Mobiliários - CVM e por seus regulados nos processos sancionadores, de supervisão ou correlatos em relação à categorização de processos ou documentos quanto ao nível de acesso.
 
 --- TEXTO NORMATIVO ---
 

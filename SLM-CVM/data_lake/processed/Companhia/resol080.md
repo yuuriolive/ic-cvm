@@ -1,7 +1,7 @@
 # Resolução CVM nº 80 — Companhia
 - Órgão: CVM
 - Norma: Resolução CVM nº 80
-- Data: Tue Mar 29 09:30:00 BRT 2022
+- Data: 29/03/2022
 - Categoria (tag): Companhia
 - Assunto (ementa): Dispõe sobre o registro e a prestação de informações periódicas e eventuais dos emissores de valores mobiliários admitidos à negociação em mercados regulamentados de valores mobiliários.
 

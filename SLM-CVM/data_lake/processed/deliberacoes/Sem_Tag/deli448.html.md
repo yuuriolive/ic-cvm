@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 448
 - Data: 24/09/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Lúcio Heleno Rodrigues de Resende não está autorizado, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

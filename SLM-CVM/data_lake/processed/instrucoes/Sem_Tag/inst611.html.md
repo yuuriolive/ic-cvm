@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 611
 - Data: 15/08/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM nº 308 , de 14 de maio de 1999. (Publicada no DOU de 16.08.19)
 
 --- TEXTO NORMATIVO ---
 

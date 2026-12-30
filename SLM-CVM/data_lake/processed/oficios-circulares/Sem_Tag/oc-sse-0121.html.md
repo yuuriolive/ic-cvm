@@ -1,9 +1,9 @@
 # Ofício-Circular nº 01/2021/CVM/SSE — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular nº 01/2021/CVM/SSE
-- Data: 
+- Data: 12/08/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova versão do Informe Anual de Fundos de Investimento Imobiliário
 
 --- TEXTO NORMATIVO ---
 

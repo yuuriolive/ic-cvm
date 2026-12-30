@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 262
 - Data: 2/05/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza a inclusão do seguro de crédito como garantia de operações nas Bolsas de Valores e Bolsas de Futuros.
 
 --- TEXTO NORMATIVO ---
 

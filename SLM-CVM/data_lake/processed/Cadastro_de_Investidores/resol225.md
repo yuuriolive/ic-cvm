@@ -1,7 +1,7 @@
 # Resolução CVM nº 225 — Cadastro de Investidores
 - Órgão: CVM
 - Norma: Resolução CVM nº 225
-- Data: Fri Dec 27 10:00:00 BRST 2024
+- Data: 27/12/2024
 - Categoria (tag): Cadastro de Investidores
 - Assunto (ementa): Estabelece, em caráter experimental, o Cadastro de Acesso de investidores.
 

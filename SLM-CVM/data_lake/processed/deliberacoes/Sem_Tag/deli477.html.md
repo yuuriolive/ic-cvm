@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 477
 - Data: 2/02/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a estrutura organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

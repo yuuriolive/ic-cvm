@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 4/2022
 - Data: 04/01/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o controle de acesso e permanência de pessoas nas dependências da sede da Comissão de Valores Mobiliários no Rio de Janeiro.
 
 --- TEXTO NORMATIVO ---
 

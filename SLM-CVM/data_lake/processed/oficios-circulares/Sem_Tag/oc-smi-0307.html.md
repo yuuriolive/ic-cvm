@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 03/07 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 03/07
-- Data: 
+- Data: 28/08/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Emissão de extrato e cobrança de taxa de transferência de ações escriturais.
 
 --- TEXTO NORMATIVO ---
 

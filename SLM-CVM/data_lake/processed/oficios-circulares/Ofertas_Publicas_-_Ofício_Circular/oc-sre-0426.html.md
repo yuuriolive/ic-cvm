@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 04/26 — Ofertas Publicas , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 04/26
-- Data: 
+- Data: 18/08/2026
 - Categoria (tag): Ofertas Publicas , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novas orientações sobre requerimentos de registro automático de ofertas públicas de distribuição de valores mobiliários: (i) ofertas submetidas à análise prévia de entidade autorreguladora, nos termos da Resolução CVM nº 160/2022; e (ii) ofertas de emissores não registrados, nos termos das Resoluções CVM nsº 160/22 e 232/2025 (Regime FÁCIL).
 
 --- TEXTO NORMATIVO ---
 

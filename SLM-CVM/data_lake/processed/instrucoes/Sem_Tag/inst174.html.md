@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 174
 - Data: 06/02/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a negociação em bolsas de valores de carteiras selecionadas de ações.
 
 --- TEXTO NORMATIVO ---
 

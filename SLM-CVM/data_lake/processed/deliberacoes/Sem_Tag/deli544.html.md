@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 544
 - Data: 29/07/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Agente BR Sociedade Corretora de Câmbio Ltda. e Sr. Tulio Vinicius Vertullo.
 
 --- TEXTO NORMATIVO ---
 

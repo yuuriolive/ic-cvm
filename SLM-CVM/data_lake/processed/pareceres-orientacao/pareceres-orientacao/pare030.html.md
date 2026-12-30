@@ -1,9 +1,9 @@
 # Parecer de Orientação CVM nº 30 — pareceres-orientacao
 - Órgão: CVM
 - Norma: Parecer de Orientação CVM nº 30
-- Data: 
+- Data: 30/09/1996
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): nteligência do § 1º do art. 100 da Lei 6.404/76. Fornecimentos de certidões dos assentamentos constantes dos livros mencionados nos números I a IV do art. 100.
 
 --- TEXTO NORMATIVO ---
 

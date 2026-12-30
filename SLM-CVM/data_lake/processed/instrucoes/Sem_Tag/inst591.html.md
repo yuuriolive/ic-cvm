@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 591
 - Data: 26/10/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM nº 308 , de 14 de maio de 1999.
 
 --- TEXTO NORMATIVO ---
 

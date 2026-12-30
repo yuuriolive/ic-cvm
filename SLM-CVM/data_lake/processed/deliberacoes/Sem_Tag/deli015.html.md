@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 15
 - Data: 17/01/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Reserva de Reavaliação.
 
 --- TEXTO NORMATIVO ---
 

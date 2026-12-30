@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 151
 - Data: 10/07/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o inciso I do art. 40 da Instrução 148/91 (fundos mútuos de investimento em ações).
 
 --- TEXTO NORMATIVO ---
 

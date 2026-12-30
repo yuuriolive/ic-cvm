@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 02/22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 02/22
-- Data: 
+- Data: 07/04/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aos Administradores de Fundos de Investimento regulados pelas Instruções CVM 279, 359 e 423, esclarecimentos sobre a entrada em vigor de nova versão do Sistema de Gestão de Fundos de Investimento ("SGF")
 
 --- TEXTO NORMATIVO ---
 

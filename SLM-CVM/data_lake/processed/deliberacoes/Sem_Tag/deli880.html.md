@@ -1,9 +1,9 @@
 # Deliberação CVM nº 880 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 880
-- Data: 
+- Data: 08/03/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Oferta pública de valores mobiliários sem os competentes registros previstos na Lei nº 6.385, de 7 de dezembro de 1976 e na Instrução CVM nº 400, de 29 de dezembro de 2003. (Publicada no DOU de 09.03.2022)
 
 --- TEXTO NORMATIVO ---
 

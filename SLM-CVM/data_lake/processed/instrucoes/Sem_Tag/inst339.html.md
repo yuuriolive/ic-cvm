@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 339
 - Data: 21/06/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 279/98 e 280/98 , que dispõem sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS e Clubes de Investimento - FGTS.
 
 --- TEXTO NORMATIVO ---
 

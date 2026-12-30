@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/05 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/05
-- Data: 
+- Data: 14/02/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Informa que o padrão de arquivo XML para o documento "Extrato de Informações sobre o Fundo" encontra-se disponível para consulta na página da CVM na Internet e estabelece prazo para apresentação desse documento.
 
 --- TEXTO NORMATIVO ---
 

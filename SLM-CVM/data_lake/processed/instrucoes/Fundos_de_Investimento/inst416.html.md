@@ -1,9 +1,9 @@
 # Instrução CVM nº 416 — Fundos de Investimento
 - Órgão: CVM
 - Norma: Instrução CVM nº 416
-- Data: 
+- Data: 29/03/2005
 - Categoria (tag): Fundos de Investimento
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece prazo para adaptação da carteira dos fundos de investimento extramercado.
 
 --- TEXTO NORMATIVO ---
 

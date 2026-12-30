@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 191
 - Data: 16/05/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece procedimentos a serem observados pelas instituições administradoras de Fundos Mútuos de Ações que incorporaram os antigos Fundos de Investimento Incentivados do Decreto-Lei 157/67.
 
 --- TEXTO NORMATIVO ---
 

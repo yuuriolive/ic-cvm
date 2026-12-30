@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 02/09 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 02/09
-- Data: 
+- Data: 17/08/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre o Cadastro de Clientes.
 
 --- TEXTO NORMATIVO ---
 

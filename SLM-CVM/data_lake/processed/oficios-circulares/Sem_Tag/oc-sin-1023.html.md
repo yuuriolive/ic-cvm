@@ -1,9 +1,9 @@
 # Ofício-Circular nº 10/2023/CVM/SIN — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular nº 10/2023/CVM/SIN
-- Data: 
+- Data: 28/12/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Exposição a risco de capital dos fundos de investimento financeiros
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Nota Explicativa CVM nº 26
 - Data: 15/04/1982
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 022/82 , que dispõe sobre o envio de Informações Anuais à CVM por parte das companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 261
 - Data: 4/06/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Retifica a Deliberação 252/98 , que tratou da prestação irregular de serviços de administração de carteira de valores mobiliários por parte de instituição não credenciada na CVM.
 
 --- TEXTO NORMATIVO ---
 

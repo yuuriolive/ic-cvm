@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 59
 - Data: 22/12/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a obrigatoriedade de elaboração e publicação da demonstração das mutações do patrimônio líquido pelas companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

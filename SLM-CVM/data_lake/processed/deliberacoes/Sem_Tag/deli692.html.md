@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 692
 - Data: 08/11/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 30(R1) do Comitê de Pronunciamentos Contábeis, que trata de receitas.
 
 --- TEXTO NORMATIVO ---
 

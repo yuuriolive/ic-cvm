@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 394
 - Data: 22/07/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a possibilidade de negociações privadas com valores mobiliários por parte dos Fundos de Investimento regulados pela CVM e destinados, exclusivamente, a investidores qualificados, e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

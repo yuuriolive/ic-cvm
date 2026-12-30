@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 203
 - Data: 7/12/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre divulgação, pelas bolsas de valores, de informações referentes ao mercado de opções.
 
 --- TEXTO NORMATIVO ---
 

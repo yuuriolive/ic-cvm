@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN-SPREV 01/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN-SPREV 01/18
-- Data: 
+- Data: 22/08/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação aos diretores responsáveis pela Administração e Gestão de Fundos de Investimento acerca do recebimento de aplicação de recursos de cotistas caracterizados como Regimes Próprios de Previdência Social.
 
 --- TEXTO NORMATIVO ---
 

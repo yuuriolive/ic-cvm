@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 383
 - Data: 3/02/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a redação do inciso III do art. 21 da Instrução 382/03 .
 
 --- TEXTO NORMATIVO ---
 

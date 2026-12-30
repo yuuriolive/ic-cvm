@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 506
 - Data: 27/09/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 301/99 .
 
 --- TEXTO NORMATIVO ---
 

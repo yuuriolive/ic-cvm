@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 733
 - Data: 23/12/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 07 referente aos Pronunciamentos CPC 18, CPC 35 e CPC 37 emitidos pelo Comitê de Pronunciamentos Contábeis.
 
 --- TEXTO NORMATIVO ---
 

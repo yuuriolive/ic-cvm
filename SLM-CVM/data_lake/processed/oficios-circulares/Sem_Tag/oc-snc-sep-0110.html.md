@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC/SEP 01/10 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC/SEP 01/10
-- Data: 
+- Data: 31/03/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre a apresentação dos Formulários de Informações Trimestrais – ITR e Demonstrações Financeiras Intermediárias durante o ano de 2010.
 
 --- TEXTO NORMATIVO ---
 

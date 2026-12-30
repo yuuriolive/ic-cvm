@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 01/07 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 01/07
-- Data: 
+- Data: 12/06/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novos padrões de arquivos de informações de Fundos de Investimento.
 
 --- TEXTO NORMATIVO ---
 

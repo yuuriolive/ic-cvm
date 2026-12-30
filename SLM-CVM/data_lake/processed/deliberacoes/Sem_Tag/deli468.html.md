@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 468
 - Data: 07/07/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece os procedimentos a serem observados nas hipóteses de substituição dos membros do Colegiado.
 
 --- TEXTO NORMATIVO ---
 

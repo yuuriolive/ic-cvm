@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 403
 - Data: 30/01/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a contratação de terceiros para a prestação de serviços, diretamente pelos Fundos de Investimento Financeiro-FIFs; nos Fundos de Aplicação em Cotas de Fundos de Investimento Financeiro-FAQ-FIF; nos Fundos de Investimento no Exterior - FIEX e nos Fundos de Investimentos em Títulos e Valores Mobiliários - FITVM.
 
 --- TEXTO NORMATIVO ---
 

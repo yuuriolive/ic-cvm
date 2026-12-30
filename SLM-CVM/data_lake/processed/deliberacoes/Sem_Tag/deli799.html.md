@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 799
 - Data: 27/08/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Estrutura Organizacional da CVM. (Publicada no DOU de 28.08.18)
 
 --- TEXTO NORMATIVO ---
 

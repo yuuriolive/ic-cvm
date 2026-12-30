@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 580
 - Data: 15/09/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM nº 472 , de 31 de outubro de 2008.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 803
 - Data: 21/12/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários por parte de pessoa não autorizada pela CVM, nos termos do art. 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 598, de 03 de maio de 2018.
 
 --- TEXTO NORMATIVO ---
 

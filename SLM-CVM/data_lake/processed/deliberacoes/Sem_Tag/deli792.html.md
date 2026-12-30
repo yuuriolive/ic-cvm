@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 792
 - Data: 4/05/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 757 , de 24 de novembro de 2016, que estabelece o Sistema Integrado de Gestão de Riscos da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

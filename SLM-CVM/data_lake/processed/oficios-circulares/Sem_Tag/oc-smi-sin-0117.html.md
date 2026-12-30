@@ -1,9 +1,9 @@
 # Ofício-circular CVM/SMI-SIN 01/17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-circular CVM/SMI-SIN 01/17
-- Data: 
+- Data: 31/01/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta sobre a Instrução CVM 582, que alterou a Instrução CVM 555. Os administradores de fundos de investimentos que pretendam atuar como escrituradores de cotas devem solicitar autorização, até 22/05/2017, para atuar como escrituradores de valores mobiliários em conformidade com as regras previstas na Instrução CVM 543.
 
 --- TEXTO NORMATIVO ---
 

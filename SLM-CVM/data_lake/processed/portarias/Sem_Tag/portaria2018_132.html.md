@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 132/2018
 - Data: 13/09/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a concessão de diárias e passagens no âmbito da Comissão de Valores Mobiliários - CVM.
 
 --- TEXTO NORMATIVO ---
 

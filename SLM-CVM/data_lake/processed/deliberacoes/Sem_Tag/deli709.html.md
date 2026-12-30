@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 709
 - Data: 02/05/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Orientação Técnica OCPC 06 do CPC, que trata da apresentação de informações financeiras pro forma .
 
 --- TEXTO NORMATIVO ---
 

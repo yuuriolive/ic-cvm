@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 02/2023 — Companhia
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 02/2023
-- Data: 
+- Data: 29/12/2023
 - Categoria (tag): Companhia
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Sistema Empresas.Net | Atualização do Plano de Contas para Seguradoras (Formulário de Informações Trimestrais – ITR e Formulário de Demonstrações Financeiras Padronizadas – DFP)
 
 --- TEXTO NORMATIVO ---
 

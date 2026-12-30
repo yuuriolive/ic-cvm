@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 415
 - Data: 22/02/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Acrescenta dispositivos à Instrução 209/94 .
 
 --- TEXTO NORMATIVO ---
 

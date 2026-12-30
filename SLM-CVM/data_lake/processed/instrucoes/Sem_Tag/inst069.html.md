@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 69
 - Data: 8/09/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Disciplina a divulgação de Informações na Aquisição de Ações com Direito a Voto de companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

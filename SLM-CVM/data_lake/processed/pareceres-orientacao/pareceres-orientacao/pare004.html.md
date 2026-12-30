@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 4
 - Data: 01/10/1979
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aspectos da Lei 6.404/76 aplicáveis à adequação das demonstrações financeiras.
 
 --- TEXTO NORMATIVO ---
 

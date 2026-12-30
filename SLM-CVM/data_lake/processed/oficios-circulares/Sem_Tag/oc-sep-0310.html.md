@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 03/10 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 03/10
-- Data: 
+- Data: 12/03/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre o preenchimento do Formulário de Referência.
 
 --- TEXTO NORMATIVO ---
 

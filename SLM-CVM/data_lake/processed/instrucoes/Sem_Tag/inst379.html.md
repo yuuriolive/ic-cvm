@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 379
 - Data: 12/11/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a obrigatoriedade de prestação de informações sobre operações com valores mobiliários à CVM, pelas bolsas de valores, pelas bolsas de mercadorias e futuros, pelas entidades do mercado de balcão organizado e pelas câmaras de compensação e liquidação de operações com valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

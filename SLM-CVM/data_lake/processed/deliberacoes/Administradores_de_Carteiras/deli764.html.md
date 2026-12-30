@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 764
 - Data: 04/04/2017
 - Categoria (tag): Administradores de Carteiras
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece critérios para dispensar as sociedades seguradoras, resseguradores, entidades abertas de previdência privada, entidades fechadas de previdência complementar e instituições financeiras do registro de administrador de carteira de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

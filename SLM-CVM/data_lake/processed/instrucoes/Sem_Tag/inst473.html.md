@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 473
 - Data: 4/11/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga as Instruções 85/88 ; 90/88 ; 98/89 ; 109/89 ; 147/91 ; 172/92 ; 183/92 ; 195/92 ; 226/94 ; 230/95 ; 234/95 ; 289/98 ; 357/01 ; 374/02 ; 377/02 ; 378/02 ; 394/03 ; 410/04 e 447/07 .
 
 --- TEXTO NORMATIVO ---
 

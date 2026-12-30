@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 232
 - Data: 10/02/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre publicações adicionais às ordenadas pela Lei 6.404/76.
 
 --- TEXTO NORMATIVO ---
 

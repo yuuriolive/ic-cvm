@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 630
 - Data: 16/06/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a prorrogação de prazo previsto na Deliberação 570/09 , que trata do Programa de Educação Continuada dos auditores independentes.
 
 --- TEXTO NORMATIVO ---
 

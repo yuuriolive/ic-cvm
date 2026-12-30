@@ -1,7 +1,7 @@
 # Resolução CVM nº 226 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 226
-- Data: Thu Mar 06 16:00:00 BRT 2025
+- Data: 06/03/2025
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera as Resoluções CVM nº 17 , de 9 de fevereiro de 2021, CVM nº 60 , de 23 de dezembro de 2021, CVM nº 80 , de 29 de março de 2022, CVM nº 88 , de 27 de abril de 2022, e CVM nº 160 , de 13 de julho de 2022.
 

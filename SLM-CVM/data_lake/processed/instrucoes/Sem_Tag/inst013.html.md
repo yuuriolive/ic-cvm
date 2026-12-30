@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 13
 - Data: 30/09/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre aumento de capital por subscrição de ações e registro de distribuição de ações mediante subscrição pública, de que tratam os art.s 82 e 170 da Lei nº 6404 de dezembro de 1976.
 
 --- TEXTO NORMATIVO ---
 

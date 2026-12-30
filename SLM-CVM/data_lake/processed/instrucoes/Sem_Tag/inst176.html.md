@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 176
 - Data: 06/02/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 167/91 , que estabelece critérios e orientações sobre procedimentos a serem adotados no registro da correção monetária prevista na Lei nº 8.200/91 e no Decreto nº 332/91.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 669
 - Data: 21/09/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o inciso I da Deliberação 549/08 .
 
 --- TEXTO NORMATIVO ---
 

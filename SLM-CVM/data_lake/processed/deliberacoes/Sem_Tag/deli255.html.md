@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 255
 - Data: 20/05/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determinar que Paulo Jorge Coury Júnior suspenda imediatamente a oferta de venda de ações de emissão da RIOTUR - Empresa de Turismo do Município do Rio de Janeiro S/A.
 
 --- TEXTO NORMATIVO ---
 

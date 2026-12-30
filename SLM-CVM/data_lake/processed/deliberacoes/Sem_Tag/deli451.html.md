@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 451
 - Data: 10/10/2002
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Alciwagney Oliveira e Silva, Angenor Sampaio da Silva, Francisco Raimundo Lopes Rabelo, Jurandir da Silva Santos, Marconi Freire Coelho e Ronaldo Braz e Silva não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI/SIN 03/14 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI/SIN 03/14
-- Data: 
+- Data: 28/05/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Comunicados publicados pelo GAFI/FATF.
 
 --- TEXTO NORMATIVO ---
 

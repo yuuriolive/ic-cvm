@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 67
 - Data: 11/10/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria o Conselho do Mercado de Capitais (CONSEC)/CVM.
 
 --- TEXTO NORMATIVO ---
 

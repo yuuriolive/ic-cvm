@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 674
 - Data: 26/10/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Powerinvest Negócios & Participações Ltda., Sr. Marcos Antônio Lopes e Sra. Carla Cristiane Moretti Lopes.
 
 --- TEXTO NORMATIVO ---
 

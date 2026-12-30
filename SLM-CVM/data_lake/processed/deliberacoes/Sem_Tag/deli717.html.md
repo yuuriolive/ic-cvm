@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 717
 - Data: 17/12/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Documento de Revisão de Interpretações Técnicas nº 01 referente às Interpretações Técnicas ICPC 03, ICPC 07, ICPC 13, ICPC 14 e ICPC 16 emitidas pelo Comitê de Pronunciamentos Contábeis.
 
 --- TEXTO NORMATIVO ---
 

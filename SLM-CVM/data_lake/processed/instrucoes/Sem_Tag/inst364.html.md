@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 364
 - Data: 5/05/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 306/99 , que dispõe sobre a administração de carteira de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

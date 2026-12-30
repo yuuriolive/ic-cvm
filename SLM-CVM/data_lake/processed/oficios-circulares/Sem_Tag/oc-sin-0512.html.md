@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 05/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 05/12
-- Data: 
+- Data: 07/11/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação para fundos de investimento em índices de mercado que investem em fundos de índices internacionais.
 
 --- TEXTO NORMATIVO ---
 

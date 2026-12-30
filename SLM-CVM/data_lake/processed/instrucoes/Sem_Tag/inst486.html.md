@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 486
 - Data: 17/11/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Acrescenta artigo à Instrução 467/08 .
 
 --- TEXTO NORMATIVO ---
 

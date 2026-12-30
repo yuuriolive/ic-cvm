@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 121
 - Data: 6/06/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre operações destinadas a formar mercado para ações em bolsas de valores e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

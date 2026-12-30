@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 352
 - Data: 25/08/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecer aos participantes do mercado de valores mobiliários e ao público em geral que a Deliberação 304/99 perdeu sua eficácia em virtude do credenciamento da Sagitta Administração e Participações Ltda. Marcos Pinheiro de Andrade como administradores de carteira, através dos Atos Declaratórios 5.637/99 e 5.638/99.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 613
 - Data: 22/12/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 03 do Comitê de Pronunciamentos Contábeis, que trata de aspectos complementares das operações de arrendamento mercantil.
 
 --- TEXTO NORMATIVO ---
 

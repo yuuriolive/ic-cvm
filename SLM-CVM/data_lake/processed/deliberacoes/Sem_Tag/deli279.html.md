@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 279
 - Data: 17/09/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a Deliberação 277/98 que suspendeu a venda e a distribuição dos títulos ou contratos de investimento coletivo da Embrapek - Empresa Brasileira H de Pecuária de Corte Ltda. e/ou da Embrapek Agropecuária S/A.
 
 --- TEXTO NORMATIVO ---
 

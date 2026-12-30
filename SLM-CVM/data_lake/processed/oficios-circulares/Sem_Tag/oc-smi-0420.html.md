@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 04/2020 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 04/2020
-- Data: 
+- Data: 30/07/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Melhores práticas para suprir seus clientes com informações acerca de operações de empréstimo de ações
 
 --- TEXTO NORMATIVO ---
 

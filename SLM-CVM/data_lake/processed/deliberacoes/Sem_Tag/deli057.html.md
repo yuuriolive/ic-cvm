@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 57
 - Data: 2/12/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o item IV da Deliberação 32/86 .
 
 --- TEXTO NORMATIVO ---
 

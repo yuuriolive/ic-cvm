@@ -1,9 +1,9 @@
 # Instrução CVM nº 429 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 429
-- Data: 
+- Data: 22/03/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Institui o registro automático de ofertas públicas de distribuição de valores mobiliários nas hipóteses que especifica, e altera as Instruções 155/91 e 400/03 .
 
 --- TEXTO NORMATIVO ---
 

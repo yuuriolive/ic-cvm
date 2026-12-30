@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 277
 - Data: 28/08/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Empresa Brasileira H de Pecuária de Corte Ltda. e/ou da Embrapek Agropecuária S/A.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 578
 - Data: 30/08/2016
 - Categoria (tag): Fundos de Investimento , Fundos de Investimento em Participações
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Participações.
 
 --- TEXTO NORMATIVO ---
 

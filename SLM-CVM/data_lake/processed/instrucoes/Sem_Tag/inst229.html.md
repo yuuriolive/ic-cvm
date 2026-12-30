@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 229
 - Data: 16/01/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o cancelamento do registro de que trata o art. 21 da Lei 6.385/76.
 
 --- TEXTO NORMATIVO ---
 

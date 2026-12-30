@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 134
 - Data: 17/09/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Transfere para Brasília-DF, a partir desta data, a GNC.
 
 --- TEXTO NORMATIVO ---
 

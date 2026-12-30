@@ -1,9 +1,9 @@
 # Ofício-Circular/CVM/SNC/SEP 02/26 — Auditor Independente , Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício-Circular/CVM/SNC/SEP 02/26
-- Data: 
+- Data: 27/08/2026
 - Categoria (tag): Auditor Independente , Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre a aplicação da Resolução CVM nº 244/2026, que alterou a Resolução CVM nº 193/2023.
 
 --- TEXTO NORMATIVO ---
 

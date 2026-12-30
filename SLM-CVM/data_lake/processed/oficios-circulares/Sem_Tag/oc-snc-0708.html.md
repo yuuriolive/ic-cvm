@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC 07/08 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC 07/08
-- Data: 
+- Data: 03/04/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Deveres e Obrigações dos Auditores Independentes com relação aos Fundos de Investimentos.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Instrução CVM nº 433 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 433
-- Data: 
+- Data: 05/06/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 260/97 .
 
 --- TEXTO NORMATIVO ---
 

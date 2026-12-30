@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 254
 - Data: 20/05/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral de que a P. R. Corretora e Consultoria Ltda., Rogério Silva de Sousa e Maria do Nascimento Coury, e o procurador da empresa, Paulo Jorge Coury Júnior, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

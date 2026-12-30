@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 39
 - Data: 7/11/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM nº 32 , de 16 de março de 1984, que dispõe sobre o registro de companhia para negociação de seus valores em Bolsa de Valores ou no Mercado de Balcão.
 
 --- TEXTO NORMATIVO ---
 

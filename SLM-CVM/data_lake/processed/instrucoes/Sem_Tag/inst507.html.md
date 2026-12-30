@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 507
 - Data: 29/09/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 400/03 .
 
 --- TEXTO NORMATIVO ---
 

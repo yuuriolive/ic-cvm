@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SRE 03/25 — Cadastro de Participantes Regulados , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SRE 03/25
-- Data: 
+- Data: 30/09/2025
 - Categoria (tag): Cadastro de Participantes Regulados , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelas instituições intermediárias nos requerimentos de registro como coordenador de ofertas públicas de distribuição de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

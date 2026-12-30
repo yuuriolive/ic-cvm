@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 03/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 03/19
-- Data: 
+- Data: 28/02/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelas companhias abertas, estrangeiras e incentivadas.
 
 --- TEXTO NORMATIVO ---
 

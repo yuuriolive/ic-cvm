@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 590
 - Data: 11/09/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução CVM nº 358 , de 3 de janeiro de 2002 e da Instrução CVM nº 461 , de 23 de outubro de 2007.
 
 --- TEXTO NORMATIVO ---
 

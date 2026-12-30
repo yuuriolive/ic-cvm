@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 63
 - Data: 4/05/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao SIN para autorizar o exercício das atividades de consultor e analista de valores mobiliários e de administrador de carteira de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

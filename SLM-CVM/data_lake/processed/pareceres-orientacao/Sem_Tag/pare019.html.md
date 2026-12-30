@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 19
 - Data: 09/05/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Inteligência do art. 161, § 4º, letra “a”, da Lei 6.404/76, que trata das normas para constituição do Conselho Fiscal.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Instrução CVM nº 485 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 485
-- Data: 
+- Data: 01/09/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 457/07 , que dispõe sobre a elaboração e divulgação das demonstrações financeiras consolidadas, com base no padrão contábil internacional emitido pelo International Accounting Standards Board - IASB.
 
 --- TEXTO NORMATIVO ---
 

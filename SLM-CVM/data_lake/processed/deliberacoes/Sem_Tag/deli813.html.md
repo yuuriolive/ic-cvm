@@ -1,9 +1,9 @@
 # Deliberação CVM nº 813 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 813
-- Data: 
+- Data: 26/03/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários sem os competentes registros previstos na Lei nº 6.385, de 7 de dezembro de1976, na Instrução CVM nº 400, de 29 de dezembro de 2003 e na Instrução CVM nº 480, de 7 de dezembro de 2009. (Publicada no DOU de 27.03.19)
 
 --- TEXTO NORMATIVO ---
 

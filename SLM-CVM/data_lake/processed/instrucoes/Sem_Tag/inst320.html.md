@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 320
 - Data: 6/12/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 319/99 que dispõe sobre as operações de incorporação, fusão e cisão envolvendo companhia aberta.
 
 --- TEXTO NORMATIVO ---
 

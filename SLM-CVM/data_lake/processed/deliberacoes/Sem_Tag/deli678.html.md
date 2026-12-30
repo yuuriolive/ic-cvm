@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 678
 - Data: 12/01/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - ACOMPANY CAPITAL & INVESTIMENTOS e Sr. MOACIR CHAVES JUNIOR.
 
 --- TEXTO NORMATIVO ---
 

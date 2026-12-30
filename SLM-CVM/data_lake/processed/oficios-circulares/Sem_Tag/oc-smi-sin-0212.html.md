@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI/SIN 02/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI/SIN 02/12
-- Data: 
+- Data: 09/08/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização de comunicações previstas pela Instrução CVM nº 301/99.
 
 --- TEXTO NORMATIVO ---
 

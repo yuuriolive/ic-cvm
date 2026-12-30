@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 507
 - Data: 10/07/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o Procedimento Administrativo-Fiscal relativo à Taxa de Fiscalização do mercado de valores mobiliários instituída pela Lei nº 7.940/89.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 121
 - Data: 13/06/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Superintendente de Relações com os Investidores para autorizar a administração de carteiras de valores mobiliários mantidas no País por investidores institucionais estrangeiros.
 
 --- TEXTO NORMATIVO ---
 

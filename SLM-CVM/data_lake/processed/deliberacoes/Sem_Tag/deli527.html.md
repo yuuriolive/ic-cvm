@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 527
 - Data: 30/10/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 01 do Comitê de Pronunciamentos Contábeis - CPC sobre Redução ao Valor Recuperável de Ativos.
 
 --- TEXTO NORMATIVO ---
 

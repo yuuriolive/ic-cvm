@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 110
 - Data: 28/12/1989
 - Categoria (tag): Taxas/Débitos/Restituições
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o recolhimento da taxa de fiscalização dos mercados de títulos e valores mobiliários instituída pela Lei 7.940/89, de 20 de dezembro de 1989.
 
 --- TEXTO NORMATIVO ---
 

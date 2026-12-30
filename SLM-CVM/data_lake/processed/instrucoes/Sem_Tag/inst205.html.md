@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 205
 - Data: 14/01/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, o funcionamento e a administração dos fundos de investimento imobiliário.
 
 --- TEXTO NORMATIVO ---
 

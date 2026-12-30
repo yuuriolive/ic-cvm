@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 116
 - Data: 26/04/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Constitui grupo de trabalho para colaborar com a CVM no desenvolvimento dos estudos e elaboração dos projetos normativos referentes ao Fundo Agro-Pastoril.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 318
 - Data: 15/10/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 286/98 , que dispõe sobre alienação de ações de propriedade de pessoas jurídicas de direito público e de entidades controladas direta ou indiretamente pelo Poder Público e dispensa os registros de que tratam os arts. 19 e 21 da Lei nº 6.385/76.
 
 --- TEXTO NORMATIVO ---
 

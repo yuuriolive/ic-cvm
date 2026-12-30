@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 01/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 01/13
-- Data: 
+- Data: 28/02/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos a serem observados pelas companhias abertas e estrangeiras.
 
 --- TEXTO NORMATIVO ---
 

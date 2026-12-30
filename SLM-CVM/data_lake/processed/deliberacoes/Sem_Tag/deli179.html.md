@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 179
 - Data: 16/02/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao SMI com o fim de baixar Atos Declaratórios.
 
 --- TEXTO NORMATIVO ---
 

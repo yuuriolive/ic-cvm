@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 283
 - Data: 10/07/1998
 - Categoria (tag): Mercados Organizados
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os mercados de liquidação futura.
 
 --- TEXTO NORMATIVO ---
 

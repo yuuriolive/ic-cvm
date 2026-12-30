@@ -1,9 +1,9 @@
 # Deliberação CVM nº 848 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 848
-- Data: 
+- Data: 25/03/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga determinados prazos com vencimento no exercício de 2020 previstos em regulamentação editada pela CVM, bem como o término do período de vacância da Instrução CVM nº 617 , de 5 de dezembro de 2019, dispõe sobre a suspensão dos prazos dos processos administrativos sancionadores, de que trata a Medida Provisória n° 928, de 2020, enquanto perdurar o estado de calamidade de que trata o Decreto Legislativo nº 6, de 2020, e promove alterações temporárias na Instrução CVM nº 476 , de 16 de janeiro de 2009 e na Instrução CVM nº 566 , de 31 de julho de 2015.
 
 --- TEXTO NORMATIVO ---
 

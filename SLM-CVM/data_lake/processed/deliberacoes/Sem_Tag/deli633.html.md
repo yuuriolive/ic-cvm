@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 633
 - Data: 6/07/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova exames para a comprovação de qualificação técnica no processo de credenciamento de analistas de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 28 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 28
-- Data: 
+- Data: 08/02/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 031/84 , que dispõe acerca da divulgação e do uso de informações sobre ato ou fato relevante relativo às companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

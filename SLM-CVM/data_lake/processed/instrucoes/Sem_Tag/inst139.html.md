@@ -1,9 +1,9 @@
 # Instrução CVM nº 139 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 139
-- Data: 
+- Data: 08/03/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o § 1º e inclui o § 7º do art. 6º da Instrução 36/84 (mercados futuros, a termo e de opções).
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 06/22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 06/22
-- Data: 
+- Data: 20/06/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação do art. 14, II, da Instrução CVM nº 359, de 22 de janeiro de 2002
 
 --- TEXTO NORMATIVO ---
 

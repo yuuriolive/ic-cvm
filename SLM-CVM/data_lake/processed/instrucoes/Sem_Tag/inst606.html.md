@@ -1,9 +1,9 @@
 # Instrução CVM nº 606 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 606
-- Data: 
+- Data: 25/03/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM nº 555 , de 17 de dezembro de 2014. (Publicada no DOU de 26.03.19)
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 12
 - Data: 19/05/1981
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atribui aos Diretores designados relatores dos inquéritos administrativos da CVM competência para apreciar o pedido de provas formuladas na defesa do acusado, bem como presidir as diligências necessárias à sua produção.
 
 --- TEXTO NORMATIVO ---
 

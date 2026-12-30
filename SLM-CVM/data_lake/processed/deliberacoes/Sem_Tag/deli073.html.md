@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 73
 - Data: 2/02/1989
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro de que trata a Instrução 92/88 , das sociedades não enquadradas no parágrafo único do artigo 26 da citada Instrução.
 
 --- TEXTO NORMATIVO ---
 

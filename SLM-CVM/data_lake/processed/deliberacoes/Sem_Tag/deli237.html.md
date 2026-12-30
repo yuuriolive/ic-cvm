@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 237
 - Data: 16/01/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o prazo previsto na Deliberação 234/97 para a apresentação de informações dos aumentos de capital mediante subscrição particular de ações e subscrições particulares dos demais valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

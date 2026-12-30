@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SNC 01/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SNC 01/15
-- Data: 
+- Data: 18/03/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Tornar pública a decisão do Colegiado de 17/3/2015 sobre a distribuição de resultados de Fundos de Investimento Imobiliário.
 
 --- TEXTO NORMATIVO ---
 

@@ -31,8 +31,8 @@ ACERVO = DOCS_RAIZ / "resolucoes"
 SAIDA = ROOT / "data_lake" / "processed"
 
 # regexes para puxar os campos do cabeçalho "## Metadados"
-RE_EMENTA = re.compile(r"\*\*Epígrafe\s*/\s*Ementa:\*\*\s*(.+)")
-RE_DATA = re.compile(r"\*\*Data \(sistema do site\):\*\*\s*(.+)")
+RE_EMENTA = re.compile(r"\*\*Ep[íi]grafe\s*/\s*Ementa:\*\*\s*(.+)")
+RE_DATA = re.compile(r"\*\*Data\s*\([^)]+\):\*\*\s*(.+)")
 RE_TAG = re.compile(r"\*\*Tag\(s\):\*\*\s*(.+)")
 RE_TITULO = re.compile(r"^#\s*(.+)$", re.M)
 
@@ -42,12 +42,22 @@ FOOTER = "_Espelho textual gerado automaticamente"
 ASSINA = "Assinado eletronicamente"
 
 
+_MESES_EN_NUM = {
+    "Jan": 1, "Feb": 2, "Mar": 3, "Apr": 4, "May": 5, "Jun": 6,
+    "Jul": 7, "Aug": 8, "Sep": 9, "Oct": 10, "Nov": 11, "Dec": 12,
+}
+
+
 def _data_bruta(m: re.Match | None, texto: str) -> str:
-    """Converte '18 DE NOVEMBRO DE 2020' (no título) em 18/11/2020; senão usa Data do site."""
-    if m:
-        return m.group(1).strip()
-    md = re.search(r"\*\*Data \(sistema do site\):\*\*\s*(.+)", texto)
-    return md.group(1).strip() if md else ""
+    """Converte data do cabeçalho (ex.: 'Fri Jul 22 00:00:00 BRT 1977') para DD/MM/YYYY."""
+    raw = m.group(1).strip() if m else ""
+    if not raw:
+        md = RE_DATA.search(texto)
+        raw = md.group(1).strip() if md else ""
+    m_en = re.search(r"\b([A-Z][a-z]{2})\s+(\d{1,2})\s+\d{2}:\d{2}:\d{2}\s+\S+\s+(\d{4})\b", raw)
+    if m_en and m_en.group(1) in _MESES_EN_NUM:
+        return f"{int(m_en.group(2)):02d}/{_MESES_EN_NUM[m_en.group(1)]:02d}/{m_en.group(3)}"
+    return raw
 
 
 def _data_norma(texto: str) -> str:
@@ -67,7 +77,14 @@ def _data_norma(texto: str) -> str:
 
 
 def _numerar_norma(titulo: str) -> str:
-    """Normaliza 'Resolução CVM 12' / 'Instrução CVM 165' -> '<Espécie> CVM nº <N>'."""
+    """Normaliza 'Resolução CVM 12' / 'Nota Explicativa à Instrução CVM 038' -> '<Espécie> CVM nº <N>'."""
+    m_nota = re.match(
+        r"Nota\s+Explicativa\b.*?(\d+(?:/\d{2,4})?)\b",
+        titulo.strip(),
+        re.IGNORECASE,
+    )
+    if m_nota:
+        return f"Nota Explicativa CVM nº {m_nota.group(1)}"
     m = re.search(
         r"(Resolu[çc][ãa]o|Instru[çc][ãa]o|Delibera[çc][ãa]o|Portaria|Parecer(?:\s+de\s+Orienta[çc][ãa]o)?|Of[íi]cio(?:\s+Circular)?|Nota\s+Explicativa|Audi[êe]ncia\s+P[úu]blica)\s+(?:CVM\s+)?(?:n[º°o.]*\s*)?(\d+(?:/\d{2,4})?)",
         titulo,
@@ -96,17 +113,16 @@ def limpar_arquivo(src: Path) -> dict | None:
             idx = pos
     corpo = corpo[:idx].strip()
 
-    if not corpo:
-        return None
-
-    # limpeza de branco no corpo
-    corpo = re.sub(r"\n{3,}", "\n\n", corpo).strip()
-
     # campos do cabeçalho
     titulo_m = RE_TITULO.search(texto)
     titulo = titulo_m.group(1).strip() if titulo_m else src.stem
     ementa_m = RE_EMENTA.search(texto)
     ementa = ementa_m.group(1).strip() if ementa_m else ""
+    if not corpo:
+        if not ementa:
+            return None
+        corpo = ementa
+    corpo = re.sub(r"\n{3,}", "\n\n", corpo).strip()
     tag_m = RE_TAG.search(texto)
     tag = tag_m.group(1).strip() if tag_m else src.parent.name
     tag_limpo = (tag or src.parent.name).replace("(", "").replace(")", "").strip() or "sem_tag"

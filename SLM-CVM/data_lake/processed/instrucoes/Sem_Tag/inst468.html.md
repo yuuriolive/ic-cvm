@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 468
 - Data: 18/04/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 461/07 , que disciplina os mercados regulados de valores mobiliários e dispõe sobre a constituição, organização, funcionamento e extinção das bolsas de valores, bolsas de mercadorias e futuros e mercados de balcão organizado.
 
 --- TEXTO NORMATIVO ---
 

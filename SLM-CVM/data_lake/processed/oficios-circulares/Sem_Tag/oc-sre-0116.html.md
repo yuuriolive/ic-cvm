@@ -1,7 +1,7 @@
 # Ofício-Circular CVM/SRE 01/16 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SRE 01/16
-- Data: 
+- Data: 04/01/2016
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): (ementa não localizada; ver texto)
 

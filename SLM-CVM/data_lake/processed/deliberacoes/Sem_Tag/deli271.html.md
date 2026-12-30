@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 271
 - Data: 14/08/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga a Deliberação 257/98 .
 
 --- TEXTO NORMATIVO ---
 

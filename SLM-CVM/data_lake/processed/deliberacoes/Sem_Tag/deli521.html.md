@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 521
 - Data: 27/06/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Disciplina, no âmbito da Comissão de Valores Mobiliários, o Sistema de Supervisão Baseada em Risco do mercado de valores mobiliários - SBR.
 
 --- TEXTO NORMATIVO ---
 

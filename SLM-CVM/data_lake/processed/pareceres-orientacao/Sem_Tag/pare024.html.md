@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 24
 - Data: 15/01/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos a serem observados pelas companhias abertas e respectivos auditores independentes aplicáveis às demonstrações contábeis relativas aos exercícios sociais encerrados a partir de dezembro de 1991.
 
 --- TEXTO NORMATIVO ---
 

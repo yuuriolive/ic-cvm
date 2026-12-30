@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 06/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 06/18
-- Data: 
+- Data: 03/08/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novas funcionalidades do Sistema Empresas.Net
 
 --- TEXTO NORMATIVO ---
 

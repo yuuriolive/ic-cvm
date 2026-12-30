@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 07 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 07
-- Data: 
+- Data: 15/05/1978
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Resolução 470 do BACEN, que dispõe sobre Fundos de Investimentos.
 
 --- TEXTO NORMATIVO ---
 

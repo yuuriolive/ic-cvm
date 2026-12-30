@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 343
 - Data: 21/06/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece as condições para a cobrança de taxa de resgate antecipado nos Fundos Mútuos de Privatização - FGTS e Clubes de Investimento - FGTS constituídos com o objetivo de participar da distribuição de ações da Petróleo Brasileiro S.A. - Petrobras.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 472
 - Data: 27/07/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os registros mantidos pelas instituições autorizadas pela CVM a prestar serviços de custódia de ações fungíveis.
 
 --- TEXTO NORMATIVO ---
 

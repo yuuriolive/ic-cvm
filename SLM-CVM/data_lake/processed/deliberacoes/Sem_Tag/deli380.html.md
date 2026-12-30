@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 380
 - Data: 17/04/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que as empresas Parcom Participações S.A., Forpart S.A. e Sequitur Imp. Exp. Empreendimentos e Participações Ltda. e Vânia Maria Gomes não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

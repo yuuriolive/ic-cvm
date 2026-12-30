@@ -1,9 +1,9 @@
 # Deliberação CVM nº 661 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 661
-- Data: 
+- Data: 31/03/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários – Intrader Corretora de Mercadorias Ltda., Sr. Edson Hydalgo Junior e Sra.Thais Cervigne Tamborim; Trust Partners Análise de Investimentos e Participações Ltda., Sr. Edson Hydalgo Junior e Sr. Raphael Bettin; Trust Partners Agentes Autônomos de Investimentos Ltda., Sr. Edson Hydalgo Junior e Sr. José Simão da Silva Junior.
 
 --- TEXTO NORMATIVO ---
 

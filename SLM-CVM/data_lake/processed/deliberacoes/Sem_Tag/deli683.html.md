@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 683
 - Data: 30/08/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 08(R1) do Comitê de Pronunciamentos Contábeis, que trata da contabilização da proposta de pagamento de dividendos.
 
 --- TEXTO NORMATIVO ---
 

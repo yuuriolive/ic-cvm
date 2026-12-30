@@ -1,9 +1,9 @@
 # Instrução CVM nº 430 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 430
-- Data: 
+- Data: 30/03/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revoga o § 5º do art. 3º da Instrução 388/03 .
 
 --- TEXTO NORMATIVO ---
 

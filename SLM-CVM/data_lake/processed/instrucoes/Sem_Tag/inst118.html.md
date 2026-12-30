@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 118
 - Data: 07/05/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os procedimentos para elaboração das informações trimestrais ITRS das companhias abertas, a partir dos períodos encerrados que incluíram o mês de março de 1990 e dá providência com vistas à evidenciação dos efeitos produzidos pelas Leis nºs 8.024 e 8.033/90.
 
 --- TEXTO NORMATIVO ---
 

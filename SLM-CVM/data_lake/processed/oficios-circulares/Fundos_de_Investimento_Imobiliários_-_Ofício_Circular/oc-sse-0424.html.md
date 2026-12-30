@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 04/24 — Fundos de Investimento Imobiliários , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 04/24
-- Data: 
+- Data: 28/06/2024
 - Categoria (tag): Fundos de Investimento Imobiliários , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Nova versão de Informe Mensal para FII.
 
 --- TEXTO NORMATIVO ---
 

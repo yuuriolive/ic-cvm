@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 111/2022 (Revogada)
 - Data: 21/07/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atuação do Presidente da CVM como relator de processos administrativos sancionadores e não sancionadores.
 
 --- TEXTO NORMATIVO ---
 

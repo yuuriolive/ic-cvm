@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI/SIN 02/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI/SIN 02/18
-- Data: 
+- Data: 29/08/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF).
 
 --- TEXTO NORMATIVO ---
 

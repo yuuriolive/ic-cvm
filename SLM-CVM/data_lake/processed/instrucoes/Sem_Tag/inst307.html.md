@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 307
 - Data: 7/05/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera o art. 1° da Instrução 281/98 , que dispõe sobre o registro de distribuição pública de debêntures por companhias securitizadoras de créditos financeiros.
 
 --- TEXTO NORMATIVO ---
 

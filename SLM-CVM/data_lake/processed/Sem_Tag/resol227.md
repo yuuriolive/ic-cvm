@@ -1,7 +1,7 @@
 # Resolução CVM nº 227 — (Sem Tag)
 - Órgão: CVM
 - Norma: Resolução CVM nº 227
-- Data: Mon Mar 31 01:09:00 BRT 2025
+- Data: 31/03/2025
 - Categoria (tag): (Sem Tag)
 - Assunto (ementa): Altera a Resolução CVM nº 193 , de 20 de outubro de 2023.
 

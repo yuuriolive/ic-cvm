@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC GNA 02/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC GNA 02/13
-- Data: 
+- Data: 23/12/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Comunicações relativas ao arts. 7º e 7º-A da Instrução CVM nº 301/99.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular nº 4/2018-CVM/SMI — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular nº 4/2018-CVM/SMI
-- Data: 
+- Data: 14/12/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orienta os agentes autônomos de investimentos e os intermediários que os contratam sobre as normas relacionadas à atividade.
 
 --- TEXTO NORMATIVO ---
 

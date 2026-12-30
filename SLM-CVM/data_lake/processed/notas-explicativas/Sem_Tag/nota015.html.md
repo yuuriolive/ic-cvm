@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 15
-- Data: 
+- Data: 11/10/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 009/79 , que aprova o regulamento anexo que dispõe sobre registro de companhia para negociação de seus valores mobiliários em Bolsas de Valores ou no Mercado de Balcão e divulgação de informações a ela referentes.
 
 --- TEXTO NORMATIVO ---
 

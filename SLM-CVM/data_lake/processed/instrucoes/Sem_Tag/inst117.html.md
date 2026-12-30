@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 117
 - Data: 3/05/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a carteira própria de valores mobiliários das sociedades corretoras e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

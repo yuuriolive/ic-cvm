@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 470
 - Data: 22/07/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 457/02 .
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto nº 1/2023/CVM/SIN/SMI — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto nº 1/2023/CVM/SIN/SMI
-- Data: 
+- Data: 26/12/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação de dispositivos da Resolução CVM nº 30
 
 --- TEXTO NORMATIVO ---
 

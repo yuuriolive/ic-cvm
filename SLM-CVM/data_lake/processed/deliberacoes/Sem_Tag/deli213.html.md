@@ -1,9 +1,9 @@
 # Deliberação CVM nº 213 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 213
-- Data: 
+- Data: 21/03/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Superintendente de Relações com o Mercado para dispensar o cadastramento de comitentes nos sistemas das bolsas de valores.
 
 --- TEXTO NORMATIVO ---
 

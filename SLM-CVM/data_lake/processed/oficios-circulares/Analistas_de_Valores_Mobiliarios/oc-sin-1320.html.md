@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 13/20 — Analistas de Valores Mobiliarios
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 13/20
-- Data: 
+- Data: 11/11/2020
 - Categoria (tag): Analistas de Valores Mobiliarios
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre a atividade profissional de analista de valores mobiliários nos termos da Instrução CVM 598.
 
 --- TEXTO NORMATIVO ---
 

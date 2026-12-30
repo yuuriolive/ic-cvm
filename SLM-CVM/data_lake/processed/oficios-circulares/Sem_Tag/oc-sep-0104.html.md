@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 01/04 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 01/04
-- Data: 
+- Data: 16/02/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização de auditores independentes e dados cadastrais das companhias.
 
 --- TEXTO NORMATIVO ---
 

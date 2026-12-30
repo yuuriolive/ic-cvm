@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SNC/SEP 01/22 — Companhia , Normas Contabeis , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SNC/SEP 01/22
-- Data: 
+- Data: 01/02/2022
 - Categoria (tag): Companhia , Normas Contabeis , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações quanto a aspectos relevantes a serem observados na elaboração das Demonstrações Contábeis para o exercício social encerrado em 31/12/2021.
 
 --- TEXTO NORMATIVO ---
 

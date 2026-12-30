@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 402
 - Data: 14/08/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Gilberto Rodrigues Monteiro não está autorizado, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 259
 - Data: 24/01/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece procedimentos a serem observados pelas bolsas de valores no tocante a clubes de investimento.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 193
 - Data: 23/07/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza a inclusão de debêntures conversíveis em ações como ativo referencial para negociação no mercado de opções.
 
 --- TEXTO NORMATIVO ---
 

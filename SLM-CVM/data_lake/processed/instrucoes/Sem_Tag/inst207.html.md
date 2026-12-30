@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 207
 - Data: 01/02/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre publicações adicionais às ordenadas pela Lei 6.404/76.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 302
 - Data: 18/06/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a New Time Intermediação de Negócios S/C Ltda. e Paula Ercoli e Zaira de Bertoli Ercoli, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

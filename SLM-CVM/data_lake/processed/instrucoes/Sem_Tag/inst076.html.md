@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 76
 - Data: 20/04/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o prazo para adaptação do Regulamento dos fundos mútuos de ações às normas estabelecidas pelo Regulamento anexo à Resolução CMN 1.280/87 e sobre as condições e prazo para o pagamento e resgate de quotas.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 12/20 — Fundos de Investimento em Direitos Creditórios
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 12/20
-- Data: 
+- Data: 04/11/2020
 - Categoria (tag): Fundos de Investimento em Direitos Creditórios
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novo sistema para envio das informações periódicas e eventuais dos Fundos de Investimento em Direitos Creditórios (FIDCs).
 
 --- TEXTO NORMATIVO ---
 

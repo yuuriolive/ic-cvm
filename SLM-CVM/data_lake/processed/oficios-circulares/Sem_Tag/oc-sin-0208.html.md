@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/08 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/08
-- Data: 
+- Data: 30/04/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Critério de avaliação de ativos de renda variável da carteira de fundos exclusivos de entidades supervisionadas pela SUSEP.
 
 --- TEXTO NORMATIVO ---
 

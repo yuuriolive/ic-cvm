@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 506
 - Data: 19/06/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento do IBRACON sobre Práticas Contábeis, Mudanças nas Estimativas Contábeis e Correção de Erros.
 
 --- TEXTO NORMATIVO ---
 

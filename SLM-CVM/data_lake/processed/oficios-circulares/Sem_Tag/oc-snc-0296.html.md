@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC 02/96 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC 02/96
-- Data: 
+- Data: 18/01/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Pareceres de auditoria/Relatórios sem Revisão Limitada - Omissão de Ressalvas ou Redação Inadequada.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI-SIN Nº04/2016 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI-SIN Nº04/2016
-- Data: 
+- Data: 09/08/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Ofício-Circular de comunicação aos diretores responsáveis pela Instrução CVM 301/99 acerca de comunicados publicados pelo Grupo de Ação Financeira contra a Lavagem de DInheiro e o Financiamento de Terrorismo (GAFI/FATF).
 
 --- TEXTO NORMATIVO ---
 

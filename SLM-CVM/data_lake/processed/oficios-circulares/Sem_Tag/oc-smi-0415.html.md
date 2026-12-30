@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 04/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 04/15
-- Data: 
+- Data: 25/06/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Divulga nova funcionalidade para a transmissão, aos depositários centrais, custodiantes e escrituradores, de ofícios judiciais recebidos pela CVM para circularização.
 
 --- TEXTO NORMATIVO ---
 

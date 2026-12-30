@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto CVM/SEP/SRE 01/20 — Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto CVM/SEP/SRE 01/20
-- Data: 
+- Data: 06/07/2020
 - Categoria (tag): Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Entrega de documentos e informações não decorrentes do cumprimento de exigências.
 
 --- TEXTO NORMATIVO ---
 

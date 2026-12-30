@@ -1,9 +1,9 @@
 # Instrução CVM nº 243 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 243
-- Data: 
+- Data: 01/03/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Disciplina o funcionamento do mercado de balcão organizado.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 02/04 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 02/04
-- Data: 
+- Data: 12/03/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações gerais sobre procedimentos.
 
 --- TEXTO NORMATIVO ---
 

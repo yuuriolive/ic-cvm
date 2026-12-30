@@ -1,9 +1,9 @@
 # Deliberação CVM nº 155 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 155
-- Data: 
+- Data: 30/06/1993
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a estrutura organizacional da CVM, estabelecendo componentes, siglas e subordinação.
 
 --- TEXTO NORMATIVO ---
 

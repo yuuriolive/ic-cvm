@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 89
 - Data: 08/11/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a autorização para prestação de serviços de ações escriturais, de custódia de valores mobiliários e de agente emissor de certificados.
 
 --- TEXTO NORMATIVO ---
 

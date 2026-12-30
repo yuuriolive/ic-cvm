@@ -1,9 +1,9 @@
 # Deliberação CVM nº 898 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 898
-- Data: 
+- Data: 01/04/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Oferta irregular de contratos de investimento coletivo no mercado de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976.
 
 --- TEXTO NORMATIVO ---
 

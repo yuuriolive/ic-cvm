@@ -1,9 +1,9 @@
 # Deliberação CVM nº 846 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 846
-- Data: 
+- Data: 16/03/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga o período de interrupção do prazo de análise das ofertas públicas de distribuição de valores mobiliários submetidas a registro bem como aquele referente ao registro de emissor.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 14 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 14
-- Data: 
+- Data: 08/10/1979
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 008/79 , que define condições artificiais de demanda, oferta ou preço de valores mobiliários, manipulação de preço, operações fraudulentas e práticas não eqüitativas.
 
 --- TEXTO NORMATIVO ---
 

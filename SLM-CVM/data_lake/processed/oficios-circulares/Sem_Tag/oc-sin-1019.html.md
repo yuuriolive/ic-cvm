@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 10/19 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 10/19
-- Data: 
+- Data: 09/09/2019
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Envio das informações periódicas e eventuais com referência às emissões de Certificados de Recebíveis Imobiliários ("CRI"), quando constituído o patrimônio separado nos termos da lei nº 9.514/97
 
 --- TEXTO NORMATIVO ---
 

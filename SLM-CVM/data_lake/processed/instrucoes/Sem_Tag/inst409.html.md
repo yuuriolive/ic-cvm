@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 409
 - Data: 18/08/2004
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

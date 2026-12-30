@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 237
 - Data: 27/07/1995
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a redação da Instrução 215/94 , no que concerne à composição da carteira e resgate de quotas dos Fundos Mútuos de Investimento em Ações - carteira livre
 
 --- TEXTO NORMATIVO ---
 

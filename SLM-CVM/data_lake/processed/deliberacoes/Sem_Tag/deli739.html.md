@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 739
 - Data: 05/11/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 08 referente aos Pronunciamentos CPC 01 (R1), CPC 04 (R1), CPC 06 (R1), CPC 18 (R2), CPC 19 (R2), CPC 20 (R1), CPC 21 (R1), CPC 22, CPC 26 (R1), CPC 27, CPC 28, CPC 29, CPC 31, CPC 33 (R1), CPC 36 (R3), CPC 37 (R1), CPC 40 (R1) e CPC 45 emitidos pelo Comitê de Pronunciamentos Contábeis.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC 02/05 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC 02/05
-- Data: 
+- Data: 24/08/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Divulgação das Informações sobre prestações de outros serviços pelos Auditores Independentes – Instrução CVM 381/03.
 
 --- TEXTO NORMATIVO ---
 

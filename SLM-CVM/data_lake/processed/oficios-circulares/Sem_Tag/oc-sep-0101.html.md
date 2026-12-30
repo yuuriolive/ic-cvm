@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 01/01 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 01/01
-- Data: 
+- Data: 23/01/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Envio de Aviso de Fato Relevante.
 
 --- TEXTO NORMATIVO ---
 

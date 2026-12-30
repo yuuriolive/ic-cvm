@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 341
 - Data: 19/05/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo - Bovinus Tecnologia em Pecuária Ltda.
 
 --- TEXTO NORMATIVO ---
 

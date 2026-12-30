@@ -1,9 +1,9 @@
 # Instrução CVM nº 385 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 385
-- Data: 
+- Data: 25/03/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga o término do prazo a que se refere o inciso I do art. 21 da Instrução 382/03 , que estabelece normas e procedimentos a serem observados nas operações realizadas com valores mobiliários, em pregão e em sistemas eletrônicos de negociação e de registro de operações em bolsas de valores e de bolsas de mercadorias e futuros.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 780
 - Data: 4/09/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação CVM nº 538 , de 05 de março de 2008 e a Deliberação CVM nº 558 , de 12 de novembro de 2008.
 
 --- TEXTO NORMATIVO ---
 

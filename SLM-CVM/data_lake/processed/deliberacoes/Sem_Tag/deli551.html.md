@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 551
 - Data: 22/10/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Fadine Agrobusiness S.A., Sr. José Carlos da Silva e Sr. Fabio Cezar Ferezin da Silva.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 690
 - Data: 19/10/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Cahen Investimentos e Sr. Carlos Henrique de Oliveira Santana.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 51
 - Data: 25/06/1987
 - Categoria (tag): Administrador de Carteira , Administradores de Carteiras
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a concessão de autorização para a constituição e administração de carteira de títulos e valores mobiliários de que trata a Instrução 67/87 .
 
 --- TEXTO NORMATIVO ---
 

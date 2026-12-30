@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 524
 - Data: 06/08/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 409/04 e 522/12 .
 
 --- TEXTO NORMATIVO ---
 

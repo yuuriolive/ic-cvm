@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 710
 - Data: 28/05/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os procedimentos do acesso à informação previsto na lei nº 12.527/11, regulamentada pelo Decreto nº 7.724/12, no âmbito da CVM.
 
 --- TEXTO NORMATIVO ---
 

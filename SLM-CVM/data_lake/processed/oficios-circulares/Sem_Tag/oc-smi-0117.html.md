@@ -1,9 +1,9 @@
 # Ofício-circular CVM/SMI 01/17 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-circular CVM/SMI 01/17
-- Data: 
+- Data: 24/01/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Informa os agentes autônomos de investimentos sobre a não obrigatoriedade de envio de declaração negativa ao COAF (Instrução CVM 301, Art. 7º-A).
 
 --- TEXTO NORMATIVO ---
 

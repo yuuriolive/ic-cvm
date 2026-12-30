@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 121/2020
 - Data: 22/10/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre os critérios e procedimentos para reembolso de despesas de eventos externos de capacitação, por meio de incentivo educacional, no âmbito da Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

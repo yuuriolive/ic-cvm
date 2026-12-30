@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 698
 - Data: 20/12/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 36 (R3) do Comitê de Pronunciamentos Contábeis, que trata de demonstrações consolidadas.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 572
 - Data: 14/04/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Thylon Consultoria Financeira Ltda., Sr. Cristian Carvalho Silva e Sr. Julio Reginato.
 
 --- TEXTO NORMATIVO ---
 

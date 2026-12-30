@@ -1,9 +1,9 @@
 # Instrução CVM nº 43 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 43
-- Data: 
+- Data: 05/03/1985
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Fixa normas para o exercício das atividades de Consultor de Valores Mobiliários e de Administrador de Carteira de Valores Mobiliários previstos, respectivamente, no § 1º do art. 6º "in fine" da Resolução CMN nº 961/84 e § 2º do art. 15 da Instrução 40/84 .
 
 --- TEXTO NORMATIVO ---
 

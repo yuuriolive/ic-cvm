@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 33
 - Data: 3/06/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao SNC para o fim de baixar Atos Declaratórios.
 
 --- TEXTO NORMATIVO ---
 

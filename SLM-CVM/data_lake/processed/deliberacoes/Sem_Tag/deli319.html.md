@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 319
 - Data: 9/11/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Suspende os registros de distribuição secundária e de oferta pública voluntária de compra de ações emitidas por Companhia Paulista de Força e Luz - CPFL.
 
 --- TEXTO NORMATIVO ---
 

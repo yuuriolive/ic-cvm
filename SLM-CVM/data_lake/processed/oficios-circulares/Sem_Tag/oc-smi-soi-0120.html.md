@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI/SOI 01/2020 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI/SOI 01/2020
-- Data: 
+- Data: 03/12/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Tratamento dos problemas e casos de controvérsia entre o intermediário e seus clientes.
 
 --- TEXTO NORMATIVO ---
 

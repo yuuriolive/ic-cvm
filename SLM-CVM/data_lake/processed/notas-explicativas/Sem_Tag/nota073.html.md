@@ -1,9 +1,9 @@
-# Instrução CVM nº 073 — (Sem Tag)
+# Nota Explicativa CVM nº 073 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 073
-- Data: 
+- Norma: Nota Explicativa CVM nº 073
+- Data: 22/12/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 073/87 , que altera dispositivos da Instrução CVM 060/87 , que dispõe sobre o registro de companhia para negociação de seus valores mobiliários em Bolsas de Valores ou no Mercado de Balcão.
 
 --- TEXTO NORMATIVO ---
 

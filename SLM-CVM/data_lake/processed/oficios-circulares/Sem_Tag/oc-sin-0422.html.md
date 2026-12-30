@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 04/22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 04/22
-- Data: 
+- Data: 09/05/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Disponibilização de nova versão do SGF.
 
 --- TEXTO NORMATIVO ---
 

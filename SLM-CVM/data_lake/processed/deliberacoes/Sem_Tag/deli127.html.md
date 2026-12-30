@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 127
 - Data: 29/07/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a correção monetária das informações trimestrais com base no mês de junho/91.
 
 --- TEXTO NORMATIVO ---
 

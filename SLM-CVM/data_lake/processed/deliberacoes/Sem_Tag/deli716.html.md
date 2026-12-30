@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 716
 - Data: 23/10/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários - Hétilo do Brasil Empreendimentos Ltda. ME e Sr. Marco Antônio Dias de Rezende.
 
 --- TEXTO NORMATIVO ---
 

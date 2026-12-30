@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 852
 - Data: 15/04/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece o prazo para apresentação, pelos empreendimentos hoteleiros e por emissores não registrados que realizaram ofertas ao amparo da Instrução CVM nº 476/09 , de informações com vencimento em 2020, altera a Deliberação CVM nº 849 , de 31 de março de 2020, e revoga (*) a Deliberação CVM nº 846 , de 16 de março de 2020. (Publicada no DOU de 16.04.2020)
 
 --- TEXTO NORMATIVO ---
 

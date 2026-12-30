@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 605
 - Data: 26/11/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 18, do Comitê de Pronunciamentos Contábeis, que trata de investimento em coligada e em controlada.
 
 --- TEXTO NORMATIVO ---
 

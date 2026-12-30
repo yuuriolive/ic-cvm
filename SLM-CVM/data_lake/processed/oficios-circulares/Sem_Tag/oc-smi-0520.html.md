@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 05/2020 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 05/2020
-- Data: 
+- Data: 04/08/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): I. Prazos de Comunicação à SMI:
 
 --- TEXTO NORMATIVO ---
 

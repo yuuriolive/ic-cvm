@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 31
 - Data: 8/02/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe acerca da divulgação e do uso de informações sobre ato ou fato relevante relativo às companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 499
 - Data: 13/07/2011
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM 461/07 .
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/13 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/13
-- Data: 
+- Data: 31/01/2013
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação para aplicação de dispositivos das Instruções CVM nos 505/11 e 506/11.
 
 --- TEXTO NORMATIVO ---
 

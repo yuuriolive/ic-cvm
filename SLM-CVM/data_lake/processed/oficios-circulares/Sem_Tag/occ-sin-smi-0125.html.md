@@ -1,9 +1,9 @@
 # Ofício-Circular Conjunto CVM/SIN/SMI 01/25 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular Conjunto CVM/SIN/SMI 01/25
-- Data: 
+- Data: 18/02/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Monitoramento de operações e comunicação à CVM previstos nos incisos IV e IX do art. 33 da Resolução CVM nº 35/2021 - Ofício-Circular nº 1/2024/CVM/SMI
 
 --- TEXTO NORMATIVO ---
 

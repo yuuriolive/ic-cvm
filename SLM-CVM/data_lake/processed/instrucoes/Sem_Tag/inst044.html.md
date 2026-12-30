@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 44
 - Data: 21/08/1985
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a utilização de posições opostas, para fins de garantia nos mercados a termo, a futuro e de opções.
 
 --- TEXTO NORMATIVO ---
 

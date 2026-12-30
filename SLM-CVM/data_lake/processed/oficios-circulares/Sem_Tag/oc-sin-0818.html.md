@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 08/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 08/18
-- Data: 
+- Data: 18/07/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Descontinuidade da ferramenta 'Download Múltiplo' em relação a informações de fundos de investimentos.
 
 --- TEXTO NORMATIVO ---
 

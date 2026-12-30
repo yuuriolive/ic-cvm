@@ -1,0 +1,1843 @@
+{
+  "model_id": "cvm-resolucoes:latest",
+  "prompt_version": "prompts/cvm/s06_fewshot.txt",
+  "schema_version": "CVMMetadata-v1",
+  "dataset_version": "s08-v1",
+  "executado_em": "2026-12-29T17:03:19+00:00",
+  "metricas": {
+    "total_documentos": 59,
+    "json_validos": 59,
+    "json_invalidos_ou_falhas": 0,
+    "taxa_json_valido": 1.0,
+    "micro": {
+      "tp": 200,
+      "fp": 84,
+      "fn": 138,
+      "precision": 0.7042,
+      "recall": 0.5917,
+      "f1": 0.6431
+    },
+    "por_campo": {
+      "agency": {
+        "tp": 59,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "norm_type": {
+        "tp": 45,
+        "fp": 14,
+        "fn": 14,
+        "precision": 0.7627,
+        "recall": 0.7627,
+        "f1": 0.7627
+      },
+      "identifier": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 48,
+        "precision": 0.5,
+        "recall": 0.0204,
+        "f1": 0.0392
+      },
+      "publication_date": {
+        "tp": 56,
+        "fp": 3,
+        "fn": 0,
+        "precision": 0.9492,
+        "recall": 1.0,
+        "f1": 0.9739
+      },
+      "title": {
+        "tp": 11,
+        "fp": 48,
+        "fn": 48,
+        "precision": 0.1864,
+        "recall": 0.1864,
+        "f1": 0.1864
+      },
+      "subject": {
+        "tp": 28,
+        "fp": 18,
+        "fn": 28,
+        "precision": 0.6087,
+        "recall": 0.5,
+        "f1": 0.549
+      }
+    }
+  },
+  "registros": [
+    {
+      "id": "audiencias-publicas__edsnc0125.html",
+      "especie": "audiencias-publicas",
+      "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0125.html",
+      "sha256": "9129ed1991f7ee3f660e3cca89f8e148f174699b84e590aee6c76dd8854cb0f0",
+      "status": "completed",
+      "duration_ms": 13987.48,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0125.html",
+        "norm_type": "Audiência Pública",
+        "identifier": null,
+        "publication_date": "2025-09-12",
+        "title": "Consulta Pública SNC 01/25",
+        "subject": "Edital"
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0125.html\",\n  \"norm_type\": \"Pronunciamento Técnico CPC\",\n  \"identifier\": null,\n  \"publication_date\": \"2025-09-12\",\n  \"title\": \"EDITAL DE CONSULTA PÚBLICA SNC Nº 01/2025\",\n  \"subject\": \"Oferece à Consulta Pública Conjunta a presente Minuta do Pronunciamento Técnico CPC 51.\",\n  \"evidence_excerpt\": \"O Comitê de Pronunciamentos Contábeis (CPC), o Conselho Federal de Contabilidade (CFC) e a\\nComissão de Valores Mobiliários (CVM) oferecem à Consulta Pública Conjunta a presente Minuta do\\nPronunciamento Técnico CPC 51.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0125.html",
+        "norm_type": "Pronunciamento Técnico CPC",
+        "identifier": null,
+        "publication_date": "2025-09-12",
+        "title": "EDITAL DE CONSULTA PÚBLICA SNC Nº 01/2025",
+        "subject": "Oferece à Consulta Pública Conjunta a presente Minuta do Pronunciamento Técnico CPC 51.",
+        "evidence_excerpt": "O Comitê de Pronunciamentos Contábeis (CPC), o Conselho Federal de Contabilidade (CFC) e a\nComissão de Valores Mobiliários (CVM) oferecem à Consulta Pública Conjunta a presente Minuta do\nPronunciamento Técnico CPC 51.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "audiencias-publicas__edsnc0126.html",
+      "especie": "audiencias-publicas",
+      "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0126.html",
+      "sha256": "a4f792943bbe9f1a3c158869297a9ee5e6e1c0a2037fa39c6e6edb3a4928fe48",
+      "status": "completed",
+      "duration_ms": 5600.54,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0126.html",
+        "norm_type": "Audiência Pública",
+        "identifier": null,
+        "publication_date": "2026-12-04",
+        "title": "Consulta Pública SNC 01/26",
+        "subject": "Edital"
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0126.html\",\n  \"norm_type\": \"null\",\n  \"identifier\": null,\n  \"publication_date\": \"2026-12-04\",\n  \"title\": \"Edital de Consulta Pública SNC nº 01/2026\",\n  \"subject\": null,\n  \"evidence_excerpt\": \"A Comissão de Valores Mobiliários – CVM submete à consulta pública, com fundamento no art. 8º, § 3º da Lei nº 6.385, de 7 de dezembro de 1976, e no art. 34 da Resolução CVM nº 67, de 10 de março de 2022, projeto de normatização visando alterações nas regras aplicáveis aos fundos de investimento.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0126.html",
+        "norm_type": "null",
+        "identifier": null,
+        "publication_date": "2026-12-04",
+        "title": "Edital de Consulta Pública SNC nº 01/2026",
+        "subject": null,
+        "evidence_excerpt": "A Comissão de Valores Mobiliários – CVM submete à consulta pública, com fundamento no art. 8º, § 3º da Lei nº 6.385, de 7 de dezembro de 1976, e no art. 34 da Resolução CVM nº 67, de 10 de março de 2022, projeto de normatização visando alterações nas regras aplicáveis aos fundos de investimento.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "audiencias-publicas__edsnc0225.html",
+      "especie": "audiencias-publicas",
+      "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0225.html",
+      "sha256": "03f330a548c662f75474862f35f39bd7d070ce0065488ae7b7cfb0a4a366930e",
+      "status": "completed",
+      "duration_ms": 5164.77,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0225.html",
+        "norm_type": "Audiência Pública",
+        "identifier": null,
+        "publication_date": "2025-09-29",
+        "title": "Consulta Pública SNC 02/25",
+        "subject": "Edital"
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0225.html\",\n  \"norm_type\": \"Revisão de Pronunciamentos Técnicos\",\n  \"identifier\": null,\n  \"publication_date\": \"2025-09-29\",\n  \"title\": \"Edital de Consulta Pública SNC nº 02/2025 - Revisão de Pronunciamentos Técnicos nº 28\",\n  \"subject\": \"Alinhada ao Anexo D da IFRS 18 e atualiza referências em outros documentos do CPC, solicitando sugestões e comentários até o dia 29 de setembro de 2025.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0225.html",
+        "norm_type": "Revisão de Pronunciamentos Técnicos",
+        "identifier": null,
+        "publication_date": "2025-09-29",
+        "title": "Edital de Consulta Pública SNC nº 02/2025 - Revisão de Pronunciamentos Técnicos nº 28",
+        "subject": "Alinhada ao Anexo D da IFRS 18 e atualiza referências em outros documentos do CPC, solicitando sugestões e comentários até o dia 29 de setembro de 2025.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "audiencias-publicas__edsnc0226.html",
+      "especie": "audiencias-publicas",
+      "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0226.html",
+      "sha256": "652e06cc7be01c7ae23e0714dcafa81b175f35c6b761152fc0451bf0f20e7b3b",
+      "status": "completed",
+      "duration_ms": 4843.31,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0226.html",
+        "norm_type": "Audiência Pública",
+        "identifier": null,
+        "publication_date": "2026-11-03",
+        "title": "Consulta Pública SNC 02/26",
+        "subject": "Edital"
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0226.html\",\n  \"norm_type\": \"Pronunciamento Técnico\",\n  \"identifier\": null,\n  \"publication_date\": \"2026-11-03\",\n  \"title\": \"Edital de Consulta Pública SNC nº 02/2026 - Revisão de Pronunciamentos Técnicos nº 30\",\n  \"subject\": \"Propõe revisão de pronunciamentos técnicos CPC 18 e CPC 36, em decorrência de alterações IFRS e IASB.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0226.html",
+        "norm_type": "Pronunciamento Técnico",
+        "identifier": null,
+        "publication_date": "2026-11-03",
+        "title": "Edital de Consulta Pública SNC nº 02/2026 - Revisão de Pronunciamentos Técnicos nº 30",
+        "subject": "Propõe revisão de pronunciamentos técnicos CPC 18 e CPC 36, em decorrência de alterações IFRS e IASB.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "audiencias-publicas__edsnc0325.html",
+      "especie": "audiencias-publicas",
+      "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0325.html",
+      "sha256": "18ffeaf54da5b048b011221da7762cfb02ae441a1284e0a005ad7dc0fca60f05",
+      "status": "completed",
+      "duration_ms": 4930.13,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0325.html",
+        "norm_type": "Audiência Pública",
+        "identifier": null,
+        "publication_date": "2025-12-08",
+        "title": "Consulta Pública SNC 03/25",
+        "subject": "Edital"
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0325.html\",\n  \"norm_type\": \"Revisão de Pronunciamentos Técnicos\",\n  \"identifier\": null,\n  \"publication_date\": \"2025-12-08\",\n  \"title\": \"Edital de Consulta Pública SNC nº 03/2025 - Revisão de Pronunciamentos Técnicos nº 29\",\n  \"subject\": \"Alinhar os Pronunciamentos Contábeis emitidos pelo CPC às normas emitidas pelo IASB, mantendo a convergência dos atos normativos emitidos pela CVM aos padrões internacionais.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2025/edsnc0325.html",
+        "norm_type": "Revisão de Pronunciamentos Técnicos",
+        "identifier": null,
+        "publication_date": "2025-12-08",
+        "title": "Edital de Consulta Pública SNC nº 03/2025 - Revisão de Pronunciamentos Técnicos nº 29",
+        "subject": "Alinhar os Pronunciamentos Contábeis emitidos pelo CPC às normas emitidas pelo IASB, mantendo a convergência dos atos normativos emitidos pela CVM aos padrões internacionais.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "audiencias-publicas__edsnc0326.html",
+      "especie": "audiencias-publicas",
+      "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0326.html",
+      "sha256": "7f63b4d0d03a43e6dac4f698389aaae147ed3a3c9bb209c49b9f9357f8af4ffb",
+      "status": "completed",
+      "duration_ms": 5508.34,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0326.html",
+        "norm_type": "Audiência Pública",
+        "identifier": null,
+        "publication_date": "2026-12-07",
+        "title": "Consulta Pública SNC 03/26",
+        "subject": "Edital"
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0326.html\",\n  \"norm_type\": \"Pronunciamento Técnico CPC\",\n  \"identifier\": null,\n  \"publication_date\": \"2026-12-07\",\n  \"title\": \"Edital de Consulta Pública SNC nº 03/2026\",\n  \"subject\": \"Propõe orientações sobre políticas contábeis para gastos com exploração e avaliação de recursos minerais, alinhando-se à IFRS 6.\",\n  \"evidence_excerpt\": \"Este Pronunciamento está alinhado à IFRS 6 – Exploration for and Evaluation of Mineral Resources emitida pelo International Accounting Standards Board (IASB) e tem como objetivo apresentar orientações que permitam a determinação de políticas contábeis sobre gastos com exploração e avaliação.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0326.html",
+        "norm_type": "Pronunciamento Técnico CPC",
+        "identifier": null,
+        "publication_date": "2026-12-07",
+        "title": "Edital de Consulta Pública SNC nº 03/2026",
+        "subject": "Propõe orientações sobre políticas contábeis para gastos com exploração e avaliação de recursos minerais, alinhando-se à IFRS 6.",
+        "evidence_excerpt": "Este Pronunciamento está alinhado à IFRS 6 – Exploration for and Evaluation of Mineral Resources emitida pelo International Accounting Standards Board (IASB) e tem como objetivo apresentar orientações que permitam a determinação de políticas contábeis sobre gastos com exploração e avaliação.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "audiencias-publicas__edsnc0426.html",
+      "especie": "audiencias-publicas",
+      "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0426.html",
+      "sha256": "22eec4be98653d855720e5bc157fb73e4f53ed14aae0c5e0f307a45c65cca7b1",
+      "status": "completed",
+      "duration_ms": 4718.35,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0426.html",
+        "norm_type": "Audiência Pública",
+        "identifier": null,
+        "publication_date": "2026-12-07",
+        "title": "Consulta Pública SNC 04/26",
+        "subject": "Edital"
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0426.html\",\n  \"norm_type\": \"Pronunciamento Técnico\",\n  \"identifier\": null,\n  \"publication_date\": \"2026-12-07\",\n  \"title\": \"Revisão de Pronunciamentos Técnicos nº 31 – Alterações com vigência para 2027\",\n  \"subject\": \"Alinhar os Pronunciamentos Contábeis emitidos pelo CPC às normas emitidas pelo IASB, mantendo a convergência dos ato\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/audiencias_publicas/ap_snc/2026/edsnc0426.html",
+        "norm_type": "Pronunciamento Técnico",
+        "identifier": null,
+        "publication_date": "2026-12-07",
+        "title": "Revisão de Pronunciamentos Técnicos nº 31 – Alterações com vigência para 2027",
+        "subject": "Alinhar os Pronunciamentos Contábeis emitidos pelo CPC às normas emitidas pelo IASB, mantendo a convergência dos ato",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "deliberacoes__deli001.html",
+      "especie": "deliberacoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli001.html",
+      "sha256": "d0031150edd33e4f7b84fa01172308edc4d0cd71ce9066bafaacadb08643be59",
+      "status": "completed",
+      "duration_ms": 4544.24,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli001.html",
+        "norm_type": "Deliberação",
+        "identifier": "1",
+        "publication_date": "1978-02-23",
+        "title": "Deliberação CVM 1",
+        "subject": "Nomenclatura de Atos a serem expedidos pela CVM."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli001.html\",\n  \"norm_type\": \"Deliberação\",\n  \"identifier\": null,\n  \"publication_date\": \"1978-02-23\",\n  \"title\": \"DELIBERAÇÃO CVM Nº 1, DE 23 DE FEVEREIRO DE 1978\",\n  \"subject\": \"Institui a nomenclatura de atos a serem expedidos pela Comissão de Valores Mobiliários.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli001.html",
+        "norm_type": "Deliberação",
+        "identifier": null,
+        "publication_date": "1978-02-23",
+        "title": "DELIBERAÇÃO CVM Nº 1, DE 23 DE FEVEREIRO DE 1978",
+        "subject": "Institui a nomenclatura de atos a serem expedidos pela Comissão de Valores Mobiliários.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "deliberacoes__deli020.html",
+      "especie": "deliberacoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli020.html",
+      "sha256": "7ae831ad670366dab237fb1b5d4a3be49a3c9cf39b82ca29f6423ef266270cb6",
+      "status": "completed",
+      "duration_ms": 5950.17,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli020.html",
+        "norm_type": "Deliberação",
+        "identifier": "20",
+        "publication_date": "1985-02-15",
+        "title": "Deliberação CVM 20",
+        "subject": "Proíbe a participação das sociedades integrantes do sistema de distribuição em negociações privadas."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli020.html\",\n  \"norm_type\": \"Deliberação\",\n  \"identifier\": null,\n  \"publication_date\": \"1985-02-15\",\n  \"title\": \"DELIBERAÇÃO CVM Nº 20, DE 15 DE FEVEREIRO DE 1985\",\n  \"subject\": \"Proíbe a participação das sociedades integrantes do sistema de distribuição em negociações privadas.\",\n  \"evidence_excerpt\": \"O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS - CVM torna público que, em reunião realizada nesta data, o Colegiado desta Comissão, com fundamento no artigo 21, § 4º da LEI Nº 6.385, de 7 de dezembro de 1976, e artigo 63 da Resolução Nº 922, de 15 de maio de 1984, do Conselho Monetário Nacional, e considerando:\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli020.html",
+        "norm_type": "Deliberação",
+        "identifier": null,
+        "publication_date": "1985-02-15",
+        "title": "DELIBERAÇÃO CVM Nº 20, DE 15 DE FEVEREIRO DE 1985",
+        "subject": "Proíbe a participação das sociedades integrantes do sistema de distribuição em negociações privadas.",
+        "evidence_excerpt": "O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS - CVM torna público que, em reunião realizada nesta data, o Colegiado desta Comissão, com fundamento no artigo 21, § 4º da LEI Nº 6.385, de 7 de dezembro de 1976, e artigo 63 da Resolução Nº 922, de 15 de maio de 1984, do Conselho Monetário Nacional, e considerando:",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "deliberacoes__deli039.html",
+      "especie": "deliberacoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli039.html",
+      "sha256": "5c6d91d2bc1a47d8cb716a11b821a7357605eca4d6cb40c765d82433d0bdd44d",
+      "status": "completed",
+      "duration_ms": 6156.72,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli039.html",
+        "norm_type": "Deliberação",
+        "identifier": "39",
+        "publication_date": "1986-12-11",
+        "title": "Deliberação CVM 39",
+        "subject": "Aprova Modelo de Contrato de Índice Futuro e Regulamento de Operações da BBF, no que se relaciona ao Mercado Futuro de Índice de Ações e dá outras providências."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli039.html\",\n  \"norm_type\": \"Deliberação\",\n  \"identifier\": null,\n  \"publication_date\": \"1986-12-11\",\n  \"title\": \"DELIBERAÇÃO CVM No 39 DE 11 DE DEZEMBRO DE 1986\",\n  \"subject\": \"Aprova Modelo de Contrato de Índice Futuro e Regulamento de Operações da BBF, no que se relaciona ao Mercado Futuro de Índice de Ações e dá outras providências.\",\n  \"evidence_excerpt\": \"I – Aprovar o modelo de contrato para negociação de índice futuro de ações na Bolsa Brasileira de\\nFuturos – BBF.\\nII – Aprovar o Regulamento de Operações da BBF, no que se relaciona ao mercado Futuro de\\nÍndice de Ações.\\nIII – Determinar que qualquer alteração no Regulamento de Operações ou no contrato para\\nnegociação de índice futuro de ações deverá ser previamente submetida à CVM.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli039.html",
+        "norm_type": "Deliberação",
+        "identifier": null,
+        "publication_date": "1986-12-11",
+        "title": "DELIBERAÇÃO CVM No 39 DE 11 DE DEZEMBRO DE 1986",
+        "subject": "Aprova Modelo de Contrato de Índice Futuro e Regulamento de Operações da BBF, no que se relaciona ao Mercado Futuro de Índice de Ações e dá outras providências.",
+        "evidence_excerpt": "I – Aprovar o modelo de contrato para negociação de índice futuro de ações na Bolsa Brasileira de\nFuturos – BBF.\nII – Aprovar o Regulamento de Operações da BBF, no que se relaciona ao mercado Futuro de\nÍndice de Ações.\nIII – Determinar que qualquer alteração no Regulamento de Operações ou no contrato para\nnegociação de índice futuro de ações deverá ser previamente submetida à CVM.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "deliberacoes__deli058.html",
+      "especie": "deliberacoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli058.html",
+      "sha256": "79ed55dd41fbdee502c3bac773f874692656e532a89aa9655370e05d8dddece1",
+      "status": "completed",
+      "duration_ms": 8751.07,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli058.html",
+        "norm_type": "Deliberação",
+        "identifier": "58",
+        "publication_date": "1987-12-17",
+        "title": "Deliberação CVM 58",
+        "subject": "Altera o item II da Deliberação 32/86 ."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli058.html\",\n  \"norm_type\": \"Deliberação\",\n  \"identifier\": null,\n  \"publication_date\": \"1987-12-17\",\n  \"title\": \"DELIBERAÇÃO CVM No 58 DE 17 DE DEZEMBRO DE 1987\",\n  \"subject\": \"Alterar em parte o item II da Deliberação CV M Nº 032, excluindo a AUDITORIA INTERNA (AUD), componente Organizacional que se extingue nesta data.\",\n  \"evidence_excerpt\": \"o Colegiado, com fundamento nos arts. 11, § 2º e 16, VI do Regimento Interno,\\nDELIBEROU:\\nAlterar em parte o item II da Deliberação CV M Nº 032, dele excluindo a AUDITORIA INTERNA (AUD), componente Organizacional que se extingue nesta data.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli058.html",
+        "norm_type": "Deliberação",
+        "identifier": null,
+        "publication_date": "1987-12-17",
+        "title": "DELIBERAÇÃO CVM No 58 DE 17 DE DEZEMBRO DE 1987",
+        "subject": "Alterar em parte o item II da Deliberação CV M Nº 032, excluindo a AUDITORIA INTERNA (AUD), componente Organizacional que se extingue nesta data.",
+        "evidence_excerpt": "o Colegiado, com fundamento nos arts. 11, § 2º e 16, VI do Regimento Interno,\nDELIBEROU:\nAlterar em parte o item II da Deliberação CV M Nº 032, dele excluindo a AUDITORIA INTERNA (AUD), componente Organizacional que se extingue nesta data.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "deliberacoes__deli076.html",
+      "especie": "deliberacoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli076.html",
+      "sha256": "0873e12c8d1bdfd0635aa6a90905b3dc45f40d3f14907b70f564070e3f278225",
+      "status": "completed",
+      "duration_ms": 5897.6,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli076.html",
+        "norm_type": "Deliberação",
+        "identifier": "76",
+        "publication_date": "1989-04-20",
+        "title": "Deliberação CVM 76",
+        "subject": "Altera em parte a estrutura organizacional interna da CVM."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli076.html\",\n  \"norm_type\": \"Deliberação\",\n  \"identifier\": null,\n  \"publication_date\": \"1989-04-20\",\n  \"title\": \"DELIBERAÇÃO CVM No 76 DE 20 DE ABRIL DE 1989.\",\n  \"subject\": \"Altera em parte a estrutura organizacional interna da CVM.\",\n  \"evidence_excerpt\": \"DELIBERAÇÃO CVM No 76 DE 20 DE ABRIL DE 1989.\\nO PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM – torna público que\\no Colegiado, com fundamento nos arts. 11, § 2º e 16 do Regimento Interno,\\nDELIBEROU:\\nI – Alterar em parte a estrutura organizacional interna da CVM e consolidá-la, conforme a seguir\\nindicado:\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli076.html",
+        "norm_type": "Deliberação",
+        "identifier": null,
+        "publication_date": "1989-04-20",
+        "title": "DELIBERAÇÃO CVM No 76 DE 20 DE ABRIL DE 1989.",
+        "subject": "Altera em parte a estrutura organizacional interna da CVM.",
+        "evidence_excerpt": "DELIBERAÇÃO CVM No 76 DE 20 DE ABRIL DE 1989.\nO PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM – torna público que\no Colegiado, com fundamento nos arts. 11, § 2º e 16 do Regimento Interno,\nDELIBEROU:\nI – Alterar em parte a estrutura organizacional interna da CVM e consolidá-la, conforme a seguir\nindicado:",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "deliberacoes__deli094.html",
+      "especie": "deliberacoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli094.html",
+      "sha256": "ee436ec4b0d88d9483747fb36acb3982564064430fbece50488937ae7ee4e93f",
+      "status": "completed",
+      "duration_ms": 8396.04,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli094.html",
+        "norm_type": "Deliberação",
+        "identifier": "94",
+        "publication_date": "1990-06-19",
+        "title": "Deliberação CVM 94",
+        "subject": "Extingue a Delegacia Regional de Fortaleza, a partir de 01.07.90."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli094.html\",\n  \"norm_type\": \"Deliberação\",\n  \"identifier\": null,\n  \"publication_date\": \"1990-06-19\",\n  \"title\": \"DELIBERAÇÃO CVM Nº 94, DE 19 DE JUNHO DE 1990\",\n  \"subject\": \"Extingue a Delegacia Regional de Fortaleza, a partir de 01.07.90.\",\n  \"evidence_excerpt\": \"DELIBEROU:\\nAlterar, em parte, o item I, da DELIBERAÇÃO CVM Nº 83, de 07.03.90, dele excluindo a\\nDELEGACIA REGIONAL DE FORTALEZA (DFT), que se extingue a partir de 1º de julho de 1990.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0001/deli094.html",
+        "norm_type": "Deliberação",
+        "identifier": null,
+        "publication_date": "1990-06-19",
+        "title": "DELIBERAÇÃO CVM Nº 94, DE 19 DE JUNHO DE 1990",
+        "subject": "Extingue a Delegacia Regional de Fortaleza, a partir de 01.07.90.",
+        "evidence_excerpt": "DELIBEROU:\nAlterar, em parte, o item I, da DELIBERAÇÃO CVM Nº 83, de 07.03.90, dele excluindo a\nDELEGACIA REGIONAL DE FORTALEZA (DFT), que se extingue a partir de 1º de julho de 1990.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "deliberacoes__deli113.html",
+      "especie": "deliberacoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli113.html",
+      "sha256": "2633a4038f198fe2684533a47a9dc7b9a648d9f840ef4d76bec72020e5c8696b",
+      "status": "completed",
+      "duration_ms": 11168.45,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli113.html",
+        "norm_type": "Deliberação",
+        "identifier": "113",
+        "publication_date": "1991-04-18",
+        "title": "Deliberação CVM 113",
+        "subject": "Altera, em parte, a Deliberação 83/90 ."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli113.html\",\n  \"norm_type\": \"Deliberação\",\n  \"identifier\": null,\n  \"publication_date\": \"1991-04-18\",\n  \"title\": \"DELIBERAÇÃO CVM Nº 113, DE 18 DE ABRIL DE 1991\",\n  \"subject\": \"Alterar, em parte, o item I, a, da DELIBERAÇÃO CVM Nº 83, de 07.03.90; criar a Superintendência de Estudos e Projetos Econômicos - SPE e a Gerência de Estudos e Projetos Econômicos - (GPE)\",\n  \"evidence_excerpt\": \"DELIBERAÇÃO CVM Nº 113, DE 18 DE ABRIL DE 1991.\\nO PRESIDENTE EM EXERCÍCIO DA COMISSÃO DE VALORES MOBILIÁRIOS - CVM,\\ntorna público que o Colegiado, em sessão realizada nesta data, com fundamento nos artigos 11, § 2º e 16\\ndo Regimento Interno, aprovado pela Portaria MF nº 327, de 11 de julho de 1977,\\nDELIBEROU:\\nI - Alterar, em parte, o item I, a, da DELIBERAÇÃO CVM Nº 83, de 07.03.90, dele excluindo a\\nAssessoria Econômica (ASE), que se extingue a partir desta data.\\nII - Criar a Superintendência de Estudos e Projetos Econômicos - SPE, que funcionará em Brasília.\\nIII - Criar a Gerência de Estudos e Projetos Econômicos - (GPE).\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli113.html",
+        "norm_type": "Deliberação",
+        "identifier": null,
+        "publication_date": "1991-04-18",
+        "title": "DELIBERAÇÃO CVM Nº 113, DE 18 DE ABRIL DE 1991",
+        "subject": "Alterar, em parte, o item I, a, da DELIBERAÇÃO CVM Nº 83, de 07.03.90; criar a Superintendência de Estudos e Projetos Econômicos - SPE e a Gerência de Estudos e Projetos Econômicos - (GPE)",
+        "evidence_excerpt": "DELIBERAÇÃO CVM Nº 113, DE 18 DE ABRIL DE 1991.\nO PRESIDENTE EM EXERCÍCIO DA COMISSÃO DE VALORES MOBILIÁRIOS - CVM,\ntorna público que o Colegiado, em sessão realizada nesta data, com fundamento nos artigos 11, § 2º e 16\ndo Regimento Interno, aprovado pela Portaria MF nº 327, de 11 de julho de 1977,\nDELIBEROU:\nI - Alterar, em parte, o item I, a, da DELIBERAÇÃO CVM Nº 83, de 07.03.90, dele excluindo a\nAssessoria Econômica (ASE), que se extingue a partir desta data.\nII - Criar a Superintendência de Estudos e Projetos Econômicos - SPE, que funcionará em Brasília.\nIII - Criar a Gerência de Estudos e Projetos Econômicos - (GPE).",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "gov-br__custo-de-observancia",
+      "especie": "gov-br",
+      "source_url": "https://www.gov.br/cvm/pt-br/assuntos/normas/custo-de-observancia",
+      "sha256": "20b76f5ba83f872d69b665e6a0db62b9730f6aeb2e1a6ae28a337df1d1a5068d",
+      "status": "completed",
+      "duration_ms": 5136.8,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://www.gov.br/cvm/pt-br/assuntos/normas/custo-de-observancia",
+        "norm_type": "Página Informativa",
+        "identifier": null,
+        "publication_date": null,
+        "title": "Custo de Observância Regulatória",
+        "subject": null
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://www.gov.br/cvm/pt-br/assuntos/normas/custo-de-observancia\",\n  \"norm_type\": \"Instrução\",\n  \"identifier\": null,\n  \"publication_date\": \"2017-11-09\",\n  \"title\": \"Custo de Observância Regulatória\",\n  \"subject\": null,\n  \"evidence_excerpt\": \"Em novembro de 2017, após aprovação do Comitê de Governança Estratégica (CGE) da CVM, foi iniciado o Projeto Estratégico de Redução de Custo de Observância Regulatória. A ação teve como objetivo reduzir, progressivamente, o custo de observância entre os participantes do mercado de capitais.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://www.gov.br/cvm/pt-br/assuntos/normas/custo-de-observancia",
+        "norm_type": "Instrução",
+        "identifier": null,
+        "publication_date": "2017-11-09",
+        "title": "Custo de Observância Regulatória",
+        "subject": null,
+        "evidence_excerpt": "Em novembro de 2017, após aprovação do Comitê de Governança Estratégica (CGE) da CVM, foi iniciado o Projeto Estratégico de Redução de Custo de Observância Regulatória. A ação teve como objetivo reduzir, progressivamente, o custo de observância entre os participantes do mercado de capitais.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "gov-br__revisao-e-consolidacao",
+      "especie": "gov-br",
+      "source_url": "https://www.gov.br/cvm/pt-br/assuntos/normas/revisao-e-consolidacao-de-normas",
+      "sha256": "edd188b2f83609d0abb1569ad39021120972ee9d21996301092e8ff33fb0dd57",
+      "status": "completed",
+      "duration_ms": 7373.65,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://www.gov.br/cvm/pt-br/assuntos/normas/revisao-e-consolidacao-de-normas",
+        "norm_type": "Página Informativa",
+        "identifier": null,
+        "publication_date": null,
+        "title": "Revisão e Consolidação de Normas",
+        "subject": null
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://www.gov.br/cvm/pt-br/assuntos/normas/revisao-e-consolidacao-de-normas\",\n  \"norm_type\": \"Portaria\",\n  \"identifier\": null,\n  \"publication_date\": \"2024-04-02\",\n  \"title\": \"Revisão e Consolidação de Normas\",\n  \"subject\": null,\n  \"evidence_excerpt\": \"Portaria CVM/PTE 108/20: Revisão e Consolidação dos Atos Normativos da CVM\\nPortaria CVM/PTE 73/22: Atos Normativos Vigentes\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://www.gov.br/cvm/pt-br/assuntos/normas/revisao-e-consolidacao-de-normas",
+        "norm_type": "Portaria",
+        "identifier": null,
+        "publication_date": "2024-04-02",
+        "title": "Revisão e Consolidação de Normas",
+        "subject": null,
+        "evidence_excerpt": "Portaria CVM/PTE 108/20: Revisão e Consolidação dos Atos Normativos da CVM\nPortaria CVM/PTE 73/22: Atos Normativos Vigentes",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "gov-br__sandbox-regulatorio",
+      "especie": "gov-br",
+      "source_url": "https://www.gov.br/cvm/pt-br/assuntos/normas/sandbox-regulatorio",
+      "sha256": "6142ab729e3465cd9b4d593ad2897e3d205af12916d4088ad7d147efa5ab5cc5",
+      "status": "completed",
+      "duration_ms": 7380.63,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://www.gov.br/cvm/pt-br/assuntos/normas/sandbox-regulatorio",
+        "norm_type": "Página Informativa",
+        "identifier": null,
+        "publication_date": null,
+        "title": "Sandbox Regulatório",
+        "subject": null
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://www.gov.br/cvm/pt-br/assuntos/normas/sandbox-regulatorio\",\n  \"norm_type\": \"Instrução\",\n  \"identifier\": \"626\",\n  \"publication_date\": \"2020-05-15\",\n  \"title\": \"Sandbox Regulatório\",\n  \"subject\": null,\n  \"evidence_excerpt\": \"A Comissão de Valores Mobiliários (CVM) lançou, em 15/05/2020, a Instrução CVM 626, que regulamenta a constituição e o funcionamento do sandbox regulatório.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://www.gov.br/cvm/pt-br/assuntos/normas/sandbox-regulatorio",
+        "norm_type": "Instrução",
+        "identifier": "626",
+        "publication_date": "2020-05-15",
+        "title": "Sandbox Regulatório",
+        "subject": null,
+        "evidence_excerpt": "A Comissão de Valores Mobiliários (CVM) lançou, em 15/05/2020, a Instrução CVM 626, que regulamenta a constituição e o funcionamento do sandbox regulatório.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "instrucoes__inst001.html",
+      "especie": "instrucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst001.html",
+      "sha256": "84f17dc5b8324d77ea84eee63cb185df7244bbe615ef8d2a753d4f749e9bdc16",
+      "status": "completed",
+      "duration_ms": 5891.16,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst001.html",
+        "norm_type": "Instrução",
+        "identifier": "1",
+        "publication_date": "1978-04-27",
+        "title": "Instrução CVM 1",
+        "subject": "Dispõe sobre normas e procedimentos para contabilização e elaboração de demonstrações financeiras, relativas a ajustes decorrentes da avaliação de investimentos relevantes de companhia aberta, sociedade coligada ou sociedade controlada."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/instrucoes/inst001.html\",\n  \"norm_type\": \"Instrução\",\n  \"identifier\": null,\n  \"publication_date\": \"1978-04-27\",\n  \"title\": \"INSTRUÇÃO CVM No 01, DE 27 DE ABRIL DE 1978.\",\n  \"subject\": \"Dispõe sobre normas e procedimentos para contabilização e elaboração de demonstrações financeiras, relativas a ajustes decorrentes da avaliação de investimentos relevantes de companhia aberta, sociedade coligada ou sociedade controlada.\",\n  \"evidence_excerpt\": \"O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que o Colegiado, em sessão realizada nesta data, e de acordo com o disposto no Artigo 22 da Lei n o 6.385, de 07 de dezembro de 1976, resolveu:\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst001.html",
+        "norm_type": "Instrução",
+        "identifier": null,
+        "publication_date": "1978-04-27",
+        "title": "INSTRUÇÃO CVM No 01, DE 27 DE ABRIL DE 1978.",
+        "subject": "Dispõe sobre normas e procedimentos para contabilização e elaboração de demonstrações financeiras, relativas a ajustes decorrentes da avaliação de investimentos relevantes de companhia aberta, sociedade coligada ou sociedade controlada.",
+        "evidence_excerpt": "O PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS torna público que o Colegiado, em sessão realizada nesta data, e de acordo com o disposto no Artigo 22 da Lei n o 6.385, de 07 de dezembro de 1976, resolveu:",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "instrucoes__inst016.html",
+      "especie": "instrucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst016.html",
+      "sha256": "904e28626bb2cedc55f4b1d9c3826a331f708e7d2cd2594b53883e3184799871",
+      "status": "completed",
+      "duration_ms": 4875.94,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst016.html",
+        "norm_type": "Instrução",
+        "identifier": "16",
+        "publication_date": "1980-11-10",
+        "title": "Instrução CVM 16",
+        "subject": "Dispõe sobre a sistemática de arrecadação e distribuição das anuidades pagas às Bolsas de Valores pelas empresas beneficiárias dos Fundos de Investimentos Regionais e Setoriais (FINOR, FINAM, FISET e FUNRES)."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/instrucoes/inst016.html\",\n  \"norm_type\": \"Instrução\",\n  \"identifier\": null,\n  \"publication_date\": \"1980-11-10\",\n  \"title\": \"INSTRUÇÃO CVM Nº 16, DE 10 DE NOVEMBRO DE 1980\",\n  \"subject\": \"Dispõe sobre a sistemática de arrecadação e distribuição das anuidades pagas às Bolsas de Valores pelas empresas beneficiárias dos Fundos de Investimentos Regionais e Setoriais (FINOR, FINAM, FISET e FUNRES).\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst016.html",
+        "norm_type": "Instrução",
+        "identifier": null,
+        "publication_date": "1980-11-10",
+        "title": "INSTRUÇÃO CVM Nº 16, DE 10 DE NOVEMBRO DE 1980",
+        "subject": "Dispõe sobre a sistemática de arrecadação e distribuição das anuidades pagas às Bolsas de Valores pelas empresas beneficiárias dos Fundos de Investimentos Regionais e Setoriais (FINOR, FINAM, FISET e FUNRES).",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "instrucoes__inst029.html",
+      "especie": "instrucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst029.html",
+      "sha256": "84ab704200baf634e48823f80e55e0a23e50d331acd5fce8c3c6098a47b0b493",
+      "status": "completed",
+      "duration_ms": 4450.84,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst029.html",
+        "norm_type": "Instrução",
+        "identifier": "29",
+        "publication_date": "1984-01-13",
+        "title": "Instrução CVM 29",
+        "subject": "Dispõe sobre o cancelamento de ofício de registro de companhia aberta."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/instrucoes/inst029.html\",\n  \"norm_type\": \"Instrução\",\n  \"identifier\": null,\n  \"publication_date\": \"1984-01-13\",\n  \"title\": \"INSTRUÇÃO CVM Nº 29, DE 13 DE JANEIRO DE 1984\",\n  \"subject\": \"Dispõe sobre o cancelamento de ofício de registro de companhia aberta.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": \"Companhia aberta\"\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst029.html",
+        "norm_type": "Instrução",
+        "identifier": null,
+        "publication_date": "1984-01-13",
+        "title": "INSTRUÇÃO CVM Nº 29, DE 13 DE JANEIRO DE 1984",
+        "subject": "Dispõe sobre o cancelamento de ofício de registro de companhia aberta.",
+        "evidence_excerpt": null,
+        "market_participant": "Companhia aberta"
+      },
+      "erro": null
+    },
+    {
+      "id": "instrucoes__inst041.html",
+      "especie": "instrucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst041.html",
+      "sha256": "73520bd16ce382a65c2c7649f6f292335e06824d5ade620bfd3cd9214a4f461d",
+      "status": "completed",
+      "duration_ms": 4899.72,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst041.html",
+        "norm_type": "Instrução",
+        "identifier": "41",
+        "publication_date": "1985-01-03",
+        "title": "Instrução CVM 41",
+        "subject": "Altera dispositivos da Instrução CVM nº 32 , de 16 de março de 1984, que dispõe sobre registro de companhia para negociação de seus valores mobiliários em Bolsa de Valores ou no Mercado de Balcão."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/instrucoes/inst041.html\",\n  \"norm_type\": \"Instrução\",\n  \"identifier\": null,\n  \"publication_date\": \"1985-01-03\",\n  \"title\": \"INSTRUÇÃO CVM No 41 DE 3 DE JANEIRO DE 1985.\",\n  \"subject\": \"Altera dispositivos da Instrução CVM nº 32, de 16 de março de 1984, que dispõe sobre o registro de companhia para negociação de seus valores mobiliários em Bolsa de Valores ou no mercado de balcão.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst041.html",
+        "norm_type": "Instrução",
+        "identifier": null,
+        "publication_date": "1985-01-03",
+        "title": "INSTRUÇÃO CVM No 41 DE 3 DE JANEIRO DE 1985.",
+        "subject": "Altera dispositivos da Instrução CVM nº 32, de 16 de março de 1984, que dispõe sobre o registro de companhia para negociação de seus valores mobiliários em Bolsa de Valores ou no mercado de balcão.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "instrucoes__inst055.html",
+      "especie": "instrucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst055.html",
+      "sha256": "21ec5e83c37ded2e9ec5cfeb71d1b0e8d42ba6b70b1bfa96d622095f9142715a",
+      "status": "completed",
+      "duration_ms": 4558.8,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst055.html",
+        "norm_type": "Instrução",
+        "identifier": "55",
+        "publication_date": "1986-10-20",
+        "title": "Instrução CVM 55",
+        "subject": "Altera o disposto no inciso XXVIII da Instrução CVM nº 03 , de 17.08.78 (cancelamento de registro de companhia aberta)."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/instrucoes/inst055.html\",\n  \"norm_type\": \"Instrução\",\n  \"identifier\": null,\n  \"publication_date\": \"1986-10-20\",\n  \"title\": \"INSTRUÇÃO CVM No 55, DE 20 DE OUTUBRO DE 1986\",\n  \"subject\": \"Altera o disposto no inciso XXVIII da Instrução CVM nº 03, de 17.08.78.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst055.html",
+        "norm_type": "Instrução",
+        "identifier": null,
+        "publication_date": "1986-10-20",
+        "title": "INSTRUÇÃO CVM No 55, DE 20 DE OUTUBRO DE 1986",
+        "subject": "Altera o disposto no inciso XXVIII da Instrução CVM nº 03, de 17.08.78.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "instrucoes__inst068.html",
+      "especie": "instrucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst068.html",
+      "sha256": "6e49bfbeb9824cd79d45515d5914c0fbf5a5159b91fe96ede5c7328cebf38088",
+      "status": "completed",
+      "duration_ms": 5032.31,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst068.html",
+        "norm_type": "Instrução",
+        "identifier": "68",
+        "publication_date": "1987-06-29",
+        "title": "Instrução CVM 68",
+        "subject": "Dispõe sobre os procedimentos a serem adotados pelas companhias abertas acerca dos ajustes e da divulgação dos efeitos decorrentes da aplicação do Fator de Deflação estabelecido no Decreto-Lei nº 2.335/87 e alterações posteriores."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/instrucoes/inst068.html\",\n  \"norm_type\": \"Instrução\",\n  \"identifier\": null,\n  \"publication_date\": \"1987-06-29\",\n  \"title\": \"INSTRUÇÃO CVM Nº 68, DE 29 DE JUNHO DE 1987.\",\n  \"subject\": \"Dispõe sobre os procedimentos a serem adotados pelas companhias abertas acerca dos ajustes e da divulgação dos efeitos decorrentes da aplicação do fator de deflação estabelecido no Decreto-Lei nº 2.335/87 e alterações posteriores.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst068.html",
+        "norm_type": "Instrução",
+        "identifier": null,
+        "publication_date": "1987-06-29",
+        "title": "INSTRUÇÃO CVM Nº 68, DE 29 DE JUNHO DE 1987.",
+        "subject": "Dispõe sobre os procedimentos a serem adotados pelas companhias abertas acerca dos ajustes e da divulgação dos efeitos decorrentes da aplicação do fator de deflação estabelecido no Decreto-Lei nº 2.335/87 e alterações posteriores.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "instrucoes__inst081.html",
+      "especie": "instrucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst081.html",
+      "sha256": "469852d65d8f053df173050d626dbdb2456d3dd22d9a8cc3c7c6dbbd139ec365",
+      "status": "completed",
+      "duration_ms": 5121.36,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst081.html",
+        "norm_type": "Instrução",
+        "identifier": "81",
+        "publication_date": "1988-08-09",
+        "title": "Instrução CVM 81",
+        "subject": "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/instrucoes/inst081.html\",\n  \"norm_type\": \"Instrução\",\n  \"identifier\": \"81\",\n  \"publication_date\": \"1988-08-09\",\n  \"title\": \"INSTRUÇÃO CVM No 81, DE 9 DE AGOSTO DE 1988.\",\n  \"subject\": \"Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores.\",\n  \"evidence_excerpt\": \"INSTRUÇÃO CVM No 81, DE 9 DE AGOSTO DE 1988.\\nDispõe sobre a atualização da tabela de corretagens\\nadotada pelos membros das Bolsa de Valores.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst081.html",
+        "norm_type": "Instrução",
+        "identifier": "81",
+        "publication_date": "1988-08-09",
+        "title": "INSTRUÇÃO CVM No 81, DE 9 DE AGOSTO DE 1988.",
+        "subject": "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores.",
+        "evidence_excerpt": "INSTRUÇÃO CVM No 81, DE 9 DE AGOSTO DE 1988.\nDispõe sobre a atualização da tabela de corretagens\nadotada pelos membros das Bolsa de Valores.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "notas-explicativas__nota001.html",
+      "especie": "notas-explicativas",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota001.html",
+      "sha256": "4a31d39038a0799435688649170c3999dbf4558173ef31300276f8145e2be03a",
+      "status": "completed",
+      "duration_ms": 4853.79,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota001.html",
+        "norm_type": "Nota Explicativa",
+        "identifier": "01",
+        "publication_date": "1977-07-22",
+        "title": "Nota Explicativa CVM 01",
+        "subject": "Referente à Resolução 435 do BACEN, que dispõe sobre a Instalação da Comissão de Valores Mobiliários (CVM)."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota001.html\",\n  \"norm_type\": \"Nota Explicativa\",\n  \"identifier\": null,\n  \"publication_date\": \"1977-07-22\",\n  \"title\": \"NOTA EXPLICATIVA CVM Nº 1.\",\n  \"subject\": \"Ref.: Resolução nº 435 Instalação da Comissão de Valores Mobiliários. Estabelece regras e formalidades para período de transição após a instalação da Comissão de Valores Mobiliários.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota001.html",
+        "norm_type": "Nota Explicativa",
+        "identifier": null,
+        "publication_date": "1977-07-22",
+        "title": "NOTA EXPLICATIVA CVM Nº 1.",
+        "subject": "Ref.: Resolução nº 435 Instalação da Comissão de Valores Mobiliários. Estabelece regras e formalidades para período de transição após a instalação da Comissão de Valores Mobiliários.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "notas-explicativas__nota002.html",
+      "especie": "notas-explicativas",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota002.html",
+      "sha256": "281d825aafb5818b692346ef1a1b8be29c69c1951fa76d3dab0f0ce20724e17e",
+      "status": "completed",
+      "duration_ms": 5258.11,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota002.html",
+        "norm_type": "Nota Explicativa",
+        "identifier": "02",
+        "publication_date": "1977-07-22",
+        "title": "Nota Explicativa CVM 02",
+        "subject": "Referente à Resolução 436 do BACEN, que dispõe sobre Conceito de Companhia Aberta e Sociedade de Capital Aberto."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota002.html\",\n  \"norm_type\": \"Nota Explicativa CVM\",\n  \"identifier\": null,\n  \"publication_date\": \"1977-07-22\",\n  \"title\": \"Nota Explicativa CVM 02\",\n  \"subject\": null,\n  \"evidence_excerpt\": \"A LEI 6.404, de 15.12.76 (Lei das Sociedades por Ações) estabelece que somente os valores mobiliários de companhia registrada na Comissão de Valor es Mobiliários podem ser distribuídos no mercado e negociados em bolsa ou no mercado de balcão (artigo 4 § único).\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota002.html",
+        "norm_type": "Nota Explicativa CVM",
+        "identifier": null,
+        "publication_date": "1977-07-22",
+        "title": "Nota Explicativa CVM 02",
+        "subject": null,
+        "evidence_excerpt": "A LEI 6.404, de 15.12.76 (Lei das Sociedades por Ações) estabelece que somente os valores mobiliários de companhia registrada na Comissão de Valor es Mobiliários podem ser distribuídos no mercado e negociados em bolsa ou no mercado de balcão (artigo 4 § único).",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "notas-explicativas__nota004.html",
+      "especie": "notas-explicativas",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota004.html",
+      "sha256": "2d395abb1f7a046e7463341005129ef02d0a78ada33b0c61582d0a9bea677b83",
+      "status": "completed",
+      "duration_ms": 5604.6,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota004.html",
+        "norm_type": "Nota Explicativa",
+        "identifier": "04",
+        "publication_date": "1977-12-23",
+        "title": "Nota Explicativa CVM 04",
+        "subject": "Referente à Resolução 457 do BACEN, que dispõe sobre Novo Conceito de Sociedade Anônima de Capital Aberto."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota004.html\",\n  \"norm_type\": \"Nota Explicativa CVM\",\n  \"identifier\": null,\n  \"publication_date\": \"1977-12-23\",\n  \"title\": \"Nota Explicativa CVM 04\",\n  \"subject\": \"Referente à Resolução 457 do BACEN, que dispõe sobre Novo Conceito de Sociedade Anônima de Capital Aberto.\",\n  \"evidence_excerpt\": \"Com o advento da lei de Mercado de Capitais (LEI Nº 4.728 de 1965) foram eliminados os requisitos específicos determinados pela Lei fiscal e ficou estabelecido que o Conselho Monetário Nacional estava autorizado a instituir, periodicamente, as condições que as sociedades anônimas deveriam preencher para serem consideradas como de capital aberto.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota004.html",
+        "norm_type": "Nota Explicativa CVM",
+        "identifier": null,
+        "publication_date": "1977-12-23",
+        "title": "Nota Explicativa CVM 04",
+        "subject": "Referente à Resolução 457 do BACEN, que dispõe sobre Novo Conceito de Sociedade Anônima de Capital Aberto.",
+        "evidence_excerpt": "Com o advento da lei de Mercado de Capitais (LEI Nº 4.728 de 1965) foram eliminados os requisitos específicos determinados pela Lei fiscal e ficou estabelecido que o Conselho Monetário Nacional estava autorizado a instituir, periodicamente, as condições que as sociedades anônimas deveriam preencher para serem consideradas como de capital aberto.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "notas-explicativas__nota005.html",
+      "especie": "notas-explicativas",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html",
+      "sha256": "41ac71c77a804ac07e71be08fe02afbc90468fa07fc325f0000533be29345cce",
+      "status": "completed",
+      "duration_ms": 4543.48,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html",
+        "norm_type": "Nota Explicativa",
+        "identifier": "05",
+        "publication_date": "1978-02-23",
+        "title": "Nota Explicativa CVM 05",
+        "subject": "Referente à Resolução 464 do BACEN, que dispõe sobre reajuste das taxas de corretagem para intermediação em Bolsas de Valores."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html\",\n  \"norm_type\": \"Nota Explicativa\",\n  \"identifier\": null,\n  \"publication_date\": \"1978-02-23\",\n  \"title\": \"NOTA EXPLICATIVA No 05 - RESOLUÇÃO Nº 464.\",\n  \"subject\": \"Reajuste das taxas de corretagem para operação de intermediação em Bolsa de Valores.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": \"Sociedades Corretoras\"\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota005.html",
+        "norm_type": "Nota Explicativa",
+        "identifier": null,
+        "publication_date": "1978-02-23",
+        "title": "NOTA EXPLICATIVA No 05 - RESOLUÇÃO Nº 464.",
+        "subject": "Reajuste das taxas de corretagem para operação de intermediação em Bolsa de Valores.",
+        "evidence_excerpt": null,
+        "market_participant": "Sociedades Corretoras"
+      },
+      "erro": null
+    },
+    {
+      "id": "notas-explicativas__nota007.html",
+      "especie": "notas-explicativas",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota007.html",
+      "sha256": "56b08573ffbb5c105d1d26cb15ec7f8c37d84176f6691516ef00ad4b61efdc74",
+      "status": "completed",
+      "duration_ms": 4371.4,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota007.html",
+        "norm_type": "Nota Explicativa",
+        "identifier": "07",
+        "publication_date": "1978-05-15",
+        "title": "Nota Explicativa CVM 07",
+        "subject": "Referente à Resolução 470 do BACEN, que dispõe sobre Fundos de Investimentos."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota007.html\",\n  \"norm_type\": \"Nota Explicativa\",\n  \"identifier\": null,\n  \"publication_date\": \"1978-05-15\",\n  \"title\": \"NOTA EXPLICATIVA CVM Nº 7\",\n  \"subject\": \"Referente à Resolução 470 do BACEN, que dispõe sobre Fundos de Investimentos.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota007.html",
+        "norm_type": "Nota Explicativa",
+        "identifier": null,
+        "publication_date": "1978-05-15",
+        "title": "NOTA EXPLICATIVA CVM Nº 7",
+        "subject": "Referente à Resolução 470 do BACEN, que dispõe sobre Fundos de Investimentos.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "notas-explicativas__nota008.html",
+      "especie": "notas-explicativas",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota008.html",
+      "sha256": "8920573b7cb0f601078d1e9d60816bd8c213006be64f9d73922da903d9d39d1a",
+      "status": "completed",
+      "duration_ms": 5306.97,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota008.html",
+        "norm_type": "Nota Explicativa",
+        "identifier": "08",
+        "publication_date": "1978-08-17",
+        "title": "Nota Explicativa CVM 08",
+        "subject": "Referente à Instrução CVM 003/78 , que dispõe sobre cancelamento de Registro de Companhias."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota008.html\",\n  \"norm_type\": \"Nota Explicativa CVM\",\n  \"identifier\": null,\n  \"publication_date\": \"1978-08-17\",\n  \"title\": \"NOTA EXPLICATIVA CVM Nº 8.\",\n  \"subject\": null,\n  \"evidence_excerpt\": \"A companhia aberta para se tornar fechada, portanto, deve obter o cancelamento de seu Registro na Comissão de Valores Mobiliários. A citada Resolução 436 deixou claro que as Companhias não podiam obter o cancelamento de um registro, antes que a CVM viesse a baixar as condições a serem preenchidas pelas companhias para tal fim.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota008.html",
+        "norm_type": "Nota Explicativa CVM",
+        "identifier": null,
+        "publication_date": "1978-08-17",
+        "title": "NOTA EXPLICATIVA CVM Nº 8.",
+        "subject": null,
+        "evidence_excerpt": "A companhia aberta para se tornar fechada, portanto, deve obter o cancelamento de seu Registro na Comissão de Valores Mobiliários. A citada Resolução 436 deixou claro que as Companhias não podiam obter o cancelamento de um registro, antes que a CVM viesse a baixar as condições a serem preenchidas pelas companhias para tal fim.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "notas-explicativas__nota010.html",
+      "especie": "notas-explicativas",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota010.html",
+      "sha256": "a78e85ae3f97314c555a835c0024d94c3f40a1472aef1f0acea4d5feb7c83995",
+      "status": "completed",
+      "duration_ms": 4728.87,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota010.html",
+        "norm_type": "Nota Explicativa",
+        "identifier": "10",
+        "publication_date": "1978-12-29",
+        "title": "Nota Explicativa CVM 10",
+        "subject": "Referente à Resolução BACEN 504, que dispõe sobre Reformulação da sistemática de cobrança e distribuição das anuidades pagas pelas companhias abertas às Bolsas de Valores para admissão à negociação de seus valores mobiliários."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota010.html\",\n  \"norm_type\": \"Nota Explicativa CVM\",\n  \"identifier\": null,\n  \"publication_date\": \"1978-12-29\",\n  \"title\": \"NOTA EXPLICATIVA CVM Nº 10/78.\",\n  \"subject\": \"Reformulação da sistemática de cobrança e distribuição das anuidades pagas pelas companhias abertas às Bolsas de Valores, para admissão à negociação de seus valores mobiliários.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/notas-explicativas/nota010.html",
+        "norm_type": "Nota Explicativa CVM",
+        "identifier": null,
+        "publication_date": "1978-12-29",
+        "title": "NOTA EXPLICATIVA CVM Nº 10/78.",
+        "subject": "Reformulação da sistemática de cobrança e distribuição das anuidades pagas pelas companhias abertas às Bolsas de Valores, para admissão à negociação de seus valores mobiliários.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "oficios-circulares__oc-sep-0100.html",
+      "especie": "oficios-circulares",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0100.html",
+      "sha256": "20014e8971ad98820840374fc74f2f9844c29a6fd13c14e029a8673cb51656f8",
+      "status": "completed",
+      "duration_ms": 3664.49,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0100.html",
+        "norm_type": "Ofício Circular",
+        "identifier": "01/00",
+        "publication_date": "2000-02-02",
+        "title": "Ofício-Circular CVM/SEP 01/00",
+        "subject": "Prazo de apresentação de informações periódicas."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0100.html\",\n  \"norm_type\": \"Ofício Circular\",\n  \"identifier\": null,\n  \"publication_date\": \"2000-02-02\",\n  \"title\": \"OFÍCIO/CIRCULAR/CVM/SEP/Nº 01/00\",\n  \"subject\": \"Prazo de apresentação de informações periódicas\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0100.html",
+        "norm_type": "Ofício Circular",
+        "identifier": null,
+        "publication_date": "2000-02-02",
+        "title": "OFÍCIO/CIRCULAR/CVM/SEP/Nº 01/00",
+        "subject": "Prazo de apresentação de informações periódicas",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "oficios-circulares__oc-sep-0111.html",
+      "especie": "oficios-circulares",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0111.html",
+      "sha256": "b420a0e1f8cbe94af01d0668ca28839bd1a291b41ef56bd7fc119b678c31d60d",
+      "status": "completed",
+      "duration_ms": 4980.76,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0111.html",
+        "norm_type": "Ofício Circular",
+        "identifier": "01/11",
+        "publication_date": "2011-01-05",
+        "title": "Ofício-Circular CVM/SEP 01/11",
+        "subject": "Programa para preenchimento e envio dos Formulários de Referência e Cadastral e dos Formulários DFP e ITR."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0111.html\",\n  \"norm_type\": \"Ofício Circular\",\n  \"identifier\": null,\n  \"publication_date\": \"2011-01-05\",\n  \"title\": \"Ofício-Circular CVM/SEP 01/11\",\n  \"subject\": \"Programa para preenchimento e envio dos Formulários de Referência e Cadastral e dos Formulários DFP e ITR.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": \"Companhias abertas e estrangeiras\"\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0111.html",
+        "norm_type": "Ofício Circular",
+        "identifier": null,
+        "publication_date": "2011-01-05",
+        "title": "Ofício-Circular CVM/SEP 01/11",
+        "subject": "Programa para preenchimento e envio dos Formulários de Referência e Cadastral e dos Formulários DFP e ITR.",
+        "evidence_excerpt": null,
+        "market_participant": "Companhias abertas e estrangeiras"
+      },
+      "erro": null
+    },
+    {
+      "id": "oficios-circulares__oc-sep-0204.html",
+      "especie": "oficios-circulares",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0204.html",
+      "sha256": "7547f6aca2640a9d9485dc77e7bbfbefe11407768030f473dbefed0b8d1eedf4",
+      "status": "completed",
+      "duration_ms": 5172.86,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0204.html",
+        "norm_type": "Ofício Circular",
+        "identifier": "02/04",
+        "publication_date": "2004-03-12",
+        "title": "Ofício-Circular CVM/SEP 02/04",
+        "subject": "Orientações gerais sobre procedimentos."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0204.html\",\n  \"norm_type\": \"Ofício Circular\",\n  \"identifier\": null,\n  \"publication_date\": \"2004-03-12\",\n  \"title\": \"Ofício-Circular CVM/SEP 02/2004\",\n  \"subject\": \"Orientações gerais sobre procedimentos.\",\n  \"evidence_excerpt\": \"Senhor Diretor de Relações com Investidores,\\n\\nO presente ofício circular tem como objetivo orientar as companhias abertas sobre aspectos procedimentais que devem ser observados quando do encaminhamento das informações periódicas e eventuais, bem como de consultas à CVM.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0204.html",
+        "norm_type": "Ofício Circular",
+        "identifier": null,
+        "publication_date": "2004-03-12",
+        "title": "Ofício-Circular CVM/SEP 02/2004",
+        "subject": "Orientações gerais sobre procedimentos.",
+        "evidence_excerpt": "Senhor Diretor de Relações com Investidores,\n\nO presente ofício circular tem como objetivo orientar as companhias abertas sobre aspectos procedimentais que devem ser observados quando do encaminhamento das informações periódicas e eventuais, bem como de consultas à CVM.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "oficios-circulares__oc-sep-0219.html",
+      "especie": "oficios-circulares",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0219.html",
+      "sha256": "29948f1231e2d5f2efe26b5afaf97992bb7a9d9ed624d5aaa672684db2243731",
+      "status": "completed",
+      "duration_ms": 4339.03,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0219.html",
+        "norm_type": "Ofício Circular",
+        "identifier": "02/19",
+        "publication_date": "2019-02-19",
+        "title": "Ofício Circular CVM/SEP 02/19",
+        "subject": "Orientações relativas à aplicação da Deliberação CVM 809 ."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0219.html\",\n  \"norm_type\": \"Ofício Circular\",\n  \"identifier\": null,\n  \"publication_date\": \"2019-02-19\",\n  \"title\": \"Ofício-Circular nº 02/2019/CVM/SEP\",\n  \"subject\": \"Orientações relativas à aplicação da Deliberação CVM nº 809/2019\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0219.html",
+        "norm_type": "Ofício Circular",
+        "identifier": null,
+        "publication_date": "2019-02-19",
+        "title": "Ofício-Circular nº 02/2019/CVM/SEP",
+        "subject": "Orientações relativas à aplicação da Deliberação CVM nº 809/2019",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "oficios-circulares__oc-sep-0318.html",
+      "especie": "oficios-circulares",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0318.html",
+      "sha256": "1a9f4cec402838fbb88a3bb5314a62e03a602b562114bbf55d901bfd56541a84",
+      "status": "completed",
+      "duration_ms": 4175.93,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0318.html",
+        "norm_type": "Ofício Circular",
+        "identifier": "03/18",
+        "publication_date": "2018-03-19",
+        "title": "Ofício-Circular CVM/SEP 03/18",
+        "subject": "Atualização do Sistema Empresas.NET versão 13.0"
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0318.html\",\n  \"norm_type\": \"Ofício Circular\",\n  \"identifier\": null,\n  \"publication_date\": \"2018-03-19\",\n  \"title\": \"Ofício-Circular CVM/SEP 03/18\",\n  \"subject\": \"Atualização do Sistema Empresas.NET versão 13.0\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0318.html",
+        "norm_type": "Ofício Circular",
+        "identifier": null,
+        "publication_date": "2018-03-19",
+        "title": "Ofício-Circular CVM/SEP 03/18",
+        "subject": "Atualização do Sistema Empresas.NET versão 13.0",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "oficios-circulares__oc-sep-0419.html",
+      "especie": "oficios-circulares",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0419.html",
+      "sha256": "41230bb2f97a80e65b90a0a41003e479e08cb69ce6d837e52582e7d109b52177",
+      "status": "completed",
+      "duration_ms": 4194.87,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0419.html",
+        "norm_type": "Ofício Circular",
+        "identifier": "04/19",
+        "publication_date": "2019-05-17",
+        "title": "Ofício Circular CVM/SEP 04/19",
+        "subject": "Atualização do Sistema Empresas.NET - versão 15."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0419.html\",\n  \"norm_type\": \"Ofício Circular\",\n  \"identifier\": null,\n  \"publication_date\": \"2019-05-17\",\n  \"title\": \"Ofício-Circular nº 4/2019-CVM/SEP\",\n  \"subject\": \"Atualização do Sistema Empresas.NET - versão 15.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0419.html",
+        "norm_type": "Ofício Circular",
+        "identifier": null,
+        "publication_date": "2019-05-17",
+        "title": "Ofício-Circular nº 4/2019-CVM/SEP",
+        "subject": "Atualização do Sistema Empresas.NET - versão 15.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "oficios-circulares__oc-sep-0620.html",
+      "especie": "oficios-circulares",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0620.html",
+      "sha256": "b7c9615ed803f42007470c04f0d49f6124e059c293cadda5ac50d196a409f5bf",
+      "status": "completed",
+      "duration_ms": 4398.26,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0620.html",
+        "norm_type": "Ofício Circular",
+        "identifier": "06/20",
+        "publication_date": "2020-07-14",
+        "title": "Ofício Circular CVM/SEP 06/20",
+        "subject": "Esclarecimentos sobre a vigência das versões 15.0.0.2 e 16 do Sistema Empresas.NET."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0620.html\",\n  \"norm_type\": \"Ofício Circular\",\n  \"identifier\": null,\n  \"publication_date\": \"2020-07-14\",\n  \"title\": \"Ofício-Circular nº 6/2020-CVM/SEP\",\n  \"subject\": \"Esclarecimentos sobre a vigência das versões 15.0.0.2 e 16 do Sistema Empresas.NET.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0620.html",
+        "norm_type": "Ofício Circular",
+        "identifier": null,
+        "publication_date": "2020-07-14",
+        "title": "Ofício-Circular nº 6/2020-CVM/SEP",
+        "subject": "Esclarecimentos sobre a vigência das versões 15.0.0.2 e 16 do Sistema Empresas.NET.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "pareceres-orientacao__pare001.html",
+      "especie": "pareceres-orientacao",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare001.html",
+      "sha256": "22728d731d32cd09dcc6eac28198c8859297e0b6fe3dbe0a592df10138ad3e78",
+      "status": "completed",
+      "duration_ms": 5114.5,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare001.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": "1",
+        "publication_date": "1978-09-27",
+        "title": "Parecer de Orientação CVM 1",
+        "subject": "Inteligência do art. 170, § 1º da Lei 6.404/76."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare001.html\",\n  \"norm_type\": \"Parecer de Orientação\",\n  \"identifier\": null,\n  \"publication_date\": \"1978-09-27\",\n  \"title\": \"PARECER DE ORIENTAÇÃO CVM Nº 1, DE 27 DE SETEMBRO DE 1978\",\n  \"subject\": null,\n  \"evidence_excerpt\": \"A emissão de ações pelo valor nominal, quando a companhia pode colocá-la por preço superior, conduz à diluição desnecessária e injustificada da participação dos acionistas, que não tem condições de acompanhar o aumento. A existência do direito de preferência nem sempre oferece proteção adequada a todos os acionistas.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare001.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": null,
+        "publication_date": "1978-09-27",
+        "title": "PARECER DE ORIENTAÇÃO CVM Nº 1, DE 27 DE SETEMBRO DE 1978",
+        "subject": null,
+        "evidence_excerpt": "A emissão de ações pelo valor nominal, quando a companhia pode colocá-la por preço superior, conduz à diluição desnecessária e injustificada da participação dos acionistas, que não tem condições de acompanhar o aumento. A existência do direito de preferência nem sempre oferece proteção adequada a todos os acionistas.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "pareceres-orientacao__pare002.html",
+      "especie": "pareceres-orientacao",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare002.html",
+      "sha256": "cbaa92ec2fd759bd0488d0fa8dbbf02bd1df1c6d7940c2cf2e7778677cd58d19",
+      "status": "completed",
+      "duration_ms": 5857.47,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare002.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": "2",
+        "publication_date": "1979-02-15",
+        "title": "Parecer de Orientação CVM 2",
+        "subject": "Correção monetária anual do capital social das Cias. Abertas."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare002.html\",\n  \"norm_type\": \"Parecer de Orientação\",\n  \"identifier\": null,\n  \"publication_date\": \"1979-02-15\",\n  \"title\": \"Parecer de Orientação CVM 2\",\n  \"subject\": null,\n  \"evidence_excerpt\": \"EMENTA: Correção anual do valor nominal das\\nações de companhias abertas com base no produto\\nda correção monetária do capital social: sua\\nobrigatoriedade, mediante carimbo ou substituição\\ndos certi ficados respectivos, ressalvada a hipótese\\nexcepcional do art. 297 da LEI Nº 6.404, de\\n15.12.76 (Lei das Sociedades por Ações). - Caráter\\ntransitório da reserva de capital formada com o\\nproduto da correção monetária do capital social.\\nCompetência da assemb léia geral ordinária para o\\nexame da matéria.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare002.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": null,
+        "publication_date": "1979-02-15",
+        "title": "Parecer de Orientação CVM 2",
+        "subject": null,
+        "evidence_excerpt": "EMENTA: Correção anual do valor nominal das\nações de companhias abertas com base no produto\nda correção monetária do capital social: sua\nobrigatoriedade, mediante carimbo ou substituição\ndos certi ficados respectivos, ressalvada a hipótese\nexcepcional do art. 297 da LEI Nº 6.404, de\n15.12.76 (Lei das Sociedades por Ações). - Caráter\ntransitório da reserva de capital formada com o\nproduto da correção monetária do capital social.\nCompetência da assemb léia geral ordinária para o\nexame da matéria.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "pareceres-orientacao__pare004.html",
+      "especie": "pareceres-orientacao",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare004.html",
+      "sha256": "925dc6d74b916813c4e1ec05c6bade60200afcfa05c1bdf68bf0f3cf934e0c51",
+      "status": "completed",
+      "duration_ms": 4907.7,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare004.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": "4",
+        "publication_date": "1979-10-01",
+        "title": "Parecer de Orientação CVM 4",
+        "subject": "Aspectos da Lei 6.404/76 aplicáveis à adequação das demonstrações financeiras."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare004.html\",\n  \"norm_type\": \"Parecer de Orientação\",\n  \"identifier\": null,\n  \"publication_date\": \"1979-10-01\",\n  \"title\": \"PARECER DE ORIENTAÇÃO CVM Nº 4, DE 01 DE OUTUBRO DE 1979\",\n  \"subject\": null,\n  \"evidence_excerpt\": \"Parecer de Orientação CVM 4\\nData de publicação: 1979-10-01\\nEmenta: Aspectos da Lei 6.404/76 aplicáveis à adequação das demonstrações financeiras.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare004.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": null,
+        "publication_date": "1979-10-01",
+        "title": "PARECER DE ORIENTAÇÃO CVM Nº 4, DE 01 DE OUTUBRO DE 1979",
+        "subject": null,
+        "evidence_excerpt": "Parecer de Orientação CVM 4\nData de publicação: 1979-10-01\nEmenta: Aspectos da Lei 6.404/76 aplicáveis à adequação das demonstrações financeiras.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "pareceres-orientacao__pare005.html",
+      "especie": "pareceres-orientacao",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare005.html",
+      "sha256": "54ec63da02ce482be77b134940be96d33aff1290114f1204735eada3c39a8090",
+      "status": "completed",
+      "duration_ms": 5748.95,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare005.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": "5",
+        "publication_date": "1979-12-03",
+        "title": "Parecer de Orientação CVM 5",
+        "subject": "Aumento de capital. Hipótese de diversidade de preços de emissão em função da diversidade de tipos (espécies, classes ou formas) das ações a serem emitidas por uma companhia aberta."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare005.html\",\n  \"norm_type\": \"Parecer de Orientação\",\n  \"identifier\": null,\n  \"publication_date\": \"1979-12-03\",\n  \"title\": \"Parecer de Orientação CVM Nº 5, DE 03 DE DEZEMBRO DE 1979\",\n  \"subject\": \"Aumento de capital. Hipótese de diversidade de preços de emissão em função da diversidade de tipos (espécies, classes ou formas) das ações a serem emitidas por uma companhia aberta.\",\n  \"evidence_excerpt\": \"Parecer de Orientação CVM Nº 5, DE 03 DE DEZEMBRO DE 1979.\\nEMENTA: Aumento de capital. Hipótese de diversidade de preços de emissão em função da diversidade de tipos (espécies, classes ou formas) das ações a serem emitidas por uma companhia aberta.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare005.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": null,
+        "publication_date": "1979-12-03",
+        "title": "Parecer de Orientação CVM Nº 5, DE 03 DE DEZEMBRO DE 1979",
+        "subject": "Aumento de capital. Hipótese de diversidade de preços de emissão em função da diversidade de tipos (espécies, classes ou formas) das ações a serem emitidas por uma companhia aberta.",
+        "evidence_excerpt": "Parecer de Orientação CVM Nº 5, DE 03 DE DEZEMBRO DE 1979.\nEMENTA: Aumento de capital. Hipótese de diversidade de preços de emissão em função da diversidade de tipos (espécies, classes ou formas) das ações a serem emitidas por uma companhia aberta.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "pareceres-orientacao__pare007.html",
+      "especie": "pareceres-orientacao",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare007.html",
+      "sha256": "180a776a2f09749145824ab286d24b7dc04bc516c3152b678bf22f9b91b89aa9",
+      "status": "completed",
+      "duration_ms": 5530.5,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare007.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": "7",
+        "publication_date": "1981-03-05",
+        "title": "Parecer de Orientação CVM 7",
+        "subject": "Contabilização do IOF."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare007.html\",\n  \"norm_type\": \"Parecer de Orientação\",\n  \"identifier\": null,\n  \"publication_date\": \"1981-03-05\",\n  \"title\": \"PARECER DE ORIENTAÇÃO CVM Nº 7, DE 5 DE MARÇO DE 1981\",\n  \"subject\": \"Contabilização do IOF.\",\n  \"evidence_excerpt\": \"Parecer de Orientação CVM 7\\nData de publicação: 1981-03-05\\nEmenta: Contabilização do IOF.\\nPARECER DE ORIENTAÇÃO CVM Nº 7, DE 5 DE MARÇO DE 1981.\\nEMENTA: O IOF integra o custo de aquisição juntamente com o valor resultante da conversão da moeda estrangeira correspondente ao preço de aquisição do bem importado.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare007.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": null,
+        "publication_date": "1981-03-05",
+        "title": "PARECER DE ORIENTAÇÃO CVM Nº 7, DE 5 DE MARÇO DE 1981",
+        "subject": "Contabilização do IOF.",
+        "evidence_excerpt": "Parecer de Orientação CVM 7\nData de publicação: 1981-03-05\nEmenta: Contabilização do IOF.\nPARECER DE ORIENTAÇÃO CVM Nº 7, DE 5 DE MARÇO DE 1981.\nEMENTA: O IOF integra o custo de aquisição juntamente com o valor resultante da conversão da moeda estrangeira correspondente ao preço de aquisição do bem importado.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "pareceres-orientacao__pare009.html",
+      "especie": "pareceres-orientacao",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare009.html",
+      "sha256": "6d1f9af1cc091603c9161ea0924f2daa70df8ea6f226ad624c9149fa2c7a72a6",
+      "status": "completed",
+      "duration_ms": 3337.27,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare009.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": "9",
+        "publication_date": "1981-10-01",
+        "title": "Parecer de Orientação CVM 9",
+        "subject": "Garantia de acesso nos aumentos de capital por subscrição pública."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare009.html\",\n  \"norm_type\": \"Parecer de Orientação\",\n  \"identifier\": null,\n  \"publication_date\": \"1981-10-01\",\n  \"title\": \"PARECER DE ORIENTAÇÃO CVM Nº 9, DE 01 DE OUTUBRO DE 1981\",\n  \"subject\": \"Garantia de acesso nos aumentos de capital por subscrição pública.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare009.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": null,
+        "publication_date": "1981-10-01",
+        "title": "PARECER DE ORIENTAÇÃO CVM Nº 9, DE 01 DE OUTUBRO DE 1981",
+        "subject": "Garantia de acesso nos aumentos de capital por subscrição pública.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "pareceres-orientacao__pare010.html",
+      "especie": "pareceres-orientacao",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare010.html",
+      "sha256": "44858bbfcfd5b2203085601c3b9d5c8d576d6f7b4120c975b43091181bab47f9",
+      "status": "completed",
+      "duration_ms": 6201.9,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare010.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": "10",
+        "publication_date": "1986-05-23",
+        "title": "Parecer de Orientação CVM 10",
+        "subject": "Procedimentos a serem observados pelas cias. abertas na elaboração das Demonstrações Financeiras Extraordinárias de 28.02.86."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare010.html\",\n  \"norm_type\": \"Parecer de Orientação\",\n  \"identifier\": null,\n  \"publication_date\": \"1986-05-23\",\n  \"title\": \"PARECER DE ORIENTAÇÃO CVM Nº 10, DE 23 DE MAIO DE 1986\",\n  \"subject\": \"Procedimentos a serem observados pelas companhias abertas na elaboração das Demonstrações Financeiras Extraordinárias de 28.02.86.\",\n  \"evidence_excerpt\": \"A INSTRUÇÃO CVM Nº 48 determina que os resultados líquidos apurados na forma do inciso I do artigo 2º e na conta de \\\"Ajustes do Programa de Estabilização Econômica - DL 2284/86\\\" serão transferidos para contas especiais e transitórias no patrimônio líquido para destinação ao final do exercício social, sem que sejam atribuídas as participações previstas no inciso VI do artigo 187 da Lei Nº 6.404/76.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare010.html",
+        "norm_type": "Parecer de Orientação",
+        "identifier": null,
+        "publication_date": "1986-05-23",
+        "title": "PARECER DE ORIENTAÇÃO CVM Nº 10, DE 23 DE MAIO DE 1986",
+        "subject": "Procedimentos a serem observados pelas companhias abertas na elaboração das Demonstrações Financeiras Extraordinárias de 28.02.86.",
+        "evidence_excerpt": "A INSTRUÇÃO CVM Nº 48 determina que os resultados líquidos apurados na forma do inciso I do artigo 2º e na conta de \"Ajustes do Programa de Estabilização Econômica - DL 2284/86\" serão transferidos para contas especiais e transitórias no patrimônio líquido para destinação ao final do exercício social, sem que sejam atribuídas as participações previstas no inciso VI do artigo 187 da Lei Nº 6.404/76.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "portarias__portaria2001_150.html",
+      "especie": "portarias",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2001_150.html",
+      "sha256": "dc97c83feca8f71ebb1f37cd3af41b233fab90ee7e435d4ab76f248eee454236",
+      "status": "completed",
+      "duration_ms": 5149.44,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2001_150.html",
+        "norm_type": "Portaria",
+        "identifier": "150/2001",
+        "publication_date": "2001-08-13",
+        "title": "Portaria CVM/PTE Nº 150/2001",
+        "subject": "Edita as instruções complementares relativas à reversão no interesse da Administração de inativos procedentes do quadro efetivo da Comissão de Valores Mobiliários."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/portarias/portaria2001_150.html\",\n  \"norm_type\": \"Portaria\",\n  \"identifier\": null,\n  \"publication_date\": \"2001-08-13\",\n  \"title\": \"Portaria CVM/PTE Nº 150/2001\",\n  \"subject\": null,\n  \"evidence_excerpt\": \"O Presidente da Comissão de Valores Mobiliários no uso de suas atribuições e com base na\\ndelegação de competência prevista na Portaria nº 200, do Ministro de Estado da Fazenda, de 6 de julho\\nde 2001, publicada no Diário Oficial da União de 10 de julho de 2001, resolve:\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2001_150.html",
+        "norm_type": "Portaria",
+        "identifier": null,
+        "publication_date": "2001-08-13",
+        "title": "Portaria CVM/PTE Nº 150/2001",
+        "subject": null,
+        "evidence_excerpt": "O Presidente da Comissão de Valores Mobiliários no uso de suas atribuições e com base na\ndelegação de competência prevista na Portaria nº 200, do Ministro de Estado da Fazenda, de 6 de julho\nde 2001, publicada no Diário Oficial da União de 10 de julho de 2001, resolve:",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "portarias__portaria2013_110.html",
+      "especie": "portarias",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2013_110.html",
+      "sha256": "8b1b1b75d7f16dc5323a68fde8e3f7c6a3b916330afeaaa123a04457ace448b9",
+      "status": "completed",
+      "duration_ms": 4396.87,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2013_110.html",
+        "norm_type": "Portaria",
+        "identifier": "110/2013",
+        "publication_date": "2013-07-31",
+        "title": "Portaria CVM/PTE Nº 110/2013",
+        "subject": "Dispõe sobre as regras e os procedimentos específicos para concessão de férias dos servidores da CVM."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/portarias/portaria2013_110.html\",\n  \"norm_type\": \"Portaria\",\n  \"identifier\": null,\n  \"publication_date\": \"2013-07-31\",\n  \"title\": \"Portaria CVM/PTE Nº 110/2013\",\n  \"subject\": \"Dispõe sobre as regras e os procedimentos específicos para concessão de férias dos servidores da CVM.\",\n  \"evidence_excerpt\": \"Data de publicação: 2013-07-31\\nEmenta: Dispõe sobre as regras e os procedimentos específicos para concessão de férias dos servidores da CVM.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2013_110.html",
+        "norm_type": "Portaria",
+        "identifier": null,
+        "publication_date": "2013-07-31",
+        "title": "Portaria CVM/PTE Nº 110/2013",
+        "subject": "Dispõe sobre as regras e os procedimentos específicos para concessão de férias dos servidores da CVM.",
+        "evidence_excerpt": "Data de publicação: 2013-07-31\nEmenta: Dispõe sobre as regras e os procedimentos específicos para concessão de férias dos servidores da CVM.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "portarias__portaria2016_056.html",
+      "especie": "portarias",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2016_056.html",
+      "sha256": "2d1bb339bb4eb2150b6ca350032353a115dedabd94bd12bf96cb1df0920c20a6",
+      "status": "completed",
+      "duration_ms": 5111.21,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2016_056.html",
+        "norm_type": "Portaria",
+        "identifier": "56/2016",
+        "publication_date": "2016-03-09",
+        "title": "Portaria CVM/PTE Nº 56/2016",
+        "subject": "Aprova as regras contidas no Manual de Fiscalização de Contratos."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/portarias/portaria2016_056.html\",\n  \"norm_type\": \"Portaria\",\n  \"identifier\": null,\n  \"publication_date\": \"2016-03-09\",\n  \"title\": \"PORTARIA/CVM/PTE/Nº 56, DE 09 DE MARÇO DE 2016\",\n  \"subject\": \"Aprova as regras contidas no Manual de Fiscalização de Contratos.\",\n  \"evidence_excerpt\": \"RESOLVE :\\nI – Aprovar as regras contidas no Manual de Fiscalização de Contratos, cujo texto\\nencontra-se em Anexo.\\nII – Essa portaria entra em vigor em 02 de maio de 2016.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2016_056.html",
+        "norm_type": "Portaria",
+        "identifier": null,
+        "publication_date": "2016-03-09",
+        "title": "PORTARIA/CVM/PTE/Nº 56, DE 09 DE MARÇO DE 2016",
+        "subject": "Aprova as regras contidas no Manual de Fiscalização de Contratos.",
+        "evidence_excerpt": "RESOLVE :\nI – Aprovar as regras contidas no Manual de Fiscalização de Contratos, cujo texto\nencontra-se em Anexo.\nII – Essa portaria entra em vigor em 02 de maio de 2016.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "portarias__portaria2018_005.html",
+      "especie": "portarias",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_005.html",
+      "sha256": "3bc62e196c91aae94149f44ec48e57c486079d09ce649b08b91c52aee9cfed58",
+      "status": "completed",
+      "duration_ms": 4704.71,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_005.html",
+        "norm_type": "Portaria",
+        "identifier": "5/2018",
+        "publication_date": "2018-02-01",
+        "title": "Portaria CVM/PTE Nº 5/2018",
+        "subject": "Estabelece os critérios e procedimentos relativos à participação de estudantes no Programa de Estágio da Comissão de Valores Mobiliários."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_005.html\",\n  \"norm_type\": \"Portaria\",\n  \"identifier\": null,\n  \"publication_date\": \"2018-02-01\",\n  \"title\": \"Portaria CVM/PTE Nº 5, DE 1º DE FEVEREIRO DE 2018\",\n  \"subject\": \"Estabelece os critérios e procedimentos relativos à participação de estudantes no Programa de Estágio da Comissão de Valores Mobiliários.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_005.html",
+        "norm_type": "Portaria",
+        "identifier": null,
+        "publication_date": "2018-02-01",
+        "title": "Portaria CVM/PTE Nº 5, DE 1º DE FEVEREIRO DE 2018",
+        "subject": "Estabelece os critérios e procedimentos relativos à participação de estudantes no Programa de Estágio da Comissão de Valores Mobiliários.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "portarias__portaria2018_132.html",
+      "especie": "portarias",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_132.html",
+      "sha256": "5e4e587bdd5ef9c61ca9ffea4fd52652f0a95f2acc76425e0e3fa87c0a360cf6",
+      "status": "completed",
+      "duration_ms": 4595.69,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_132.html",
+        "norm_type": "Portaria",
+        "identifier": "132/2018",
+        "publication_date": "2018-09-13",
+        "title": "Portaria CVM/PTE Nº 132/2018",
+        "subject": "Dispõe sobre a concessão de diárias e passagens no âmbito da Comissão de Valores Mobiliários - CVM."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_132.html\",\n  \"norm_type\": \"Portaria\",\n  \"identifier\": null,\n  \"publication_date\": \"2018-09-13\",\n  \"title\": \"PORTARIA/CVM/PTE/Nº 132, DE 13 DE SETEMBRO DE 2018.\",\n  \"subject\": \"Dispõe sobre a concessão de diárias e passagens no âmbito da Comissão de Valores Mobiliários - CVM.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2018_132.html",
+        "norm_type": "Portaria",
+        "identifier": null,
+        "publication_date": "2018-09-13",
+        "title": "PORTARIA/CVM/PTE/Nº 132, DE 13 DE SETEMBRO DE 2018.",
+        "subject": "Dispõe sobre a concessão de diárias e passagens no âmbito da Comissão de Valores Mobiliários - CVM.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "portarias__portaria2019_123.html",
+      "especie": "portarias",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2019_123.html",
+      "sha256": "f906a32516565ed29e99e813465475a458bfe791b5d774fb4bae13fec62d0a04",
+      "status": "completed",
+      "duration_ms": 5393.15,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2019_123.html",
+        "norm_type": "Portaria",
+        "identifier": "123/2019",
+        "publication_date": "2019-07-05",
+        "title": "Portaria CVM/PTE Nº 123/2019",
+        "subject": "Dispõe sobre a descrição das atribuições do cargo de Auxiliar de Serviços Gerais."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/portarias/portaria2019_123.html\",\n  \"norm_type\": \"Portaria\",\n  \"identifier\": null,\n  \"publication_date\": \"2019-07-05\",\n  \"title\": \"PORTARIA CVM/PTE/Nº 123, DE 05 DE JULHO DE 2019\",\n  \"subject\": \"Dispõe sobre a descrição das atribuições do cargo de Auxiliar de Serviços Gerais.\",\n  \"evidence_excerpt\": \"Portaria CVM/PTE Nº 123/2019\\nData de publicação: 2019-07-05\\nEmenta: Dispõe sobre a descrição das atribuições desempenhadas pelos ocupantes do cargo de Auxiliar de Serviços Gerais desta CVM, de nível intermediário.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2019_123.html",
+        "norm_type": "Portaria",
+        "identifier": null,
+        "publication_date": "2019-07-05",
+        "title": "PORTARIA CVM/PTE/Nº 123, DE 05 DE JULHO DE 2019",
+        "subject": "Dispõe sobre a descrição das atribuições do cargo de Auxiliar de Serviços Gerais.",
+        "evidence_excerpt": "Portaria CVM/PTE Nº 123/2019\nData de publicação: 2019-07-05\nEmenta: Dispõe sobre a descrição das atribuições desempenhadas pelos ocupantes do cargo de Auxiliar de Serviços Gerais desta CVM, de nível intermediário.",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "portarias__portaria2020_104.html",
+      "especie": "portarias",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2020_104.html",
+      "sha256": "c64a93d58457d4872961d98c1e4169868ff4bc78f8b59271bc78ec8e713ccf00",
+      "status": "completed",
+      "duration_ms": 5071.64,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2020_104.html",
+        "norm_type": "Portaria",
+        "identifier": "104/2020",
+        "publication_date": "2020-09-14",
+        "title": "Portaria CVM/PTE Nº 104/2020",
+        "subject": "- Ficam fixados, conforme quadro Anexo “A” a esta Portaria, os prazos máximos para decisão administrativa dos pedidos de atos públicos de liberação da atividade econômica apresentados à CVM. - A classificação de risco das atividades econômicas sujeitas a ato público de liberação por parte da CVM fica estabelecida no Anexo “B” a esta Portaria."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/portarias/portaria2020_104.html\",\n  \"norm_type\": \"Portaria\",\n  \"identifier\": null,\n  \"publication_date\": \"2020-09-14\",\n  \"title\": \"Portaria CVM/PTE Nº 104/2020\",\n  \"subject\": null,\n  \"evidence_excerpt\": \"Em relação ao texto da PORTARIA/CVM/PTE/Nº 104, de 14 de setembro de 2020 (1097191), publicada no DOU Nº 179, de 17 de setembro de 2020, seção 1, página nº 42 (1099349), retifica-se:\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/portarias/portaria2020_104.html",
+        "norm_type": "Portaria",
+        "identifier": null,
+        "publication_date": "2020-09-14",
+        "title": "Portaria CVM/PTE Nº 104/2020",
+        "subject": null,
+        "evidence_excerpt": "Em relação ao texto da PORTARIA/CVM/PTE/Nº 104, de 14 de setembro de 2020 (1097191), publicada no DOU Nº 179, de 17 de setembro de 2020, seção 1, página nº 42 (1099349), retifica-se:",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "resolucoes__resol002",
+      "especie": "resolucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol002.html",
+      "sha256": "db57b49d864776c6b0eff709707aeb09f1cfd0a82799377d49d3e95dcab7c724",
+      "status": "completed",
+      "duration_ms": 5125.41,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol002.html",
+        "norm_type": "Resolução",
+        "identifier": "2",
+        "publication_date": "2020-08-06",
+        "title": "Resolução CVM 2",
+        "subject": "Revoga atos normativos e outros atos sem caráter normativo, como parte do processo de revisão e a consolidação dos atos normativos, conforme disposto no Decreto nº 10.139, de 28 de novembro de 2019, e altera a Instrução CVM nº 607 , de 17 de junho de 2019. (Publicada no DOU de 07.08.2020)"
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/resolucoes/resol002.html\",\n  \"norm_type\": \"Resolução\",\n  \"identifier\": null,\n  \"publication_date\": \"2020-08-06\",\n  \"title\": \"RESOLUÇÃO CVM Nº 2, DE 6 DE AGOSTO DE 2020\",\n  \"subject\": \"Revoga atos normativos e outros atos sem caráter normativo, como parte do processo de revisão e a consolidação dos atos normativos, conforme disposto no Decreto nº 10.139, de 28 de novembro de 2019, e altera a Instrução CVM nº 607, de 17 de junho de 2019.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol002.html",
+        "norm_type": "Resolução",
+        "identifier": null,
+        "publication_date": "2020-08-06",
+        "title": "RESOLUÇÃO CVM Nº 2, DE 6 DE AGOSTO DE 2020",
+        "subject": "Revoga atos normativos e outros atos sem caráter normativo, como parte do processo de revisão e a consolidação dos atos normativos, conforme disposto no Decreto nº 10.139, de 28 de novembro de 2019, e altera a Instrução CVM nº 607, de 17 de junho de 2019.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "resolucoes__resol040",
+      "especie": "resolucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol040.html",
+      "sha256": "5a07f69cb1b143d2d584b44d8c97916ba4302fc069c544d8b5172b6e0847b8c2",
+      "status": "completed",
+      "duration_ms": 4395.19,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol040.html",
+        "norm_type": "Resolução",
+        "identifier": "40",
+        "publication_date": "2021-07-21",
+        "title": "Resolução CVM 40",
+        "subject": "Altera a Resolução CVM nº 24 , de 5 de março de 2021. (Publicada no DOU de 22.07.2021)"
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/resolucoes/resol040.html\",\n  \"norm_type\": \"Resolução\",\n  \"identifier\": null,\n  \"publication_date\": \"2021-07-21\",\n  \"title\": \"RESOLUÇÃO CVM Nº 40, DE 21 DE JULHO DE 2021\",\n  \"subject\": \"Altera a Resolução CVM nº 24, de 5 de março de 2021.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol040.html",
+        "norm_type": "Resolução",
+        "identifier": null,
+        "publication_date": "2021-07-21",
+        "title": "RESOLUÇÃO CVM Nº 40, DE 21 DE JULHO DE 2021",
+        "subject": "Altera a Resolução CVM nº 24, de 5 de março de 2021.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "resolucoes__resol065",
+      "especie": "resolucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol065.html",
+      "sha256": "afa43e4db2457979c568daf44354e0430d24e93a0de5339173e95822afe4dcd6",
+      "status": "completed",
+      "duration_ms": 7663.89,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol065.html",
+        "norm_type": "Resolução",
+        "identifier": "65",
+        "publication_date": "2022-02-10",
+        "title": "Resolução CVM 65",
+        "subject": "Altera as Resoluções CVM nº 45 , de 31 de agosto de 2021, e CVM nº 46 , de 31 de agosto de 2021. (Publicada no DOU de 15.02.2022)"
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/resolucoes/resol065.html\",\n  \"norm_type\": \"Resolução\",\n  \"identifier\": null,\n  \"publication_date\": \"2022-02-10\",\n  \"title\": \"RESOLUÇÃO CVM Nº 65, DE 10 DE FEVEREIRO DE 2022\",\n  \"subject\": null,\n  \"evidence_excerpt\": \"Resolução CVM 65\\nData de publicação: 2022-02-10\\nEmenta: Altera as Resoluções CVM nº 45 , de 31 de agosto de 2021, e CVM nº 46 , de 31 de agosto de 2021. (Publicada no DOU de 15.02.2022)\\nRESOLUÇÃO CVM Nº 65, DE 10 DE FEVEREIRO DE 2022\\nAltera as Resoluções CVM nº 45, de 31 de agosto de\\n2021, e CVM nº 46, de 31 de agosto de 2021.\\nO PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM torna público que o Colegiado, em\\nreunião realizada em 9 de fevereiro de 2022, com fundamento no disposto no art. 8º, I, da Lei nº 6.385,\\nde 7 de dezembro de 1976, APROVOU a seguinte Resolução:\\nArt. 1º  A Resolução CVM nº 45, de 31 de agosto de 2021, passa a vigorar com a seguinte redação:\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol065.html",
+        "norm_type": "Resolução",
+        "identifier": null,
+        "publication_date": "2022-02-10",
+        "title": "RESOLUÇÃO CVM Nº 65, DE 10 DE FEVEREIRO DE 2022",
+        "subject": null,
+        "evidence_excerpt": "Resolução CVM 65\nData de publicação: 2022-02-10\nEmenta: Altera as Resoluções CVM nº 45 , de 31 de agosto de 2021, e CVM nº 46 , de 31 de agosto de 2021. (Publicada no DOU de 15.02.2022)\nRESOLUÇÃO CVM Nº 65, DE 10 DE FEVEREIRO DE 2022\nAltera as Resoluções CVM nº 45, de 31 de agosto de\n2021, e CVM nº 46, de 31 de agosto de 2021.\nO PRESIDENTE DA COMISSÃO DE VALORES MOBILIÁRIOS – CVM torna público que o Colegiado, em\nreunião realizada em 9 de fevereiro de 2022, com fundamento no disposto no art. 8º, I, da Lei nº 6.385,\nde 7 de dezembro de 1976, APROVOU a seguinte Resolução:\nArt. 1º  A Resolução CVM nº 45, de 31 de agosto de 2021, passa a vigorar com a seguinte redação:",
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "resolucoes__resol087",
+      "especie": "resolucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol087.html",
+      "sha256": "7de3c64cfc8b6da844a25c25b5a4e2876e2bf420fd6dfb3d27efd469cfff0025",
+      "status": "completed",
+      "duration_ms": 4411.12,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol087.html",
+        "norm_type": "Resolução",
+        "identifier": "87",
+        "publication_date": "2022-03-31",
+        "title": "Resolução CVM 87",
+        "subject": "Altera e determina a republicação da Resolução CVM nº 59 , de 22 de dezembro de 2021."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/resolucoes/resol087.html\",\n  \"norm_type\": \"Resolução\",\n  \"identifier\": null,\n  \"publication_date\": \"2022-03-31\",\n  \"title\": \"RESOLUÇÃO CVM Nº 87, DE 31 DE MARÇO DE 2022\",\n  \"subject\": \"Altera e determina a republicação da Resolução CVM nº 59 , de 22 de dezembro de 2021.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol087.html",
+        "norm_type": "Resolução",
+        "identifier": null,
+        "publication_date": "2022-03-31",
+        "title": "RESOLUÇÃO CVM Nº 87, DE 31 DE MARÇO DE 2022",
+        "subject": "Altera e determina a republicação da Resolução CVM nº 59 , de 22 de dezembro de 2021.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "resolucoes__resol162",
+      "especie": "resolucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol162.html",
+      "sha256": "2190df987fb57b5013b2cc87feb102c6322547c191cb214e5e603e57f3f51df2",
+      "status": "completed",
+      "duration_ms": 8629.4,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol162.html",
+        "norm_type": "Resolução",
+        "identifier": "162",
+        "publication_date": "2022-07-13",
+        "title": "Resolução CVM 162",
+        "subject": "Altera a Instrução CVM nº 153 , de 24 de julho de 1991, a Instrução CVM nº 332 , de 4 de abril de 2000, a Instrução CVM nº 359 , de 22 de janeiro de 2002, a Instrução CVM nº 381 , de 14 de janeiro de 2003, a Instrução CVM nº 398 , de 28 de outubro de 2003, a Instrução CVM nº 399 , de 21 de novembro de 2003, a Instrução CVM nº 472 , de 31 de outubro de 2008, a Instrução CVM nº 555 , de 17 de dezembro de 2014, a Resolução CVM nº 8 , de 14 de outubro de 2020, a Resolução CVM nº 17 , de 9 de fevereiro de 2021, a Resolução CVM nº 21 , de 25 de fevereiro de 2021, a Resolução CVM nº 30 , de 11 de maio de 2021, a Resolução CVM nº 45 , de 31 de agosto de 2021, a Resolução CVM nº 51 , de 31 de agosto de 2021, a Resolução CVM nº 60 , de 23 de dezembro de 2021, e a Resolução CVM nº 80 , de 29 de março de 2022. (Publicada no DOU de 14.07.2022)"
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/resolucoes/resol162.html\",\n  \"norm_type\": \"Resolução\",\n  \"identifier\": null,\n  \"publication_date\": \"2022-07-13\",\n  \"title\": \"RESOLUÇÃO CVM Nº 162, DE 13 DE JULHO DE 2022\",\n  \"subject\": \"Altera a Instrução CVM nº 153 , de 24 de julho de 1991, a Instrução CVM nº 332 , de 4 de abril de 2000, a Instrução CVM nº 359 , de 22 de janeiro de 2002, a Instrução CVM nº 381 , de 14 de janeiro de 2003, a Instrução CVM nº 398 , de 28 de outubro de 2003, a Instrução CVM nº 399 , de 21 de novembro de 2003, a Instrução CVM nº 472 , de 31 de outubro de 2008, a Instrução CVM nº 555 , de 17 de dezembro de 2014, a Resolução CVM nº 8 , de 14 de outubro de 2020, a Resolução CVM nº 17 , de 9 de fevereiro de 2021, a Resolução CVM nº 21 , de 25 de fevereiro de 2021, a Resolução CVM nº 30 , de 11 de maio de 2021, a Resolução CVM nº 45 , de 31 de agosto de 2021, a Resolução CVM nº 51 , de 31 de agosto de 2021, a Resolução CVM nº 60 , de 23 de dezembro de 2021, e a Resolução CVM nº 80 , de 29 de março de 2022.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol162.html",
+        "norm_type": "Resolução",
+        "identifier": null,
+        "publication_date": "2022-07-13",
+        "title": "RESOLUÇÃO CVM Nº 162, DE 13 DE JULHO DE 2022",
+        "subject": "Altera a Instrução CVM nº 153 , de 24 de julho de 1991, a Instrução CVM nº 332 , de 4 de abril de 2000, a Instrução CVM nº 359 , de 22 de janeiro de 2002, a Instrução CVM nº 381 , de 14 de janeiro de 2003, a Instrução CVM nº 398 , de 28 de outubro de 2003, a Instrução CVM nº 399 , de 21 de novembro de 2003, a Instrução CVM nº 472 , de 31 de outubro de 2008, a Instrução CVM nº 555 , de 17 de dezembro de 2014, a Resolução CVM nº 8 , de 14 de outubro de 2020, a Resolução CVM nº 17 , de 9 de fevereiro de 2021, a Resolução CVM nº 21 , de 25 de fevereiro de 2021, a Resolução CVM nº 30 , de 11 de maio de 2021, a Resolução CVM nº 45 , de 31 de agosto de 2021, a Resolução CVM nº 51 , de 31 de agosto de 2021, a Resolução CVM nº 60 , de 23 de dezembro de 2021, e a Resolução CVM nº 80 , de 29 de março de 2022.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "resolucoes__resol170",
+      "especie": "resolucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol170.html",
+      "sha256": "21381f1a750122e6dde5b0eebcd18a0b2c4692f8928eaf2587b5a89c7893a414",
+      "status": "completed",
+      "duration_ms": 3756.15,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol170.html",
+        "norm_type": "Resolução",
+        "identifier": "170",
+        "publication_date": "2022-10-13",
+        "title": "Resolução CVM 170",
+        "subject": "Revoga a Resolução CVM nº 38 , de 29 de junho de 2021, e altera a redação da Resolução CVM nº 135 , de 10 de junho de 2022."
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/resolucoes/resol170.html\",\n  \"norm_type\": \"Resolução\",\n  \"identifier\": null,\n  \"publication_date\": \"2022-10-13\",\n  \"title\": \"RESOLUÇÃO CVM Nº 170, DE 13 DE OUTUBRO DE 2022\",\n  \"subject\": \"Revoga a Resolução CVM nº 38 , de 29 de junho de 2021, e altera a redação da Resolução CVM nº 135 , de 10 de junho de 2022.\",\n  \"evidence_excerpt\": null,\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol170.html",
+        "norm_type": "Resolução",
+        "identifier": null,
+        "publication_date": "2022-10-13",
+        "title": "RESOLUÇÃO CVM Nº 170, DE 13 DE OUTUBRO DE 2022",
+        "subject": "Revoga a Resolução CVM nº 38 , de 29 de junho de 2021, e altera a redação da Resolução CVM nº 135 , de 10 de junho de 2022.",
+        "evidence_excerpt": null,
+        "market_participant": null
+      },
+      "erro": null
+    },
+    {
+      "id": "resolucoes__resol179",
+      "especie": "resolucoes",
+      "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol179.html",
+      "sha256": "7e8e5ce58b6b55c9a12579e0e4153cbe2a1e8e6dd21ad48051eafbdfd7a4b264",
+      "status": "completed",
+      "duration_ms": 4766.91,
+      "esperado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol179.html",
+        "norm_type": "Resolução",
+        "identifier": "179",
+        "publication_date": "2023-02-14",
+        "title": "Resolução CVM 179",
+        "subject": "Altera a Resolução CVM nº 35 , de 26 de maio de 2021 e atualiza a denominação dos assessores de investimento em diversas resoluções. (Publicada no DOU de 15.02.2023)"
+      },
+      "resposta_bruta": "{\n  \"agency\": \"CVM\",\n  \"source_url\": \"https://conteudo.cvm.gov.br/legislacao/resolucoes/resol179.html\",\n  \"norm_type\": \"Resolução\",\n  \"identifier\": null,\n  \"publication_date\": \"2023-02-14\",\n  \"title\": \"RESOLUÇÃO CVM Nº 179, DE 14 DE FEVEREIRO DE 2023, COM AS ALTERAÇÕES INTRODUZIDAS\",\n  \"subject\": null,\n  \"evidence_excerpt\": \"Altera a Resolução CVM nº 35, de 26 de maio de 2021 e atualiza a denominação dos assessores de investimento em diversas resoluções.\",\n  \"market_participant\": null\n}",
+      "json_validado": {
+        "agency": "CVM",
+        "source_url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol179.html",
+        "norm_type": "Resolução",
+        "identifier": null,
+        "publication_date": "2023-02-14",
+        "title": "RESOLUÇÃO CVM Nº 179, DE 14 DE FEVEREIRO DE 2023, COM AS ALTERAÇÕES INTRODUZIDAS",
+        "subject": null,
+        "evidence_excerpt": "Altera a Resolução CVM nº 35, de 26 de maio de 2021 e atualiza a denominação dos assessores de investimento em diversas resoluções.",
+        "market_participant": null
+      },
+      "erro": null
+    }
+  ]
+}

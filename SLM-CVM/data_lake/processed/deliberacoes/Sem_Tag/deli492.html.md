@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 492
 - Data: 11/11/2005
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Estrutura Organizacional da CVM.
 
 --- TEXTO NORMATIVO ---
 

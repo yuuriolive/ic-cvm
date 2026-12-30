@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 357
 - Data: 21/12/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 229/95 , que dispõe sobre o cancelamento do registro de que trata o art. 21 da Lei nº 6.385/76.
 
 --- TEXTO NORMATIVO ---
 

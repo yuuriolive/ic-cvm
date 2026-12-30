@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SRE 02/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SRE 02/18
-- Data: 
+- Data: 01/03/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorrogação de Prazo para Envio do Formulário Cadastral dos Agentes Fiduciários previsto pela Instrução CVM nº 583/16
 
 --- TEXTO NORMATIVO ---
 

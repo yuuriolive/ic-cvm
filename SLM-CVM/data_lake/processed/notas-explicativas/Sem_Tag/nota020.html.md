@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 20 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 20
-- Data: 
+- Data: 17/10/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 014/80 , que define as operações em Bolsa de Valores com opções de compras e venda de ações e estabelece os requisitos para sua realização.
 
 --- TEXTO NORMATIVO ---
 

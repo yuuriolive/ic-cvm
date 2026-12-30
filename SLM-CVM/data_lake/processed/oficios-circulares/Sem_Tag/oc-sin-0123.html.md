@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 01/23 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 01/23
-- Data: 
+- Data: 12/04/2023
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Descontinuação do login nativo do sistema CVMWeb
 
 --- TEXTO NORMATIVO ---
 

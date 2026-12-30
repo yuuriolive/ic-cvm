@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 263
 - Data: 21/05/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Autoriza a negociação de títulos de dívida consolidada emitidos por governos estaduais e por companhias cujo controle acionário seja detido por esses governos.
 
 --- TEXTO NORMATIVO ---
 

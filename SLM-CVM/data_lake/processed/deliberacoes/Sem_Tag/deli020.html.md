@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 20
 - Data: 15/02/1985
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Proíbe a participação das sociedades integrantes do sistema de distribuição em negociações privadas.
 
 --- TEXTO NORMATIVO ---
 

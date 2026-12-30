@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 573
 - Data: 09/12/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução CVM nº 569 , de 14 de outubro de 2015.
 
 --- TEXTO NORMATIVO ---
 

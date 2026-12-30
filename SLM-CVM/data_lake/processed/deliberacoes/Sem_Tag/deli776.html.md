@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 776
 - Data: 20/07/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Regulamenta o Programa de Regularização de Débitos não Tributários - PRD junto à Comissão de Valores Mobiliários - CVM instituído por meio da Medida Provisória nº 780, de 19 de maio de 2017.
 
 --- TEXTO NORMATIVO ---
 

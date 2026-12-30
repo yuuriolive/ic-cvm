@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 17
 - Data: 15/02/1989
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos a serem observados pelas cias. abertas e auditores independentes na elaboração e publicação das demonstrações financeiras, do relatório da administração e do parecer de auditoria relativos aos exercícios sociais encerrados a partir de dezembro de 1988.
 
 --- TEXTO NORMATIVO ---
 

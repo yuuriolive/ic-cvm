@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN 03/25 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN 03/25
-- Data: 
+- Data: 01/07/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre o serviço de Copytrade no contexto dos mercados financeiro e de capitais, a fim de garantir que os profissionais envolvidos e as plataformas prestadoras do serviço cumpram com a regulamentação da Comissão de Valores Mobiliários (CVM) e outras normas pertinentes.
 
 --- TEXTO NORMATIVO ---
 

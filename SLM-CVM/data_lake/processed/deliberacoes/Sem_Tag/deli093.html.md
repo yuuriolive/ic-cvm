@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 93
 - Data: 13/06/1990
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria a Comissão de Assuntos Jurídicos do Mercado de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

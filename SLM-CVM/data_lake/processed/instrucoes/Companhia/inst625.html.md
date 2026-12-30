@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 625
 - Data: 14/05/2020
 - Categoria (tag): Companhia
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre participação e votação a distância em assembleias de debenturistas e altera dispositivos da Instrução CVM nº 476 , de 16 de janeiro de 2009, e da Instrução CVM nº 583 , de 20 de dezembro de 2016. (Publicada no DOU de 15.05.2020)
 
 --- TEXTO NORMATIVO ---
 

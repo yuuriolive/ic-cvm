@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 205
 - Data: 14/11/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Cria a Comissão Consultiva sobre Regulação de Instrumentos de investimento Coletivo.
 
 --- TEXTO NORMATIVO ---
 

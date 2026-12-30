@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/10 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/10
-- Data: 
+- Data: 15/06/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos recomendáveis quando da aquisição de Cédulas de Crédito Bancário - CCBs.
 
 --- TEXTO NORMATIVO ---
 

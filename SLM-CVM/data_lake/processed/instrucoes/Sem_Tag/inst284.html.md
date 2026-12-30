@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 284
 - Data: 24/07/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre companhia securitizadora de créditos imobiliários e distribuição pública de Certificados de Recebíveis Imobiliários - CRI.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/14 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/14
-- Data: 
+- Data: 26/12/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações sobre a nova versão do Sistema de Investidores Estrangeiros disponível na CVMWeb.
 
 --- TEXTO NORMATIVO ---
 

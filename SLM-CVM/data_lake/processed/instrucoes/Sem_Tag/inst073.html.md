@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 73
 - Data: 22/12/1987
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera dispositivos da Instrução 60/87 , que dispõe sobre o Registro de Companhia para negociação de seus valores mobiliários em Bolsa de Valores ou no Mercado de Balcão.
 
 --- TEXTO NORMATIVO ---
 

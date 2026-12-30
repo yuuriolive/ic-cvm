@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SSE 03/25 — Administradores de Carteiras , Fundos de Investimento , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SSE 03/25
-- Data: 
+- Data: 12/06/2025
 - Categoria (tag): Administradores de Carteiras , Fundos de Investimento , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Adaptação do FIAGRO ao Anexo Normativo VI à Resolução CVM nº 175.
 
 --- TEXTO NORMATIVO ---
 

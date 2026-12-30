@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 159
 - Data: 21/08/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a liquidação física e financeira das operações realizadas em bolsas de valores.
 
 --- TEXTO NORMATIVO ---
 

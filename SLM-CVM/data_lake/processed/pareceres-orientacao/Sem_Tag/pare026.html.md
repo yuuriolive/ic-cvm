@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 26
 - Data: 07/04/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Impossibilidade de negociação de ações endossáveis e ao portador a partir de 14.04.92, em face do disposto no art. 4º da Lei nº 8.021/90.
 
 --- TEXTO NORMATIVO ---
 

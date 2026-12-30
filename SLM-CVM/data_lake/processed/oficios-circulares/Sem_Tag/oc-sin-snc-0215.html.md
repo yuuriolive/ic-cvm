@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SNC 02/15 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SNC 02/15
-- Data: 
+- Data: 13/10/2015
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Constituição de provisão para perdas por redução no valor de recuperação dos direitos creditórios.
 
 --- TEXTO NORMATIVO ---
 

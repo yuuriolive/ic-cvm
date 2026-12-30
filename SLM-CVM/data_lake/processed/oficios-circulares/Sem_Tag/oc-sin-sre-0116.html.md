@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN/SRE 01/16 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN/SRE 01/16
-- Data: 
+- Data: 16/05/2016
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre interação de dispositivos das Instruções CVM 476/09 e 555/14 no que concerne classificação dos investidores e participação destes em distribuições públicas com esforços restritos.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 297
 - Data: 16/04/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Luiz Chalub Comércio Representações e Serviços Ltda., com nome fantasia de Impacto Empreendimentos, José Luiz de Paula e Salua Chalub de Paula não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

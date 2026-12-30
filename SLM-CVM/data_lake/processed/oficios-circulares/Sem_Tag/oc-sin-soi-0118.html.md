@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN/SOI 01/18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN/SOI 01/18
-- Data: 
+- Data: 17/12/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): ﻿Esclarecimentos sobre a periodicidade de envio dos Fundos 157.
 
 --- TEXTO NORMATIVO ---
 

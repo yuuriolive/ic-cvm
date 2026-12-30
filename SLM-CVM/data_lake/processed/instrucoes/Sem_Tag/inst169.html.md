@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 169
 - Data: 2/01/1992
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o registro, na Comissão de Valores Mobiliários, de investidores institucionais estrangeiros que venham a constituir carteira de títulos e valores mobiliários no País, de que trata o Regulamento Anexo IV à Resolução CMN nº 1.289/87, aprovado pela Resolução CMN nº 1.832/91 e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

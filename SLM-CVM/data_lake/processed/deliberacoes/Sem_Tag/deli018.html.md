@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 18
 - Data: 25/01/1984
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga por 60 dias determinação contida na Deliberação 17/84 - (COBRASFER).
 
 --- TEXTO NORMATIVO ---
 

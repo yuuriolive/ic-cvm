@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 543
 - Data: 29/07/2008
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 447/02 , que dispõe sobre o parcelamento de débitos junto à Comissão de Valores Mobiliários.
 
 --- TEXTO NORMATIVO ---
 

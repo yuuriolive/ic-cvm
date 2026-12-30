@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SNC GNA 01/10 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SNC GNA 01/10
-- Data: 
+- Data: 02/08/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Esclarecimentos sobre o não atendimento, por parte dos Auditores Independentes, ao Programa de Educação Profissional Continuada instituído pela Instrução CVM nº 308/99.
 
 --- TEXTO NORMATIVO ---
 

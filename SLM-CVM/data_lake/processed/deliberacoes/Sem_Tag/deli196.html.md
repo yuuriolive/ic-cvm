@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 196
 - Data: 14/08/1996
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Delega competência ao Superintendente de Relações com Investidores e Intermediários, com o fim de baixar Atos Declaratórios de prestação de serviços de valores mobiliários e de agente emissor de certificados e, ainda, cancelar autorizações para funcionamento das sociedades corretoras e distribuidoras de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 844
 - Data: 5/02/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Estrutura Organizacional da CVM. (Publicada no DOU de 06.02.2020)
 
 --- TEXTO NORMATIVO ---
 

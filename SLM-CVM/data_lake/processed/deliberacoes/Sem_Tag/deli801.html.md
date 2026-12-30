@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 801
 - Data: 26/09/2018
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Revogação da suspensão de negociação de cotas de fundo de investimento imobiliário de que trata a Deliberação CVM nº 795, de 18 de julho de 2018. (Publicada no DOU de 27.09.18)
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
 # Deliberação CVM nº 847 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 847
-- Data: 
+- Data: 17/03/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Oferta pública de valor mobiliário sem os competentes registros previstos na Lei n.º 6.385, de 7 de dezembro de 1976, na Instrução CVM nº 400, de 29 de dezembro de 2003 e na Instrução CVM nº 480, de 7 de dezembro de 2009.
 
 --- TEXTO NORMATIVO ---
 

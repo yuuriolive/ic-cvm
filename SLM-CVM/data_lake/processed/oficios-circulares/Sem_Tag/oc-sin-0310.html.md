@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 03/10 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 03/10
-- Data: 
+- Data: 15/10/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Divulgação da carteira de fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

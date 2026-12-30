@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 04/07 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 04/07
-- Data: 
+- Data: 06/11/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação acerca do envio de Demonstrações Financeiras Consolidadas em IFRS.
 
 --- TEXTO NORMATIVO ---
 

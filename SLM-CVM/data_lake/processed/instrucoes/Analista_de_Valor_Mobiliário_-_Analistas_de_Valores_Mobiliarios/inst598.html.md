@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 598
 - Data: 3/05/2018
 - Categoria (tag): Analista de Valor Mobiliário , Analistas de Valores Mobiliarios
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a atividade de analista de valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

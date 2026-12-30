@@ -1,9 +1,9 @@
 # Instrução CVM nº 267 — (Sem Tag)
 - Órgão: CVM
 - Norma: Instrução CVM nº 267
-- Data: 
+- Data: 01/08/1997
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe acerca de emissão de Certificados a termo de Energia Elétrica.
 
 --- TEXTO NORMATIVO ---
 

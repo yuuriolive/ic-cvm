@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SMI 02/2026 — Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SMI 02/2026
-- Data: 
+- Data: 02/04/2026
 - Categoria (tag): Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Negociação de valores mobiliários de renda fixa por meio de sistemas próprios ou disponibilizados pelas entidades administradoras de mercados de balcão organizado.
 
 --- TEXTO NORMATIVO ---
 

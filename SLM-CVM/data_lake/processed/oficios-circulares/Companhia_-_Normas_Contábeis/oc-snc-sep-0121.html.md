@@ -3,7 +3,7 @@
 - Norma: Ofício Circular CVM/SNC/SEP 01/21
 - Data: 05/02/2014
 - Categoria (tag): Companhia , Normas Contábeis
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientações quanto a aspectos relevantes a serem observados na elaboração das Demonstrações Contábeis para o exercício social encerrado em 31/12/2020.
 
 --- TEXTO NORMATIVO ---
 

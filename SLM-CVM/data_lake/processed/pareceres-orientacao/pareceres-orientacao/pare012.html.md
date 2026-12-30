@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 12
 - Data: 12/01/1987
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Correção monetária de resultados intermediários. Hipótese em que é admitida. Compatibilização com a legislação fiscal. Exemplos práticos.
 
 --- TEXTO NORMATIVO ---
 

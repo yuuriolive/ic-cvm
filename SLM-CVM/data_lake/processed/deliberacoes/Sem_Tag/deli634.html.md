@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 634
 - Data: 28/07/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários – Sr. Marcos Vinícius Goulart.
 
 --- TEXTO NORMATIVO ---
 

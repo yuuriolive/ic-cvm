@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 327
 - Data: 18/02/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece novo prazo para a adaptação dos Fundos de investimento em Títulos e Valores Mobiliários, de que trata a Instrução 302/99 .
 
 --- TEXTO NORMATIVO ---
 

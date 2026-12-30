@@ -1,9 +1,9 @@
 # Nota Explicativa CVM nº 18 — (Sem Tag)
 - Órgão: CVM
 - Norma: Nota Explicativa CVM nº 18
-- Data: 
+- Data: 04/09/1980
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 012/80 , que define os tipos de ordem de compra e venda de valores mobiliários em Bolsas de Valores e estabelece normas e procedimentos a serem observados pelas sociedades corretoras e seus clientes na sua execução.
 
 --- TEXTO NORMATIVO ---
 

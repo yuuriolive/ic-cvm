@@ -1,9 +1,9 @@
 # Deliberação CVM nº 330 — (Sem Tag)
 - Órgão: CVM
 - Norma: Deliberação CVM nº 330
-- Data: 
+- Data: 24/03/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Sun Vision Consultoria e Participações Ltda., Marley Almeida Alves, Marley Machado de Almeida e Ana Lúcia da Silva Feitosa não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

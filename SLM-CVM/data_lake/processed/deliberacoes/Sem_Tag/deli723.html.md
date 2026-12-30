@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 723
 - Data: 14/08/2014
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 04 referente aos pronunciamentos emitidos pelo Comitê de Pronunciamentos Contábeis (CPC): CPC 03 (R2), CPC 05 (R1), CPC 15 (R1), CPC 21 (R1), CPC 31, CPC 32, CPC 35 (R2), CPC 36 (R3), CPC 37 (R1), CPC 38, CPC 39, CPC 40 (R1) e CPC 45.
 
 --- TEXTO NORMATIVO ---
 

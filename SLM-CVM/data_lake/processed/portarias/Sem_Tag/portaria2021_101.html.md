@@ -3,7 +3,7 @@
 - Norma: Portaria CVM/PTE Nº 101/2021
 - Data: 19/05/2021
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a composição e o funcionamento do Comitê deTermo de Compromisso – CTC de que trata o art. 83, §1º, da Instrução CVM nº 607, de 17 de junho de2019.
 
 --- TEXTO NORMATIVO ---
 

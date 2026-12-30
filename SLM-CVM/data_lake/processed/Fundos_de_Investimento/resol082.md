@@ -1,7 +1,7 @@
 # Resolução CVM nº 82 — Fundos de Investimento
 - Órgão: CVM
 - Norma: Resolução CVM nº 82
-- Data: Tue Mar 29 09:30:00 BRT 2022
+- Data: 29/03/2022
 - Categoria (tag): Fundos de Investimento
 - Assunto (ementa): Dispõe sobre o Fundo de Investimento do Fundo de Garantia do Tempo de Serviço e revoga a Instrução CVM nº 462 , de 26 de novembro de 2007.
 

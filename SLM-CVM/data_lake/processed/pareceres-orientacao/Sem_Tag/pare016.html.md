@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 16
 - Data: 17/11/1988
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a base de cálculo do dividendo das ações preferenciais de cia. aberta quando é estabelecido como percentual sobre o valor nominal ou unitário (Capital Social).
 
 --- TEXTO NORMATIVO ---
 

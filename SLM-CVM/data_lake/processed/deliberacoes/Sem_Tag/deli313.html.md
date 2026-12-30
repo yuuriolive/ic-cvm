@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 313
 - Data: 27/08/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Jerson Luís de Oliveira, Carlos Alberto Hadlich, Ana Paula D'alessandro, Maria de Nazaré Cunha de Araújo, Márcia Camilo Martins Fontes, Ester Fisberg, Max Jardinovsky e a empresa Parâmetro Assessoria Empresarial Ltda., e seus representantes legais, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

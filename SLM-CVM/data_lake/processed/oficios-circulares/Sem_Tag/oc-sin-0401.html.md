@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 04/01 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 04/01
-- Data: 
+- Data: 16/08/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Crimes de "lavagem" ou ocultação de bens, direitos e valores – Aplicação da Instrução CVM nº 301/99.
 
 --- TEXTO NORMATIVO ---
 

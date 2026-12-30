@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 309
 - Data: 10/06/1999
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 202/93 .
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 859
 - Data: 7/07/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 16, referente ao Pronunciamento Técnico CPC 06 (R2), emitido pelo Comitê de Pronunciamentos Contábeis - CPC. (Publicada no DOU de 08.07.2020)
 
 --- TEXTO NORMATIVO ---
 

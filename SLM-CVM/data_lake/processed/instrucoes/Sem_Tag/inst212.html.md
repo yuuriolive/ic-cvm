@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 212
 - Data: 6/05/1994
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a autorização para prestação de serviços de ações escriturais, de custódia de valores mobiliários e de agentes emissor de certificados.
 
 --- TEXTO NORMATIVO ---
 

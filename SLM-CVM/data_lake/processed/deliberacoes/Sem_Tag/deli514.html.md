@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 514
 - Data: 19/12/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Deliberação 457/02 , que estabelece procedimentos a serem observados na tramitação de processos administrativos sancionadores.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 167
 - Data: 17/12/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece critérios e orientações sobre procedimentos a serem adotados no registro da correção monetária prevista na Lei nº 8.200/91 e Decreto 332/91.
 
 --- TEXTO NORMATIVO ---
 

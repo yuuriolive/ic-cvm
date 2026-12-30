@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SEP 02/22 — Companhia , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SEP 02/22
-- Data: 
+- Data: 11/03/2022
 - Categoria (tag): Companhia , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização do Sistema Empresas.NET - versão 17.0.0.2
 
 --- TEXTO NORMATIVO ---
 

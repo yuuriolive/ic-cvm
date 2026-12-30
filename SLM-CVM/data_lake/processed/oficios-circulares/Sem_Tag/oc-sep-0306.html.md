@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SEP 03/06 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SEP 03/06
-- Data: 
+- Data: 27/10/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atualização dos dados cadastrais das companhias abertas.
 
 --- TEXTO NORMATIVO ---
 

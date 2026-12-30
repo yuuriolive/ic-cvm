@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 04/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 04/12
-- Data: 
+- Data: 28/09/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Entidade Credenciadora de Agentes Autônomos de Investimento.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Parecer de Orientação CVM nº 22
 - Data: 16/01/1991
 - Categoria (tag): pareceres-orientacao
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Procedimentos a serem observados pelas companhias abertas e auditores independentes aplicáveis às demonstrações financeiras relativas aos exercícios sociais encerrados a partir de dezembro de 1990.
 
 --- TEXTO NORMATIVO ---
 

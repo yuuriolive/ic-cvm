@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 516
 - Data: 05/02/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a colocação irregular de Contratos de Investimento Coletivo - CIC no mercado de valores mobiliários - Acquajoin Camarões do Brasil Ltda., e seus sócios Eduardo Mesquita Cauduro e Cristiane Fernandes Costa.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 342
 - Data: 16/06/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determina a prorrogação de prazo para o exercício do direito de preferência para a subscrição de ações de emissão de Manah S.A. e Fertilizantes Serrana S.A.
 
 --- TEXTO NORMATIVO ---
 

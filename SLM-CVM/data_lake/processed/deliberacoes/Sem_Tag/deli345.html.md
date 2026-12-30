@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 345
 - Data: 27/06/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Determina aos administradores de Fertilizantes Serrana S.A. e Manah S.A. que se abstenham de prosseguir com os atos de reestruturação societária descritos nesta Deliberação.
 
 --- TEXTO NORMATIVO ---
 

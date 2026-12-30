@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 864
 - Data: 28/07/2020
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Prorroga a suspensão da eficácia do art. 9º da Instrução CVM nº 476, de 16 de janeiro de 2009. (Publicada no DOU de 29.07.2020)
 
 --- TEXTO NORMATIVO ---
 

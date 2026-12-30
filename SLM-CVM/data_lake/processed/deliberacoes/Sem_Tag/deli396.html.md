@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 396
 - Data: 20/06/2001
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa EMS Monteiro Promoções S/C Ltda., atual Promasa Prestadora de Serviços de Funilaria e Pintura Ltda., Eugênio Monteiro de Souza e Douglas Evangelista Alexandre não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

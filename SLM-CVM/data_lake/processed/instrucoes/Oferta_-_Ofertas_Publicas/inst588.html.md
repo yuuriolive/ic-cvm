@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 588
 - Data: 13/07/2017
 - Categoria (tag): Oferta , Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a oferta pública de distribuição de valores mobiliários de emissão de sociedades empresárias de pequeno porte realizada com dispensa de registro por meio de plataforma eletrônica de investimento participativo, e altera dispositivos da Instrução CVM nº 400 , de 29 de dezembro de 2003, da Instrução CVM nº 480 , de 7 de dezembro de 2009, da Instrução CVM nº 510 , de 5 de dezembro de 2011, e da Instrução CVM nº 541 , de 20 de dezembro de 2013.
 
 --- TEXTO NORMATIVO ---
 

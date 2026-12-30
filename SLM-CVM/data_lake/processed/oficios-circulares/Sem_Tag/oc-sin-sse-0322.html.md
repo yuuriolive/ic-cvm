@@ -1,9 +1,9 @@
 # Ofício Circular CVM/SIN/SSE 03/22 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular CVM/SIN/SSE 03/22
-- Data: 
+- Data: 30/11/2022
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Divulga o lançamento do novo sistema integrado de gestão cadastral de fundos no cadastro nacional de pessoas jurídicas ("Integra-CNPJ"), que entrará em produção a partir de 12/12/2022.
 
 --- TEXTO NORMATIVO ---
 

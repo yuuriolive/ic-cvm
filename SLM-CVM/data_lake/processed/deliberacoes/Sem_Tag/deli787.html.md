@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 787
 - Data: 21/12/2017
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova o Pronunciamento Técnico CPC 06 (R2) do Comitê de Pronunciamentos Contábeis, que trata de operações de arrendamento mercantil.
 
 --- TEXTO NORMATIVO ---
 

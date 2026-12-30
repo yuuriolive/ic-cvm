@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SIN 02/12 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SIN 02/12
-- Data: 
+- Data: 06/06/2012
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Novo perfil mensal e informe diário dos fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

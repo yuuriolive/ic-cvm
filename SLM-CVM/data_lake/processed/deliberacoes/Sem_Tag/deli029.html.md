@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 29
 - Data: 05/02/1986
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova e referenda o pronunciamento do IBRACON sobre a Estrutura Conceitual Básica da Contabilidade.
 
 --- TEXTO NORMATIVO ---
 

@@ -1,9 +1,9 @@
-# Instrução CVM nº 155 — (Sem Tag)
+# Nota Explicativa CVM nº 155 — (Sem Tag)
 - Órgão: CVM
-- Norma: Instrução CVM nº 155
+- Norma: Nota Explicativa CVM nº 155
 - Data: 07/08/1991
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Referente à Instrução CVM 155/91 , que introduz modificação às disposições da Instrução CVM 134/90 , a qual dispõe sobre emissão de Nota Promissória para distribuição pública.
 
 --- TEXTO NORMATIVO ---
 

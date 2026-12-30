@@ -1,9 +1,9 @@
 # Ofício-Circular CVM/SMI 07/06 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício-Circular CVM/SMI 07/06
-- Data: 
+- Data: 20/12/2006
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Identificação dos maiores cotistas de fundos de investimento.
 
 --- TEXTO NORMATIVO ---
 

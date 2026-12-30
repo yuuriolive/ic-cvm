@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 632
 - Data: 23/06/2010
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Atuação irregular no mercado de valores mobiliários – FIRV Consultoria e Administração de Recursos Financeiros Ltda. e Srs. Thales Emanuelle Maioline, Iany Marcia Maioline e Oseias Marques Ventura.
 
 --- TEXTO NORMATIVO ---
 

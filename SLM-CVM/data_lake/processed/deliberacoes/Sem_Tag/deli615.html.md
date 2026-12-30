@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 615
 - Data: 22/12/2009
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Aprova a Interpretação Técnica ICPC 05 do Comitê de Pronunciamentos Contábeis, que trata do pronunciamento técnico CPC 10 - Pagamento Baseado em Ações - Transações de Ações do Grupo e em Tesouraria.
 
 --- TEXTO NORMATIVO ---
 

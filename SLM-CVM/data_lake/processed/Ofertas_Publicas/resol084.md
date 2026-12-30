@@ -1,7 +1,7 @@
 # Resolução CVM nº 84 — Ofertas Publicas
 - Órgão: CVM
 - Norma: Resolução CVM nº 84
-- Data: Thu Mar 31 12:00:00 BRT 2022
+- Data: 31/03/2022
 - Categoria (tag): Ofertas Publicas
 - Assunto (ementa): Dispõe sobre os registros de negociação e de distribuição pública de Certificados de Potencial Adicional de Construção – CEPAC e revoga as Instruções CVM nº 401 , de 29 de dezembro de 2003 e nº 550 , de 17 de julho de 2014.
 

@@ -3,7 +3,7 @@
 - Norma: Deliberação CVM nº 520
 - Data: 15/05/2007
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre a audiência pública e a aceitação pela CVM dos pronunciamentos técnicos emitidos pelo Comitê de Pronunciamentos Contábeis - CPC.
 
 --- TEXTO NORMATIVO ---
 

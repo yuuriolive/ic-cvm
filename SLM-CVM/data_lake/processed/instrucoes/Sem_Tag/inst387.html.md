@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 387
 - Data: 28/04/2003
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Estabelece normas e procedimentos a serem observados nas operações realizadas com valores mobiliários, em pregão e em sistemas eletrônicos de negociação e de registro em bolsas de valores e de bolsas de mercadorias e futuros e dá outras providências.
 
 --- TEXTO NORMATIVO ---
 

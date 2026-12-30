@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 292
 - Data: 15/10/1998
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera a Instrução 134/90 , que dispõe acerca da emissão de nota promissória para distribuição pública.
 
 --- TEXTO NORMATIVO ---
 

@@ -3,7 +3,7 @@
 - Norma: Instrução CVM nº 340
 - Data: 29/06/2000
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Altera as Instruções 303/99 e 305/99 , e dispõe sobre a taxa de administração e de performance em fundos fechados de investimento em títulos e valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 

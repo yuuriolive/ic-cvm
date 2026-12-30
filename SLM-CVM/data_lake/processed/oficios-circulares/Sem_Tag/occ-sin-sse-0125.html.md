@@ -1,9 +1,9 @@
 # Ofício Circular Conjunto CVM/SIN/SSE 01/25 — (Sem Tag)
 - Órgão: CVM
 - Norma: Ofício Circular Conjunto CVM/SIN/SSE 01/25
-- Data: 
+- Data: 01/12/2025
 - Categoria (tag): (Sem Tag)
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Interpretação de dispositivos da Parte Geral e dos Anexos Normativos I, II, III, IV e V da Resolução CVM nº 175.
 
 --- TEXTO NORMATIVO ---
 

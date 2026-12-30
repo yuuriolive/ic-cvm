@@ -1,9 +1,9 @@
 # Ofício-Circular/CVM/SNC/SEP/N° 01/26 — Companhia , Normas Contabeis , Ofício Circular
 - Órgão: CVM
 - Norma: Ofício-Circular/CVM/SNC/SEP/N° 01/26
-- Data: 
+- Data: 03/02/2026
 - Categoria (tag): Companhia , Normas Contabeis , Ofício Circular
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Orientação quanto a aspectos relevantes a serem observados na contabilização de Arranjos de Computação na Nuvem (Cloud Computing Arrangements).
 
 --- TEXTO NORMATIVO ---
 

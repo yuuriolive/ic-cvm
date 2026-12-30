@@ -1,9 +1,9 @@
 # Instrução CVM nº 361 — Ofertas Publicas
 - Órgão: CVM
 - Norma: Instrução CVM nº 361
-- Data: 
+- Data: 05/03/2002
 - Categoria (tag): Ofertas Publicas
-- Assunto (ementa): (ementa não localizada; ver texto)
+- Assunto (ementa): Dispõe sobre o procedimento aplicável às ofertas públicas de aquisição de ações de companhia aberta, o registro das ofertas públicas de aquisição de ações para cancelamento de registro de companhia aberta, por aumento de participação de acionista controlador, por alienação de controle de companhia aberta, para aquisição de controle de companhia aberta quando envolver permuta por valores mobiliários, e de permuta por valores mobiliários.
 
 --- TEXTO NORMATIVO ---
 
